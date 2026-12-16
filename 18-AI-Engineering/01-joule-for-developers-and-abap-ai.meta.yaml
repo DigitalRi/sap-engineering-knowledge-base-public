@@ -1,0 +1,30 @@
+id: SAP-AI-JOULE-001
+title: Joule for Developers, ABAP AI capabilities
+domain: AI
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites: []
+related_topics:
+  - SAP-AI-MCP-001
+  - SAP-AI-ASSISTANTS-001
+  - SAP-AI-GOVERNANCE-001
+  - SAP-AI-MIGRATION-001
+  - SAP-AI-BUSINESS-AI-001
+  - SAP-PROMPT-LIBRARY-001
+  - SAP-CAP-TOOLING-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "S/4HANA Cloud Private Edition 2021 (side-by-side); on-premise 2021+ only under special RISE contract conditions (requires_verification per contract)"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 8
+tags: [joule, joule-for-developers, abap-ai, adt, vs-code, ai-units, abap-1, agentic, rap, cds, abap-unit]
+aliases: [J4D, Joule for Developers, ABAP AI, SAP Joule for Developers ABAP AI capabilities, ABAP-1]
+sources: [SRC-AI-001, SRC-AI-002, SRC-AI-003, SRC-AI-004, SRC-AI-006, SRC-AI-007, SRC-AI-008, SRC-AI-009, SRC-AI-011, SRC-AI-012, SRC-AI-018]

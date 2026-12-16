@@ -1,20 +1,3 @@
----
-id: SAP-TMPL-SOLUTION-DESIGN-001
-title: Solution design template
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, solution-design, system-boundaries, operating-model]
-sources: [SRC-EA-004, SRC-PATTERN-017]
----
-
 # Solution design template
 
 Use this for an end-to-end design spanning components. Put contested decisions
@@ -48,3 +31,5 @@ in linked ADRs; keep interfaces, ownership and recovery in this document.
 See [on-stack vs side-by-side](../25-Decision-Matrices/10-on-stack-vs-side-by-side.md),
 [API vs event vs IDoc](../25-Decision-Matrices/09-api-vs-event-vs-idoc.md)
 and [non-functional requirements](../19-Enterprise-Architecture/04-non-functional-requirements.md).
+
+[Machine-readable metadata (YAML)](03-solution-design.meta.yaml)

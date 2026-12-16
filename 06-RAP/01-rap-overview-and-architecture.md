@@ -1,57 +1,4 @@
----
-id: SAP-RAP-OVERVIEW-001
-title: RAP overview and architecture
-domain: RAP
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-CLOUD-MODEL-001
-related_topics:
-  - SAP-RAP-MANAGED-001
-  - SAP-RAP-BEHAVIOR-001
-  - SAP-RAP-DRAFT-001
-  - SAP-RAP-EML-001
-  - SAP-RAP-UNMANAGED-001
-  - SAP-RAP-EVENTS-001
-  - SAP-RAP-ODATA-001
-  - SAP-RAP-PROJECTS-001
-  - SAP-RAP-TESTING-001
-  - SAP-CLOUD-MODEL-001
-  - SAP-BTP-RUNTIMES-001
-  - SAP-CAP-OVERVIEW-001
-  - SAP-CAP-RAP-DECISION-001
-  - SAP-ENH-DEBUGGER-001
-  - SAP-ENH-DUMPS-LOGS-001
-  - SAP-REPL-CATALOGUE-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "First managed RAP scenarios with ABAP Platform 7.54 (S/4HANA 1909); this module assumes S/4HANA 2022 or higher on-premise/Private Cloud, or BTP ABAP environment. Feature-by-release details: requires_verification"
-clean_core_status: level_a
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 6
-tags: [rap, business-object, bdef, behavior-pool, transactional-buffer, save-sequence, managed, unmanaged, architecture]
-aliases: [ABAP RESTful Application Programming Model, RAP architecture, RAP runtime phases, RAP save sequence]
-sources: [SRC-RAP-001, SRC-RAP-009, SRC-RAP-010, SRC-RAP-011, SRC-RAP-015, SRC-RAP-016, SRC-RAP-020, SRC-RAP-018, SRC-RAP-006, SRC-CC-001]
----
-
 # RAP overview and architecture
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate (for an experienced classic ABAP developer) |
-| Estimated effort | 6 hours (at 10 h/week: about 1 week) |
-| Market relevance | High - RAP is the transactional model of ABAP Cloud, which SAP recommends for all new custom development in every S/4HANA edition and BTP (SRC-RAP-001). |
-| Future relevance | High - released BO interfaces, business events and SAP's AI tooling for ABAP all build on RAP artefacts. |
-| Clean Core relevance | Level A when built with ABAP for Cloud Development on released APIs; RAP is the main vehicle for Level A transactional extensions. |
-| Products and releases | S/4HANA 2022+ on-premise and Private Cloud (recommended baseline), S/4HANA Cloud Public Edition, SAP BTP ABAP environment |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
 
 ## 1. Executive summary
 
@@ -63,6 +10,10 @@ logic that the framework cannot derive. The RAP runtime then provides the
 transactional buffer, the save sequence, locking, concurrency control
 (ETags), draft handling, authorization and feature control hooks, and the
 OData protocol layer for SAP Fiori and Web APIs.
+
+**Applies to:** S/4HANA 2022+ on-premise and Private Cloud (recommended baseline), S/4HANA Cloud Public Edition, SAP BTP ABAP environment
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 For a classic ABAP developer the important mental shift is this: in RAP you
 no longer own the transaction. You never write `COMMIT WORK`, you do not call
@@ -879,3 +830,17 @@ ETag comparison; managed UUID numbering.
 | Confidence | High for architecture, phases and phase rules (keyword docs and SAP cheat sheets read in full); medium for release-specific details |
 | Verified against | SRC-RAP-001, SRC-RAP-009, SRC-RAP-010, SRC-RAP-011, SRC-RAP-015, SRC-RAP-016 |
 | Not verified | Minimum release per feature; availability of `CL_ABAP_BEHAVIOR_SAVER_FAILED` in every on-premise release; exact `CL_ABAP_BEHV_AUX` signature. No code was executed or syntax-checked. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate (for an experienced classic ABAP developer) |
+| Estimated effort | 6 hours (at 10 h/week: about 1 week) |
+| Market relevance | High - RAP is the transactional model of ABAP Cloud, which SAP recommends for all new custom development in every S/4HANA edition and BTP (SRC-RAP-001). |
+| Future relevance | High - released BO interfaces, business events and SAP's AI tooling for ABAP all build on RAP artefacts. |
+| Clean Core relevance | Level A when built with ABAP for Cloud Development on released APIs; RAP is the main vehicle for Level A transactional extensions. |
+| Products and releases | S/4HANA 2022+ on-premise and Private Cloud (recommended baseline), S/4HANA Cloud Public Edition, SAP BTP ABAP environment |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](01-rap-overview-and-architecture.meta.yaml)

@@ -1,38 +1,3 @@
----
-id: SAP-DM-HANA-CLOUD-VS-ERP-PERSISTENCE-001
-title: HANA Cloud vs ERP persistence
-domain: DM
-type: matrix
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-CAP-HANA-SERVICE-001
-- SAP-BTP-COMMERCIAL-001
-- SAP-HANA-PUSHDOWN-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- decision-matrix
-- hana-cloud-persistence
-sources:
-- SRC-CAP-009
-- SRC-CAP-010
-- SRC-BTP-003
-- SRC-BTP-004
-- SRC-HANA-006
----
-
 # HANA Cloud vs ERP persistence
 
 ## Scenario and assumptions
@@ -76,3 +41,5 @@ sources:
 - [Commercial Models (SAP BTP documentation)](https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/10-concepts/commercial-models-263d400.md) (SRC-BTP-003)
 - [What Is the Consumption-Based Commercial Model? (SAP BTP documentation)](https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/10-concepts/what-is-the-consumption-based-commercial-model-7047eb4.md) (SRC-BTP-004)
 - [Tools for performance analysis (ABAP Data Models guide, ABAP Cloud documentation)](https://help.sap.com/docs/abap-cloud/abap-data-models/tools-for-performance-analysis) (SRC-HANA-006)
+
+[Machine-readable metadata (YAML)](17-hana-cloud-vs-erp-persistence.meta.yaml)

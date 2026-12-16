@@ -1,0 +1,43 @@
+id: SAP-RAP-PROJECTS-001
+title: Three enterprise-grade RAP projects - article enrichment, purchasing approval, supply-chain exception cockpit
+domain: RAP
+type: project
+difficulty: advanced
+priority: P0
+prerequisites:
+  - SAP-RAP-MANAGED-001
+  - SAP-RAP-BEHAVIOR-001
+  - SAP-RAP-DRAFT-001
+  - SAP-RAP-EML-001
+related_topics:
+  - SAP-RAP-OVERVIEW-001
+  - SAP-RAP-MANAGED-001
+  - SAP-RAP-BEHAVIOR-001
+  - SAP-RAP-DRAFT-001
+  - SAP-RAP-EML-001
+  - SAP-RAP-UNMANAGED-001
+  - SAP-RAP-EVENTS-001
+  - SAP-RAP-ODATA-001
+  - SAP-RAP-TESTING-001
+  - SAP-CLOUD-MODEL-001
+  - SAP-INT-PATTERNS-001
+  - SAP-RETAIL-ARTICLE-001
+  - SAP-SCM-PROCESSES-001
+  - SAP-IBP-MODEL-001
+  - SAP-IBP-INTEGRATION-001
+  - SAP-RETAIL-COOKBOOK-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Designed for S/4HANA 2023+ (on-premise/private cloud) or BTP ABAP environment; per-project limits stated in each project"
+clean_core_status: context_dependent
+verification_status: illustrative
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 60
+tags: [rap, project, portfolio, retail, fashion, generic-article, variant, purchasing, approval, draft, business-events, supply-chain, exception-management, ibp, clean-core]
+aliases: [RAP portfolio projects, RAP capstone, article enrichment app, purchase requisition approval app, exception cockpit]
+sources: [SRC-RAP-001, SRC-RAP-002, SRC-RAP-004, SRC-RAP-006, SRC-RAP-007, SRC-RAP-008, SRC-RAP-016, SRC-RAP-019, SRC-RAP-020, SRC-RAP-022, SRC-RAP-023, SRC-RAP-024, SRC-CC-001, SRC-CC-002]

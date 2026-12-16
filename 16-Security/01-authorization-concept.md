@@ -1,54 +1,12 @@
----
-id: SAP-SEC-AUTH-001
-title: ABAP authorization concept - authorization objects, roles, AUTHORITY-CHECK, and the ABAP Cloud IAM model
-domain: SEC
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-ABAP-OO-001
-related_topics:
-  - SAP-SEC-CODING-001
-  - SAP-SEC-CVA-001
-  - SAP-SEC-BTP-001
-  - SAP-SEC-SECRETS-001
-  - SAP-CDS-DCL-001
-  - SAP-RAP-BEHAVIOR-001
-  - SAP-CLOUD-ONPREM-001
-  - SAP-SWE-TEST-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "AUTHORITY-CHECK: all releases; CDS access control: 7.40 SP10+; IAM apps and business catalogs: ABAP environment and S/4HANA Cloud (ADT 2.96+ for the tutorial flow)"
-clean_core_status: context_dependent
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: stable
-estimated_hours: 12
-tags: [authorization, authority-check, pfcg, su24, su53, authorization-object, actvt, iam-app, business-catalog, business-role, restriction-type, least-privilege, cds-access-control, rap-authorization]
-aliases: [SAP authorization concept, PFCG roles, IAM app, Identity and Access Management in ABAP Cloud]
-sources: [SRC-SEC-010, SRC-SEC-011, SRC-SEC-012, SRC-SEC-014, SRC-SEC-017, SRC-CDS-005]
----
-
 # ABAP authorization concept - authorization objects, roles, AUTHORITY-CHECK, and the ABAP Cloud IAM model
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 12 hours (at 10 h/week: about 1.5 weeks) |
-| Market relevance | High - missing or wrong authorization checks are among the most frequent findings in SAP security audits and code reviews. |
-| Future relevance | High - the concept stays; ABAP Cloud adds IAM apps, business catalogs and restriction types on top of the same authorization objects. |
-| Clean Core relevance | Context dependent - custom authorization objects and checks are fine at Level A; reading or changing standard role tables directly is not. |
-| Products and releases | All ABAP-based products; IAM app model in SAP Business AI Platform (formerly SAP BTP) ABAP environment and S/4HANA Cloud |
-| Deployment models | ECC, S/4HANA (all editions), ABAP environment |
 
 ## 1. Executive summary
 
 SAP authorizations answer one question at run time: *may this user perform this activity on this data?* The answer comes from **authorizations** (value sets for the fields of an **authorization object**) that reach users through **roles**. The program asks the question with **`AUTHORITY-CHECK`** (explicit) or lets **CDS access control** filter data (implicit), and in RAP with **global and instance authorization** handlers.
+
+**Applies to:** All ABAP-based products; IAM app model in SAP Business AI Platform (formerly SAP BTP) ABAP environment and S/4HANA Cloud
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 Three facts that every ABAP developer must know:
 
@@ -597,3 +555,17 @@ IF sy-subrc = 4. RETURN. ENDIF.
 | Confidence | High for `AUTHORITY-CHECK` semantics, implicit checks and the ABAP Cloud chain; medium for transaction names of traces |
 | Verified against | SRC-SEC-010, SRC-SEC-011, SRC-SEC-012, SRC-SEC-014, SRC-SEC-017 |
 | Not verified | Methods of `CL_AUTH_OBJECTS_TO_SQL`; STAUTHTRACE availability per release; ABAP Unit's own authorization test double API (not used here). No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 12 hours (at 10 h/week: about 1.5 weeks) |
+| Market relevance | High - missing or wrong authorization checks are among the most frequent findings in SAP security audits and code reviews. |
+| Future relevance | High - the concept stays; ABAP Cloud adds IAM apps, business catalogs and restriction types on top of the same authorization objects. |
+| Clean Core relevance | Context dependent - custom authorization objects and checks are fine at Level A; reading or changing standard role tables directly is not. |
+| Products and releases | All ABAP-based products; IAM app model in SAP Business AI Platform (formerly SAP BTP) ABAP environment and S/4HANA Cloud |
+| Deployment models | ECC, S/4HANA (all editions), ABAP environment |
+
+[Machine-readable metadata (YAML)](01-authorization-concept.meta.yaml)

@@ -1,0 +1,19 @@
+id: SAP-RADAR-METHOD-001
+title: "Technology radar method: how entries are placed, labelled, reviewed and retired"
+domain: RADAR
+type: guide
+difficulty: foundation
+priority: P1
+related_topics:
+  - SAP-RADAR-OVERVIEW-001
+  - SAP-REL-MATRIX-001
+deployment_models: [NOT_APPLICABLE]
+clean_core_status: not_applicable
+verification_status: expert_judgment
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: stable
+estimated_hours: 1
+tags: [technology-radar, method, governance, review-process, forecast, evidence]
+aliases: [radar process, how the radar works]
+sources: [SRC-REL-003, SRC-CC-001, SRC-AI-002]

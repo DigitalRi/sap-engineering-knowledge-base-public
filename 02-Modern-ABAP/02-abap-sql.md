@@ -1,49 +1,4 @@
----
-id: SAP-ABAP-SQL-001
-title: Modern ABAP SQL - expressions, joins, CTEs, window functions and performance
-domain: ABAP
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-ABAP-SYNTAX-001
-related_topics:
-  - SAP-ABAP-SYNTAX-001
-  - SAP-ABAP-UNIT-001
-  - SAP-ABAP-CLEAN-001
-  - SAP-CLOUD-MODEL-001
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-SEC-CODING-001
-  - SAP-MIG-REMEDIATION-001
-  - SAP-REPL-CATALOGUE-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "7.40 SP08 for comma lists and @ host variables; 7.50+ for host expressions; 7.51+ CTE; 7.54+ window expressions"
-clean_core_status: context_dependent
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: moderate
-estimated_hours: 12
-tags: [abap-sql, open-sql, cte, window-functions, joins, aggregates, case, host-expressions, cds, strict-mode, performance, hana]
-aliases: [Open SQL, new Open SQL, ABAP SQL 7.5x]
-sources: [SRC-ABAP-002, SRC-ABAP-009, SRC-ABAP-010, SRC-ABAP-011, SRC-CLOUD-003, SRC-CLOUD-004]
----
-
 # Modern ABAP SQL - expressions, joins, CTEs, window functions and performance
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 12 hours |
-| Market relevance | Very high - every S/4HANA developer writes ABAP SQL daily. |
-| Future relevance | High - CDS views carry most modelling, but ABAP SQL remains the way ABAP code reads them. |
-| Clean Core relevance | High: reading SAP tables directly is Level B-D; reading released CDS views is Level A (see [SAP-CLOUD-RELEASED-APIS-001](../04-ABAP-Cloud/02-released-apis-and-release-contracts.md)). |
-| Products and releases | 7.40 SP08 onwards; features up to current BTP |
-| Deployment models | All S/4HANA and BTP ABAP |
 
 ## 1. Executive summary
 
@@ -54,6 +9,10 @@ from a thin database abstraction into a rich SQL dialect: SQL expressions,
 `UNION`/`INTERSECT`/`EXCEPT`, **common table expressions** (`WITH`, 7.51),
 **window expressions** (`OVER`, 7.54), **host expressions** `@( ... )` (7.50)
 and internal tables as data sources (`FROM @itab`, 7.52).
+
+**Applies to:** 7.40 SP08 onwards; features up to current BTP
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 The practical rule on HANA: **push computation down** (filter, aggregate,
 join in the database) and transfer only what you need. In ABAP Cloud, read
@@ -548,3 +507,17 @@ UP TO @page_size ROWS OFFSET @offset.`
 - Confidence: High for syntax features and release mapping; medium for CDS field names in Example 1.
 - Verified against: SRC-ABAP-002, SRC-ABAP-010, SRC-CLOUD-004
 - Not verified: CDS element names of released purchasing views; exact signatures of `ROW_NUMBER` and `LAG` per release; code not executed.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 12 hours |
+| Market relevance | Very high - every S/4HANA developer writes ABAP SQL daily. |
+| Future relevance | High - CDS views carry most modelling, but ABAP SQL remains the way ABAP code reads them. |
+| Clean Core relevance | High: reading SAP tables directly is Level B-D; reading released CDS views is Level A (see [SAP-CLOUD-RELEASED-APIS-001](../04-ABAP-Cloud/02-released-apis-and-release-contracts.md)). |
+| Products and releases | 7.40 SP08 onwards; features up to current BTP |
+| Deployment models | All S/4HANA and BTP ABAP |
+
+[Machine-readable metadata (YAML)](02-abap-sql.meta.yaml)

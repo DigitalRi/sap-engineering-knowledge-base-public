@@ -1,0 +1,31 @@
+id: SAP-MIG-PATHS-001
+title: ECC to SAP S/4HANA Transition Paths for Developers - New Implementation, System Conversion and Selective Data Transition
+domain: MIG
+type: module
+difficulty: intermediate
+priority: P1
+prerequisites: []
+related_topics:
+  - SAP-MIG-CUSTOM-CODE-001
+  - SAP-MIG-REMEDIATION-001
+  - SAP-MIG-ABAP-CLOUD-PATH-001
+  - SAP-MIG-PLAN-001
+  - SAP-ARCH-RELEASES-001
+  - SAP-ARCH-DEPLOYMENT-001
+  - SAP-CC-BROWNFIELD-001
+  - SAP-CC-LEVELS-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+minimum_release: "Source SAP ERP 6.0; target S/4HANA on-premise, Private Edition or Public Edition (reference: 2025)"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 6
+tags: [migration, transition-paths, greenfield, brownfield, selective-data-transition, system-conversion, new-implementation, readiness-check, sum, dmo, migration-cockpit, business-partner, cvi, compatibility-scope, upgrade]
+aliases: [greenfield, brownfield, bluefield, SDT, shell conversion, mix and match, Software Update Manager, Database Migration Option, Migrate Your Data, upgrade impact analysis]
+sources: [SRC-MIG-003, SRC-MIG-004, SRC-MIG-010, SRC-MIG-013, SRC-MIG-014, SRC-MIG-015, SRC-CC-006, SRC-ENH-005]

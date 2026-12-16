@@ -1,0 +1,16 @@
+id: SAP-CASE-APPLICATION-JOB-SAFE-RESTART-001
+title: "Restarting an application job after a partial batch"
+domain: CASE
+type: case-study
+difficulty: advanced
+priority: P1
+prerequisites: ["SAP-TRBL-ABAP-RUNTIME-001","SAP-ENH-DUMPS-LOGS-001","SAP-INT-PATTERNS-001"]
+deployment_models: ["BTP_ABAP_ENVIRONMENT","S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD"]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-16'
+review_frequency: quarterly
+volatility: moderate
+tags: ["case-study","application-jobs","restart","batch","logs"]
+sources: ["SRC-CASE-012","SRC-CASE-013","SRC-CASE-022","SRC-TRBL-004"]

@@ -1,0 +1,37 @@
+id: SAP-BTP-SERVICES-001
+title: "BTP core developer services: what an ABAP developer should master, understand or learn later"
+domain: BTP
+type: reference
+difficulty: intermediate
+priority: P1
+prerequisites:
+  - SAP-BTP-ACCOUNT-MODEL-001
+  - SAP-BTP-RUNTIMES-001
+related_topics:
+  - SAP-BTP-ACCOUNT-MODEL-001
+  - SAP-BTP-RUNTIMES-001
+  - SAP-BTP-CONNECTIVITY-001
+  - SAP-BTP-IDENTITY-SECURITY-001
+  - SAP-BTP-COMMERCIAL-001
+  - SAP-CAP-OVERVIEW-001
+  - SAP-CAP-TOOLING-001
+  - SAP-CAP-REMOTE-S4-001
+  - SAP-CAP-UI5-FIORI-001
+  - SAP-RAP-EVENTS-001
+  - SAP-AI-BUSINESS-AI-001
+  - SAP-INT-SUITE-001
+  - SAP-INT-EVENTS-001
+deployment_models:
+  - BTP_CLOUD_FOUNDRY
+  - BTP_KYMA
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Cloud services (continuous delivery); state as of 2026-12-15"
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 5
+tags: [btp, event-mesh, advanced-event-mesh, cloud-application-event-hub, build-work-zone, html5-application-repository, app-router, credential-store, job-scheduling, business-application-studio, sap-build, build-process-automation, hana-cloud, ai-core, generative-ai-hub, integration-suite, cloud-transport-management, multitenancy, saas]
+aliases: [BTP service catalogue for developers, SAP Event Mesh, SAP Advanced Event Mesh, SAP Build Work Zone, HTML5 repo, Job Scheduling service, Credential Store]
+sources: [SRC-BTP-021, SRC-BTP-022, SRC-BTP-023, SRC-BTP-024, SRC-BTP-026, SRC-BTP-027, SRC-BTP-029, SRC-BTP-025, SRC-CAP-012, SRC-CAP-013, SRC-CAP-019, SRC-RAP-025, SRC-CAP-010, SRC-CAP-015]

@@ -1,0 +1,30 @@
+id: SAP-DATA-BW-001
+title: "SAP BW/4HANA and its future: maintenance dates, private cloud edition, Data Product Generator and modernisation paths"
+domain: DATA
+type: module
+difficulty: intermediate
+priority: P1
+prerequisites:
+  - SAP-DATA-BDC-001
+related_topics:
+  - SAP-DATA-BDC-001
+  - SAP-DATA-DATASPHERE-001
+  - SAP-DATA-REPLICATION-001
+  - SAP-DATA-EMBEDDED-001
+  - SAP-CDS-CDC-001
+  - SAP-ARCH-RELEASES-001
+  - SAP-DATA-SAC-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - ECC
+minimum_release: "BW 7.5 and BW/4HANA 2023 (current release per SRC-DATA-003)"
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 6
+tags: [bw4hana, bw, bw-modernisation, private-cloud-edition, data-product-generator, datasphere, business-data-cloud, odp, abap-in-bw, amdp, maintenance]
+aliases: [BW/4HANA, SAP BW, BW on HANA, BW PCE, Data Product Generator, BW modernization, BW bridge]
+sources: [SRC-DATA-003, SRC-DATA-007, SRC-DATA-002, SRC-ARCH-012]

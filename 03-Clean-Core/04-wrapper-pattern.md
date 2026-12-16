@@ -1,64 +1,12 @@
----
-id: SAP-CC-WRAPPER-001
-title: Wrapper pattern for non-released SAP APIs
-domain: CC
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-CC-LEVELS-001
-related_topics:
-  - SAP-CC-LEVELS-001
-  - SAP-CC-ATC-001
-  - SAP-CC-DECISIONS-001
-  - SAP-CC-BROWNFIELD-001
-  - SAP-CC-CHEATSHEET-001
-  - SAP-CLOUD-MODEL-001
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-CLOUD-ONPREM-001
-  - SAP-INT-IDOC-RFC-001
-  - SAP-RETAIL-ARTICLE-001
-  - SAP-IBP-INTEGRATION-001
-  - SAP-RETAIL-COOKBOOK-001
-  - SAP-SWE-DESIGN-001
-  - SAP-SWE-REFACTOR-001
-  - SAP-MIG-REMEDIATION-001
-  - SAP-MIG-ABAP-CLOUD-PATH-001
-  - SAP-EA-ADR-001
-  - SAP-REPL-CATALOGUE-001
-  - SAP-REPL-SUCCESSORS-001
-  - SAP-PATTERN-CATALOGUE-001
-  - SAP-PATTERN-EXTENSION-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-minimum_release: "S/4HANA 2022 (ABAP Cloud on-stack consumers of released wrappers)"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 8
-tags: [clean-core, wrapper, tier-2, classic-api, release-contract, c1, abap-cloud, governance, technical-debt]
-aliases: [tier 2 wrapper, cloud API enablement, custom wrapper, API wrapper, BAPI wrapper]
-sources: [SRC-CC-001, SRC-CC-002, SRC-CC-003, SRC-CC-004, SRC-CC-006, SRC-CC-013, SRC-CC-014, SRC-CC-024, SRC-CC-025, SRC-CC-026]
----
-
 # Wrapper pattern for non-released SAP APIs
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
-| Market relevance | High - almost every private cloud and on-premise ABAP Cloud project needs a handful of wrappers |
-| Future relevance | Medium-High - the need shrinks as SAP releases more APIs; governance and retirement skills stay relevant |
-| Clean Core relevance | Lets ABAP Cloud (Level A) code use classic (B) or internal (C) SAP functionality in a controlled way |
-| Products and releases | S/4HANA on-premise and Cloud Private Edition 2022 and higher |
-| Deployment models | On-premise, private cloud. Not possible in public cloud or BTP ABAP environment (no classic ABAP there) |
 
 ## 1. Executive summary
 
 A **wrapper** is a small custom object, written in classic ABAP (*Standard ABAP*), that calls an SAP object which is not released for ABAP Cloud, and that **you** release (contract C1, *Use System-Internally*, with the option *Use in Cloud Development*) so ABAP Cloud code can call it (SRC-CC-024). In the 3-tier model this was "tier 2". The clean core level concept keeps the pattern and drops the "layer" label (SRC-CC-001).
+
+**Applies to:** S/4HANA on-premise and Cloud Private Edition 2022 and higher
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 The single most important rule:
 
@@ -626,3 +574,17 @@ stateDiagram-v2
 - Confidence: High for the classification rule and release approach; Medium for code details.
 - Verified against: SRC-CC-001, SRC-CC-002, SRC-CC-024, SRC-CC-025, SRC-CC-026.
 - Not verified: exact `BAPI_PR_CREATE` signature and field names (check SE37); whether the DDIC types used in the interface are consumable from ABAP Cloud in every release; availability of a built-in wrapper generator in ADT in current releases. No code was executed or syntax-checked.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
+| Market relevance | High - almost every private cloud and on-premise ABAP Cloud project needs a handful of wrappers |
+| Future relevance | Medium-High - the need shrinks as SAP releases more APIs; governance and retirement skills stay relevant |
+| Clean Core relevance | Lets ABAP Cloud (Level A) code use classic (B) or internal (C) SAP functionality in a controlled way |
+| Products and releases | S/4HANA on-premise and Cloud Private Edition 2022 and higher |
+| Deployment models | On-premise, private cloud. Not possible in public cloud or BTP ABAP environment (no classic ABAP there) |
+
+[Machine-readable metadata (YAML)](04-wrapper-pattern.meta.yaml)

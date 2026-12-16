@@ -1,0 +1,30 @@
+id: SAP-ENH-TRACES-001
+title: Runtime Analysis and Traces for Functional Debugging - SAT, ST05, ST12, Dynamic Logpoints and ABAP Cross Trace
+domain: ENH
+type: reference
+difficulty: intermediate
+priority: P1
+prerequisites: []
+related_topics:
+  - SAP-ENH-DEBUGGER-001
+  - SAP-ENH-FINDING-001
+  - SAP-ENH-DUMPS-LOGS-001
+  - SAP-ENH-RCA-001
+  - SAP-HANA-SQL-ANALYSIS-001
+  - SAP-HANA-CDS-PERF-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Varies by tool; dynamic logpoints on-premise only; ABAP Cross Trace in ADT (verify minimum release)"
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: moderate
+estimated_hours: 3
+tags: [debugging, traces, sat, abap-profiler, st05, st12, dynamic-logpoints, cross-trace, authorization-trace, gateway-error-log, runtime-analysis]
+aliases: [runtime analysis, ABAP trace, SQL trace, logpoint, cross trace, which tool to use]
+sources: [SRC-ENH-001, SRC-ENH-008, SRC-ENH-014, SRC-ENH-006, SRC-HANA-001, SRC-HANA-006]

@@ -1,0 +1,35 @@
+id: SAP-RAP-UNMANAGED-001
+title: Unmanaged RAP, unmanaged save and wrapping legacy BAPIs
+domain: RAP
+type: module
+difficulty: advanced
+priority: P0
+prerequisites:
+  - SAP-RAP-MANAGED-001
+  - SAP-RAP-EML-001
+related_topics:
+  - SAP-RAP-ODATA-001
+  - SAP-RAP-OVERVIEW-001
+  - SAP-RAP-MANAGED-001
+  - SAP-RAP-BEHAVIOR-001
+  - SAP-RAP-DRAFT-001
+  - SAP-RAP-EML-001
+  - SAP-RAP-PROJECTS-001
+  - SAP-RAP-TESTING-001
+  - SAP-CLOUD-MODEL-001
+  - SAP-INT-API-CONSUMPTION-001
+  - SAP-INT-IDOC-RFC-001
+  - SAP-RETAIL-COOKBOOK-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+minimum_release: "S/4HANA 2022 or higher for the ABAP Cloud plus released-wrapper pattern (developer extensibility on-stack); unmanaged RAP itself is older"
+clean_core_status: level_b
+verification_status: documentation_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 10
+tags: [rap, unmanaged, unmanaged-save, legacy, bapi, wrapper, clean-core, level-b, bapi-pr-create, purchase-requisition, i-purchaserequisitiontp]
+aliases: [unmanaged BO, managed with unmanaged save, BAPI wrapper, legacy wrapping, API enablement]
+sources: [SRC-RAP-022, SRC-RAP-023, SRC-RAP-024, SRC-RAP-015, SRC-RAP-016, SRC-RAP-010, SRC-RAP-020, SRC-RAP-021, SRC-CC-001, SRC-CC-002]

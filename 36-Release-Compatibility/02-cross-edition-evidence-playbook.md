@@ -1,43 +1,3 @@
----
-id: SAP-REL-CROSS-EDITION-EVIDENCE-PLAYBOOK-001
-title: Cross-edition evidence playbook
-domain: REL
-type: guide
-difficulty: mixed
-priority: P1
-prerequisites:
-- SAP-ARCH-DEPLOYMENT-001
-- SAP-CLOUD-RELEASED-APIS-001
-- SAP-BTP-RUNTIMES-001
-- SAP-REL-MATRIX-001
-deployment_models:
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- release-evidence
-- deployment
-- verification
-sources:
-- SRC-EDITION-001
-- SRC-EDITION-002
-- SRC-EDITION-003
-- SRC-EDITION-004
-- SRC-EDITION-005
-- SRC-EDITION-006
-- SRC-EDITION-008
----
-
 # Cross-edition evidence playbook
 
 ## Start with the system, not the product label
@@ -119,3 +79,5 @@ not claim success from an API response alone.
 - [Extending Existing SAP Solutions Using SAP BTP](https://help.sap.com/docs/btp/btp-developers-guide/extending-existing-sap-solutions-using-sap-btp) (SRC-EDITION-005)
 - [Principal Propagation](https://help.sap.com/docs/CP_CONNECTIVITY/cca91383641e40ffbe03bdc78f00f681/e2cbb48def4342048362039cc157b12e.html) (SRC-EDITION-006)
 - [ABAP Keyword Documentation: Release Contract](https://help.sap.com/docs/ABAP_Cloud/abap-cloud-docs_abap-keyword-documentation_abap-for-cloud-development/release-contract?locale=en-US&state=PRODUCTION&version=latest) (SRC-EDITION-008)
+
+[Machine-readable metadata (YAML)](02-cross-edition-evidence-playbook.meta.yaml)

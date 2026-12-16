@@ -1,27 +1,10 @@
----
-id: SAP-CASE-FINANCE-AUTHORIZATION-BOUNDARY-001
-title: "Finance authorization across company codes and approval steps"
-domain: CASE
-type: case-study
-difficulty: advanced
-priority: P1
-prerequisites: ["SAP-SEC-AUTH-001","SAP-CDS-DCL-001","SAP-INT-SECURITY-001"]
-deployment_models: ["S4HANA_PUBLIC_CLOUD"]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-16'
-review_frequency: quarterly
-volatility: moderate
-tags: ["case-study","finance","authorization","company-code","segregation-of-duties"]
-sources: ["SRC-CASE-003","SRC-CASE-004","SRC-TRBL-005"]
----
-
 # Finance authorization across company codes and approval steps
 
 ## Context
 
 > **Illustrative case, not a customer account:** A synthetic finance operation has company codes F100 and F200. A requester must draft an entry for F100, a separate approver may approve it, and an auditor may view but not post. After a pilot role change, an auditor sees F200 rows in an analytical view that was assumed to inherit the application's restriction.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -67,3 +50,5 @@ Check enabled scope item, role and restriction definitions, workflow rules, repo
 - [Authorization Model for SAP S/4HANA Cloud Public Edition](https://help.sap.com/docs/SAP_S4HANA_CLOUD/53e36b5493804bcdb3f6f14de8b487dd/b9fd81647cdf45f5ad462a50222c2caa.html) (SRC-CASE-003)
 - [Verifying General Journal Entries for Intercompany Postings](https://help.sap.com/docs/SAP_S4HANA_CLOUD/0fa84c9d9c634132b7c4abb9ffdd8f06/ad1c12bf25a643a5837771d6f0d61440.html) (SRC-CASE-004)
 - [Access Control for ABAP Data Models](https://help.sap.com/docs/abap-cloud/abap-data-models/cds-authorization-concept) (SRC-TRBL-005)
+
+[Machine-readable metadata (YAML)](12-finance-authorization-boundary.meta.yaml)

@@ -92,13 +92,16 @@ IDs are permanent. If a document is split, the original ID stays with the
 main part and new IDs are added. Retired IDs are listed in
 `metadata/retired-ids.yaml` and never reused.
 
-## 4. Front matter (mandatory)
+## 4. Document metadata (mandatory)
 
-Every `.md` file inside a numbered folder starts with YAML front matter that
-validates against `metadata/schemas/frontmatter.schema.json`.
+For each indexed Markdown page in a numbered folder, keep schema-validated
+YAML in an adjacent `<page>.meta.yaml` file. Use the same stem as the
+Markdown filename; for example, `01-cds-view-entities.md` pairs with
+`01-cds-view-entities.meta.yaml`. The schema is
+`metadata/schemas/frontmatter.schema.json`. Validators still accept legacy
+inline front matter, but never use both forms on one page.
 
 ```yaml
----
 id: SAP-CDS-CDC-001
 title: Change Data Capture in ABAP CDS
 domain: CDS
@@ -122,7 +125,6 @@ estimated_hours: 6           # learning effort, optional for non-module types
 tags: [abap, cds, cdc, extraction, delta]
 aliases: [CDC, change data capture]
 sources: [SRC-CDS-001, SRC-CDS-002]
----
 ```
 
 Rules:
@@ -135,13 +137,17 @@ Rules:
 - `last_verified` is the date someone actually checked the sources, not the
   date the file was edited.
 
-### Reader-first page pilot
+### Reader-first page order
 
-The CDS view entities pilot stores the same schema in an adjacent
-`01-cds-view-entities.meta.yaml` file so GitHub shows the article title
-first. The validator, generated indexes and docs build read that metadata.
-Use either inline front matter or an adjacent sidecar, not both. Leave all
-other pages on inline front matter while the pilot is under review.
+Start with a title and the first thing the reader can use: the takeaway for
+a module, the choice for a matrix, the goal for a project, or the reading order
+for an index. Make release limits, prerequisites and evidence warnings visible
+before a reader can act on an example. Long pages can link to examples, diagrams
+and decision sections near the opening. Put optional module attributes and the
+link to the YAML metadata at the bottom.
+
+The generated index and validator read the same YAML. The MkDocs build adds
+front matter only to its staged copy, not to the GitHub article.
 
 ## 5. Code verification categories
 
@@ -191,11 +197,11 @@ Use these consistently so readers and agents can tell claims apart:
 ## 7. Standard learning-module structure
 
 Major modules use the 37-part structure below. Scale it: minor topics may
-merge or skip sections, but sections 1 to 12 (as front matter plus a short
+merge or skip sections, but sections 1 to 12 (as metadata plus a short
 header table), the explanation, best practices, common mistakes, exercises,
 interview questions, mastery checklist and references are always present.
 
-1. Unique topic ID (front matter)
+1. Unique topic ID (metadata)
 2. Topic name (H1)
 3. Executive summary
 4. Learning objectives

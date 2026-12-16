@@ -1,46 +1,4 @@
----
-id: SAP-ABAP-SYNTAX-001
-title: Modern ABAP syntax - expressions, inline declarations and internal table operations
-domain: ABAP
-type: module
-difficulty: foundation
-priority: P0
-prerequisites: []
-related_topics:
-  - SAP-ABAP-SQL-001
-  - SAP-ABAP-OO-001
-  - SAP-ABAP-UNIT-001
-  - SAP-ABAP-CLEAN-001
-  - SAP-CLOUD-MODEL-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "SAP NetWeaver 7.40 (individual features later; see release table)"
-clean_core_status: not_applicable
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: moderate
-estimated_hours: 12
-tags: [inline-declaration, constructor-expressions, value, new, conv, corresponding, reduce, filter, cond, switch, string-templates, table-expressions, for, let, final, abap-cloud]
-aliases: [ABAP 7.40 syntax, ABAP 7.5x syntax, new ABAP syntax, expression-oriented ABAP]
-sources: [SRC-ABAP-001, SRC-ABAP-009, SRC-ABAP-010, SRC-ABAP-011, SRC-CLOUD-003, SRC-CLOUD-017]
----
-
 # Modern ABAP syntax - expressions, inline declarations and internal table operations
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Foundation |
-| Estimated effort | 12 hours including exercises |
-| Market relevance | Very high - expected in every S/4HANA interview and code review. |
-| Future relevance | High - ABAP Cloud, RAP and generated code all use this style. |
-| Clean Core relevance | Neutral: syntax does not change the Clean Core level, but ABAP for Cloud Development forbids several obsolete statements. |
-| Products and releases | SAP NetWeaver 7.40 onwards; S/4HANA all releases; BTP ABAP environment |
-| Deployment models | All |
 
 ## 1. Executive summary
 
@@ -52,6 +10,10 @@ internal tables with **table expressions** (`itab[ key = value ]`), loop
 inside expressions with **FOR**, and compose text with **string templates**.
 The result is shorter code with fewer helper variables and fewer chances for
 stale values.
+
+**Applies to:** SAP NetWeaver 7.40 onwards; S/4HANA all releases; BTP ABAP environment
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 This style is not optional in modern work: ABAP Cloud, RAP and SAP's own
 examples use it, and ABAP for Cloud Development rejects a set of obsolete
@@ -636,3 +598,17 @@ DATA(closed) = FILTER #( items USING KEY by_status WHERE status = 'C' ).
 - Confidence: High for syntax and release mapping (SRC-ABAP-010); medium for the S/4HANA 2025 to 8.16 mapping.
 - Verified against: SRC-ABAP-001, SRC-ABAP-010, SRC-CLOUD-003
 - Not verified: code was not executed or syntax-checked in a system; meshes in ABAP Cloud; S/4HANA 2025 release mapping.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Foundation |
+| Estimated effort | 12 hours including exercises |
+| Market relevance | Very high - expected in every S/4HANA interview and code review. |
+| Future relevance | High - ABAP Cloud, RAP and generated code all use this style. |
+| Clean Core relevance | Neutral: syntax does not change the Clean Core level, but ABAP for Cloud Development forbids several obsolete statements. |
+| Products and releases | SAP NetWeaver 7.40 onwards; S/4HANA all releases; BTP ABAP environment |
+| Deployment models | All |
+
+[Machine-readable metadata (YAML)](01-modern-abap-syntax.meta.yaml)

@@ -1,0 +1,35 @@
+id: SAP-DEVOPS-TRANSPORT-001
+title: Transport management - CTS, CTS+, SAP Cloud Transport Management and SAP Cloud ALM
+domain: DEVOPS
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites:
+  - SAP-ARCH-LANDSCAPE-001
+related_topics:
+  - SAP-DEVOPS-GIT-001
+  - SAP-DEVOPS-BRANCHING-001
+  - SAP-DEVOPS-CICD-001
+  - SAP-DEVOPS-BTP-CAP-001
+  - SAP-SWE-DESIGN-001
+  - SAP-SWE-TEST-001
+  - SAP-CC-ATC-001
+  - SAP-ARCH-LANDSCAPE-001
+  - SAP-CLOUD-BTP-ABAP-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+  - BTP_CLOUD_FOUNDRY
+minimum_release: "CTS: all ABAP releases; gCTS: S/4HANA 1909+; SAP Cloud Transport Management and SAP Cloud ALM: cloud services (current)"
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 10
+tags: [cts, stms, se09, transport, cts-plus, ctms, cloud-alm, charm, solution-manager, transport-of-copies, retrofit, devops]
+aliases: [Change and Transport System, Transport Management System, CTS+, cTMS, SAP Cloud Transport Management, TMS]
+sources: [SRC-DEVOPS-001, SRC-DEVOPS-002, SRC-DEVOPS-008, SRC-DEVOPS-009, SRC-DEVOPS-010, SRC-DEVOPS-015, SRC-REL-010, SRC-CC-015]

@@ -1,61 +1,10 @@
----
-id: SAP-CDS-CDC-001
-title: CDS-based extraction, ODP and change data capture (CDC)
-domain: CDS
-type: module
-difficulty: expert
-priority: P0
-prerequisites:
-  - SAP-CDS-VIEW-ENTITIES-001
-  - SAP-CDS-ANNOTATIONS-001
-  - SAP-CDS-VDM-001
-related_topics:
-  - SAP-CDS-ANNOTATIONS-001
-  - SAP-CDS-VDM-001
-  - SAP-CDS-ANALYTICS-001
-  - SAP-HANA-CDS-PERF-001
-  - SAP-HANA-SQL-ANALYSIS-001
-  - SAP-INT-EVENTS-001
-  - SAP-DATA-DATASPHERE-001
-  - SAP-DATA-BW-001
-  - SAP-DATA-REPLICATION-001
-  - SAP-RETAIL-ARTICLE-001
-  - SAP-IBP-MODEL-001
-  - SAP-IBP-INTEGRATION-001
-  - SAP-RETAIL-INTEGRATION-001
-  - SAP-RETAIL-COOKBOOK-001
-  - SAP-EA-ADR-001
-  - SAP-PATTERN-CATALOGUE-001
-  - SAP-PATTERN-DATA-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-minimum_release: "CDS extraction with generic delta: S/4HANA 1809 era (verify); CDC: S/4HANA Cloud 1905 and S/4HANA 1909 FPS01"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 14
-tags: [cds, extraction, odp, cdc, change-data-capture, delta, datasphere, replication-flow, bw, ibp, business-data-cloud, retail, purchasing]
-aliases: [CDS CDC, Analytics.dataExtraction, CDC mapping, generic delta, ODP CDS extraction, DHCDCMON, replication flow CDC]
-sources: [SRC-CDS-008, SRC-CDS-009, SRC-CDS-010, SRC-CDS-011, SRC-CDS-016, SRC-CDS-017, SRC-CDS-018, SRC-CDS-001]
----
-
 # CDS-based extraction, ODP and change data capture (CDC)
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Expert |
-| Estimated effort | 14 hours (at 10 h/week: about 1.5 weeks) |
-| Market relevance | High - data integration to SAP Datasphere, Business Data Cloud, BW/4HANA and IBP runs on CDS extraction |
-| Future relevance | High - SAP positions CDS extraction as the S/4HANA source for its data platform; runtime details are changing |
-| Clean Core relevance | Context dependent - extraction from released SAP views or custom views on released views is Level A; custom views on tables are Level C |
-| Products and releases | S/4HANA 1909 FPS01+ on-premise, S/4HANA Cloud 1905+ for CDC |
-| Deployment models | On-premise, private cloud, public cloud |
-
 ## 1. Executive summary
+
+**Applies to:** S/4HANA 1909 FPS01+ on-premise, S/4HANA Cloud 1905+ for CDC
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 A CDS view becomes an extraction source by annotation. `@Analytics.dataExtraction.enabled: true` makes it
 available through the Operational Data Provisioning (ODP) framework and to SAP Datasphere replication. Delta
@@ -764,3 +713,17 @@ when the flow resumes; monitor buffer size in DHRDBMON.
   `RODPS_REPL_TEST`; CI-DS reading CDS views through ODP; custom CDS extraction into Business Data Cloud;
   ODP API policy note; minimum release of generic delta; field values such as `ATTYP` and document type
   `UB`. No code was executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Expert |
+| Estimated effort | 14 hours (at 10 h/week: about 1.5 weeks) |
+| Market relevance | High - data integration to SAP Datasphere, Business Data Cloud, BW/4HANA and IBP runs on CDS extraction |
+| Future relevance | High - SAP positions CDS extraction as the S/4HANA source for its data platform; runtime details are changing |
+| Clean Core relevance | Context dependent - extraction from released SAP views or custom views on released views is Level A; custom views on tables are Level C |
+| Products and releases | S/4HANA 1909 FPS01+ on-premise, S/4HANA Cloud 1905+ for CDC |
+| Deployment models | On-premise, private cloud, public cloud |
+
+[Machine-readable metadata (YAML)](06-cds-extraction-and-cdc.meta.yaml)

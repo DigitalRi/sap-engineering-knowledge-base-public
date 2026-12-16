@@ -1,58 +1,12 @@
----
-id: SAP-ENH-CATALOGUE-001
-title: Enhancement Techniques Catalogue with Clean Core Levels
-domain: ENH
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-CC-LEVELS-001
-related_topics:
-  - SAP-ENH-FINDING-001
-  - SAP-ENH-DEBUGGER-001
-  - SAP-ENH-RCA-001
-  - SAP-MIG-CUSTOM-CODE-001
-  - SAP-MIG-ABAP-CLOUD-PATH-001
-  - SAP-CC-LEVELS-001
-  - SAP-CC-ATC-001
-  - SAP-CC-DECISIONS-001
-  - SAP-CC-BROWNFIELD-001
-  - SAP-ARCH-EXTENSIONS-001
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-CLOUD-ONPREM-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Kernel BAdIs and the Enhancement Framework: SAP NetWeaver 7.0 (general knowledge). Released BAdIs in ABAP Cloud on-stack: S/4HANA 2022."
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 10
-tags: [enhancements, badi, user-exit, customer-exit, bte, enhancement-framework, enhancement-spot, implicit-enhancement, explicit-enhancement, modification, key-user, released-badi, switch-framework, clean-core]
-aliases: [enhancement catalogue, BAdI vs user exit, kernel BAdI, new BAdI, classic BAdI, enhancement point, enhancement section, CMOD, SMOD, SE18, SE19, custom logic]
-sources: [SRC-ENH-002, SRC-ENH-003, SRC-ENH-005, SRC-ENH-009, SRC-ENH-010, SRC-ENH-011, SRC-CC-001, SRC-CC-002, SRC-CC-018, SRC-CC-022]
----
-
 # Enhancement Techniques Catalogue with Clean Core Levels
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate (each technique is simple; choosing the right one in a grown system is advanced) |
-| Estimated effort | 10 hours (at 10 h/week: about 1 week) |
-| Market relevance | High - every S/4HANA conversion and every RISE project asks "which exits do we have, and how clean are they?" |
-| Future relevance | High for released BAdIs and key user logic; declining for user exits, customer exits and enhancement points |
-| Clean Core relevance | Central: the enhancement technique chosen often decides the level of the whole extension |
-| Products and releases | SAP ECC 6.0, S/4HANA on-premise and Private Edition (all techniques); S/4HANA Public Edition and BTP ABAP environment (released extension points only) |
-| Deployment models | ECC, on-premise, private cloud (all); public cloud and BTP ABAP environment (Level A techniques only) |
 
 > **SAP official:** The level of an extension is defined in [Clean Core Levels A to D](../03-Clean-Core/01-clean-core-levels.md) (SAP-CC-LEVELS-001). This module does not repeat the level definitions. It maps each enhancement technique to the level it usually produces and explains what makes the level move.
 
 ## 1. Executive summary
+
+**Applies to:** SAP ECC 6.0, S/4HANA on-premise and Private Edition (all techniques); S/4HANA Public Edition and BTP ABAP environment (released extension points only)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 SAP offers more than a dozen ways to change standard behaviour without copying a program. They were added over thirty years, and each generation solved the weaknesses of the previous one:
 
@@ -664,3 +618,17 @@ The full systematic workflow is in [Finding released BAdIs and extension points]
 - Confidence: High for kernel BAdI behaviour, the Enhancement Framework concept and the levels of enhancement points and modifications; Medium for the levels of customer exits, BTEs and customer includes (SAP Note 3578329 is restricted).
 - Verified against: SRC-ENH-002, SRC-ENH-003, SRC-ENH-005, SRC-ENH-009, SRC-ENH-010, SRC-ENH-011, SRC-CC-001, SRC-CC-002, SRC-CC-022.
 - Not verified: transaction names `SMOD`, `CMOD`, `SE18`, `SE19`, `FIBF`, `SFW5` and function module prefix `OPEN_FI_PERFORM_` (general knowledge, not seen in retrieved text); `CL_EXITHANDLER=>GET_INSTANCE` signature; the user exit routine names of `MV45AFZZ` in current releases; object type codes in 5.2; component names of `IF_MM_PUR_S4_PR_CHECK~CHECK` parameters; availability of a BAdI test double framework; per-exit classification in SAP Note 3578329. No code was executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate (each technique is simple; choosing the right one in a grown system is advanced) |
+| Estimated effort | 10 hours (at 10 h/week: about 1 week) |
+| Market relevance | High - every S/4HANA conversion and every RISE project asks "which exits do we have, and how clean are they?" |
+| Future relevance | High for released BAdIs and key user logic; declining for user exits, customer exits and enhancement points |
+| Clean Core relevance | Central: the enhancement technique chosen often decides the level of the whole extension |
+| Products and releases | SAP ECC 6.0, S/4HANA on-premise and Private Edition (all techniques); S/4HANA Public Edition and BTP ABAP environment (released extension points only) |
+| Deployment models | ECC, on-premise, private cloud (all); public cloud and BTP ABAP environment (Level A techniques only) |
+
+[Machine-readable metadata (YAML)](01-enhancement-techniques-catalogue.meta.yaml)

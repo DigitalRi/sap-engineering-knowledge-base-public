@@ -1,42 +1,6 @@
----
-id: SAP-PROJECT-MANAGED-RAP-PURCHASE-REQUEST-001
-title: Managed RAP purchase request
-domain: PROJECT
-type: project
-difficulty: intermediate
-priority: P1
-prerequisites:
-- SAP-RAP-MANAGED-001
-- SAP-RAP-DRAFT-001
-- SAP-RAP-TESTING-001
-- SAP-RAP-ODATA-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: illustrative
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- hands-on
-- intermediate
-sources:
-- SRC-RAP-009
-- SRC-RAP-010
-- SRC-RAP-004
-- SRC-RAP-005
-- SRC-RAP-008
-- SRC-RAP-015
-- SRC-RAP-006
-- SRC-RAP-007
-estimated_hours: 14
----
-
 # Managed RAP purchase request
+
+**Jump to:** [Acceptance criteria](#acceptance-criteria) · [Implementation steps and fixtures](#implementation-steps-and-fixtures)
 
 ## Goal and scope
 
@@ -93,3 +57,5 @@ Existing illustrative [RAP project module](../06-RAP/09-rap-enterprise-projects.
 - [ABAP cheat sheet - ABAP for RAP: Entity Manipulation Language (ABAP EML)](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/08_EML_ABAP_for_RAP.md) (SRC-RAP-015)
 - [Service Binding (RAP development guide)](https://help.sap.com/docs/abap-cloud/abap-rap/service-binding) (SRC-RAP-006)
 - [Side Effects (RAP development guide)](https://help.sap.com/docs/abap-cloud/abap-rap/side-effects) (SRC-RAP-007)
+
+[Machine-readable metadata (YAML)](04-managed-rap-purchase-request.meta.yaml)

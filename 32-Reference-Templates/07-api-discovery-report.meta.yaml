@@ -1,0 +1,14 @@
+id: SAP-TMPL-API-DISCOVERY-001
+title: API discovery report template
+domain: TMPL
+type: template
+difficulty: intermediate
+priority: n/a
+deployment_models: [NOT_APPLICABLE]
+clean_core_status: context_dependent
+verification_status: expert_judgment
+last_verified: '2026-12-16'
+review_frequency: annual
+volatility: stable
+tags: [template, released-api, api-discovery, interface-contract]
+sources: [SRC-EDITION-001, SRC-EDITION-008, SRC-CHEAT-008]

@@ -1,22 +1,3 @@
----
-id: SAP-TMPL-DATA-RECONCILIATION-001
-title: "Data reconciliation report template"
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-prerequisites: [SAP-PROJECT-CDC-EXTRACTION-RECONCILIATION-001]
-deployment_models: [NOT_APPLICABLE]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, reconciliation]
-sources: [SRC-DATA-006]
----
-
 # Data reconciliation report template
 
 Use this form after a migration, replication or integration checkpoint.
@@ -57,3 +38,5 @@ cancel out.
 
 See the [CDC reconciliation project](../23-Hands-On-Projects/07-cdc-extraction-reconciliation.md)
 and [SAP Learning: working with replication flows](https://learning.sap.com/courses/exploring-sap-datasphere-1/working-with-replication-flows_f38ca7cf-56b7-43a0-a8ae-62da2e0613b2) (SRC-DATA-006).
+
+[Machine-readable metadata (YAML)](16-data-reconciliation-report.meta.yaml)

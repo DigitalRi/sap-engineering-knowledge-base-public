@@ -1,49 +1,4 @@
----
-id: SAP-BTP-RUNTIMES-001
-title: "BTP runtimes compared: ABAP environment, Cloud Foundry and Kyma"
-domain: BTP
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-BTP-ACCOUNT-MODEL-001
-related_topics:
-  - SAP-BTP-ACCOUNT-MODEL-001
-  - SAP-BTP-CONNECTIVITY-001
-  - SAP-BTP-SERVICES-001
-  - SAP-BTP-EXTENSION-DECISION-001
-  - SAP-CAP-OVERVIEW-001
-  - SAP-CAP-HANA-SERVICE-001
-  - SAP-CAP-RAP-DECISION-001
-  - SAP-CLOUD-BTP-ABAP-001
-  - SAP-RAP-OVERVIEW-001
-deployment_models:
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-  - BTP_KYMA
-minimum_release: "Cloud service (continuous delivery); state as of 2026-12-15"
-clean_core_status: not_applicable
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 6
-tags: [btp, runtime, cloud-foundry, kyma, kubernetes, abap-environment, steampunk, neo, buildpack, mta, multitarget-application, helm, environment-instance, cap, rap]
-aliases: [BTP environments, Cloud Foundry vs Kyma, Kyma runtime, Cloud Foundry runtime, ABAP environment vs Cloud Foundry, BTP runtime decision]
-sources: [SRC-BTP-008, SRC-BTP-009, SRC-BTP-010, SRC-BTP-011, SRC-BTP-012, SRC-BTP-026, SRC-BTP-002, SRC-CAP-001, SRC-CAP-010, SRC-CAP-019, SRC-ARCH-010, SRC-CLOUD-006]
----
-
 # BTP runtimes compared: ABAP environment, Cloud Foundry and Kyma
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 6 hours, plus 3 hours of trial deployments |
-| Market relevance | High - choosing the runtime is the first architecture decision of every side-by-side project |
-| Future relevance | High - Cloud Foundry, Kyma and the ABAP environment are SAP's strategic multi-cloud environments; Neo is being retired |
-| Clean Core relevance | High - all three host side-by-side extensions that keep the core clean when they use released remote APIs |
-| Products and releases | SAP BTP environments (branding: "... runtime on SAP platform", "SAP Business AI Platform, ABAP environment") |
-| Deployment models | BTP ABAP environment, Cloud Foundry, Kyma |
 
 > **Release note (naming):** SAP documentation pages now call the runtimes
 > "Cloud Foundry runtime on SAP platform" and "Kyma runtime on SAP platform", and
@@ -54,6 +9,10 @@ sources: [SRC-BTP-008, SRC-BTP-009, SRC-BTP-010, SRC-BTP-011, SRC-BTP-012, SRC-B
 > Treat them as synonyms.
 
 ## 1. Executive summary
+
+**Applies to:** SAP BTP environments (branding: "... runtime on SAP platform", "SAP Business AI Platform, ABAP environment")
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 SAP BTP offers three strategic runtime environments in its multi-cloud
 foundation, plus the legacy Neo environment (SRC-BTP-008, SRC-BTP-012):
@@ -584,3 +543,17 @@ module.
   SRC-CAP-010, SRC-CAP-019.
 - Not verified: exact generated `mta.yaml` content for the current CAP version;
   current Kyma module list; the Neo end date in official SAP Help text.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 6 hours, plus 3 hours of trial deployments |
+| Market relevance | High - choosing the runtime is the first architecture decision of every side-by-side project |
+| Future relevance | High - Cloud Foundry, Kyma and the ABAP environment are SAP's strategic multi-cloud environments; Neo is being retired |
+| Clean Core relevance | High - all three host side-by-side extensions that keep the core clean when they use released remote APIs |
+| Products and releases | SAP BTP environments (branding: "... runtime on SAP platform", "SAP Business AI Platform, ABAP environment") |
+| Deployment models | BTP ABAP environment, Cloud Foundry, Kyma |
+
+[Machine-readable metadata (YAML)](02-btp-runtimes-compared.meta.yaml)

@@ -1,0 +1,34 @@
+id: SAP-RETAIL-LANDSCAPE-001
+title: "S/4HANA Retail and S/4HANA for fashion and vertical business: product names, history and solution architecture"
+domain: RETAIL
+type: module
+difficulty: advanced
+priority: P1
+prerequisites:
+  - SAP-ARCH-DEPLOYMENT-001
+  - SAP-CC-LEVELS-001
+related_topics:
+  - SAP-RETAIL-ARTICLE-001
+  - SAP-SCM-PROCESSES-001
+  - SAP-RETAIL-INTEGRATION-001
+  - SAP-RETAIL-FUTURE-001
+  - SAP-RETAIL-COOKBOOK-001
+  - SAP-IBP-INTEGRATION-001
+  - SAP-IBP-MODEL-001
+  - SAP-ARCH-LANDSCAPE-001
+  - SAP-ARCH-EXTENSIONS-001
+  - SAP-MIG-REMEDIATION-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+minimum_release: "S/4HANA for fashion and vertical business from 2017 (per SAP Learning); public edition retail, fashion and vertical business GA January 2025"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 5
+tags: [retail, fashion, vertical-business, s4hana, architecture, product-landscape, lo-rfm, afs, fms, public-cloud, private-cloud]
+aliases: [S/4HANA Retail, IS-Retail successor, S/4HANA Fashion, FVB, SAP Cloud ERP Private for fashion and vertical business, RFM]
+sources: [SRC-RETAIL-017, SRC-RETAIL-020, SRC-RETAIL-021, SRC-RETAIL-023, SRC-RETAIL-024, SRC-RETAIL-026, SRC-RETAIL-027, SRC-RETAIL-028, SRC-RETAIL-019]

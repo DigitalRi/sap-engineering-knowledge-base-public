@@ -1,56 +1,10 @@
----
-id: SAP-BTP-CONNECTIVITY-001
-title: "BTP connectivity: destinations, Cloud Connector and principal propagation"
-domain: BTP
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-BTP-ACCOUNT-MODEL-001
-  - SAP-BTP-RUNTIMES-001
-related_topics:
-  - SAP-BTP-ACCOUNT-MODEL-001
-  - SAP-BTP-RUNTIMES-001
-  - SAP-BTP-IDENTITY-SECURITY-001
-  - SAP-BTP-SERVICES-001
-  - SAP-CAP-REMOTE-S4-001
-  - SAP-BTP-EXTENSION-DECISION-001
-  - SAP-CLOUD-BTP-ABAP-001
-  - SAP-ARCH-LANDSCAPE-001
-  - SAP-INT-SUITE-001
-  - SAP-INT-SECURITY-001
-  - SAP-PATTERN-INTEGRATION-001
-deployment_models:
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-  - BTP_KYMA
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-minimum_release: "Cloud services (continuous delivery); Cloud Connector current 2.x line - check the release notes"
-clean_core_status: level_a
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 8
-tags: [btp, connectivity, destination-service, connectivity-service, cloud-connector, principal-propagation, x509, oauth2samlbearerassertion, oauth2clientcredentials, oauth2jwtbearer, on-premise, location-id, connectivity-proxy, transparent-proxy, rfc, sap-cloud-sdk, communication-arrangement]
-aliases: [BTP destinations, SAP Cloud Connector, SCC, principal propagation, on-premise connectivity, Destination service, Connectivity service]
-sources: [SRC-BTP-016, SRC-BTP-017, SRC-BTP-018, SRC-BTP-019, SRC-BTP-020, SRC-BTP-015, SRC-CAP-006, SRC-CAP-008, SRC-CAP-010, SRC-CLOUD-006]
----
-
 # BTP connectivity: destinations, Cloud Connector and principal propagation
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 8 hours, plus a Cloud Connector lab (3 hours) |
-| Market relevance | Very high - almost every side-by-side project with S/4HANA on-premise or Private Cloud depends on it, and it is where most go-live problems appear |
-| Future relevance | High - hybrid landscapes will persist for many years |
-| Clean Core relevance | High - side-by-side extensions stay clean only if they call released remote APIs through governed connectivity |
-| Products and releases | SAP Destination service, SAP Connectivity service, SAP Cloud Connector, Connectivity Proxy and Transparent Proxy for Kubernetes |
-| Deployment models | BTP Cloud Foundry, Kyma, ABAP environment; back ends S/4HANA on-premise and Private Cloud |
-
 ## 1. Executive summary
+
+**Applies to:** SAP Destination service, SAP Connectivity service, SAP Cloud Connector, Connectivity Proxy and Transparent Proxy for Kubernetes
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 A BTP application that calls another system needs three answers: **where** is
 the target, **how** do I authenticate, and **through which network path** do I
@@ -638,3 +592,17 @@ cloud only knows the virtual host, which hides internal network topology.
   current version; `A_Supplier` entity set name used in Example 3 (taken from
   general knowledge of API_BUSINESS_PARTNER - check the API on the SAP Business
   Accelerator Hub).
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 8 hours, plus a Cloud Connector lab (3 hours) |
+| Market relevance | Very high - almost every side-by-side project with S/4HANA on-premise or Private Cloud depends on it, and it is where most go-live problems appear |
+| Future relevance | High - hybrid landscapes will persist for many years |
+| Clean Core relevance | High - side-by-side extensions stay clean only if they call released remote APIs through governed connectivity |
+| Products and releases | SAP Destination service, SAP Connectivity service, SAP Cloud Connector, Connectivity Proxy and Transparent Proxy for Kubernetes |
+| Deployment models | BTP Cloud Foundry, Kyma, ABAP environment; back ends S/4HANA on-premise and Private Cloud |
+
+[Machine-readable metadata (YAML)](03-btp-connectivity-destinations-cloud-connector.meta.yaml)

@@ -1,51 +1,4 @@
----
-id: SAP-CAP-OVERVIEW-001
-title: "SAP Cloud Application Programming Model (CAP) overview for ABAP developers: Node.js and Java"
-domain: CAP
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-BTP-RUNTIMES-001
-  - SAP-CDS-VIEW-ENTITIES-001
-related_topics:
-  - SAP-CAP-CDS-VS-ABAP-CDS-001
-  - SAP-CAP-HANA-SERVICE-001
-  - SAP-CAP-REMOTE-S4-001
-  - SAP-CAP-UI5-FIORI-001
-  - SAP-CAP-TOOLING-001
-  - SAP-CAP-RAP-DECISION-001
-  - SAP-BTP-RUNTIMES-001
-  - SAP-BTP-IDENTITY-SECURITY-001
-  - SAP-BTP-SERVICES-001
-  - SAP-RAP-OVERVIEW-001
-  - SAP-AI-MCP-001
-deployment_models:
-  - BTP_CLOUD_FOUNDRY
-  - BTP_KYMA
-minimum_release: "@sap/cds 10.x (Node.js), CAP Java 5.x; versions observed 2026-12-15"
-clean_core_status: not_applicable
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 12
-tags: [cap, cds, cdl, cql, node-js, java, spring-boot, typescript, odata-v4, event-handlers, services, aspects, cds-watch, cds-test, hybrid-testing, telemetry, plugins, calesi, grow-as-you-go]
-aliases: [CAP, Cloud Application Programming Model, CAP Node.js, CAP Java, cds-dk, capire]
-sources: [SRC-CAP-001, SRC-CAP-002, SRC-CAP-003, SRC-CAP-004, SRC-CAP-005, SRC-CAP-007, SRC-CAP-008, SRC-CAP-009, SRC-CAP-010, SRC-CAP-012, SRC-CAP-013, SRC-CAP-014, SRC-CAP-015, SRC-CAP-016, SRC-AI-015]
----
-
 # SAP Cloud Application Programming Model (CAP) overview for ABAP developers
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate (for an ABAP developer with CDS and RAP experience) |
-| Estimated effort | 12 hours, plus 10 hours of practice with the code example |
-| Market relevance | High - CAP is SAP's recommended framework for side-by-side applications on Cloud Foundry and Kyma |
-| Future relevance | High - actively developed; CAP received major versions in 2025 and 2026 (10.x on npm in December 2026) |
-| Clean Core relevance | High - CAP apps are a main way to build clean side-by-side extensions that call released APIs |
-| Products and releases | CAP Node.js (`@sap/cds` 10.2.2, `@sap/cds-dk` 10.2.1), CAP Java (`com.sap.cds` 5.2.0), observed 2026-12-15 (SRC-CAP-015, SRC-CAP-016) |
-| Deployment models | BTP Cloud Foundry, Kyma (also any Node.js or Java host for development) |
 
 ## 1. Executive summary
 
@@ -57,6 +10,10 @@ Both use **CDS**: you model the domain and the services in CDS, and CAP serves
 them as OData V4 (and other protocols) with generic handlers for create, read,
 update and delete, draft, authorisation, localisation and more. You only write
 code where your business logic differs from the generic behaviour.
+
+**Applies to:** CAP Node.js (`@sap/cds` 10.2.2, `@sap/cds-dk` 10.2.1), CAP Java (`com.sap.cds` 5.2.0), observed 2026-12-15 (SRC-CAP-015, SRC-CAP-016)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 The capire documentation describes CAP with an analogy that ABAP developers will
 appreciate: "CAP is like ABAP for the non-ABAP world" (SRC-CAP-002, short
@@ -681,3 +638,17 @@ HANA (or `cds add hana`). The code stays the same because queries are CQL.
   SRC-CAP-015, SRC-CAP-016.
 - Not verified: no code compiled or executed; generated Java accessor names;
   exact `cds.test` assertion helpers in CAP 10.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate (for an ABAP developer with CDS and RAP experience) |
+| Estimated effort | 12 hours, plus 10 hours of practice with the code example |
+| Market relevance | High - CAP is SAP's recommended framework for side-by-side applications on Cloud Foundry and Kyma |
+| Future relevance | High - actively developed; CAP received major versions in 2025 and 2026 (10.x on npm in December 2026) |
+| Clean Core relevance | High - CAP apps are a main way to build clean side-by-side extensions that call released APIs |
+| Products and releases | CAP Node.js (`@sap/cds` 10.2.2, `@sap/cds-dk` 10.2.1), CAP Java (`com.sap.cds` 5.2.0), observed 2026-12-15 (SRC-CAP-015, SRC-CAP-016) |
+| Deployment models | BTP Cloud Foundry, Kyma (also any Node.js or Java host for development) |
+
+[Machine-readable metadata (YAML)](01-cap-overview.meta.yaml)

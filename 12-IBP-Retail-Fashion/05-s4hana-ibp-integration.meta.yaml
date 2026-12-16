@@ -1,0 +1,37 @@
+id: SAP-IBP-INTEGRATION-001
+title: "S/4HANA and SAP IBP integration in depth: CI-DS, SAP Cloud Integration with the supply chain add-on, Real-Time Integration, OData, extension points and retail specifics"
+domain: IBP
+type: module
+difficulty: expert
+priority: P0
+prerequisites:
+  - SAP-IBP-MODEL-001
+  - SAP-RETAIL-ARTICLE-001
+  - SAP-CDS-CDC-001
+related_topics:
+  - SAP-IBP-MODEL-001
+  - SAP-RETAIL-ARTICLE-001
+  - SAP-SCM-PROCESSES-001
+  - SAP-RETAIL-INTEGRATION-001
+  - SAP-RETAIL-COOKBOOK-001
+  - SAP-RETAIL-FUTURE-001
+  - SAP-CDS-CDC-001
+  - SAP-CC-DECISIONS-001
+  - SAP-CC-WRAPPER-001
+  - SAP-RAP-PROJECTS-001
+  - SAP-ARCH-LANDSCAPE-001
+  - SAP-RETAIL-LANDSCAPE-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+minimum_release: "SAP IBP help version 2611; S/4HANA supply chain integration add-on for SAP IBP 2.0 (SP level as documented in SAP Help); harmonized planning area scenarios from IBP 2508"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 20
+tags: [ibp, s4hana, integration, ci-ds, cloud-integration, integration-suite, rti, real-time-integration, cif, bgrfc, sdi, odata, planning-data-api, key-figure-delta, supply-chain-integration-add-on, extractors, badi, harmonized-planning-area, order-based-planning, time-series, retail, fashion, clean-core]
+aliases: [S4-IBP integration, IBP add-on, /IBP/ namespace, CI-DS, SCI, RTI, IBP OData, SAP_COM_0720, SAPIBP2, SAP7F]
+sources: [SRC-RETAIL-001, SRC-RETAIL-002, SRC-RETAIL-003, SRC-RETAIL-004, SRC-RETAIL-005, SRC-RETAIL-006, SRC-RETAIL-007, SRC-RETAIL-008, SRC-RETAIL-009, SRC-RETAIL-010, SRC-RETAIL-011, SRC-RETAIL-014, SRC-RETAIL-015, SRC-RETAIL-024, SRC-CDS-016]

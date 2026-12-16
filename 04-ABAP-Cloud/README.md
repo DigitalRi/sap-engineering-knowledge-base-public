@@ -1,18 +1,3 @@
----
-id: SAP-IDX-ABAP-CLOUD-001
-title: "ABAP Cloud"
-domain: IDX
-type: index
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-tags: [index, abap-cloud]
-sources: []
----
-
 # ABAP Cloud
 
 The ABAP Cloud development model across S/4HANA Cloud, Private Edition, on-premise and the BTP ABAP environment: language version, released APIs, tier concepts and tooling.
@@ -35,3 +20,5 @@ Status of each document is tracked in [PROJECT-STATUS.md](../PROJECT-STATUS.md).
 ## Related folders
 
 See the full map in the [README](../README.md) and the generated [INDEX.md](../INDEX.md).
+
+[Machine-readable metadata (YAML)](README.meta.yaml)

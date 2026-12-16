@@ -1,0 +1,30 @@
+id: SAP-DM-ABAP-SQL-VS-CDS-VS-AMDP-001
+title: ABAP SQL vs CDS vs AMDP
+domain: DM
+type: matrix
+difficulty: advanced
+priority: P1
+prerequisites:
+- SAP-ABAP-SQL-001
+- SAP-CDS-VIEW-ENTITIES-001
+- SAP-HANA-AMDP-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- decision-matrix
+- abap-sql-cds-amdp
+sources:
+- SRC-ABAP-002
+- SRC-ABAP-009
+- SRC-CDS-001
+- SRC-CDS-002
+- SRC-CDS-020

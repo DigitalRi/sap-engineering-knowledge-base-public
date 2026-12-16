@@ -1,47 +1,10 @@
----
-id: SAP-CAP-HANA-SERVICE-001
-title: "Building a CAP service with SAP HANA Cloud: HDI, hybrid testing and deployment"
-domain: CAP
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-CAP-OVERVIEW-001
-related_topics:
-  - SAP-CAP-OVERVIEW-001
-  - SAP-CAP-CDS-VS-ABAP-CDS-001
-  - SAP-CAP-REMOTE-S4-001
-  - SAP-BTP-RUNTIMES-001
-  - SAP-BTP-IDENTITY-SECURITY-001
-  - SAP-HANA-PUSHDOWN-001
-deployment_models:
-  - BTP_CLOUD_FOUNDRY
-  - BTP_KYMA
-minimum_release: "@sap/cds 10.x with @cap-js/hana 3.x; SAP HANA Cloud"
-clean_core_status: not_applicable
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 6
-tags: [cap, hana-cloud, hdi, hdi-container, cds-build, cds-deploy, hybrid-testing, cds-bind, mta, cds-up, sqlite, postgresql, schema-evolution, deployment]
-aliases: [CAP HANA Cloud, HDI container, cds deploy to hana, hybrid testing, CAP deployment to Cloud Foundry]
-sources: [SRC-CAP-009, SRC-CAP-010, SRC-CAP-001, SRC-CAP-004, SRC-CAP-013, SRC-CAP-015, SRC-BTP-002, SRC-BTP-021]
----
-
 # Building a CAP service with SAP HANA Cloud
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 6 hours, plus a deployment lab |
-| Market relevance | High - HANA Cloud is the default production database for CAP on BTP |
-| Future relevance | High |
-| Clean Core relevance | Indirect - keeps custom data off the S/4HANA database |
-| Products and releases | SAP HANA Cloud; `@cap-js/hana` 3.2.0 observed (SRC-CAP-015) |
-| Deployment models | BTP Cloud Foundry, Kyma |
-
 ## 1. Executive summary
+
+**Applies to:** SAP HANA Cloud; `@cap-js/hana` 3.2.0 observed (SRC-CAP-015)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 CAP runs on SQLite during development and on **SAP HANA Cloud** in production
 (PostgreSQL is also supported). The move is mostly configuration (SRC-CAP-009):
@@ -383,3 +346,17 @@ SRC-CAP-001, SRC-CAP-004, SRC-CAP-015.
 - Verified against: SRC-CAP-009, SRC-CAP-010.
 - Not verified: generated HDI object naming for the example; whether every HANA
   Cloud plan can be stopped.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 6 hours, plus a deployment lab |
+| Market relevance | High - HANA Cloud is the default production database for CAP on BTP |
+| Future relevance | High |
+| Clean Core relevance | Indirect - keeps custom data off the S/4HANA database |
+| Products and releases | SAP HANA Cloud; `@cap-js/hana` 3.2.0 observed (SRC-CAP-015) |
+| Deployment models | BTP Cloud Foundry, Kyma |
+
+[Machine-readable metadata (YAML)](03-cap-service-with-hana-cloud.meta.yaml)

@@ -1,0 +1,16 @@
+id: SAP-CHEAT-EML-001
+title: RAP EML quick reference
+domain: CHEAT
+type: reference
+difficulty: intermediate
+priority: P0
+prerequisites: [SAP-RAP-EML-001]
+deployment_models: [S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: documentation_verified
+last_verified: 2026-12-16
+review_frequency: quarterly
+volatility: moderate
+tags: [cheat-sheet, rap, eml, transaction]
+sources: [SRC-RAP-010, SRC-RAP-015, SRC-CHEAT-006, SRC-CHEAT-007]

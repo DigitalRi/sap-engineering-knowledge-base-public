@@ -1,27 +1,10 @@
----
-id: SAP-CASE-ANALYTICAL-MEASURE-OWNERSHIP-001
-title: "Owning a shared KPI across embedded and enterprise analytics"
-domain: CASE
-type: case-study
-difficulty: advanced
-priority: P1
-prerequisites: ["SAP-CDS-ANALYTICS-001","SAP-DATA-EMBEDDED-001","SAP-DATA-DATASPHERE-001"]
-deployment_models: ["S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD","S4HANA_PUBLIC_CLOUD"]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-16'
-review_frequency: quarterly
-volatility: moderate
-tags: ["case-study","analytics","datasphere","kpi","data-governance"]
-sources: ["SRC-CASE-016","SRC-CASE-023","SRC-DATA-008"]
----
-
 # Owning a shared KPI across embedded and enterprise analytics
 
 ## Context
 
 > **Illustrative case, not a customer account:** Two synthetic dashboard teams show different monthly net order value. The embedded operational view groups by posting date in document currency; the cross-system report groups by source order date and translates amounts after combining currencies.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -65,3 +48,5 @@ Confirm available CDS datasets, query paradigm and provider support, actual cons
 - [Searching for Views in Embedded Analytics](https://learning.sap.com/courses/discovering-sap-s-4hana-embedded-analytics/searching-for-views_c153cda5-ca34-428a-b65e-f82061fc3663) (SRC-CASE-016)
 - [Aggregation Steps in the ABAP Analytical Engine](https://help.sap.com/docs/abap-cloud/abap-analytics/4930a72d0f794b0f99d2f66320ad39ae.html) (SRC-CASE-023)
 - [Describing Embedded Analytics (SAP Learning, Implementing SAP S/4HANA Cloud Private Edition)](https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-private-edition/describing-embedded-analytics_d536b335-62e2-402f-a2d3-c30bdc6a3a76) (SRC-DATA-008)
+
+[Machine-readable metadata (YAML)](19-analytical-measure-ownership.meta.yaml)

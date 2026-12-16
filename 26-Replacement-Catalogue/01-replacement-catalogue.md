@@ -1,56 +1,10 @@
----
-id: SAP-REPL-CATALOGUE-001
-title: "Legacy-to-modern replacement catalogue for ABAP on SAP S/4HANA"
-domain: REPL
-type: catalogue
-difficulty: mixed
-priority: P0
-prerequisites:
-  - SAP-CC-LEVELS-001
-  - SAP-CLOUD-MODEL-001
-related_topics:
-  - SAP-REPL-SUCCESSORS-001
-  - SAP-CC-DECISIONS-001
-  - SAP-CC-WRAPPER-001
-  - SAP-CC-ATC-001
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-ABAP-CLEAN-001
-  - SAP-ABAP-SQL-001
-  - SAP-CDS-VDM-001
-  - SAP-RAP-OVERVIEW-001
-  - SAP-RAP-EVENTS-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Classic entries apply to any SAP S/4HANA release; Level A alternatives on-stack need SAP S/4HANA 2022 or higher"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 12
-tags: [replacement, legacy, obsolete, released-api, cloudification-repository, clean-core, successor, migration, abap-cloud]
-aliases: [legacy replacement catalogue, obsolete ABAP replacements, successor catalogue, modernization catalogue]
-sources: [SRC-REPL-001, SRC-CLOUD-004, SRC-CC-003, SRC-REPL-002, SRC-REPL-003, SRC-REPL-004, SRC-REPL-005, SRC-REPL-006, SRC-REPL-007, SRC-REPL-008, SRC-REPL-009, SRC-REPL-010, SRC-REPL-011, SRC-REPL-012, SRC-REPL-013, SRC-REPL-014, SRC-REPL-015, SRC-CLOUD-003, SRC-CLOUD-017, SRC-ABAP-006, SRC-CC-001, SRC-CC-002, SRC-CC-018, SRC-CC-022, SRC-INT-008, SRC-ARCH-012, SRC-RAP-022, SRC-RAP-024]
----
-
 # Legacy-to-modern replacement catalogue for ABAP on SAP S/4HANA
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Mixed: each row is short, but judging the rows takes clean core experience |
-| Estimated effort | 12 hours to work through all groups and exercises (at 10 h/week: about 1.5 weeks) |
-| Market relevance | Very high - every S/4HANA conversion, clean core assessment and ABAP Cloud project uses this mapping |
-| Future relevance | High - the content changes as SAP releases successors, the method stays |
-| Clean Core relevance | Direct: each row states the clean core level of the legacy approach and of its alternative |
-| Products and releases | SAP S/4HANA on-premise and Cloud Private Edition (classic ABAP), SAP S/4HANA Cloud Public Edition and SAP BTP ABAP environment (ABAP Cloud) |
-| Machine-readable copy | [metadata/api-replacement-index.json](../metadata/api-replacement-index.json), same IDs REPL-001 to REPL-164 |
 
 ## 1. Executive summary
 
 This catalogue maps **164 legacy ABAP approaches** to their modern alternatives. It covers language constructs, user interfaces, data access, function modules and BAPIs, output, integration, enhancements, background processing, logging, number ranges, locks, authorizations, files, email, XML and JSON, utilities, development process and workflow.
+
+**Applies to:** SAP S/4HANA on-premise and Cloud Private Edition (classic ABAP), SAP S/4HANA Cloud Public Edition and SAP BTP ABAP environment (ABAP Cloud)
 
 Three rules shaped every row:
 
@@ -646,3 +600,17 @@ ENDTRY.
 - Clean core level of whole technologies (SAPscript, Smart Forms, Web Dynpro, SEGW, classic DataSources) is set in SAP Note 3578329, which was not read. These rows say so.
 - Availability of CL_HTTP_DESTINATION_PROVIDER, CL_RFC_DESTINATION_PROVIDER, CL_SOAP_DESTINATION_PROVIDER and CL_CSV_FACTORY was confirmed only in the public cloud file. Check the private cloud file or your system before relying on them on-premise.
 - No code in this document was executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Mixed: each row is short, but judging the rows takes clean core experience |
+| Estimated effort | 12 hours to work through all groups and exercises (at 10 h/week: about 1.5 weeks) |
+| Market relevance | Very high - every S/4HANA conversion, clean core assessment and ABAP Cloud project uses this mapping |
+| Future relevance | High - the content changes as SAP releases successors, the method stays |
+| Clean Core relevance | Direct: each row states the clean core level of the legacy approach and of its alternative |
+| Products and releases | SAP S/4HANA on-premise and Cloud Private Edition (classic ABAP), SAP S/4HANA Cloud Public Edition and SAP BTP ABAP environment (ABAP Cloud) |
+| Machine-readable copy | [metadata/api-replacement-index.json](../metadata/api-replacement-index.json), same IDs REPL-001 to REPL-164 |
+
+[Machine-readable metadata (YAML)](01-replacement-catalogue.meta.yaml)

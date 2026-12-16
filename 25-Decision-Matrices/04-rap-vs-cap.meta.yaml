@@ -1,0 +1,33 @@
+id: SAP-DM-RAP-VS-CAP-001
+title: RAP vs CAP
+domain: DM
+type: matrix
+difficulty: advanced
+priority: P1
+prerequisites:
+- SAP-CAP-RAP-DECISION-001
+- SAP-CAP-REMOTE-S4-001
+- SAP-RAP-OVERVIEW-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- BTP_CLOUD_FOUNDRY
+- BTP_KYMA
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- decision-matrix
+- rap-cap
+sources:
+- SRC-CAP-001
+- SRC-CAP-002
+- SRC-CAP-008
+- SRC-CAP-007
+- SRC-RAP-001
+- SRC-RAP-009

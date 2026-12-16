@@ -1,0 +1,12 @@
+id: SAP-IDX-RESEARCH-SOURCES-001
+title: "Research sources"
+domain: IDX
+type: index
+deployment_models: [NOT_APPLICABLE]
+clean_core_status: not_applicable
+verification_status: expert_judgment
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+tags: [index, research-sources]
+sources: []

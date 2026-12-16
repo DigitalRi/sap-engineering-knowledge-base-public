@@ -1,22 +1,3 @@
----
-id: SAP-CHEAT-RELEASED-API-LOOKUP-001
-title: Released API lookup quick reference
-domain: CHEAT
-type: reference
-difficulty: intermediate
-priority: P0
-prerequisites: [SAP-CLOUD-RELEASED-APIS-001]
-deployment_models: [S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: documentation_verified
-last_verified: 2026-12-16
-review_frequency: quarterly
-volatility: moderate
-tags: [cheat-sheet, released-api, api-state, release-contract]
-sources: [SRC-CLOUD-001, SRC-CLOUD-004, SRC-EDITION-001, SRC-EDITION-008, SRC-CHEAT-008]
----
-
 # Released API lookup
 
 **First decide:** Do you need to extend an object, call it inside ABAP or invoke an API remotely? The same business concept can have different interfaces for each.
@@ -39,3 +20,5 @@ sources: [SRC-CLOUD-001, SRC-CLOUD-004, SRC-EDITION-001, SRC-EDITION-008, SRC-CH
 **Evidence to save:** Object and action, target release, state/contract/visibility, documentation URL, and a permitted/denied test result or an explicit unverified label.
 
 **References:** [SAP release contracts](https://help.sap.com/docs/abap-cloud/abap-keywords/release-contract?locale=en-US&state=PRODUCTION&version=latest) · [SAP ADT search](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/finding-released-apis-and-deprecated-objects) · [API discovery module](../04-ABAP-Cloud/02-released-apis-and-release-contracts.md)
+
+[Machine-readable metadata (YAML)](05-released-api-lookup.meta.yaml)

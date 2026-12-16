@@ -1,18 +1,3 @@
----
-id: SAP-IDX-LEARNING-PLANS-001
-title: "Learning plans"
-domain: IDX
-type: index
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-tags: [index, learning-plans]
-sources: []
----
-
 # Learning plans
 
 Practical roadmaps and a weekly tracker for 5, 10 or 15 hours a week. Choose a path by the evidence you need next, not by course count.
@@ -36,3 +21,5 @@ Pick a weekly hour budget and set the start date. Use the [skill rubric](../00-A
 ## Related folders
 
 See the full map in the [README](../README.md) and the generated [INDEX.md](../INDEX.md).
+
+[Machine-readable metadata (YAML)](README.meta.yaml)

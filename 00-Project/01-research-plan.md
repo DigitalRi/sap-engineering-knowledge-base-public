@@ -1,22 +1,3 @@
----
-id: SAP-PROJ-RESEARCH-PLAN-001
-title: Phase 1 research plan and scope validation
-domain: PROJ
-type: plan
-difficulty: mixed
-priority: n/a
-related_topics: [SAP-PROJ-SPECIFICATION-001, SAP-PROJ-CONTINUATION-001]
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-tags: [research-plan, scope, methodology, governance]
-aliases: [phase 1, scope validation]
-sources: [SRC-CC-001, SRC-CC-002, SRC-AI-001]
----
-
 # Phase 1 research plan and scope validation
 
 Research date: **2026-12-15**. Author: AI research agent (Claude), working
@@ -118,3 +99,5 @@ by one author agent and reviewed by a second pass with a checklist:
 4. Exercises, interview questions and a mastery checklist exist.
 5. Related topics are bidirectional.
 6. The module is listed in its folder `README.md`.
+
+[Machine-readable metadata (YAML)](01-research-plan.meta.yaml)

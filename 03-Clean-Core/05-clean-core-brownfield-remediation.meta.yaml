@@ -1,0 +1,38 @@
+id: SAP-CC-BROWNFIELD-001
+title: Clean core brownfield remediation
+domain: CC
+type: module
+difficulty: advanced
+priority: P1
+prerequisites:
+  - SAP-CC-LEVELS-001
+  - SAP-CC-ATC-001
+related_topics:
+  - SAP-CC-LEVELS-001
+  - SAP-CC-ATC-001
+  - SAP-CC-DECISIONS-001
+  - SAP-CC-WRAPPER-001
+  - SAP-CC-CHEATSHEET-001
+  - SAP-RETAIL-COOKBOOK-001
+  - SAP-ENH-CATALOGUE-001
+  - SAP-SWE-REFACTOR-001
+  - SAP-MIG-PATHS-001
+  - SAP-MIG-CUSTOM-CODE-001
+  - SAP-MIG-REMEDIATION-001
+  - SAP-MIG-ABAP-CLOUD-PATH-001
+  - SAP-MIG-PLAN-001
+  - SAP-PATTERN-EXTENSION-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+minimum_release: "Assessment: any release via remote ATC; ABAP Cloud targets need S/4HANA 2022+"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 8
+tags: [clean-core, brownfield, remediation, technical-debt, custom-code, assessment, prioritisation, retail, purchasing]
+aliases: [get clean, custom code remediation, clean core transformation, technical debt reduction]
+sources: [SRC-CC-001, SRC-CC-002, SRC-CC-004, SRC-CC-005, SRC-CC-006, SRC-CC-007, SRC-CC-008, SRC-CC-009, SRC-CC-015, SRC-CC-020]

@@ -1,20 +1,3 @@
----
-id: SAP-TMPL-CLEAN-CORE-EXCEPTION-001
-title: Clean Core exception request template
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, clean-core, exception, retirement]
-sources: [SRC-CC-002, SRC-CC-003]
----
-
 # Clean Core exception request template
 
 Use only where the target platform and organizational policy allow an
@@ -44,3 +27,5 @@ exception. Approval cannot enable a dependency forbidden by the platform.
 
 See [Clean Core exception vs alternative](../25-Decision-Matrices/21-clean-core-exception-vs-alternative.md)
 and [ATC governance](../03-Clean-Core/02-atc-clean-core-governance.md).
+
+[Machine-readable metadata (YAML)](06-clean-core-exception-request.meta.yaml)

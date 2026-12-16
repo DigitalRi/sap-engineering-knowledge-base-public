@@ -1,0 +1,28 @@
+id: SAP-CASE-RETAIL-SEASONS-AND-IBP-FEED-001
+title: Retail seasons and IBP feed
+domain: CASE
+type: case-study
+difficulty: advanced
+priority: P1
+prerequisites:
+- SAP-RETAIL-ARTICLE-001
+- SAP-CDS-CDC-001
+- SAP-IBP-INTEGRATION-001
+deployment_models:
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- case-study
+- cross-edition
+sources:
+- SRC-EDITION-007
+- SRC-RETAIL-016
+- SRC-CDS-008
+- SRC-RETAIL-001

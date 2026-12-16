@@ -1,0 +1,28 @@
+id: SAP-HANA-AMDP-001
+title: ABAP Managed Database Procedures (AMDP)
+domain: HANA
+type: module
+difficulty: advanced
+priority: P1
+prerequisites:
+  - SAP-HANA-PUSHDOWN-001
+related_topics:
+  - SAP-CDS-TABLE-FUNCTIONS-001
+  - SAP-HANA-PUSHDOWN-001
+  - SAP-HANA-SQL-ANALYSIS-001
+  - SAP-ENH-DEBUGGER-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "AMDP since ABAP 7.40 SP05; AMDP functions for CDS table functions since 7.50; ABAP Cloud restrictions on S/4HANA 2022+ and BTP; EXPOSE METHOD in service definitions: 8.16"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: stable
+estimated_hours: 8
+tags: [hana, amdp, sqlscript, database-procedure, table-function, debugging, abap-cloud, code-pushdown]
+aliases: [AMDP, ABAP managed database procedure, BY DATABASE PROCEDURE, BY DATABASE FUNCTION, SQLScript in ABAP]
+sources: [SRC-CDS-020, SRC-CDS-002, SRC-HANA-006, SRC-CDS-001]

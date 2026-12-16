@@ -1,20 +1,3 @@
----
-id: SAP-TMPL-FUNCTIONAL-SPECIFICATION-REVIEW-001
-title: Functional specification review template
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, functional-review, acceptance-criteria, fit-to-standard]
-sources: [SRC-EA-001]
----
-
 # Functional specification review template
 
 Review expected outcomes and controls before turning the request into code.
@@ -57,3 +40,5 @@ A finding needs evidence, a decision owner and a clear closure condition.
 
 See [standard functionality vs custom build](../25-Decision-Matrices/18-standard-functionality-vs-custom-build.md)
 and [non-functional requirements](../19-Enterprise-Architecture/04-non-functional-requirements.md).
+
+[Machine-readable metadata (YAML)](02-functional-specification-review.meta.yaml)

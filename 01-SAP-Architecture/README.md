@@ -1,18 +1,3 @@
----
-id: SAP-IDX-SAP-ARCHITECTURE-001
-title: "SAP architecture"
-domain: IDX
-type: index
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-tags: [index, sap-architecture]
-sources: []
----
-
 # SAP architecture
 
 How S/4HANA, BTP and the wider SAP landscape fit together: deployment models, release strategy, the Virtual Data Model and the extension architecture.
@@ -34,3 +19,5 @@ Status of each document is tracked in [PROJECT-STATUS.md](../PROJECT-STATUS.md).
 ## Related folders
 
 See the full map in the [README](../README.md) and the generated [INDEX.md](../INDEX.md).
+
+[Machine-readable metadata (YAML)](README.meta.yaml)

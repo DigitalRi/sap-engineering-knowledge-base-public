@@ -1,0 +1,29 @@
+id: SAP-CDS-ASSOCIATIONS-001
+title: CDS associations, compositions and path expressions
+domain: CDS
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites:
+  - SAP-CDS-VIEW-ENTITIES-001
+related_topics:
+  - SAP-CDS-VIEW-ENTITIES-001
+  - SAP-CDS-ANNOTATIONS-001
+  - SAP-CDS-ANALYTICS-001
+  - SAP-HANA-CDS-PERF-001
+  - SAP-CAP-CDS-VS-ABAP-CDS-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Associations since ABAP 7.40 SP05; cardinality in words in view entities (release not confirmed, present in 8.16 documentation)"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: stable
+estimated_hours: 8
+tags: [cds, association, composition, path-expression, cardinality, join, to-parent, to-child, retail, generic-article]
+aliases: [CDS association, path expression, to-many association, cardinality OF MANY TO ONE, composition]
+sources: [SRC-CDS-001, SRC-CDS-003, SRC-CDS-013, SRC-HANA-001]

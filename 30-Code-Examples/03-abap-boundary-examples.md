@@ -1,24 +1,3 @@
----
-id: SAP-CODE-ABAP-BOUNDARIES-001
-title: 'ABAP boundary examples: labels, currencies and optional values'
-domain: CODE
-type: guide
-difficulty: foundation
-priority: P1
-prerequisites: [SAP-CODE-ABAP-KATAS-001]
-deployment_models: [BTP_ABAP_ENVIRONMENT]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: requires_verification
-last_verified: '2026-12-16'
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 2
-tags: [abap, abap-cloud, abap-unit, examples, class-run, boundary-cases]
-aliases: [ABAP boundary katas, input boundaries, optional ABAP values]
-sources: [SRC-CODE-003-CLASSRUN-001, SRC-CODE-003-TABLES-002, SRC-ABAP-003, SRC-CODE-004-STRINGS-001, SRC-CODE-004-OPTIONAL-002, SRC-CODE-004-KEYS-003]
----
-
 # ABAP boundary examples: labels, currencies and optional values
 
 > **Unverified in SAP:** These are complete small exercises intended for a
@@ -118,3 +97,5 @@ evidence from activation and execution evidence.
 - [SAP samples: string processing](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/07_String_Processing.md) (SRC-CODE-004-STRINGS-001).
 - [SAP ABAP Keyword Documentation: IS SUPPLIED](https://help.sap.com/docs/abap-cloud/abap-keyword/rel-exp-is-supplied) (SRC-CODE-004-OPTIONAL-002; search excerpt).
 - [SAP ABAP Keyword Documentation: table type keys](https://help.sap.com/docs/abap-cloud/abap-keywords/types-key) (SRC-CODE-004-KEYS-003; search excerpt).
+
+[Machine-readable metadata (YAML)](03-abap-boundary-examples.meta.yaml)

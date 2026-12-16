@@ -1,43 +1,10 @@
----
-id: SAP-CASE-BTP-SUPPLIER-COLLABORATION-ACROSS-ERPS-001
-title: BTP supplier collaboration across ERPs
-domain: CASE
-type: case-study
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-CAP-RAP-DECISION-001
-- SAP-BTP-EXTENSION-DECISION-001
-- SAP-CAP-REMOTE-S4-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- case-study
-- cross-edition
-sources:
-- SRC-EDITION-005
-- SRC-EDITION-006
-- SRC-CAP-001
-- SRC-EDITION-004
-- SRC-CAP-008
----
-
 # BTP supplier collaboration across ERPs
 
 ## Context
 
 > **Illustrative case, not a customer account:** A supplier collaboration tool must show ERP order status from two landscapes and allow suppliers to add exception notes. No coordinates, hostnames or business data represent a live project.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -78,3 +45,5 @@ Region and entitlement, identity and customer scope, endpoint contracts, switchi
 - [CAP documentation (capire): Getting Started and Introduction to CAP](https://cap.cloud.sap/docs/get-started/) (SRC-CAP-001)
 - [Developer Extensibility in SAP S/4HANA Cloud Public Edition](https://help.sap.com/docs/SAP_S4HANA_CLOUD/6aa39f1ac05441e5a23f484f31e477e7/657285a09f7148d894c27bb8e17827cf.html) (SRC-EDITION-004)
 - [CAP documentation source: Consuming Services (guides/services/consuming-services.md)](https://github.com/cap-js/docs/blob/main/guides/services/consuming-services.md) (SRC-CAP-008)
+
+[Machine-readable metadata (YAML)](05-btp-supplier-collaboration-across-erps.meta.yaml)

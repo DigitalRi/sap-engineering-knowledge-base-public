@@ -1,41 +1,6 @@
----
-id: SAP-PROJECT-REPORT-MODERNIZATION-001
-title: Report modernization
-domain: PROJECT
-type: project
-difficulty: foundation
-priority: P1
-prerequisites:
-- SAP-ABAP-SYNTAX-001
-- SAP-ABAP-SQL-001
-- SAP-ABAP-UNIT-001
-- SAP-SWE-REFACTOR-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: illustrative
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- hands-on
-- foundation
-sources:
-- SRC-ABAP-001
-- SRC-ABAP-009
-- SRC-ABAP-002
-- SRC-ABAP-003
-- SRC-ABAP-004
-- SRC-ABAP-006
-estimated_hours: 6
----
-
 # Report modernization
+
+**Jump to:** [Acceptance criteria](#acceptance-criteria) · [Implementation steps and fixtures](#implementation-steps-and-fixtures)
 
 ## Goal and scope
 
@@ -88,3 +53,5 @@ No sample code supplied for this lab. **Illustrative; not executed or activated 
 - [ABAP cheat sheet: ABAP Unit Tests (SAP-samples/abap-cheat-sheets)](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/14_ABAP_Unit_Tests.md) (SRC-ABAP-003)
 - [ABAP cheat sheet: ABAP Examples Using Object-Oriented Design Patterns (SAP-samples/abap-cheat-sheets)](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/34_OO_Design_Patterns.md) (SRC-ABAP-004)
 - [Clean ABAP style guide (SAP/styleguides)](https://github.com/SAP/styleguides/blob/main/clean-abap/CleanABAP.md) (SRC-ABAP-006)
+
+[Machine-readable metadata (YAML)](01-report-modernization.meta.yaml)

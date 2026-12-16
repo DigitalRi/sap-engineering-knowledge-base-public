@@ -1,57 +1,14 @@
----
-id: SAP-MIG-CUSTOM-CODE-001
-title: Custom Code Migration to SAP S/4HANA - Scoping, ATC Readiness Checks, Custom Code Migration App and Adaptation
-domain: MIG
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-MIG-PATHS-001
-related_topics:
-  - SAP-MIG-PATHS-001
-  - SAP-MIG-REMEDIATION-001
-  - SAP-MIG-ABAP-CLOUD-PATH-001
-  - SAP-MIG-PLAN-001
-  - SAP-ENH-CATALOGUE-001
-  - SAP-AI-MIGRATION-001
-  - SAP-CC-BROWNFIELD-001
-  - SAP-CC-ATC-001
-  - SAP-HANA-SQL-ANALYSIS-001
-  - SAP-ARCH-RELEASES-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Central ATC check system: SAP_BASIS 7.52 or higher (SRC-MIG-012). Custom Code Migration app: ABAP platform 1809 or later, or SAP BTP ABAP environment (SRC-MIG-001, SRC-MIG-002). Checked systems: SAP ERP releases supported by the remote stubs note."
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 12
-tags: [migration, s4hana-conversion, custom-code-migration, atc, s4hana-readiness, simplification-items, scmon, susg, upl, custom-code-migration-app, readiness-check, spdd, spau, quick-fixes, sqlm]
-aliases: [custom code adaptation, S/4HANA readiness checks, S4HANA_READINESS, SYCM, simplification database, CCM app, ABAP call monitor, usage procedure logging, SPAU_ENH, remote ATC]
-sources: [SRC-MIG-001, SRC-MIG-002, SRC-MIG-003, SRC-MIG-004, SRC-MIG-010, SRC-MIG-012, SRC-MIG-015, SRC-MIG-016, SRC-CC-002, SRC-AI-010, SRC-HANA-003]
----
-
 # Custom Code Migration to SAP S/4HANA
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced (each tool is learnable in a day; running the process for 50,000 objects is a project) |
-| Estimated effort | 12 hours (at 10 h/week: about 1.5 weeks) |
-| Market relevance | Very high - ECC end of mainstream maintenance drives conversions through the late 2020s (see [Release strategy](../01-SAP-Architecture/02-release-strategy.md), SAP-ARCH-RELEASES-001) |
-| Future relevance | High for the next years; the same tooling is reused for S/4HANA upgrades and clean core readiness |
-| Clean Core relevance | The conversion is the natural moment to decommission and to start clean core remediation (SAP-CC-BROWNFIELD-001) |
-| Products and releases | Source: SAP ERP (ECC 6.0 with EhPs) or older S/4HANA; target: S/4HANA 2025 used as the reference release in this module |
-| Deployment models | Source ECC; target on-premise or Private Edition; BTP ABAP environment can host the Custom Code Migration app |
 
 > **SAP official:** SAP divides custom code migration into work **before** the conversion (scoping and analysis with the SAP S/4HANA checks) and **after** it (functional adaptation and performance tuning) (SRC-MIG-001). The *Custom Code Migration Guide* for each S/4HANA release describes the current tools and variants (SRC-MIG-002, for 2025).
 
 ## 1. Executive summary
 
 Custom code migration answers three questions for every custom object: **Is it used?** **Does it still work on S/4HANA?** **How do we fix it efficiently?**
+
+**Applies to:** Source: SAP ERP (ECC 6.0 with EhPs) or older S/4HANA; target: S/4HANA 2025 used as the reference release in this module
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 | Phase | Question | Main tools |
 | --- | --- | --- |
@@ -494,3 +451,17 @@ flowchart TD
 - Confidence: High for phases, variants, app options and check categories (SAP guide and SAP-authored blog); Medium for setup details that vary by release.
 - Verified against: SRC-MIG-001, SRC-MIG-002, SRC-MIG-012, SRC-MIG-015, SRC-MIG-016.
 - Not verified: contents of SAP Notes (restricted) beyond what the sources state about them; the current recommendation for when to choose the NO_FLE variant; whether `S4HANA_READINESS_REMOTE` is still delivered; the SQLM overhead figure for current releases; transport behaviour of SPDD/SPAU adjustments (general knowledge). No code was executed.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced (each tool is learnable in a day; running the process for 50,000 objects is a project) |
+| Estimated effort | 12 hours (at 10 h/week: about 1.5 weeks) |
+| Market relevance | Very high - ECC end of mainstream maintenance drives conversions through the late 2020s (see [Release strategy](../01-SAP-Architecture/02-release-strategy.md), SAP-ARCH-RELEASES-001) |
+| Future relevance | High for the next years; the same tooling is reused for S/4HANA upgrades and clean core readiness |
+| Clean Core relevance | The conversion is the natural moment to decommission and to start clean core remediation (SAP-CC-BROWNFIELD-001) |
+| Products and releases | Source: SAP ERP (ECC 6.0 with EhPs) or older S/4HANA; target: S/4HANA 2025 used as the reference release in this module |
+| Deployment models | Source ECC; target on-premise or Private Edition; BTP ABAP environment can host the Custom Code Migration app |
+
+[Machine-readable metadata (YAML)](02-custom-code-migration-process.meta.yaml)

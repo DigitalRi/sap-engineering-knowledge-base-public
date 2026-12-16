@@ -1,54 +1,11 @@
----
-id: SAP-PATTERN-EXTENSION-001
-title: "Extension patterns: on-stack RAP, side-by-side, wrapper/anti-corruption layer, strangler fig, business configuration, feature toggles, key-user first"
-domain: PATTERN
-type: catalogue
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-PATTERN-CATALOGUE-001
-  - SAP-CC-LEVELS-001
-  - SAP-RAP-OVERVIEW-001
-related_topics:
-  - SAP-PATTERN-CATALOGUE-001
-  - SAP-PATTERN-INTEGRATION-001
-  - SAP-PATTERN-DATA-001
-  - SAP-ARCH-EXTENSIONS-001
-  - SAP-CC-DECISIONS-001
-  - SAP-CC-WRAPPER-001
-  - SAP-CC-BROWNFIELD-001
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-EA-ADR-001
-  - SAP-EA-NFR-001
-deployment_models: [S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT, BTP_CLOUD_FOUNDRY]
-minimum_release: "S/4HANA 2022 for ABAP Cloud developer extensibility on-premise and private cloud; business configuration maintenance objects from 2022 on-premise (verify per release)"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 5
-tags: [architecture-patterns, extension, rap, side-by-side, wrapper, anti-corruption-layer, strangler-fig, business-configuration, feature-toggles, key-user]
-aliases: [extension patterns, ACL, strangler, feature flags]
-sources: [SRC-CC-001, SRC-CC-024, SRC-CC-025, SRC-RAP-022, SRC-EA-010, SRC-PATTERN-007, SRC-PATTERN-008, SRC-PATTERN-009, SRC-PATTERN-016]
----
-
 # Extension patterns (P01-P07)
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 5 hours |
-| Market relevance | High - every S/4HANA extension decision is one of these patterns (judgment) |
-| Future relevance | High - aligned with SAP's Clean Core guidance (SRC-CC-001) |
-| Clean Core relevance | Central |
-| Products and releases | S/4HANA 2022+ on-premise and Private Edition, S/4HANA Cloud Public Edition, ABAP environment and CAP on SAP Business AI Platform (formerly SAP BTP) |
-| Deployment models | See each pattern |
 
 Pattern format and the overall index are in the
 [catalogue overview](01-pattern-catalogue-overview.md). Running example: a fashion retailer
 on S/4HANA Private Edition with article (material) master, purchasing and a planning
 integration to IBP. All objects starting with `Z` are *example custom objects*.
+
+**Applies to:** S/4HANA 2022+ on-premise and Private Edition, S/4HANA Cloud Public Edition, ABAP environment and CAP on SAP Business AI Platform (formerly SAP BTP)
 
 ---
 
@@ -544,3 +501,17 @@ test both paths.
 - Requires target-system verification: released CDS view and API names for the examples,
   on-premise business configuration UI in 2023+, SCMON availability, key-user app names per
   deployment, SAP BTP feature flags service status.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 5 hours |
+| Market relevance | High - every S/4HANA extension decision is one of these patterns (judgment) |
+| Future relevance | High - aligned with SAP's Clean Core guidance (SRC-CC-001) |
+| Clean Core relevance | Central |
+| Products and releases | S/4HANA 2022+ on-premise and Private Edition, S/4HANA Cloud Public Edition, ABAP environment and CAP on SAP Business AI Platform (formerly SAP BTP) |
+| Deployment models | See each pattern |
+
+[Machine-readable metadata (YAML)](02-extension-patterns.meta.yaml)

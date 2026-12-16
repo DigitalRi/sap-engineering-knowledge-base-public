@@ -1,0 +1,34 @@
+id: SAP-CAP-OVERVIEW-001
+title: "SAP Cloud Application Programming Model (CAP) overview for ABAP developers: Node.js and Java"
+domain: CAP
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites:
+  - SAP-BTP-RUNTIMES-001
+  - SAP-CDS-VIEW-ENTITIES-001
+related_topics:
+  - SAP-CAP-CDS-VS-ABAP-CDS-001
+  - SAP-CAP-HANA-SERVICE-001
+  - SAP-CAP-REMOTE-S4-001
+  - SAP-CAP-UI5-FIORI-001
+  - SAP-CAP-TOOLING-001
+  - SAP-CAP-RAP-DECISION-001
+  - SAP-BTP-RUNTIMES-001
+  - SAP-BTP-IDENTITY-SECURITY-001
+  - SAP-BTP-SERVICES-001
+  - SAP-RAP-OVERVIEW-001
+  - SAP-AI-MCP-001
+deployment_models:
+  - BTP_CLOUD_FOUNDRY
+  - BTP_KYMA
+minimum_release: "@sap/cds 10.x (Node.js), CAP Java 5.x; versions observed 2026-12-15"
+clean_core_status: not_applicable
+verification_status: documentation_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 12
+tags: [cap, cds, cdl, cql, node-js, java, spring-boot, typescript, odata-v4, event-handlers, services, aspects, cds-watch, cds-test, hybrid-testing, telemetry, plugins, calesi, grow-as-you-go]
+aliases: [CAP, Cloud Application Programming Model, CAP Node.js, CAP Java, cds-dk, capire]
+sources: [SRC-CAP-001, SRC-CAP-002, SRC-CAP-003, SRC-CAP-004, SRC-CAP-005, SRC-CAP-007, SRC-CAP-008, SRC-CAP-009, SRC-CAP-010, SRC-CAP-012, SRC-CAP-013, SRC-CAP-014, SRC-CAP-015, SRC-CAP-016, SRC-AI-015]

@@ -1,44 +1,4 @@
----
-id: SAP-CDS-TABLE-FUNCTIONS-001
-title: CDS table functions
-domain: CDS
-type: module
-difficulty: advanced
-priority: P2
-prerequisites:
-  - SAP-CDS-VIEW-ENTITIES-001
-related_topics:
-  - SAP-CDS-VIEW-ENTITIES-001
-  - SAP-HANA-AMDP-001
-  - SAP-HANA-PUSHDOWN-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "CDS table functions since ABAP 7.50; ABAP Cloud restrictions apply in ABAP for Cloud Development"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: stable
-estimated_hours: 5
-tags: [cds, table-function, amdp, sqlscript, code-pushdown, client-handling, abap-cloud]
-aliases: [CDS table function, define table function, AMDP function implementation, FOR TABLE FUNCTION]
-sources: [SRC-CDS-020, SRC-CDS-001, SRC-CDS-002, SRC-CDS-013]
----
-
 # CDS table functions
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 5 hours (at 10 h/week: half a week) |
-| Market relevance | Medium - used for special cases; most needs are covered by view entities |
-| Future relevance | Medium - still supported in ABAP Cloud with restrictions |
-| Clean Core relevance | Context dependent - read-only, client-safe, released-source table functions are possible in ABAP Cloud |
-| Products and releases | ABAP 7.50 onwards; ABAP for Cloud Development rules on S/4HANA 2022+ and BTP |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
 
 ## 1. Executive summary
 
@@ -46,6 +6,10 @@ A CDS table function is a CDS entity whose result is computed by an AMDP functio
 The CDS part (`DEFINE TABLE FUNCTION`) declares parameters and the result structure; the implementation is
 a static method of an AMDP class (`FOR TABLE FUNCTION`). Consumers use it like a view: in ABAP SQL, as a
 data source of view entities, with associations and DCL.
+
+**Applies to:** ABAP 7.50 onwards; ABAP for Cloud Development rules on S/4HANA 2022+ and BTP
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 Use it only when CDS view syntax cannot express the logic, for example certain window functions, iterative
 logic, or SAP HANA functions that CDS does not offer. SAP's own guidance on AMDP applies: do not use AMDP
@@ -398,3 +362,17 @@ sources, client-safe declaration with session variable or client-independent.
 - Verified against: SRC-CDS-020, SRC-CDS-002.
 - Not verified: `SESSION_CONTEXT( 'CDS_CLIENT' )` pattern; use of `@ClientHandling.clientSafe`; window
   expressions in ABAP SQL by release. No code was executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 5 hours (at 10 h/week: half a week) |
+| Market relevance | Medium - used for special cases; most needs are covered by view entities |
+| Future relevance | Medium - still supported in ABAP Cloud with restrictions |
+| Clean Core relevance | Context dependent - read-only, client-safe, released-source table functions are possible in ABAP Cloud |
+| Products and releases | ABAP 7.50 onwards; ABAP for Cloud Development rules on S/4HANA 2022+ and BTP |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](08-cds-table-functions.meta.yaml)

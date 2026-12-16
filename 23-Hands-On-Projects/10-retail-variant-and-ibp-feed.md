@@ -1,38 +1,6 @@
----
-id: SAP-PROJECT-RETAIL-VARIANT-AND-IBP-FEED-001
-title: Retail variant and IBP feed
-domain: PROJECT
-type: project
-difficulty: expert
-priority: P1
-prerequisites:
-- SAP-RETAIL-ARTICLE-001
-- SAP-IBP-MODEL-001
-- SAP-IBP-INTEGRATION-001
-- SAP-CDS-CDC-001
-deployment_models:
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: illustrative
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- hands-on
-- expert
-sources:
-- SRC-RETAIL-016
-- SRC-RETAIL-012
-- SRC-RETAIL-001
-- SRC-RETAIL-002
-- SRC-CDS-008
-estimated_hours: 18
----
-
 # Retail variant and IBP feed
+
+**Jump to:** [Acceptance criteria](#acceptance-criteria) · [Implementation steps and fixtures](#implementation-steps-and-fixtures)
 
 ## Goal and scope
 
@@ -87,3 +55,5 @@ No production-system code or connector configuration supplied. **Illustrative; n
 - [SAP IBP Help - Data Integration Scenarios (version 2611)](https://help.sap.com/docs/SAP_INTEGRATED_BUSINESS_PLANNING/da797ae2bf6246d58abd417f24915d55/0d507124752549d1aee1eb36388a3934.html) (SRC-RETAIL-001)
 - [SAP IBP Help - Integration with SAP S/4HANA Cloud Private Edition or SAP S/4HANA or SAP ERP (SAP Cloud Integration, 2611)](https://help.sap.com/docs/SAP_INTEGRATED_BUSINESS_PLANNING/da797ae2bf6246d58abd417f24915d55/1eee047de9db490cab837ab90cd22285.html) (SRC-RETAIL-002)
 - [Analytics Annotations (ABAP Platform, CDS annotation reference)](https://help.sap.com/docs/ABAP_PLATFORM_NEW/cc0c305d2fab47bd808adcad3ca7ee9d/c2dd92fb83784c4a87e16e66abeeacbd.html) (SRC-CDS-008)
+
+[Machine-readable metadata (YAML)](10-retail-variant-and-ibp-feed.meta.yaml)

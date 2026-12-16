@@ -1,22 +1,3 @@
----
-id: SAP-PROJ-CONTINUATION-001
-title: Continuation guide for future sessions and agents
-domain: PROJ
-type: guide
-difficulty: mixed
-priority: n/a
-related_topics: [SAP-PROJ-RESEARCH-PLAN-001, SAP-PROJ-SPECIFICATION-001, SAP-PROJ-CONSUMPTION-001]
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: monthly
-volatility: volatile
-tags: [continuation, handover, governance, agents]
-aliases: [handover, resume work, how to continue]
-sources: []
----
-
 # Continuation guide
 
 This document lets any human or AI agent resume the work **without the
@@ -105,3 +86,5 @@ definition of done in the research plan.
 Save work early and often. Before stopping: commit, push, and update
 "Recommended next actions" in `PROJECT-STATUS.md` with a precise
 continuation point (file, section, what is missing).
+
+[Machine-readable metadata (YAML)](CONTINUATION.meta.yaml)

@@ -1,0 +1,27 @@
+id: SAP-DEVOPS-BTP-CAP-001
+title: DevOps for SAP Business AI Platform (BTP) and CAP - MTA, mbt build, cf deploy and transports
+domain: DEVOPS
+type: module
+difficulty: intermediate
+priority: P1
+prerequisites:
+  - SAP-DEVOPS-TRANSPORT-001
+related_topics:
+  - SAP-DEVOPS-TRANSPORT-001
+  - SAP-DEVOPS-CICD-001
+  - SAP-SEC-BTP-001
+  - SAP-SEC-SECRETS-001
+  - SAP-ARCH-EXTENSIONS-001
+deployment_models:
+  - BTP_CLOUD_FOUNDRY
+  - BTP_KYMA
+minimum_release: "Current cloud services; CAP tooling versions change frequently (check @sap/cds-dk release notes)"
+clean_core_status: level_a
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 8
+tags: [cap, mta, mbt, cf-deploy, cloud-foundry, kyma, github-actions, ctms, sap-continuous-integration-and-delivery, side-by-side]
+aliases: [Multitarget application, MTA, Cloud MTA Build Tool, cds up, side-by-side extension DevOps]
+sources: [SRC-DEVOPS-007, SRC-DEVOPS-008, SRC-DEVOPS-016, SRC-DEVOPS-017, SRC-DEVOPS-003]

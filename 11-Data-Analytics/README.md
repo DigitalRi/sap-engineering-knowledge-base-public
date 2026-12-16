@@ -1,18 +1,3 @@
----
-id: SAP-IDX-DATA-ANALYTICS-001
-title: "Data and analytics"
-domain: IDX
-type: index
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-tags: [index, data-analytics]
-sources: []
----
-
 # Data and analytics
 
 SAP Business Data Cloud, Datasphere, analytics on S/4HANA, extraction and replication options.
@@ -38,3 +23,5 @@ Suggested path for ABAP developers: 4, 5, 1, 2, 6, 3. Suggested path for archite
 ## Related folders
 
 See the full map in the [README](../README.md) and the generated [INDEX.md](../INDEX.md).
+
+[Machine-readable metadata (YAML)](README.meta.yaml)

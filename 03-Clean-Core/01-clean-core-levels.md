@@ -1,64 +1,14 @@
----
-id: SAP-CC-LEVELS-001
-title: Clean Core Levels A to D
-domain: CC
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites: []
-related_topics:
-  - SAP-CC-ATC-001
-  - SAP-CC-DECISIONS-001
-  - SAP-CC-WRAPPER-001
-  - SAP-CC-BROWNFIELD-001
-  - SAP-CC-CHEATSHEET-001
-  - SAP-ARCH-EXTENSIONS-001
-  - SAP-CLOUD-MODEL-001
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-CLOUD-ONPREM-001
-  - SAP-CDS-VIEW-ENTITIES-001
-  - SAP-CDS-VDM-001
-  - SAP-BTP-EXTENSION-DECISION-001
-  - SAP-INT-IDOC-RFC-001
-  - SAP-RETAIL-COOKBOOK-001
-  - SAP-ENH-CATALOGUE-001
-  - SAP-MIG-PATHS-001
-  - SAP-EA-NFR-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Level A on-stack: S/4HANA 2022 (ABAP Cloud). Level concept guidance: August 2025 extensibility guide."
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 8
-tags: [clean-core, extensibility, levels, abap-cloud, classic-api, released-api, governance, three-tier-model]
-aliases: [clean core level concept, Level A, Level B, Level C, Level D, clean core maturity model, 3-tier model successor]
-sources: [SRC-CC-001, SRC-CC-002, SRC-CC-003, SRC-CC-004, SRC-CC-005, SRC-CC-006, SRC-CC-009, SRC-CC-010, SRC-CC-011, SRC-CC-012, SRC-CC-013, SRC-CC-014, SRC-CC-018]
----
-
 # Clean Core Levels A to D
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate (the concept is simple; applying it to a grown system is advanced) |
-| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
-| Market relevance | High - every RISE with SAP and private cloud project now speaks in levels; SAP's own dashboards report them (SRC-CC-007) |
-| Future relevance | High - SAP positions the level concept as the frame for all ABAP extension work in private cloud and on-premise |
-| Clean Core relevance | This is the definition of the levels themselves |
-| Products and releases | S/4HANA on-premise and Cloud Private Edition (any release can be assessed; Level A on-stack needs 2022+); concepts also explain ECC readiness, public cloud and BTP ABAP environment |
-| Deployment models | ECC (assessment only), on-premise, private cloud, public cloud (Level A only), BTP ABAP environment (Level A only) |
 
 > **Release note:** SAP increasingly calls SAP S/4HANA Cloud Public Edition **SAP Cloud ERP** and SAP S/4HANA Cloud Private Edition **SAP Cloud ERP Private** in 2025-2026 material (SRC-CC-009, SRC-CC-010). This knowledge base uses the older, more specific names because most technical documentation still does. Product naming belongs in 36-Release-Compatibility and is volatile.
 
 ## 1. Executive summary
 
 In August 2025 SAP replaced the binary "clean / not clean" view of the **3-tier extensibility model** with the **clean core level concept**: four levels, A to D, that grade each custom extension by how it touches SAP software (SRC-CC-001, SRC-CC-005).
+
+**Applies to:** S/4HANA on-premise and Cloud Private Edition (any release can be assessed; Level A on-stack needs 2022+); concepts also explain ECC readiness, public cloud and BTP ABAP environment
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 | Level | SAP name (SRC-CC-009) | One-line meaning | Clean? |
 | --- | --- | --- | --- |
@@ -590,3 +540,17 @@ flowchart TD
 - Confidence: High for level definitions, names and ATC severities; Medium for edge cases taken from SAP authors' comment replies.
 - Verified against: SRC-CC-001, SRC-CC-002, SRC-CC-006, SRC-CC-009, SRC-CC-012, SRC-CC-013, SRC-CC-014.
 - Not verified: the ABAP Extensibility Guide PDF and the white paper were not retrieved directly (SRC-CC-004, SRC-CC-005); SAP Note contents are restricted; exact deprecation message in *Usage of APIs*; field names of `I_PurchaseOrderAPI01` and `I_PurchaseOrderItemAPI01` in example 9.3; whether classic ABAP using only released APIs is reported as A or B in every SAP tool.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate (the concept is simple; applying it to a grown system is advanced) |
+| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
+| Market relevance | High - every RISE with SAP and private cloud project now speaks in levels; SAP's own dashboards report them (SRC-CC-007) |
+| Future relevance | High - SAP positions the level concept as the frame for all ABAP extension work in private cloud and on-premise |
+| Clean Core relevance | This is the definition of the levels themselves |
+| Products and releases | S/4HANA on-premise and Cloud Private Edition (any release can be assessed; Level A on-stack needs 2022+); concepts also explain ECC readiness, public cloud and BTP ABAP environment |
+| Deployment models | ECC (assessment only), on-premise, private cloud, public cloud (Level A only), BTP ABAP environment (Level A only) |
+
+[Machine-readable metadata (YAML)](01-clean-core-levels.meta.yaml)

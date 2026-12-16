@@ -1,0 +1,74 @@
+id: SAP-CLOUD-RELEASED-APIS-001
+title: Released APIs, release contracts and API discovery
+domain: CLOUD
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites:
+- SAP-CLOUD-MODEL-001
+related_topics:
+- SAP-CLOUD-MODEL-001
+- SAP-CLOUD-ONPREM-001
+- SAP-CLOUD-BTP-ABAP-001
+- SAP-CLOUD-TOOLING-001
+- SAP-ABAP-SQL-001
+- SAP-ABAP-UNIT-001
+- SAP-CC-LEVELS-001
+- SAP-CC-WRAPPER-001
+- SAP-CDS-VDM-001
+- SAP-RAP-ODATA-001
+- SAP-CAP-REMOTE-S4-001
+- SAP-INT-API-CONSUMPTION-001
+- SAP-ENH-CATALOGUE-001
+- SAP-ENH-FINDING-001
+- SAP-ENH-DUMPS-LOGS-001
+- SAP-MIG-ABAP-CLOUD-PATH-001
+- SAP-REPL-CATALOGUE-001
+- SAP-REPL-SUCCESSORS-001
+- SAP-PATTERN-EXTENSION-001
+deployment_models:
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+- BTP_ABAP_ENVIRONMENT
+minimum_release: S/4HANA 2022 for ABAP for Cloud Development on-stack; API states
+  visible in ADT also in classic systems
+clean_core_status: level_a
+verification_status: documentation_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 6
+tags:
+- released-api
+- release-contract
+- c0
+- c1
+- c2
+- c3
+- c4
+- api-state
+- cloudification-repository
+- successor
+- business-accelerator-hub
+- xco
+aliases:
+- release contracts
+- API state
+- released objects
+- Cloudification Repository
+- successor objects
+- C1 contract
+sources:
+- SRC-CLOUD-001
+- SRC-CLOUD-002
+- SRC-CLOUD-003
+- SRC-CLOUD-004
+- SRC-CLOUD-016
+- SRC-CLOUD-017
+- SRC-CC-001
+- SRC-CC-002
+- SRC-CC-003
+- SRC-EDITION-001
+- SRC-EDITION-002
+- SRC-EDITION-008

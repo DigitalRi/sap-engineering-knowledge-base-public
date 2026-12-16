@@ -1,0 +1,16 @@
+id: SAP-CHEAT-RELEASED-API-LOOKUP-001
+title: Released API lookup quick reference
+domain: CHEAT
+type: reference
+difficulty: intermediate
+priority: P0
+prerequisites: [SAP-CLOUD-RELEASED-APIS-001]
+deployment_models: [S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: documentation_verified
+last_verified: 2026-12-16
+review_frequency: quarterly
+volatility: moderate
+tags: [cheat-sheet, released-api, api-state, release-contract]
+sources: [SRC-CLOUD-001, SRC-CLOUD-004, SRC-EDITION-001, SRC-EDITION-008, SRC-CHEAT-008]

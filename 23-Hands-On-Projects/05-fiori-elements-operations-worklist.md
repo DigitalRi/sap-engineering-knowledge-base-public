@@ -1,42 +1,6 @@
----
-id: SAP-PROJECT-FIORI-ELEMENTS-OPERATIONS-WORKLIST-001
-title: Fiori elements operations worklist
-domain: PROJECT
-type: project
-difficulty: intermediate
-priority: P1
-prerequisites:
-- SAP-RAP-ODATA-001
-- SAP-CAP-UI5-FIORI-001
-- SAP-SEC-AUTH-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: illustrative
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- hands-on
-- intermediate
-sources:
-- SRC-RAP-006
-- SRC-RAP-007
-- SRC-CAP-011
-- SRC-CAP-017
-- SRC-SEC-010
-- SRC-SEC-011
-estimated_hours: 9
----
-
 # Fiori elements operations worklist
+
+**Jump to:** [Acceptance criteria](#acceptance-criteria) · [Implementation steps and fixtures](#implementation-steps-and-fixtures)
 
 ## Goal and scope
 
@@ -88,3 +52,5 @@ Use the existing [illustrative metadata extension](../30-Code-Examples/rap/zc_pr
 - [npm registry metadata for SAP Cloud SDK for JavaScript (@sap-cloud-sdk/http-client) and OpenUI5 (@openui5/sap.m)](https://registry.npmjs.org/@sap-cloud-sdk/http-client) (SRC-CAP-017)
 - [ABAP Keyword Documentation - Insufficient Authorization Checks](https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap) (SRC-SEC-010)
 - [ABAP Keyword Documentation - Further Security Risks](https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap) (SRC-SEC-011)
+
+[Machine-readable metadata (YAML)](05-fiori-elements-operations-worklist.meta.yaml)

@@ -1,48 +1,10 @@
----
-id: SAP-SEC-BTP-001
-title: Security basics on SAP Business AI Platform (BTP) for ABAP developers - identity, roles, communication and connectivity
-domain: SEC
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-SEC-AUTH-001
-related_topics:
-  - SAP-SEC-AUTH-001
-  - SAP-SEC-SECRETS-001
-  - SAP-DEVOPS-BTP-CAP-001
-  - SAP-CLOUD-BTP-ABAP-001
-  - SAP-ARCH-EXTENSIONS-001
-deployment_models:
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-  - BTP_KYMA
-  - S4HANA_PUBLIC_CLOUD
-minimum_release: "Current cloud services (names and recommendations change; review quarterly)"
-clean_core_status: level_a
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 6
-tags: [btp-security, identity-authentication, ias, xsuaa, oauth, role-collection, communication-arrangement, communication-scenario, destination, principal-propagation, mtls, cap-security]
-aliases: [SAP Cloud Identity Services, Identity Authentication service, SAP Authorization and Trust Management service, XSUAA, communication management]
-sources: [SRC-SEC-019, SRC-SEC-020, SRC-SEC-014, SRC-SEC-018, SRC-ARCH-010]
----
-
 # Security basics on SAP Business AI Platform (BTP) for ABAP developers - identity, roles, communication and connectivity
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 6 hours |
-| Market relevance | High for architects - every side-by-side extension and every ABAP environment integration needs identity and communication design. |
-| Future relevance | High - SAP's platform (renamed SAP Business AI Platform in 2026, formerly SAP BTP) is the extension and integration hub. |
-| Clean Core relevance | Level A - cloud extensions communicate through released APIs and managed communication objects. |
-| Products and releases | SAP Business AI Platform (formerly SAP BTP): ABAP environment, Cloud Foundry, Kyma; S/4HANA Cloud communication management |
-| Deployment models | ABAP environment, Cloud Foundry, Kyma, S/4HANA Cloud Public Edition |
-
 ## 1. Executive summary
+
+**Applies to:** SAP Business AI Platform (formerly SAP BTP): ABAP environment, Cloud Foundry, Kyma; S/4HANA Cloud communication management
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 On-premise ABAP security is mostly "user plus roles inside one system". On the platform, every call crosses a boundary: a browser to an app, an app to a service, a service to S/4HANA. Four questions structure the design:
 
@@ -334,3 +296,17 @@ A purchasing approval app on Cloud Foundry authenticates approvers with IAS fede
 | Confidence | Medium - CAP recommendations verified; ABAP Cloud communication objects described from established practice |
 | Verified against | SRC-SEC-019, SRC-SEC-020, SRC-SEC-018 |
 | Not verified | `CREATE_BY_COMM_ARRANGEMENT` signature and exception class names in example 9.1; CAP annotation details in example 9.2; current SAP Cloud Identity Services authorization offerings; principal propagation configuration steps. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 6 hours |
+| Market relevance | High for architects - every side-by-side extension and every ABAP environment integration needs identity and communication design. |
+| Future relevance | High - SAP's platform (renamed SAP Business AI Platform in 2026, formerly SAP BTP) is the extension and integration hub. |
+| Clean Core relevance | Level A - cloud extensions communicate through released APIs and managed communication objects. |
+| Products and releases | SAP Business AI Platform (formerly SAP BTP): ABAP environment, Cloud Foundry, Kyma; S/4HANA Cloud communication management |
+| Deployment models | ABAP environment, Cloud Foundry, Kyma, S/4HANA Cloud Public Edition |
+
+[Machine-readable metadata (YAML)](04-btp-security-for-developers.meta.yaml)

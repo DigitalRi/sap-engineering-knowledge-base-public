@@ -1,58 +1,4 @@
----
-id: SAP-RAP-EVENTS-001
-title: RAP business events
-domain: RAP
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-RAP-BEHAVIOR-001
-  - SAP-RAP-EML-001
-related_topics:
-  - SAP-RAP-OVERVIEW-001
-  - SAP-RAP-BEHAVIOR-001
-  - SAP-RAP-EML-001
-  - SAP-RAP-PROJECTS-001
-  - SAP-RAP-TESTING-001
-  - SAP-RAP-ODATA-001
-  - SAP-BTP-SERVICES-001
-  - SAP-CAP-REMOTE-S4-001
-  - SAP-INT-OVERVIEW-001
-  - SAP-INT-EVENTS-001
-  - SAP-SCM-PROCESSES-001
-  - SAP-RETAIL-INTEGRATION-001
-  - SAP-RETAIL-COOKBOOK-001
-  - SAP-REPL-CATALOGUE-001
-  - SAP-PATTERN-CATALOGUE-001
-  - SAP-PATTERN-INTEGRATION-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "S/4HANA 2023+ on-premise/Private Cloud for the patterns shown (RAP110 baseline); direct Advanced Event Mesh channel from S/4HANA 2023 per SAP community post; managed events and event side effects: requires_verification"
-clean_core_status: level_a
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 6
-tags: [rap, business-events, event-binding, raise-entity-event, event-mesh, advanced-event-mesh, event-handler, cl-abap-tx, eda]
-aliases: [RAP events, RAP business events, event-driven architecture ABAP, SAP Event Mesh RAP]
-sources: [SRC-RAP-002, SRC-RAP-003, SRC-RAP-013, SRC-RAP-014, SRC-RAP-015, SRC-RAP-016, SRC-RAP-019, SRC-RAP-025, SRC-RAP-008]
----
-
 # RAP business events
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 6 hours (at 10 h/week: less than 1 week) |
-| Market relevance | Medium to high - event-driven integration with SAP Event Mesh / Advanced Event Mesh is a core BTP integration pattern; RAP events are how custom BOs participate. |
-| Future relevance | High - SAP positions events as the decoupling mechanism for clean core extensions and side-by-side apps. |
-| Clean Core relevance | Level A - raising and consuming events of own BOs and released SAP events uses only released mechanisms. |
-| Products and releases | S/4HANA 2023+ (recommended), S/4HANA Cloud Public Edition, BTP ABAP environment |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
 
 ## 1. Executive summary
 
@@ -62,6 +8,10 @@ an exception was resolved. You declare events in the BDEF, optionally with a
 payload (a CDS abstract entity), and raise them with `RAISE ENTITY EVENT`
 **in the late save phase**, after the point of no return - so an event is
 only published for changes that are really saved (SRC-RAP-002).
+
+**Applies to:** S/4HANA 2023+ (recommended), S/4HANA Cloud Public Edition, BTP ABAP environment
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 Events can be consumed in two ways (SRC-RAP-003):
 
@@ -552,3 +502,17 @@ required?
 | Confidence | Medium-high for raising and local consumption rules; medium for remote setup steps (summarised, not walked through in a system) |
 | Verified against | SRC-RAP-002, SRC-RAP-003, SRC-RAP-015, SRC-RAP-016; SRC-RAP-013 and SRC-RAP-014 only as search snippets |
 | Not verified | Managed events and event side effects availability; consuming own BO events without BO interface; exact on-premise configuration screens for channels; CloudEvents details. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 6 hours (at 10 h/week: less than 1 week) |
+| Market relevance | Medium to high - event-driven integration with SAP Event Mesh / Advanced Event Mesh is a core BTP integration pattern; RAP events are how custom BOs participate. |
+| Future relevance | High - SAP positions events as the decoupling mechanism for clean core extensions and side-by-side apps. |
+| Clean Core relevance | Level A - raising and consuming events of own BOs and released SAP events uses only released mechanisms. |
+| Products and releases | S/4HANA 2023+ (recommended), S/4HANA Cloud Public Edition, BTP ABAP environment |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](07-business-events.meta.yaml)

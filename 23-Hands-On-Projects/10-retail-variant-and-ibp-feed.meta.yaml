@@ -1,0 +1,31 @@
+id: SAP-PROJECT-RETAIL-VARIANT-AND-IBP-FEED-001
+title: Retail variant and IBP feed
+domain: PROJECT
+type: project
+difficulty: expert
+priority: P1
+prerequisites:
+- SAP-RETAIL-ARTICLE-001
+- SAP-IBP-MODEL-001
+- SAP-IBP-INTEGRATION-001
+- SAP-CDS-CDC-001
+deployment_models:
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: illustrative
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- hands-on
+- expert
+sources:
+- SRC-RETAIL-016
+- SRC-RETAIL-012
+- SRC-RETAIL-001
+- SRC-RETAIL-002
+- SRC-CDS-008
+estimated_hours: 18

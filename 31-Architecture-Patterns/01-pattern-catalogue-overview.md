@@ -1,51 +1,6 @@
----
-id: SAP-PATTERN-CATALOGUE-001
-title: "SAP architecture pattern catalogue: overview, pattern format, selection guide and pattern combinations"
-domain: PATTERN
-type: catalogue
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-ARCH-EXTENSIONS-001
-  - SAP-CC-LEVELS-001
-related_topics:
-  - SAP-PATTERN-EXTENSION-001
-  - SAP-PATTERN-INTEGRATION-001
-  - SAP-PATTERN-DATA-001
-  - SAP-EA-ROLE-001
-  - SAP-EA-ADR-001
-  - SAP-EA-NFR-001
-  - SAP-EA-FRAMEWORKS-001
-  - SAP-EA-STAKEHOLDERS-001
-  - SAP-CC-DECISIONS-001
-  - SAP-CC-WRAPPER-001
-  - SAP-RAP-EVENTS-001
-  - SAP-CDS-CDC-001
-  - SAP-RADAR-OVERVIEW-001
-deployment_models: [S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT, BTP_CLOUD_FOUNDRY, BTP_KYMA]
-minimum_release: "S/4HANA 2022 for ABAP Cloud on-stack patterns; 2023 for bgPF (see each pattern)"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 3
-tags: [architecture-patterns, pattern-catalogue, clean-core, extensibility, integration, events, data, background-processing]
-aliases: [pattern catalogue, SAP patterns, extension patterns, integration patterns]
-sources: [SRC-CC-001, SRC-EA-010, SRC-EA-003, SRC-PATTERN-004, SRC-PATTERN-005, SRC-PATTERN-006, SRC-PATTERN-007, SRC-PATTERN-001, SRC-PATTERN-013, SRC-PATTERN-014]
----
-
 # SAP architecture pattern catalogue
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 3 hours for this overview; 12-15 hours for all pattern documents |
-| Market relevance | High - extension, integration and data pattern choices are the core of clean core, technical lead and solution architect interviews (judgment) |
-| Future relevance | High - SAP's extension and event strategy is converging on these patterns (SRC-CC-001, SRC-PATTERN-004) |
-| Clean Core relevance | Every pattern carries a Clean Core level or a level range |
-| Products and releases | S/4HANA 2022+ (on-premise, Private Edition), S/4HANA Cloud Public Edition, SAP Business AI Platform (formerly SAP BTP) runtimes, Integration Suite, Datasphere, Business Data Cloud |
-| Deployment models | See each pattern |
+**Applies to:** S/4HANA 2022+ (on-premise, Private Edition), S/4HANA Cloud Public Edition, SAP Business AI Platform (formerly SAP BTP) runtimes, Integration Suite, Datasphere, Business Data Cloud
 
 ## 1. What this catalogue is
 
@@ -294,3 +249,17 @@ load justify it, and then through released CDS views with delta, not tables.
 - Last verification date: 2026-12-15
 - Confidence: Medium-High for pattern structure and SAP technology mapping; individual pattern
   documents list what requires target-system verification.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 3 hours for this overview; 12-15 hours for all pattern documents |
+| Market relevance | High - extension, integration and data pattern choices are the core of clean core, technical lead and solution architect interviews (judgment) |
+| Future relevance | High - SAP's extension and event strategy is converging on these patterns (SRC-CC-001, SRC-PATTERN-004) |
+| Clean Core relevance | Every pattern carries a Clean Core level or a level range |
+| Products and releases | S/4HANA 2022+ (on-premise, Private Edition), S/4HANA Cloud Public Edition, SAP Business AI Platform (formerly SAP BTP) runtimes, Integration Suite, Datasphere, Business Data Cloud |
+| Deployment models | See each pattern |
+
+[Machine-readable metadata (YAML)](01-pattern-catalogue-overview.meta.yaml)

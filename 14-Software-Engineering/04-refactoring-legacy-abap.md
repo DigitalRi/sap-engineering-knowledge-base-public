@@ -1,51 +1,10 @@
----
-id: SAP-SWE-REFACTOR-001
-title: Refactoring legacy ABAP safely - characterization tests, seams and incremental strangling
-domain: SWE
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-SWE-TEST-001
-  - SAP-ABAP-OO-001
-related_topics:
-  - SAP-SWE-TEST-001
-  - SAP-SWE-DESIGN-001
-  - SAP-SWE-REVIEW-001
-  - SAP-SWE-DOCS-001
-  - SAP-DEVOPS-BRANCHING-001
-  - SAP-CC-BROWNFIELD-001
-  - SAP-CC-WRAPPER-001
-  - SAP-ABAP-CLEAN-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-minimum_release: "Test seams: Standard ABAP 7.50+ (verify); other techniques: any release with ABAP Objects"
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: stable
-estimated_hours: 8
-tags: [refactoring, legacy-code, characterization-tests, test-seams, strangler-fig, extract-method, abap-cleaner, technical-debt, brownfield]
-aliases: [legacy ABAP modernisation, working with legacy code, strangler pattern]
-sources: [SRC-ABAP-003, SRC-ABAP-006, SRC-ABAP-007, SRC-SWE-004]
----
-
 # Refactoring legacy ABAP safely - characterization tests, seams and incremental strangling
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 8 hours |
-| Market relevance | High - most SAP work is brownfield; S/4HANA conversions and Clean Core programmes depend on safe refactoring. |
-| Future relevance | High - AI tools accelerate refactoring but increase the need for safety nets. |
-| Clean Core relevance | Context dependent - refactoring is the vehicle for moving Level C/D code towards Level A/B (see SAP-CC-BROWNFIELD-001). |
-| Products and releases | ECC, S/4HANA on-premise and private cloud |
-| Deployment models | ECC, on-premise, private cloud |
-
 ## 1. Executive summary
+
+**Applies to:** ECC, S/4HANA on-premise and private cloud
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 Refactoring means changing structure without changing behaviour. In legacy ABAP - long reports, function groups with global data, includes shared across programs, `SELECT` inside loops, logic in user exits - the risk is not the new code but **unknown behaviour** of the old code. The safe sequence is:
 
@@ -309,3 +268,17 @@ A season-discount function used by 14 programs was strangled over three release 
 | Confidence | Medium - techniques are established practice; tool facts cited |
 | Verified against | SRC-ABAP-003, SRC-ABAP-007, SRC-SWE-004 |
 | Not verified | Introduction release of test seams; behaviour of specific ABAP Cleaner rules. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 8 hours |
+| Market relevance | High - most SAP work is brownfield; S/4HANA conversions and Clean Core programmes depend on safe refactoring. |
+| Future relevance | High - AI tools accelerate refactoring but increase the need for safety nets. |
+| Clean Core relevance | Context dependent - refactoring is the vehicle for moving Level C/D code towards Level A/B (see SAP-CC-BROWNFIELD-001). |
+| Products and releases | ECC, S/4HANA on-premise and private cloud |
+| Deployment models | ECC, on-premise, private cloud |
+
+[Machine-readable metadata (YAML)](04-refactoring-legacy-abap.meta.yaml)

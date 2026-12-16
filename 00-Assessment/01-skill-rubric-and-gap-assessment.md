@@ -1,22 +1,3 @@
----
-id: SAP-ASSESS-SKILL-RUBRIC-001
-title: Skill rubric and personal gap assessment
-domain: ASSESS
-type: assessment
-difficulty: mixed
-priority: P1
-deployment_models: [NOT_APPLICABLE]
-minimum_release: not_applicable
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-16
-review_frequency: semiannual
-volatility: moderate
-tags: [skill-assessment, gap, learning, evidence]
-aliases: [skills score, personal gap list, competency rubric]
-sources: [SRC-ASSESS-001, SRC-ASSESS-002]
----
-
 # Skill rubric and personal gap assessment
 
 Use this to find your next two things to practise. It is a learning rubric,
@@ -111,3 +92,5 @@ The rubric, role targets and priority calculation are repository guidance.
 
 - [Building Transactional Apps with the ABAP RESTful Application Programming Model](https://learning.sap.com/courses/building-transactional-apps-with-the-abap-restful-application-programming-model) (SRC-ASSESS-001)
 - [Becoming an SAP Enterprise Architect](https://learning.sap.com/learning-journeys/becoming-an-sap-enterprise-architect) (SRC-ASSESS-002)
+
+[Machine-readable metadata (YAML)](01-skill-rubric-and-gap-assessment.meta.yaml)

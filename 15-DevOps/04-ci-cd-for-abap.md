@@ -1,56 +1,12 @@
----
-id: SAP-DEVOPS-CICD-001
-title: CI/CD for ABAP - ATC and ABAP Unit in pipelines, project Piper status and SAP Continuous Integration and Delivery
-domain: DEVOPS
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-DEVOPS-GIT-001
-  - SAP-ABAP-UNIT-001
-  - SAP-CC-ATC-001
-related_topics:
-  - SAP-DEVOPS-TRANSPORT-001
-  - SAP-DEVOPS-GIT-001
-  - SAP-DEVOPS-BRANCHING-001
-  - SAP-DEVOPS-BTP-CAP-001
-  - SAP-SWE-TEST-001
-  - SAP-SWE-REVIEW-001
-  - SAP-SEC-CVA-001
-  - SAP-CC-ATC-001
-  - SAP-ABAP-UNIT-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-minimum_release: "gCTS pipeline scenario: S/4HANA 2020+ (per Piper docs); ABAP environment pipeline: current; SAP Continuous Integration and Delivery: current cloud service"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 14
-tags: [ci-cd, pipeline, atc, abap-unit, project-piper, jenkins, github-actions, abaplint, gcts, sap-continuous-integration-and-delivery, quality-gate, devops]
-aliases: [Continuous integration for ABAP, project Piper, jenkins-library, SAP CI/CD service, ABAP environment pipeline]
-sources: [SRC-DEVOPS-003, SRC-DEVOPS-004, SRC-DEVOPS-005, SRC-DEVOPS-006, SRC-DEVOPS-007, SRC-DEVOPS-008, SRC-DEVOPS-013, SRC-DEVOPS-017, SRC-SWE-003, SRC-CC-002, SRC-CC-008]
----
-
 # CI/CD for ABAP - ATC and ABAP Unit in pipelines, project Piper status and SAP Continuous Integration and Delivery
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 14 hours (at 10 h/week: about 1.5 weeks) |
-| Market relevance | Medium - CI/CD is standard for CAP and Fiori, still the exception for on-premise ABAP; architects are expected to design quality gates even where full CD is not possible. |
-| Future relevance | High, with a tooling shift - the public project "Piper" library is archived on December 31, 2026, so open-source ABAP pipelines need a migration path. |
-| Clean Core relevance | High - pipelines are where ATC Clean Core and security checks become non-negotiable gates. |
-| Products and releases | S/4HANA on-premise and private cloud (ATC, ABAP Unit, gCTS), SAP Business AI Platform (formerly SAP BTP) ABAP environment, SAP Continuous Integration and Delivery |
-| Deployment models | On-premise, private cloud, ABAP environment, Cloud Foundry |
 
 ## 1. Executive summary
 
 Continuous integration for ABAP means: every change is checked automatically by **ATC** (static checks including Clean Core and, where licensed, security checks) and **ABAP Unit** (automated tests) before it moves on, and the results are visible and blocking. Continuous delivery adds automated, repeatable movement of the change to the next system.
+
+**Applies to:** S/4HANA on-premise and private cloud (ATC, ABAP Unit, gCTS), SAP Business AI Platform (formerly SAP BTP) ABAP environment, SAP Continuous Integration and Delivery
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 The big 2026 fact for this topic:
 
@@ -473,3 +429,17 @@ The pipeline is only as good as the tests it runs. Follow the test pyramid in [S
 | Confidence | High for the Piper archive notice and the SAP CI/CD service pipeline list; medium for step parameters |
 | Verified against | SRC-DEVOPS-003, SRC-DEVOPS-004, SRC-DEVOPS-005, SRC-DEVOPS-006, SRC-DEVOPS-007 |
 | Not verified | SAP's supported successor for the Piper ABAP environment pipeline; exact parameters of Piper steps in the pinned version; ADT service paths and communication scenarios used by pipeline steps; result file schemas assumed in example 9.3; survey figures in SRC-DEVOPS-013. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 14 hours (at 10 h/week: about 1.5 weeks) |
+| Market relevance | Medium - CI/CD is standard for CAP and Fiori, still the exception for on-premise ABAP; architects are expected to design quality gates even where full CD is not possible. |
+| Future relevance | High, with a tooling shift - the public project "Piper" library is archived on December 31, 2026, so open-source ABAP pipelines need a migration path. |
+| Clean Core relevance | High - pipelines are where ATC Clean Core and security checks become non-negotiable gates. |
+| Products and releases | S/4HANA on-premise and private cloud (ATC, ABAP Unit, gCTS), SAP Business AI Platform (formerly SAP BTP) ABAP environment, SAP Continuous Integration and Delivery |
+| Deployment models | On-premise, private cloud, ABAP environment, Cloud Foundry |
+
+[Machine-readable metadata (YAML)](04-ci-cd-for-abap.meta.yaml)

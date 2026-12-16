@@ -1,55 +1,12 @@
----
-id: SAP-MIG-ABAP-CLOUD-PATH-001
-title: Moving from Classic ABAP to ABAP Cloud over Time - A Staged Roadmap after the S/4HANA Conversion
-domain: MIG
-type: guide
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-MIG-CUSTOM-CODE-001
-  - SAP-CC-LEVELS-001
-related_topics:
-  - SAP-MIG-CUSTOM-CODE-001
-  - SAP-MIG-REMEDIATION-001
-  - SAP-MIG-PATHS-001
-  - SAP-MIG-PLAN-001
-  - SAP-ENH-CATALOGUE-001
-  - SAP-CC-BROWNFIELD-001
-  - SAP-CC-WRAPPER-001
-  - SAP-CC-ATC-001
-  - SAP-CLOUD-ONPREM-001
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-AI-MIGRATION-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-minimum_release: "ABAP Cloud on-stack in S/4HANA 2022 or later; clean core ATC variants per SAP recommendations (SRC-CC-002)"
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 4
-tags: [migration, abap-cloud, clean-core, roadmap, technical-debt, wrapper, software-component, language-version, brownfield, remediation, governance]
-aliases: [clean core transformation, ABAP Cloud adoption, brownfield to ABAP Cloud, technical debt reduction, from Standard ABAP to ABAP for Cloud Development]
-sources: [SRC-CC-001, SRC-CC-002, SRC-CC-006, SRC-ENH-005, SRC-MIG-002]
----
-
 # Moving from Classic ABAP to ABAP Cloud over Time
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 4 hours |
-| Market relevance | High - most converted systems now face the question "what next with our classic code?" |
-| Future relevance | High; SAP's extensibility direction for private cloud and on-premise is ABAP Cloud plus nominated classic APIs |
-| Clean Core relevance | This is the clean core transformation viewed as a migration over several releases |
-| Products and releases | S/4HANA 2022 or later on-premise and Private Edition |
-| Deployment models | On-premise, private cloud (public cloud is ABAP Cloud only from the start) |
 
 > **Expert judgment:** This guide proposes a staged roadmap based on SAP's level concept, ATC recommendations and on-stack ABAP Cloud. SAP describes the building blocks (SRC-CC-001, SRC-CC-002); the staging, sequencing and metrics are this knowledge base's recommendation. Detailed remediation tactics are in [Clean core brownfield remediation](../03-Clean-Core/05-clean-core-brownfield-remediation.md) (SAP-CC-BROWNFIELD-001), which this guide does not repeat.
 
 ## 1. Executive summary
+
+**Applies to:** S/4HANA 2022 or later on-premise and Private Edition
+
+**Jump to:** [Mastery checklist](#11-mastery-checklist) · [Exercises with reference solutions](#9-exercises-with-reference-solutions)
 
 A system conversion moves classic code to S/4HANA largely as it is: Standard ABAP, many Level C findings, some Level D. Rewriting everything in ABAP Cloud at once is neither affordable nor useful. A staged approach works:
 
@@ -233,3 +190,17 @@ DATA(lv_prio)  = lo_rules->priority_for( iv_material = lv_matnr
 - Confidence: Medium; the building blocks are SAP-documented, the staging is expert judgment.
 - Verified against: SRC-CC-001, SRC-CC-002, SRC-CC-006 (through the linked clean core modules).
 - Not verified: release state of `MATNR` and `WERKS_D` for ABAP Cloud; any SAP-published maturity model matching these stages. No code was executed.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 4 hours |
+| Market relevance | High - most converted systems now face the question "what next with our classic code?" |
+| Future relevance | High; SAP's extensibility direction for private cloud and on-premise is ABAP Cloud plus nominated classic APIs |
+| Clean Core relevance | This is the clean core transformation viewed as a migration over several releases |
+| Products and releases | S/4HANA 2022 or later on-premise and Private Edition |
+| Deployment models | On-premise, private cloud (public cloud is ABAP Cloud only from the start) |
+
+[Machine-readable metadata (YAML)](04-classic-to-abap-cloud-over-time.meta.yaml)

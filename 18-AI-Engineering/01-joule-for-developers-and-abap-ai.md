@@ -1,47 +1,4 @@
----
-id: SAP-AI-JOULE-001
-title: Joule for Developers, ABAP AI capabilities
-domain: AI
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites: []
-related_topics:
-  - SAP-AI-MCP-001
-  - SAP-AI-ASSISTANTS-001
-  - SAP-AI-GOVERNANCE-001
-  - SAP-AI-MIGRATION-001
-  - SAP-AI-BUSINESS-AI-001
-  - SAP-PROMPT-LIBRARY-001
-  - SAP-CAP-TOOLING-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "S/4HANA Cloud Private Edition 2021 (side-by-side); on-premise 2021+ only under special RISE contract conditions (requires_verification per contract)"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 8
-tags: [joule, joule-for-developers, abap-ai, adt, vs-code, ai-units, abap-1, agentic, rap, cds, abap-unit]
-aliases: [J4D, Joule for Developers, ABAP AI, SAP Joule for Developers ABAP AI capabilities, ABAP-1]
-sources: [SRC-AI-001, SRC-AI-002, SRC-AI-003, SRC-AI-004, SRC-AI-006, SRC-AI-007, SRC-AI-008, SRC-AI-009, SRC-AI-011, SRC-AI-012, SRC-AI-018]
----
-
 # Joule for Developers, ABAP AI capabilities
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
-| Market relevance | High - SAP made agentic ABAP AI generally available in June 2026 and positions it as the default AI path for ABAP teams on RISE and BTP (SRC-AI-001, SRC-AI-009). |
-| Future relevance | High - SAP's ABAP roadmap lists further agents (custom code migration, Clean Core adaptation, application modernization) through 2027 (SRC-AI-008). |
-| Clean Core relevance | Context dependent - SAP describes the capability as "clean core compliant by design", but generated code is a proposal that must pass the compiler, released-API checks and ATC (SRC-AI-002). |
-| Products and releases | SAP BTP ABAP environment (also labelled "SAP Business AI Platform, ABAP environment" in newer SAP material), S/4HANA Cloud Public Edition, S/4HANA Cloud Private Edition 2021 to 2025, S/4HANA on-premise 2021 to 2025 only under special RISE contract conditions (SRC-AI-002). |
-| Deployment models | Public cloud, private cloud, BTP ABAP environment; on-premise with contractual conditions |
 
 > **Release note:** Everything in this module is volatile. Availability,
 > pricing, tool names and roadmap dates changed several times during 2026.
@@ -59,6 +16,8 @@ generation) and, with general availability in June 2026, became **agentic**:
 an orchestrator (Joule itself or a third-party assistant such as GitHub
 Copilot or Amazon Q) calls ABAP development tools through a built-in **ABAP
 MCP server** to plan and execute multi-step tasks (SRC-AI-001, SRC-AI-002).
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 Three facts matter most for an ABAP developer on S/4HANA private cloud or
 on-premise:
@@ -672,3 +631,17 @@ conditions. 2020 is below the minimum (SRC-AI-002).
 - Confidence: Medium (product facts from SAP Help and SAP-authored posts; commercial details from the SAP FAQ only)
 - Verified against: SRC-AI-001, SRC-AI-002, SRC-AI-003, SRC-AI-004, SRC-AI-006, SRC-AI-007, SRC-AI-008, SRC-AI-009, SRC-AI-011, SRC-AI-012, SRC-AI-018
 - Not verified: meaning of "special RISE with SAP contract conditions"; current AI Unit price; exact Eclipse/VS Code feature parity per client version; the "up to 20%" productivity claim; whether "SAP Business AI Platform, ABAP environment" fully replaces the "SAP BTP ABAP environment" product name.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
+| Market relevance | High - SAP made agentic ABAP AI generally available in June 2026 and positions it as the default AI path for ABAP teams on RISE and BTP (SRC-AI-001, SRC-AI-009). |
+| Future relevance | High - SAP's ABAP roadmap lists further agents (custom code migration, Clean Core adaptation, application modernization) through 2027 (SRC-AI-008). |
+| Clean Core relevance | Context dependent - SAP describes the capability as "clean core compliant by design", but generated code is a proposal that must pass the compiler, released-API checks and ATC (SRC-AI-002). |
+| Products and releases | SAP BTP ABAP environment (also labelled "SAP Business AI Platform, ABAP environment" in newer SAP material), S/4HANA Cloud Public Edition, S/4HANA Cloud Private Edition 2021 to 2025, S/4HANA on-premise 2021 to 2025 only under special RISE contract conditions (SRC-AI-002). |
+| Deployment models | Public cloud, private cloud, BTP ABAP environment; on-premise with contractual conditions |
+
+[Machine-readable metadata (YAML)](01-joule-for-developers-and-abap-ai.meta.yaml)

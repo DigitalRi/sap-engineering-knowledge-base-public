@@ -1,52 +1,10 @@
----
-id: SAP-DEVOPS-GIT-001
-title: Git for ABAP - abapGit, gCTS and software components in the ABAP environment
-domain: DEVOPS
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-DEVOPS-TRANSPORT-001
-related_topics:
-  - SAP-DEVOPS-TRANSPORT-001
-  - SAP-DEVOPS-BRANCHING-001
-  - SAP-DEVOPS-CICD-001
-  - SAP-CLOUD-TOOLING-001
-  - SAP-CLOUD-BTP-ABAP-001
-  - SAP-SWE-REVIEW-001
-  - SAP-SWE-DESIGN-001
-  - SAP-SWE-DOCS-001
-  - SAP-SEC-SECRETS-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "abapGit: ABAP 7.02 SP08+; gCTS: S/4HANA 1909+ (2023 and 2025 add features); ABAP environment: software components (current)"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 12
-tags: [git, abapgit, gcts, software-component, byog, manage-software-components, github, gitlab, devops, version-control]
-aliases: [Git-enabled CTS, gCTS, abapGit, Bring Your Own Git, BYOG, Manage Software Components]
-sources: [SRC-DEVOPS-001, SRC-DEVOPS-002, SRC-DEVOPS-006, SRC-DEVOPS-011, SRC-DEVOPS-012, SRC-DEVOPS-013, SRC-DEVOPS-014, SRC-SWE-004, SRC-REL-010]
----
-
 # Git for ABAP - abapGit, gCTS and software components in the ABAP environment
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 12 hours (at 10 h/week: about 1.5 weeks) |
-| Market relevance | Medium-high - Git skills are expected in modern SAP teams; adoption on-premise is uneven, but job descriptions for architects increasingly mention abapGit, gCTS or Git-based ABAP. |
-| Future relevance | High - the ABAP environment is Git-based by design (software components), and AI-assisted development works best when code is serialised in Git. |
-| Clean Core relevance | Context dependent - Git does not make code cleaner, but it enables pull requests, linters and pipelines that enforce Clean Core rules. |
-| Products and releases | abapGit (open source, ABAP 7.02 SP08+), gCTS (S/4HANA 1909+), SAP Business AI Platform (formerly SAP BTP) ABAP environment |
-| Deployment models | ECC, S/4HANA on-premise and private cloud, ABAP environment |
-
 ## 1. Executive summary
+
+**Applies to:** abapGit (open source, ABAP 7.02 SP08+), gCTS (S/4HANA 1909+), SAP Business AI Platform (formerly SAP BTP) ABAP environment
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 There are three ways ABAP meets Git, and they solve different problems:
 
@@ -446,3 +404,17 @@ Use the Git step as a trigger for automated checks: ATC and ABAP Unit after a pu
 | Confidence | High for gCTS 2023/2025 features and BYOG restrictions; medium for abapGit file formats |
 | Verified against | SRC-DEVOPS-001, SRC-DEVOPS-002, SRC-DEVOPS-006, SRC-DEVOPS-011, SRC-DEVOPS-012, SRC-SWE-004 |
 | Not verified | Exact `.abapgit.xml` element set for current abapGit versions; abaplint rule keys in example 9.2; gCTS limitations stated only by SRC-DEVOPS-013; content of SAP Note 2821718. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 12 hours (at 10 h/week: about 1.5 weeks) |
+| Market relevance | Medium-high - Git skills are expected in modern SAP teams; adoption on-premise is uneven, but job descriptions for architects increasingly mention abapGit, gCTS or Git-based ABAP. |
+| Future relevance | High - the ABAP environment is Git-based by design (software components), and AI-assisted development works best when code is serialised in Git. |
+| Clean Core relevance | Context dependent - Git does not make code cleaner, but it enables pull requests, linters and pipelines that enforce Clean Core rules. |
+| Products and releases | abapGit (open source, ABAP 7.02 SP08+), gCTS (S/4HANA 1909+), SAP Business AI Platform (formerly SAP BTP) ABAP environment |
+| Deployment models | ECC, S/4HANA on-premise and private cloud, ABAP environment |
+
+[Machine-readable metadata (YAML)](02-git-abapgit-and-gcts.meta.yaml)

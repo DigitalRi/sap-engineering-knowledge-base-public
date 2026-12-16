@@ -1,39 +1,8 @@
----
-id: SAP-CERT-CABAPD-001
-title: "Preparation plan: SAP Certified - Backend Developer - ABAP Cloud (C_ABAPD)"
-domain: CERT
-type: plan
-difficulty: intermediate
-priority: P1
-related_topics:
-  - SAP-CERT-ROADMAP-001
-  - SAP-CERT-PRACTICE-001
-  - SAP-CAREER-PATHS-001
-deployment_models: [BTP_ABAP_ENVIRONMENT, S4HANA_PUBLIC_CLOUD, S4HANA_PRIVATE_CLOUD, S4HANA_ON_PREMISE]
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 100
-tags: [certification, c-abapd, abap-cloud, rap, cds, joule-for-developers, study-plan, practical-exam]
-aliases: [C_ABAPD preparation, ABAP Cloud certification study plan, backend developer ABAP Cloud exam]
-sources: [SRC-CERT-001, SRC-CERT-002, SRC-CERT-003, SRC-CERT-005, SRC-CERT-007, SRC-CERT-008, SRC-CERT-009, SRC-CERT-010, SRC-CERT-013, SRC-CLOUD-010]
----
-
 # Preparation plan: SAP Certified - Backend Developer - ABAP Cloud (C_ABAPD)
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate (SAP's label for the journey) |
-| Estimated effort | About 100 hours: 67+ hours of listed course time plus practice (at 10 h/week: 10 to 12 weeks) |
-| Market relevance | Medium-high - RAP is named in 21 percent of sampled postings |
-| Future relevance | High - ABAP Cloud is SAP's development model for new extensions |
-| Clean Core relevance | Level A development model; the journey includes a clean core extensibility course |
-| Products and releases | SAP BTP ABAP environment; course content stated as equally suitable for SAP S/4HANA Cloud and SAP S/4HANA 2020 or later (SRC-CERT-002) |
-| Deployment models | BTP ABAP environment, S/4HANA Cloud public and private, S/4HANA on-premise |
-
 > **Release note:** The exam is marked **Beta Version** of the new practical format (SRC-CERT-002). Format, weights and scoring may change before or after your booking. Re-read the certification page (SRC-CERT-001) the week you book.
+
+**Applies to:** SAP BTP ABAP environment; course content stated as equally suitable for SAP S/4HANA Cloud and SAP S/4HANA 2020 or later (SRC-CERT-002)
 
 ## 1. Exam facts (verified 2026-12-15)
 
@@ -127,3 +96,17 @@ Details, limits and dates: [03-practice-environments.md](03-practice-environment
 ## Sources
 
 SRC-CERT-001, SRC-CERT-002, SRC-CERT-003, SRC-CERT-005, SRC-CERT-007, SRC-CERT-008, SRC-CERT-009, SRC-CERT-010, SRC-CERT-013, SRC-CLOUD-010.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate (SAP's label for the journey) |
+| Estimated effort | About 100 hours: 67+ hours of listed course time plus practice (at 10 h/week: 10 to 12 weeks) |
+| Market relevance | Medium-high - RAP is named in 21 percent of sampled postings |
+| Future relevance | High - ABAP Cloud is SAP's development model for new extensions |
+| Clean Core relevance | Level A development model; the journey includes a clean core extensibility course |
+| Products and releases | SAP BTP ABAP environment; course content stated as equally suitable for SAP S/4HANA Cloud and SAP S/4HANA 2020 or later (SRC-CERT-002) |
+| Deployment models | BTP ABAP environment, S/4HANA Cloud public and private, S/4HANA on-premise |
+
+[Machine-readable metadata (YAML)](02-c-abapd-preparation.meta.yaml)

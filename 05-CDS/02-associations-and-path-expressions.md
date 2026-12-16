@@ -1,52 +1,14 @@
----
-id: SAP-CDS-ASSOCIATIONS-001
-title: CDS associations, compositions and path expressions
-domain: CDS
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-CDS-VIEW-ENTITIES-001
-related_topics:
-  - SAP-CDS-VIEW-ENTITIES-001
-  - SAP-CDS-ANNOTATIONS-001
-  - SAP-CDS-ANALYTICS-001
-  - SAP-HANA-CDS-PERF-001
-  - SAP-CAP-CDS-VS-ABAP-CDS-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Associations since ABAP 7.40 SP05; cardinality in words in view entities (release not confirmed, present in 8.16 documentation)"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: stable
-estimated_hours: 8
-tags: [cds, association, composition, path-expression, cardinality, join, to-parent, to-child, retail, generic-article]
-aliases: [CDS association, path expression, to-many association, cardinality OF MANY TO ONE, composition]
-sources: [SRC-CDS-001, SRC-CDS-003, SRC-CDS-013, SRC-HANA-001]
----
-
 # CDS associations, compositions and path expressions
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
-| Market relevance | High - every VDM view and RAP business object is built from associations |
-| Future relevance | High - stable concept, new syntax (cardinality in words) still being adopted |
-| Clean Core relevance | Context dependent - associations to released views keep a model at Level A |
-| Products and releases | All S/4HANA releases with CDS; view entity syntax from 7.55 |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
 
 ## 1. Executive summary
 
 An association is a declared, named relationship from a CDS entity to a target entity. It becomes a join
 only when someone follows it with a path expression. A composition is a special association that defines
 a parent-child (containment) relationship for RAP business objects.
+
+**Applies to:** All S/4HANA releases with CDS; view entity syntax from 7.55
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 What matters at your level:
 
@@ -643,3 +605,17 @@ Aggregate (for example `min( _ScheduleLine.DeliveryDate )`) or model schedule li
 - Not verified: values of `MARA-ATTYP` for generic and variant articles; STO document types; DCL behaviour
   when following associations in ABAP SQL; release in which worded cardinality became available. No code
   was executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
+| Market relevance | High - every VDM view and RAP business object is built from associations |
+| Future relevance | High - stable concept, new syntax (cardinality in words) still being adopted |
+| Clean Core relevance | Context dependent - associations to released views keep a model at Level A |
+| Products and releases | All S/4HANA releases with CDS; view entity syntax from 7.55 |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](02-associations-and-path-expressions.meta.yaml)

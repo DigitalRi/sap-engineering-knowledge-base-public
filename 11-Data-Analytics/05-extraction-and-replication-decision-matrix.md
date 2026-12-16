@@ -1,56 +1,4 @@
----
-id: SAP-DATA-REPLICATION-001
-title: "Extraction and replication from SAP: ODP, CDS extraction and CDC, SLT, Datasphere replication flows, data products and APIs - decision matrix"
-domain: DATA
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-CDS-CDC-001
-  - SAP-INT-OVERVIEW-001
-related_topics:
-  - SAP-DATA-BDC-001
-  - SAP-DATA-DATASPHERE-001
-  - SAP-DATA-BW-001
-  - SAP-DATA-EMBEDDED-001
-  - SAP-DATA-SAC-001
-  - SAP-CDS-CDC-001
-  - SAP-CDS-ANALYTICS-001
-  - SAP-CDS-VDM-001
-  - SAP-CC-DECISIONS-001
-  - SAP-INT-OVERVIEW-001
-  - SAP-INT-EVENTS-001
-  - SAP-INT-PATTERNS-001
-  - SAP-INT-IDOC-RFC-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Depends on mechanism: ODP from NetWeaver 7.x with current notes; CDS extraction with CDC from S/4HANA 1909 (see SAP-CDS-CDC-001); replication flows require current ABAP integration prerequisites (SAP Note 2890171, not read)"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 12
-tags: [data-extraction, replication, odp, odq, cds-extraction, cdc, slt, replication-flows, data-products, delta-handling, reconciliation, api-policy, odp-rfc, datasphere, business-data-cloud, bw4hana, non-sap-targets]
-aliases: [ODP, ODQ, ODQMON, SLT, SAP LT Replication Server, replication flow, ABAP CDC, data product, extraction decision, SAP Note 3255746, delta queue]
-sources: [SRC-DATA-005, SRC-DATA-006, SRC-DATA-011, SRC-DATA-012, SRC-INT-009, SRC-INT-010, SRC-CDS-008, SRC-CDS-009, SRC-CDS-010, SRC-CDS-018, SRC-CC-001]
----
-
 # Extraction and replication decision matrix
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 12 hours (at 10 h/week: about 1.5 weeks) |
-| Market relevance | Very high - every analytics, AI and planning programme needs SAP data outside the ERP |
-| Future relevance | High - the options are changing fast (data products, zero-copy sharing, API Policy) |
-| Clean Core relevance | High - released CDS extraction views are Level A; custom extraction on SAP tables Level C; ODP-RFC by third-party tools is not permitted (SRC-INT-010) |
-| Products and releases | S/4HANA all editions, ECC, BW/4HANA, Datasphere, Business Data Cloud, SLT (DMIS) |
-| Deployment models | All SAP ERP deployments as sources |
 
 > **Scope note:** The ABAP side of CDS extraction (annotations, CDC mapping, the two CDC runtimes, monitoring
 > with ODQMON and DHCDCMON, IBP options) is explained in depth in
@@ -58,6 +6,10 @@ sources: [SRC-DATA-005, SRC-DATA-006, SRC-DATA-011, SRC-DATA-012, SRC-INT-009, S
 > **all extraction and replication options** and gives a decision matrix.
 
 ## 1. Executive summary
+
+**Applies to:** S/4HANA all editions, ECC, BW/4HANA, Datasphere, Business Data Cloud, SLT (DMIS)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 Getting data out of SAP for analytics, planning, AI or other applications has five main families:
 
@@ -587,3 +539,17 @@ to Datasphere/BDC, or when an extractor is not supported.
   SAP-managed data products; commercial terms for non-SAP replication targets; CDC support on custom views over
   `I_PurchaseOrderItemAPI01`; how DCL applies in each extraction path; ODP_SAPI extractor whitelist for current
   S/4HANA releases; data product refresh frequency.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 12 hours (at 10 h/week: about 1.5 weeks) |
+| Market relevance | Very high - every analytics, AI and planning programme needs SAP data outside the ERP |
+| Future relevance | High - the options are changing fast (data products, zero-copy sharing, API Policy) |
+| Clean Core relevance | High - released CDS extraction views are Level A; custom extraction on SAP tables Level C; ODP-RFC by third-party tools is not permitted (SRC-INT-010) |
+| Products and releases | S/4HANA all editions, ECC, BW/4HANA, Datasphere, Business Data Cloud, SLT (DMIS) |
+| Deployment models | All SAP ERP deployments as sources |
+
+[Machine-readable metadata (YAML)](05-extraction-and-replication-decision-matrix.meta.yaml)

@@ -1,0 +1,33 @@
+id: SAP-CASE-PUBLIC-EDITION-EXTRA-PURCHASE-DATA-001
+title: Public Edition extra purchase data
+domain: CASE
+type: case-study
+difficulty: advanced
+priority: P1
+prerequisites:
+- SAP-CLOUD-RELEASED-APIS-001
+- SAP-ARCH-EXTENSIONS-001
+- SAP-RAP-ODATA-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- BTP_CLOUD_FOUNDRY
+- BTP_KYMA
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- case-study
+- cross-edition
+sources:
+- SRC-EDITION-001
+- SRC-EDITION-002
+- SRC-EDITION-004
+- SRC-CLOUD-001
+- SRC-RAP-006

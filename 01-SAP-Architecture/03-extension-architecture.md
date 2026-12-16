@@ -1,58 +1,14 @@
----
-id: SAP-ARCH-EXTENSIONS-001
-title: "S/4HANA extension architecture: key-user, on-stack developer, side-by-side and classic extensibility, mapped to Clean Core Levels A-D"
-domain: ARCH
-type: module
-difficulty: advanced
-priority: P0
-prerequisites: [SAP-ARCH-DEPLOYMENT-001]
-related_topics:
-  - SAP-ARCH-DEPLOYMENT-001
-  - SAP-ARCH-RELEASES-001
-  - SAP-ARCH-LANDSCAPE-001
-  - SAP-REL-MATRIX-001
-  - SAP-RADAR-OVERVIEW-001
-  - SAP-CC-LEVELS-001
-  - SAP-BTP-EXTENSION-DECISION-001
-  - SAP-INT-OVERVIEW-001
-  - SAP-INT-API-CONSUMPTION-001
-  - SAP-INT-EVENTS-001
-  - SAP-RETAIL-LANDSCAPE-001
-  - SAP-ENH-CATALOGUE-001
-  - SAP-DEVOPS-BTP-CAP-001
-  - SAP-SEC-BTP-001
-  - SAP-EA-FRAMEWORKS-001
-  - SAP-PATTERN-EXTENSION-001
-deployment_models: [ECC, S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT, BTP_CLOUD_FOUNDRY, BTP_KYMA]
-minimum_release: "SAP S/4HANA 2022 for on-stack developer extensibility (ABAP Cloud); any release for classic extensibility"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 12
-tags: [architecture, extensibility, clean-core, abap-cloud, key-user, developer-extensibility, side-by-side, classic-extensibility, badi, cds-extension, rap]
-aliases: [extension options, in-app extensibility, on-stack extensibility, embedded steampunk, side-by-side extensibility, 3-tier model, tier 2 wrapper]
-sources: [SRC-CC-001, SRC-CC-002, SRC-CC-003, SRC-CC-004, SRC-CC-005, SRC-REL-001, SRC-REL-002, SRC-REL-004, SRC-REL-006, SRC-ARCH-006, SRC-ARCH-010, SRC-AI-002]
----
-
 # S/4HANA extension architecture and Clean Core levels
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 12 hours (at 10 h/week: about 1.5 weeks) |
-| Market relevance | High - "clean core", "ABAP Cloud" and "side-by-side" appear in most current S/4HANA developer and architect job descriptions (judgment; see 20-Career-Market-Research for the sample) |
-| Future relevance | High - extension design decides upgrade cost for the next decade |
-| Clean Core relevance | Core topic - each extension style maps to Levels A-D |
-| Products and releases | S/4HANA 2022+ (ABAP Cloud on-stack), 2023/2025 with clean core ATC checks; Public Edition; SAP Business AI Platform (formerly BTP); ECC for classic only |
-| Deployment models | All |
 
 > **Cross-reference:** The detailed definition and governance of Clean Core Levels A-D is
 > owned by the Clean Core folder (SAP-CC-LEVELS-001). This module explains the extension
 > *architecture* and maps it to the levels; it does not redefine them.
 
 ## 1. Executive summary
+
+**Applies to:** S/4HANA 2022+ (ABAP Cloud on-stack), 2023/2025 with clean core ATC checks; Public Edition; SAP Business AI Platform (formerly BTP); ECC for classic only
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 SAP offers four families of extension techniques for S/4HANA:
 
@@ -718,3 +674,17 @@ extensibility only if logic beyond field enablement is needed.
 - Not verified: wrapper level grading (see callout); exact method signatures in Examples 1
   and 3; classification of `BAPI_PO_GETDETAIL1` in the current classic API list.
 - Code: no example executed or syntax-checked.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 12 hours (at 10 h/week: about 1.5 weeks) |
+| Market relevance | High - "clean core", "ABAP Cloud" and "side-by-side" appear in most current S/4HANA developer and architect job descriptions (judgment; see 20-Career-Market-Research for the sample) |
+| Future relevance | High - extension design decides upgrade cost for the next decade |
+| Clean Core relevance | Core topic - each extension style maps to Levels A-D |
+| Products and releases | S/4HANA 2022+ (ABAP Cloud on-stack), 2023/2025 with clean core ATC checks; Public Edition; SAP Business AI Platform (formerly BTP); ECC for classic only |
+| Deployment models | All |
+
+[Machine-readable metadata (YAML)](03-extension-architecture.meta.yaml)

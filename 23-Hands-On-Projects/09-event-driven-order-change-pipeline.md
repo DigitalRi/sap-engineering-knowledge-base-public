@@ -1,40 +1,6 @@
----
-id: SAP-PROJECT-EVENT-DRIVEN-ORDER-CHANGE-PIPELINE-001
-title: Event driven order change pipeline
-domain: PROJECT
-type: project
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-INT-EVENTS-001
-- SAP-RAP-EVENTS-001
-- SAP-INT-PATTERNS-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: illustrative
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- hands-on
-- advanced
-sources:
-- SRC-INT-001
-- SRC-INT-002
-- SRC-RAP-002
-- SRC-RAP-003
-estimated_hours: 12
----
-
 # Event driven order change pipeline
+
+**Jump to:** [Acceptance criteria](#acceptance-criteria) · [Implementation steps and fixtures](#implementation-steps-and-fixtures)
 
 ## Goal and scope
 
@@ -85,3 +51,5 @@ No new broker code; the exercise can be demonstrated with local fixtures first. 
 - [Understanding the Event Mesh Capability in SAP Integration Suite (SAP Learning, integration developer course)](https://learning.sap.com/courses/integration-developer/understanding-the-event-mesh-capability-in-sap-integration-suite_a436e2ab-c040-412f-b05a-9f2f7b9d5cf2) (SRC-INT-002)
 - [Business Events (RAP development guide)](https://help.sap.com/docs/abap-cloud/abap-rap/business-events) (SRC-RAP-002)
 - [Business Event Consumption (RAP development guide)](https://help.sap.com/docs/abap-cloud/abap-rap/business-event-consumption) (SRC-RAP-003)
+
+[Machine-readable metadata (YAML)](09-event-driven-order-change-pipeline.meta.yaml)

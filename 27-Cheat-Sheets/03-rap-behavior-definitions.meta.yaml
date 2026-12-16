@@ -1,0 +1,16 @@
+id: SAP-CHEAT-RAP-BDEF-001
+title: RAP behavior definitions quick reference
+domain: CHEAT
+type: reference
+difficulty: intermediate
+priority: P0
+prerequisites: [SAP-RAP-MANAGED-001, SAP-RAP-BEHAVIOR-001]
+deployment_models: [S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: documentation_verified
+last_verified: 2026-12-16
+review_frequency: quarterly
+volatility: moderate
+tags: [cheat-sheet, rap, bdef, bdl]
+sources: [SRC-RAP-004, SRC-RAP-006, SRC-RAP-011, SRC-RAP-016, SRC-CHEAT-005]

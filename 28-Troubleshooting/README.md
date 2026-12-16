@@ -1,18 +1,3 @@
----
-id: SAP-IDX-TROUBLESHOOTING-001
-title: "Troubleshooting"
-domain: IDX
-type: index
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-tags: [index, troubleshooting]
-sources: []
----
-
 # Troubleshooting
 
 Symptom, cause and fix guides for common SAP development problems.
@@ -54,3 +39,5 @@ Symptom, cause and fix guides for common SAP development problems.
 ## Related folders
 
 See the full map in the [README](../README.md) and the generated [INDEX.md](../INDEX.md).
+
+[Machine-readable metadata (YAML)](README.meta.yaml)

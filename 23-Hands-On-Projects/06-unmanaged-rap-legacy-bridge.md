@@ -1,41 +1,6 @@
----
-id: SAP-PROJECT-UNMANAGED-RAP-LEGACY-BRIDGE-001
-title: Unmanaged RAP legacy bridge
-domain: PROJECT
-type: project
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-RAP-UNMANAGED-001
-- SAP-RAP-BEHAVIOR-001
-- SAP-CC-WRAPPER-001
-- SAP-RAP-TESTING-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: illustrative
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- hands-on
-- advanced
-sources:
-- SRC-RAP-022
-- SRC-RAP-023
-- SRC-RAP-015
-- SRC-RAP-016
-- SRC-PHASE-001
-- SRC-CC-002
-- SRC-RAP-008
-estimated_hours: 15
----
-
 # Unmanaged RAP legacy bridge
+
+**Jump to:** [Acceptance criteria](#acceptance-criteria) · [Implementation steps and fixtures](#implementation-steps-and-fixtures)
 
 ## Goal and scope
 
@@ -90,3 +55,5 @@ Existing [illustrative wrapper class](../30-Code-Examples/rap/zcl_pra_pr_wrapper
 - [Explaining Developer Extensibility](https://learning.sap.com/courses/practicing-clean-core-extensibility-for-sap-s-4hana-cloud/explaining-developer-extensibility_f2683861-d69e-4a59-9e3e-01e3cc20fb0f) (SRC-PHASE-001)
 - [ABAP test cockpit (ATC) recommendations for governance of clean core ABAP development](https://community.sap.com/t5/technology-blog-posts-by-sap/abap-test-cockpit-atc-recommendations-for-governance-of-clean-core-abap/ba-p/14186130) (SRC-CC-002)
 - [Test (RAP development guide), including Used Frameworks and Tools and managed scenario test examples](https://help.sap.com/docs/abap-cloud/abap-rap/test) (SRC-RAP-008)
+
+[Machine-readable metadata (YAML)](06-unmanaged-rap-legacy-bridge.meta.yaml)

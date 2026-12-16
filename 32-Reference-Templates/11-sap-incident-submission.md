@@ -1,20 +1,3 @@
----
-id: SAP-TMPL-SAP-INCIDENT-001
-title: SAP incident submission template
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, sap-support, incident-submission, reproduction]
-sources: [SRC-ENH-006, SRC-P4-TMPL-001]
----
-
 # SAP incident submission template
 
 Prepare an evidence-backed draft for the authorized support owner. Share
@@ -48,3 +31,5 @@ material out of the draft, repo and attachments.
 
 See [SAP Get Support](https://support.sap.com/content/s4m/help/support/cases/create.html)
 and [RCA and incident preparation](../13-Enhancements-Debugging/06-root-cause-analysis-and-incident-preparation.md).
+
+[Machine-readable metadata (YAML)](11-sap-incident-submission.meta.yaml)

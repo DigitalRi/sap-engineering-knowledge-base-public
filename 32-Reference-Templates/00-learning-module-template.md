@@ -1,21 +1,3 @@
----
-id: SAP-TMPL-LEARNING-MODULE-001
-title: Learning module template
-domain: TMPL
-type: template
-difficulty: foundation
-priority: n/a
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: stable
-tags: [template, authoring]
-aliases: [module template]
-sources: []
----
-
 # Learning module template
 
 Copy this file, replace every `<...>` placeholder, and delete sections that
@@ -101,3 +83,5 @@ sources: []
   practice and give the competency matrix concrete evidence.
 - The verification section at the end is what the freshness workflow reads
   when it decides which documents need review.
+
+[Machine-readable metadata (YAML)](00-learning-module-template.meta.yaml)

@@ -1,43 +1,6 @@
----
-id: SAP-PROJECT-ARCHITECTURE-CAPSTONE-FOR-A-SPLIT-EXTENSION-001
-title: Architecture capstone for a split extension
-domain: PROJECT
-type: project
-difficulty: expert
-priority: P1
-prerequisites:
-- SAP-BTP-EXTENSION-DECISION-001
-- SAP-EA-NFR-001
-- SAP-INT-SECURITY-001
-- SAP-DEVOPS-BTP-CAP-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: illustrative
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- hands-on
-- expert
-sources:
-- SRC-PHASE-001
-- SRC-CC-002
-- SRC-INT-003
-- SRC-INT-006
-- SRC-DEVOPS-007
-- SRC-DEVOPS-008
-estimated_hours: 20
----
-
 # Architecture capstone for a split extension
+
+**Jump to:** [Acceptance criteria](#acceptance-criteria) · [Implementation steps and fixtures](#implementation-steps-and-fixtures)
 
 ## Goal and scope
 
@@ -90,3 +53,5 @@ No new executable implementation; verify candidate contracts in the exact target
 - [Create an HTTP service (SAP Developers tutorial abap-environment-create-http-service)](https://developers.sap.com/tutorials/abap-environment-create-http-service.html) (SRC-INT-006)
 - [What Is SAP Continuous Integration and Delivery? (SAP Help Portal)](https://help.sap.com/docs/continuous-integration-and-delivery/sap-continuous-integration-and-delivery/what-is-sap-continuous-integration-and-delivery) (SRC-DEVOPS-007)
 - [What Is SAP Cloud Transport Management? (SAP Help Portal)](https://help.sap.com/docs/cloud-transport-management/sap-cloud-transport-management/what-is-sap-cloud-transport-management) (SRC-DEVOPS-008)
+
+[Machine-readable metadata (YAML)](12-architecture-capstone-for-a-split-extension.meta.yaml)

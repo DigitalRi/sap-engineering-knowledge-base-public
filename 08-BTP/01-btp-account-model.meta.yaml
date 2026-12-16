@@ -1,0 +1,32 @@
+id: SAP-BTP-ACCOUNT-MODEL-001
+title: "SAP BTP account model: global accounts, directories, subaccounts, entitlements and quotas"
+domain: BTP
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites:
+  - SAP-ARCH-LANDSCAPE-001
+related_topics:
+  - SAP-BTP-RUNTIMES-001
+  - SAP-BTP-CONNECTIVITY-001
+  - SAP-BTP-IDENTITY-SECURITY-001
+  - SAP-BTP-COMMERCIAL-001
+  - SAP-BTP-SERVICES-001
+  - SAP-BTP-EXTENSION-DECISION-001
+  - SAP-CLOUD-BTP-ABAP-001
+  - SAP-ARCH-LANDSCAPE-001
+  - SAP-ARCH-DEPLOYMENT-001
+deployment_models:
+  - BTP_ABAP_ENVIRONMENT
+  - BTP_CLOUD_FOUNDRY
+  - BTP_KYMA
+minimum_release: "Cloud service (continuous delivery); state as of 2026-12-15"
+clean_core_status: not_applicable
+verification_status: documentation_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 6
+tags: [btp, business-ai-platform, account-model, global-account, directory, subaccount, entitlements, quota, service-plan, region, cloud-foundry-org, kyma-cluster, labels, btp-cli, terraform, governance]
+aliases: [BTP account structure, global account, subaccount, BTP directories, entitlements and quotas, SAP Business AI Platform account model]
+sources: [SRC-BTP-001, SRC-BTP-002, SRC-BTP-003, SRC-BTP-006, SRC-BTP-007, SRC-BTP-008, SRC-BTP-011, SRC-BTP-012, SRC-BTP-025, SRC-ARCH-010, SRC-CLOUD-006]

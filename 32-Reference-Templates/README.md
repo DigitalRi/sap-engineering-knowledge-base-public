@@ -1,18 +1,3 @@
----
-id: SAP-IDX-REFERENCE-TEMPLATES-001
-title: "Reference templates"
-domain: IDX
-type: index
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-tags: [index, reference-templates]
-sources: []
----
-
 # Reference templates
 
 Templates for modules, decisions, projects, case studies, reviews and more.
@@ -55,3 +40,5 @@ The original specification names 22 reusable forms. The deployment and transport
 ## Related folders
 
 See the full map in the [README](../README.md) and the generated [INDEX.md](../INDEX.md).
+
+[Machine-readable metadata (YAML)](README.meta.yaml)

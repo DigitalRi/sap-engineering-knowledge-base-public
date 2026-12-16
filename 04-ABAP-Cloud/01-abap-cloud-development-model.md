@@ -1,60 +1,10 @@
----
-id: SAP-CLOUD-MODEL-001
-title: The ABAP Cloud development model
-domain: CLOUD
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-ABAP-SYNTAX-001
-related_topics:
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-CLOUD-ONPREM-001
-  - SAP-CLOUD-BTP-ABAP-001
-  - SAP-CLOUD-TOOLING-001
-  - SAP-ABAP-SYNTAX-001
-  - SAP-ABAP-SQL-001
-  - SAP-ABAP-UNIT-001
-  - SAP-CC-LEVELS-001
-  - SAP-CC-WRAPPER-001
-  - SAP-RAP-OVERVIEW-001
-  - SAP-RAP-MANAGED-001
-  - SAP-RAP-EML-001
-  - SAP-RAP-UNMANAGED-001
-  - SAP-RAP-PROJECTS-001
-  - SAP-INT-API-CONSUMPTION-001
-  - SAP-ENH-DUMPS-LOGS-001
-  - SAP-SEC-CODING-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "S/4HANA 2022 (on-premise and Private Edition); all releases of BTP ABAP environment; Public Edition 2208"
-clean_core_status: level_a
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 8
-tags: [abap-cloud, abap-for-cloud-development, language-version, released-api, rap, cds, clean-core, embedded-steampunk, steampunk]
-aliases: [ABAP Cloud, ABAP for Cloud Development, cloud-ready ABAP, Embedded Steampunk, Steampunk, developer extensibility]
-sources: [SRC-CLOUD-001, SRC-CLOUD-002, SRC-CLOUD-003, SRC-CLOUD-004, SRC-CLOUD-017, SRC-CC-001, SRC-CC-002, SRC-AI-001]
----
-
 # The ABAP Cloud development model
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate (for an experienced classic ABAP developer) |
-| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
-| Market relevance | High - every S/4HANA product line now names ABAP Cloud as the recommended model for new custom code; certification C_ABAPD is built on it (see SRC-CERT-001 in the certification domain). |
-| Future relevance | High - SAP's AI tooling for ABAP (Joule for Developers, ADT MCP server) targets ABAP Cloud artefacts first (SRC-AI-001). |
-| Clean Core relevance | Level A by definition: ABAP Cloud code uses only released APIs and released extension points. |
-| Products and releases | SAP BTP ABAP environment (all releases), S/4HANA Cloud Public Edition (2208+), S/4HANA Cloud Private Edition and on-premise (2022+) |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
-
 ## 1. Executive summary
+
+**Applies to:** SAP BTP ABAP environment (all releases), S/4HANA Cloud Public Edition (2208+), S/4HANA Cloud Private Edition and on-premise (2022+)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 ABAP Cloud is SAP's development model for building extensions and applications
 that stay stable across upgrades. It is not a new product and not a new
@@ -682,3 +632,17 @@ FAQ describes workarounds (Standard ABAP plus ATC cloud-readiness rules)
 - Confidence: High for definitions, availability and object release states; Medium for CDS field names in examples.
 - Verified against: SRC-CLOUD-001, SRC-CLOUD-002, SRC-CLOUD-003, SRC-CLOUD-004, SRC-CLOUD-017, SRC-CC-001, SRC-CC-002
 - Not verified: exact field names of `I_PurchaseOrderItemAPI01` and `I_PurchaseOrderAPI01`; the complete list of forbidden statements (see ABAP Keyword Documentation); whether the product renames (SAP Cloud ERP, SAP Business AI Platform) are final in all SAP documentation.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate (for an experienced classic ABAP developer) |
+| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
+| Market relevance | High - every S/4HANA product line now names ABAP Cloud as the recommended model for new custom code; certification C_ABAPD is built on it (see SRC-CERT-001 in the certification domain). |
+| Future relevance | High - SAP's AI tooling for ABAP (Joule for Developers, ADT MCP server) targets ABAP Cloud artefacts first (SRC-AI-001). |
+| Clean Core relevance | Level A by definition: ABAP Cloud code uses only released APIs and released extension points. |
+| Products and releases | SAP BTP ABAP environment (all releases), S/4HANA Cloud Public Edition (2208+), S/4HANA Cloud Private Edition and on-premise (2022+) |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](01-abap-cloud-development-model.meta.yaml)

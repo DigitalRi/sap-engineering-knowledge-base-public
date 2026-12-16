@@ -1,36 +1,3 @@
----
-id: SAP-CAP-TOOLING-001
-title: "SAP Fiori tools, SAP Business Application Studio, VS Code and SAP Build Code"
-domain: CAP
-type: reference
-difficulty: foundation
-priority: P1
-prerequisites:
-  - SAP-CAP-OVERVIEW-001
-related_topics:
-  - SAP-CAP-OVERVIEW-001
-  - SAP-CAP-UI5-FIORI-001
-  - SAP-CAP-RAP-DECISION-001
-  - SAP-BTP-SERVICES-001
-  - SAP-CLOUD-TOOLING-001
-  - SAP-AI-MCP-001
-  - SAP-AI-ASSISTANTS-001
-  - SAP-AI-JOULE-001
-deployment_models:
-  - BTP_CLOUD_FOUNDRY
-  - BTP_KYMA
-minimum_release: "Tools as available on 2026-12-15 (@sap/generator-fiori 1.34.0 observed)"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 3
-tags: [tooling, sap-fiori-tools, business-application-studio, vs-code, sap-build-code, joule, cds-language-support, mta-tools, application-generator, page-editor, guided-development, mcp, ai-assisted-development, github-copilot, claude-code]
-aliases: [Fiori tools, BAS, SAP Build Code, CAP tooling, VS Code for CAP]
-sources: [SRC-BTP-024, SRC-BTP-027, SRC-BTP-028, SRC-CAP-001, SRC-CAP-011, SRC-CAP-017, SRC-AI-014, SRC-AI-015, SRC-AI-016]
----
-
 # SAP Fiori tools, SAP Business Application Studio, VS Code and SAP Build Code
 
 ## 1. Summary
@@ -137,3 +104,5 @@ sources: [SRC-BTP-024, SRC-BTP-027, SRC-BTP-028, SRC-CAP-001, SRC-CAP-011, SRC-C
   and SAP Fiori tools documentation not re-read in this pass.
 - Not verified: current names of Fiori tools editors and wizards; Joule
   capabilities in SAP Build Code on the access date in detail.
+
+[Machine-readable metadata (YAML)](06-fiori-tools-and-sap-build-code.meta.yaml)

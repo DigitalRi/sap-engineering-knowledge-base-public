@@ -1,27 +1,3 @@
----
-id: SAP-PROJ-PUBLIC-RELEASE-READINESS-CHECKLIST-001
-title: Public release readiness checklist
-domain: PROJ
-type: guide
-difficulty: mixed
-priority: P1
-prerequisites:
-- SAP-PROJ-CONTINUATION-001
-deployment_models:
-- NOT_APPLICABLE
-minimum_release: requires_verification
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- publication
-- review
-- provenance
-sources: []
----
-
 # Public release readiness checklist
 
 ## Publication is a separate decision
@@ -64,3 +40,5 @@ reviewed revision and distribution plan.
 ## Practise or review these modules
 
 - [Continuation guide for future sessions and agents](../00-Project/CONTINUATION.md) (SAP-PROJ-CONTINUATION-001)
+
+[Machine-readable metadata (YAML)](02-public-release-readiness-checklist.meta.yaml)

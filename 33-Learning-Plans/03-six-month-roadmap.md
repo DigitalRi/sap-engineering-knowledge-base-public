@@ -1,22 +1,3 @@
----
-id: SAP-PLAN-SIX-MONTH-ROADMAP-001
-title: Six-month SAP engineering roadmap
-domain: PLAN
-type: plan
-difficulty: advanced
-priority: P1
-prerequisites: [SAP-PLAN-THREE-MONTH-ROADMAP-001]
-deployment_models: [ECC, S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT, BTP_CLOUD_FOUNDRY]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: quarterly
-volatility: moderate
-tags: [learning-plan, roadmap, abap, delivery, integration]
-sources: [SRC-RAP-001, SRC-CAP-001, SRC-INT-014]
----
-
 # Six-month SAP engineering roadmap
 
 **Outcome:** Take one slice from design to a defensible release candidate
@@ -61,3 +42,5 @@ against the [skill rubric](../00-Assessment/01-skill-rubric-and-gap-assessment.m
 - [SAP Help: RAP development guide](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model) (SRC-RAP-001).
 - [SAP CAP documentation: Getting Started](https://cap.cloud.sap/docs/get-started/) (SRC-CAP-001).
 - [SAP Support: integration monitoring content for SAP S/4HANA and SAP Business Suite](https://support.sap.com/en/alm/sap-cloud-alm/operations/expert-portal/integration-monitoring/calm-s4-onprem.html) (SRC-INT-014); verify the monitoring option and prerequisites for your edition.
+
+[Machine-readable metadata (YAML)](03-six-month-roadmap.meta.yaml)

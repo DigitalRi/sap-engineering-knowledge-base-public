@@ -1,0 +1,32 @@
+id: SAP-PROJECT-CLEAN-CORE-MIGRATION-PORTFOLIO-001
+title: Clean Core migration portfolio
+domain: PROJECT
+type: project
+difficulty: expert
+priority: P1
+prerequisites:
+- SAP-MIG-CUSTOM-CODE-001
+- SAP-CC-ATC-001
+- SAP-CC-BROWNFIELD-001
+- SAP-EA-ADR-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: illustrative
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- hands-on
+- expert
+sources:
+- SRC-MIG-002
+- SRC-PHASE-001
+- SRC-CC-002
+- SRC-EA-001
+- SRC-EA-008
+estimated_hours: 18

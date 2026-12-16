@@ -1,0 +1,35 @@
+id: SAP-CASE-QUARTER-END-UPGRADE-REHEARSAL-001
+title: Quarter-end upgrade rehearsal
+domain: CASE
+type: case-study
+difficulty: advanced
+priority: P1
+prerequisites:
+- SAP-MIG-PLAN-001
+- SAP-DEVOPS-TRANSPORT-001
+- SAP-CC-ATC-001
+- SAP-EA-NFR-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- BTP_CLOUD_FOUNDRY
+- BTP_KYMA
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- case-study
+- cross-edition
+sources:
+- SRC-EDITION-003
+- SRC-EDITION-012
+- SRC-EDITION-013
+- SRC-MIG-002
+- SRC-DEVOPS-008
+- SRC-EDITION-004

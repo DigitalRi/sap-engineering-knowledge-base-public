@@ -1,42 +1,10 @@
----
-id: SAP-INTV-CLEAN-CORE-AND-ABAP-CLOUD-001
-title: Clean Core and ABAP Cloud
-domain: INTV
-type: question-bank
-difficulty: mixed
-priority: P1
-prerequisites:
-- SAP-CC-LEVELS-001
-- SAP-CLOUD-RELEASED-APIS-001
-- SAP-CC-WRAPPER-001
-- SAP-CC-ATC-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- interview
-- question-bank
-sources:
-- SRC-PHASE-001
-- SRC-CC-002
-- SRC-CLOUD-001
-- SRC-CLOUD-002
----
-
 # Clean Core and ABAP Cloud
 
 ## How to use this set
 
 Answer against a named product/edition, deployment and target release when the scenario depends on them. Treat the model answers as reasoning guides, not proof of runtime or entitlement. For a follow-up, ask the candidate to name the smallest fixture, trace, target-system check or ADR that would prove the critical part of their answer. For Architect-level questions, also ask what would reverse the decision.
+
+**Jump to:** [Intermediate](#intermediate) · [Advanced](#advanced) · [Expert](#expert)
 
 ## Foundation
 
@@ -366,3 +334,5 @@ Answer against a named product/edition, deployment and target release when the s
 - [ABAP test cockpit (ATC) recommendations for governance of clean core ABAP development](https://community.sap.com/t5/technology-blog-posts-by-sap/abap-test-cockpit-atc-recommendations-for-governance-of-clean-core-abap/ba-p/14186130) (SRC-CC-002)
 - [ABAP Keyword Documentation - glossary entry 'release contract' (ABAP Cloud)](https://help.sap.com/docs/abap-cloud/abap-keyword/release-contract) (SRC-CLOUD-001)
 - [ABAP Cloud FAQ (SAP Community topic page)](https://pages.community.sap.com/topics/abap/abap-cloud-faq) (SRC-CLOUD-002)
+
+[Machine-readable metadata (YAML)](01-clean-core-and-abap-cloud.meta.yaml)

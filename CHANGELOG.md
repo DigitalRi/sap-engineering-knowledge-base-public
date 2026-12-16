@@ -13,7 +13,7 @@ project uses semantic versioning for releases (see [ROADMAP.md](ROADMAP.md)).
 
 ### Changed
 
-- Added a reader-first preview on the CDS view entities module; keep its metadata in a schema-validated sidecar rather than rendering it above the title.
+- Rolled out the reader-first CDS layout pattern to all 288 indexed guide pages. Keep the same metadata in linked YAML files, and add quick navigation or move optional attributes down where it helps readers.
 
 - Made `DigitalRi/sap-engineering-knowledge-base-public` the one working repository: agent instructions, project status and links point here, and links to runs in the earlier private repository are now plain text.
 - Edited the project brief for publication: replaced the author's personal profile with a generic target reader profile and made first-person wording neutral.

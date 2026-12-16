@@ -1,54 +1,4 @@
----
-id: SAP-RETAIL-ARTICLE-001
-title: "Retail article master data model: generic and variant articles, characteristics, segmentation, seasons, assortments and released APIs"
-domain: RETAIL
-type: module
-difficulty: expert
-priority: P0
-prerequisites:
-  - SAP-RETAIL-LANDSCAPE-001
-  - SAP-CDS-VDM-001
-  - SAP-CLOUD-RELEASED-APIS-001
-related_topics:
-  - SAP-RETAIL-LANDSCAPE-001
-  - SAP-SCM-PROCESSES-001
-  - SAP-IBP-INTEGRATION-001
-  - SAP-RETAIL-INTEGRATION-001
-  - SAP-RETAIL-COOKBOOK-001
-  - SAP-RETAIL-FUTURE-001
-  - SAP-CDS-CDC-001
-  - SAP-CDS-VDM-001
-  - SAP-RAP-PROJECTS-001
-  - SAP-CC-WRAPPER-001
-  - SAP-HANA-CDS-PERF-001
-  - SAP-IBP-MODEL-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-minimum_release: "Data model valid for all S/4HANA releases; released API states taken from the Cloudification Repository PCE list on 2026-12-15"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 16
-tags: [retail, fashion, article-master, generic-article, variant, characteristics, classification, segmentation, season, assortment, listing, structured-article, prepack, i-product, released-api, clean-core, mara, satnr, attyp]
-aliases: [article master, generic article, variant article, style colour size, variant matrix, MARA-SATNR, ATTYP, I_ProductRetail, class type 300, class type 026]
-sources: [SRC-RETAIL-016, SRC-RETAIL-017, SRC-RETAIL-018, SRC-RETAIL-019, SRC-RETAIL-021, SRC-RETAIL-024, SRC-RETAIL-020]
----
-
 # Retail article master data model: generic and variant articles, characteristics, segmentation, seasons, assortments and released APIs
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Expert |
-| Estimated effort | 16 hours (at 10 h/week: about 1.5 weeks) |
-| Market relevance | High in retail and fashion projects - every interface, report and planning feed starts from the article; the generic/variant model is the most frequent source of design errors (expert judgment) |
-| Future relevance | High - the same model runs in private cloud and the public edition; released API coverage is growing but still has gaps for variant characteristics |
-| Clean Core relevance | Context dependent - reading through released `I_Product*`, `I_Site` and classification views is Level A; reading `MARA`/`IBIN`/`AUSP` directly is Level C; writing article tables is Level D |
-| Products and releases | S/4HANA Retail for merchandise management, S/4HANA for fashion and vertical business, public edition retail, fashion and vertical business |
-| Deployment models | On-premise, private cloud, public cloud (with API restrictions) |
 
 ## 1. Executive summary
 
@@ -58,6 +8,10 @@ changes its meaning. A **generic article** (category `01`) is an abstract style;
 `MARA-SATNR`. Variants are created from **variant-creating characteristics** (for example colour and
 size) held in a configuration class of class type `300`, while the merchandise category and
 informative characteristics use class type `026` (SRC-RETAIL-016).
+
+**Applies to:** S/4HANA Retail for merchandise management, S/4HANA for fashion and vertical business, public edition retail, fashion and vertical business
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 Three facts that matter more for a developer than for a functional consultant:
 
@@ -827,3 +781,17 @@ SAP-CDS-VDM-001, SAP-CDS-CDC-001 (article per site extraction example), SAP-RAP-
 - Confidence: Medium-High for the data model and API states; Medium for element names
 - Verified against: SRC-RETAIL-016, SRC-RETAIL-017, SRC-RETAIL-018, SRC-RETAIL-019, SRC-RETAIL-021, SRC-RETAIL-024
 - Not verified: element names in `I_Product`, `I_ProductRetail` and classification views; IBase value table names (`IBINVALUES`, `IBSYMBOL`); article-season table; `I_ProductTP_2` support for generic articles; article category codes `02`, `20`, `21` against domain values. No code was executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Expert |
+| Estimated effort | 16 hours (at 10 h/week: about 1.5 weeks) |
+| Market relevance | High in retail and fashion projects - every interface, report and planning feed starts from the article; the generic/variant model is the most frequent source of design errors (expert judgment) |
+| Future relevance | High - the same model runs in private cloud and the public edition; released API coverage is growing but still has gaps for variant characteristics |
+| Clean Core relevance | Context dependent - reading through released `I_Product*`, `I_Site` and classification views is Level A; reading `MARA`/`IBIN`/`AUSP` directly is Level C; writing article tables is Level D |
+| Products and releases | S/4HANA Retail for merchandise management, S/4HANA for fashion and vertical business, public edition retail, fashion and vertical business |
+| Deployment models | On-premise, private cloud, public cloud (with API restrictions) |
+
+[Machine-readable metadata (YAML)](02-article-master-data-model.meta.yaml)

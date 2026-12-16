@@ -1,0 +1,35 @@
+id: SAP-CDS-ANALYTICS-001
+title: Analytical CDS models - cubes, dimensions, queries and hierarchies
+domain: CDS
+type: module
+difficulty: advanced
+priority: P1
+prerequisites:
+  - SAP-CDS-VIEW-ENTITIES-001
+  - SAP-CDS-ASSOCIATIONS-001
+  - SAP-CDS-ANNOTATIONS-001
+related_topics:
+  - SAP-CDS-ASSOCIATIONS-001
+  - SAP-CDS-ANNOTATIONS-001
+  - SAP-CDS-VDM-001
+  - SAP-CDS-CDC-001
+  - SAP-DATA-DATASPHERE-001
+  - SAP-DATA-EMBEDDED-001
+  - SAP-DATA-REPLICATION-001
+  - SAP-DATA-SAC-001
+  - SAP-PATTERN-DATA-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Analytical projection views: BTP ABAP environment 2111; on S/4HANA on-premise check the keyword documentation of your release (documented in 8.16)"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 8
+tags: [cds, analytics, cube, dimension, analytical-query, analytical-projection-view, hierarchy, embedded-analytics, sac, ina]
+aliases: [analytical CDS view, CDS cube, CDS query, analytical query, transient view entity, provider contract analytical_query, embedded analytics]
+sources: [SRC-CDS-006, SRC-CDS-008, SRC-CDS-015, SRC-CDS-012, SRC-CDS-001]

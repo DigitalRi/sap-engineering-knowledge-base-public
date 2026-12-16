@@ -1,57 +1,10 @@
----
-id: SAP-INT-API-CONSUMPTION-001
-title: "Outbound and inbound APIs in ABAP Cloud: communication scenarios, arrangements, service consumption models, HTTP, OData, SOAP and RFC clients"
-domain: INT
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-CLOUD-MODEL-001
-  - SAP-INT-OVERVIEW-001
-related_topics:
-  - SAP-INT-OVERVIEW-001
-  - SAP-INT-SECURITY-001
-  - SAP-INT-PATTERNS-001
-  - SAP-INT-IDOC-RFC-001
-  - SAP-INT-EVENTS-001
-  - SAP-CLOUD-MODEL-001
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-CLOUD-ONPREM-001
-  - SAP-CLOUD-BTP-ABAP-001
-  - SAP-RAP-ODATA-001
-  - SAP-RAP-UNMANAGED-001
-  - SAP-ARCH-EXTENSIONS-001
-  - SAP-PATTERN-INTEGRATION-001
-deployment_models:
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_ON_PREMISE
-minimum_release: "BTP ABAP environment and S/4HANA Cloud Public Edition: current; on-premise and Private Edition: ABAP Cloud from 2022, but destination provider classes require target-system verification (see section 4.6)"
-clean_core_status: level_a
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 14
-tags: [abap-cloud, communication-scenario, communication-arrangement, communication-system, communication-user, outbound-service, inbound-service, service-consumption-model, http-client, odata-client, soap-consumption, rfc-consumption, cloud-connector, destination, bgpf, json]
-aliases: [cl_web_http_client_manager, cl_http_destination_provider, service consumption model, SCM, communication management, outbound call from ABAP Cloud, consume API ABAP Cloud, IF_HTTP_SERVICE_EXTENSION]
-sources: [SRC-INT-003, SRC-INT-004, SRC-INT-005, SRC-INT-006, SRC-INT-007, SRC-INT-008, SRC-INT-009, SRC-CLOUD-004, SRC-RAP-006]
----
-
 # Outbound and inbound APIs in ABAP Cloud
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 14 hours (at 10 h/week: about 1.5 weeks) |
-| Market relevance | High - every side-by-side extension and every ABAP Cloud integration uses communication management; ABAP Cloud roles ask for it explicitly |
-| Future relevance | High - this is the only integration model available in public cloud and the ABAP environment, and the target model on-premise |
-| Clean Core relevance | Level A when only released APIs are used (released client classes, released remote APIs) |
-| Products and releases | BTP ABAP environment, S/4HANA Cloud Public Edition; S/4HANA on-premise and Private Edition 2022+ with caveats |
-| Deployment models | Public cloud and ABAP environment (full); Private Edition and on-premise (partly; verify per release) |
-
 ## 1. Executive summary
+
+**Applies to:** BTP ABAP environment, S/4HANA Cloud Public Edition; S/4HANA on-premise and Private Edition 2022+ with caveats
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 ABAP Cloud replaces SM59 destinations, `CL_HTTP_CLIENT` and direct `CALL FUNCTION ... DESTINATION` on
 hard-coded destinations with a **communication management** model:
@@ -852,3 +805,17 @@ Integration Suite. Record the exception.
   `/UI2/CL_JSON` parameter names, `create_by_comm_arrangement` on `CL_SOAP_DESTINATION_PROVIDER`, the bgPF
   operation method name, the supported destination mechanism for ABAP Cloud on-premise and Private Edition,
   OData V4 remote proxy factory method.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 14 hours (at 10 h/week: about 1.5 weeks) |
+| Market relevance | High - every side-by-side extension and every ABAP Cloud integration uses communication management; ABAP Cloud roles ask for it explicitly |
+| Future relevance | High - this is the only integration model available in public cloud and the ABAP environment, and the target model on-premise |
+| Clean Core relevance | Level A when only released APIs are used (released client classes, released remote APIs) |
+| Products and releases | BTP ABAP environment, S/4HANA Cloud Public Edition; S/4HANA on-premise and Private Edition 2022+ with caveats |
+| Deployment models | Public cloud and ABAP environment (full); Private Edition and on-premise (partly; verify per release) |
+
+[Machine-readable metadata (YAML)](03-abap-cloud-api-consumption.meta.yaml)

@@ -1,0 +1,16 @@
+id: SAP-CASE-BTP-REGION-RECOVERY-DRILL-001
+title: "Recovering a BTP service from a regional disruption"
+domain: CASE
+type: case-study
+difficulty: expert
+priority: P1
+prerequisites: ["SAP-EA-NFR-001","SAP-BTP-RUNTIMES-001","SAP-CAP-HANA-SERVICE-001"]
+deployment_models: ["BTP_CLOUD_FOUNDRY"]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-16'
+review_frequency: quarterly
+volatility: moderate
+tags: ["case-study","btp","disaster-recovery","region","rto","rpo","hana-cloud"]
+sources: ["SRC-CASE-017","SRC-CASE-018","SRC-CASE-019"]

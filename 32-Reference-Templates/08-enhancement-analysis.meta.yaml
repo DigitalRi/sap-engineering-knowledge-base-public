@@ -1,0 +1,14 @@
+id: SAP-TMPL-ENHANCEMENT-ANALYSIS-001
+title: Enhancement analysis template
+domain: TMPL
+type: template
+difficulty: intermediate
+priority: n/a
+deployment_models: [NOT_APPLICABLE]
+clean_core_status: context_dependent
+verification_status: expert_judgment
+last_verified: '2026-12-16'
+review_frequency: annual
+volatility: stable
+tags: [template, enhancement-analysis, badi, extension-point]
+sources: [SRC-ENH-004, SRC-ENH-014, SRC-CLOUD-016]

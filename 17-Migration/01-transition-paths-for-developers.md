@@ -1,50 +1,10 @@
----
-id: SAP-MIG-PATHS-001
-title: ECC to SAP S/4HANA Transition Paths for Developers - New Implementation, System Conversion and Selective Data Transition
-domain: MIG
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites: []
-related_topics:
-  - SAP-MIG-CUSTOM-CODE-001
-  - SAP-MIG-REMEDIATION-001
-  - SAP-MIG-ABAP-CLOUD-PATH-001
-  - SAP-MIG-PLAN-001
-  - SAP-ARCH-RELEASES-001
-  - SAP-ARCH-DEPLOYMENT-001
-  - SAP-CC-BROWNFIELD-001
-  - SAP-CC-LEVELS-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-minimum_release: "Source SAP ERP 6.0; target S/4HANA on-premise, Private Edition or Public Edition (reference: 2025)"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 6
-tags: [migration, transition-paths, greenfield, brownfield, selective-data-transition, system-conversion, new-implementation, readiness-check, sum, dmo, migration-cockpit, business-partner, cvi, compatibility-scope, upgrade]
-aliases: [greenfield, brownfield, bluefield, SDT, shell conversion, mix and match, Software Update Manager, Database Migration Option, Migrate Your Data, upgrade impact analysis]
-sources: [SRC-MIG-003, SRC-MIG-004, SRC-MIG-010, SRC-MIG-013, SRC-MIG-014, SRC-MIG-015, SRC-CC-006, SRC-ENH-005]
----
-
 # ECC to SAP S/4HANA Transition Paths for Developers
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 6 hours |
-| Market relevance | Very high - every ECC customer chooses one of these paths, and the choice decides what happens to custom code |
-| Future relevance | High until the ECC base has moved; afterwards the same tools serve S/4HANA upgrades |
-| Clean Core relevance | The path decides whether custom code is carried over (conversion) or rebuilt (new implementation) |
-| Products and releases | Source SAP ERP 6.0; target S/4HANA on-premise, Private Edition, Public Edition |
-| Deployment models | Conversion and SDT: on-premise and Private Edition; Public Edition: new implementation only (general knowledge) |
-
 ## 1. Executive summary
+
+**Applies to:** Source SAP ERP 6.0; target S/4HANA on-premise, Private Edition, Public Edition
+
+**Jump to:** [Best practices](#9-best-practices) · [Official documentation and references](#15-official-documentation-and-references)
 
 SAP describes three transition paths to SAP S/4HANA (SRC-MIG-013):
 
@@ -273,3 +233,17 @@ The tool-based numbers from the Custom Code Migration app are preferable because
 - Confidence: High for path definitions and Migration Cockpit approaches; Medium for deployment model constraints and prerequisite lists (partly general knowledge).
 - Verified against: SRC-MIG-003, SRC-MIG-004, SRC-MIG-010, SRC-MIG-013, SRC-MIG-014, SRC-MIG-015.
 - Not verified: full list of conversion prerequisites; Maintenance Planner role; SDT tool landscape; `TADIR` field names in the example (general knowledge). No code was executed.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 6 hours |
+| Market relevance | Very high - every ECC customer chooses one of these paths, and the choice decides what happens to custom code |
+| Future relevance | High until the ECC base has moved; afterwards the same tools serve S/4HANA upgrades |
+| Clean Core relevance | The path decides whether custom code is carried over (conversion) or rebuilt (new implementation) |
+| Products and releases | Source SAP ERP 6.0; target S/4HANA on-premise, Private Edition, Public Edition |
+| Deployment models | Conversion and SDT: on-premise and Private Edition; Public Edition: new implementation only (general knowledge) |
+
+[Machine-readable metadata (YAML)](01-transition-paths-for-developers.meta.yaml)

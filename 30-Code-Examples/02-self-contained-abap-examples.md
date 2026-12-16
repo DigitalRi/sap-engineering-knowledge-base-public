@@ -1,24 +1,3 @@
----
-id: SAP-CODE-ABAP-KATAS-001
-title: Self-contained ABAP examples for a sandbox
-domain: CODE
-type: guide
-difficulty: foundation
-priority: P1
-prerequisites: [SAP-ABAP-SYNTAX-001, SAP-ABAP-UNIT-001]
-deployment_models: [BTP_ABAP_ENVIRONMENT]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: requires_verification
-last_verified: '2026-12-16'
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 2
-tags: [abap, abap-cloud, abap-unit, class-run, internal-tables, examples]
-aliases: [ABAP katas, sandbox examples]
-sources: [SRC-CODE-003-CLASSRUN-001, SRC-CODE-003-TABLES-002, SRC-CODE-003-ITERATION-003, SRC-ABAP-001, SRC-ABAP-003]
----
-
 # Self-contained ABAP examples for a sandbox
 
 > **Unverified in SAP:** These are complete small exercises intended for a
@@ -118,3 +97,5 @@ an SAP execution test.
 - [SAP ABAP Keyword Documentation: table iterations with FOR](https://help.sap.com/docs/abap-cloud/abap-keyword/for-table-iterations) (SRC-CODE-003-ITERATION-003; search excerpt).
 - [SAP samples: constructor expressions](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/05_Constructor_Expressions.md) (SRC-ABAP-001).
 - [SAP samples: ABAP Unit tests and assertion methods](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/14_ABAP_Unit_Tests.md) (SRC-ABAP-003).
+
+[Machine-readable metadata (YAML)](02-self-contained-abap-examples.meta.yaml)

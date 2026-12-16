@@ -1,46 +1,10 @@
----
-id: SAP-INTV-CDS-HANA-AND-EXTRACTION-001
-title: CDS HANA and extraction
-domain: INTV
-type: question-bank
-difficulty: mixed
-priority: P1
-prerequisites:
-- SAP-CDS-VIEW-ENTITIES-001
-- SAP-CDS-ASSOCIATIONS-001
-- SAP-CDS-DCL-001
-- SAP-CDS-CDC-001
-- SAP-HANA-AMDP-001
-- SAP-HANA-SQL-ANALYSIS-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- interview
-- question-bank
-sources:
-- SRC-CDS-001
-- SRC-CDS-002
-- SRC-CDS-003
-- SRC-CDS-008
-- SRC-CDS-020
-- SRC-HANA-006
-- SRC-HANA-002
----
-
 # CDS HANA and extraction
 
 ## How to use this set
 
 Answer against a named product/edition, deployment and target release when the scenario depends on them. Treat the model answers as reasoning guides, not proof of runtime or entitlement. For a follow-up, ask the candidate to name the smallest fixture, trace, target-system check or ADR that would prove the critical part of their answer. For Architect-level questions, also ask what would reverse the decision.
+
+**Jump to:** [Intermediate](#intermediate) · [Advanced](#advanced) · [Expert](#expert)
 
 ## Foundation
 
@@ -375,3 +339,5 @@ Answer against a named product/edition, deployment and target release when the s
 - [ABAP cheat sheet: AMDP (12_AMDP.md)](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/12_AMDP.md) (SRC-CDS-020)
 - [Tools for performance analysis (ABAP Data Models guide, ABAP Cloud documentation)](https://help.sap.com/docs/abap-cloud/abap-data-models/tools-for-performance-analysis) (SRC-HANA-006)
 - [Analyzing SQL statements (ABAP Development Tools user guide)](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/analyzing-sql-statements) (SRC-HANA-002)
+
+[Machine-readable metadata (YAML)](03-cds-hana-and-extraction.meta.yaml)

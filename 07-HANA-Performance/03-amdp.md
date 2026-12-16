@@ -1,47 +1,10 @@
----
-id: SAP-HANA-AMDP-001
-title: ABAP Managed Database Procedures (AMDP)
-domain: HANA
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-HANA-PUSHDOWN-001
-related_topics:
-  - SAP-CDS-TABLE-FUNCTIONS-001
-  - SAP-HANA-PUSHDOWN-001
-  - SAP-HANA-SQL-ANALYSIS-001
-  - SAP-ENH-DEBUGGER-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "AMDP since ABAP 7.40 SP05; AMDP functions for CDS table functions since 7.50; ABAP Cloud restrictions on S/4HANA 2022+ and BTP; EXPOSE METHOD in service definitions: 8.16"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: stable
-estimated_hours: 8
-tags: [hana, amdp, sqlscript, database-procedure, table-function, debugging, abap-cloud, code-pushdown]
-aliases: [AMDP, ABAP managed database procedure, BY DATABASE PROCEDURE, BY DATABASE FUNCTION, SQLScript in ABAP]
-sources: [SRC-CDS-020, SRC-CDS-002, SRC-HANA-006, SRC-CDS-001]
----
-
 # ABAP Managed Database Procedures (AMDP)
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
-| Market relevance | Medium - used in BW transformations, complex calculations and some S/4HANA custom code |
-| Future relevance | Medium - still supported, restricted in ABAP Cloud; ABAP SQL and CDS cover more each release |
-| Clean Core relevance | Context dependent - read-only, client-safe AMDP on released sources is allowed in ABAP Cloud |
-| Products and releases | ABAP 7.40 SP05 onwards; cloud restrictions in ABAP for Cloud Development |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
-
 ## 1. Executive summary
+
+**Applies to:** ABAP 7.40 SP05 onwards; cloud restrictions in ABAP for Cloud Development
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 AMDP lets you write SAP HANA SQLScript inside an ABAP class method. The ABAP runtime manages the database
 object: it creates the procedure or function in SAP HANA on first call or activation, transports it as part
@@ -413,3 +376,17 @@ uses the session client for client-dependent CDS sources, as required in ABAP Cl
 - Not verified: placement of `AMDP OPTIONS` in the declaration as shown in 9.3; `SESSION_CONTEXT('CLIENT')`
   usage; AMDP debugger prerequisites; AMDP exception classes; `EXPOSE METHOD` details. No code was executed,
   syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
+| Market relevance | Medium - used in BW transformations, complex calculations and some S/4HANA custom code |
+| Future relevance | Medium - still supported, restricted in ABAP Cloud; ABAP SQL and CDS cover more each release |
+| Clean Core relevance | Context dependent - read-only, client-safe AMDP on released sources is allowed in ABAP Cloud |
+| Products and releases | ABAP 7.40 SP05 onwards; cloud restrictions in ABAP for Cloud Development |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](03-amdp.meta.yaml)

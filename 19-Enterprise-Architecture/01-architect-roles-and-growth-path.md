@@ -1,47 +1,4 @@
----
-id: SAP-EA-ROLE-001
-title: "Solution and enterprise architect roles in SAP programmes, and how an ABAP developer grows into them"
-domain: EA
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-ARCH-EXTENSIONS-001
-  - SAP-CC-LEVELS-001
-related_topics:
-  - SAP-CAREER-PATHS-001
-  - SAP-EA-FRAMEWORKS-001
-  - SAP-EA-ADR-001
-  - SAP-EA-NFR-001
-  - SAP-EA-STAKEHOLDERS-001
-  - SAP-PATTERN-CATALOGUE-001
-  - SAP-CC-DECISIONS-001
-  - SAP-ARCH-LANDSCAPE-001
-  - SAP-CERT-ROADMAP-001
-deployment_models: [NOT_APPLICABLE]
-minimum_release: not applicable
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 10
-tags: [enterprise-architecture, solution-architect, technical-lead, clean-core-architect, career, consulting-skills, estimation, feasibility, stakeholder-management]
-aliases: [SAP architect role, solution architect, enterprise architect, design authority, developer to architect]
-sources: [SRC-EA-001, SRC-EA-010, SRC-EA-012, SRC-EA-013, SRC-CERT-004, SRC-CC-001, SRC-CC-007]
----
-
 # Solution and enterprise architect roles in SAP programmes, and how an ABAP developer grows into them
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced (the content is not hard to read; it is hard to practise) |
-| Estimated effort | 10 hours to work through, plus 18-36 months of deliberate practice on real projects |
-| Market relevance | High - architect and lead titles were about a third of the December 2026 job sample ([SAP-CAREER-PATHS-001](../20-Career-Market-Research/05-career-paths.md)) |
-| Future relevance | High - design, decision and governance work is the least exposed part of SAP technical work to AI automation (expert judgment) |
-| Clean Core relevance | Context dependent - the architect is the person who decides and defends the Clean Core level of each extension |
-| Products and releases | Product-neutral; examples use S/4HANA 2023/2025 (on-premise, Private Edition), SAP Business AI Platform (formerly SAP BTP), Integration Suite, IBP |
-| Deployment models | Not applicable (role knowledge) |
 
 > **Expert judgment:** Role names in SAP programmes are not standardised. One company's
 > "solution architect" is another's "technical architect". This module uses the role
@@ -55,6 +12,10 @@ An architect in an SAP programme is the person accountable for **decisions that 
 to reverse**: which extension style, which integration style, which data path, which
 non-functional targets, which risks the business accepts. The code is not the deliverable;
 the **decision, its reasons and its consequences** are.
+
+**Applies to:** Product-neutral; examples use S/4HANA 2023/2025 (on-premise, Private Edition), SAP Business AI Platform (formerly SAP BTP), Integration Suite, IBP
+
+**Jump to:** [Diagrams](#11-diagrams) · [Best practices](#12-best-practices) · [Official documentation and references](#26-official-documentation-and-references)
 
 SAP's own Enterprise Architecture Methodology names four architect roles (SRC-EA-001):
 
@@ -654,3 +615,17 @@ an SAP influence request. Use it as a mentoring moment, not a veto.
 - Verified against: SRC-EA-001, SRC-EA-010, SRC-EA-012, SRC-EA-013, SRC-CERT-004.
 - Not verified: whether SAP offers a dedicated certification for the SAP Enterprise
   Architecture Framework (not found in this session); typical team sizes and time ranges.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced (the content is not hard to read; it is hard to practise) |
+| Estimated effort | 10 hours to work through, plus 18-36 months of deliberate practice on real projects |
+| Market relevance | High - architect and lead titles were about a third of the December 2026 job sample ([SAP-CAREER-PATHS-001](../20-Career-Market-Research/05-career-paths.md)) |
+| Future relevance | High - design, decision and governance work is the least exposed part of SAP technical work to AI automation (expert judgment) |
+| Clean Core relevance | Context dependent - the architect is the person who decides and defends the Clean Core level of each extension |
+| Products and releases | Product-neutral; examples use S/4HANA 2023/2025 (on-premise, Private Edition), SAP Business AI Platform (formerly SAP BTP), Integration Suite, IBP |
+| Deployment models | Not applicable (role knowledge) |
+
+[Machine-readable metadata (YAML)](01-architect-roles-and-growth-path.meta.yaml)

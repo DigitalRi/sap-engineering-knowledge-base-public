@@ -1,0 +1,36 @@
+id: SAP-ABAP-CLEAN-001
+title: Clean ABAP - style guide, key rules, ABAP Cleaner and review checklist
+domain: ABAP
+type: module
+difficulty: intermediate
+priority: P1
+prerequisites:
+  - SAP-ABAP-SYNTAX-001
+related_topics:
+  - SAP-ABAP-SYNTAX-001
+  - SAP-ABAP-SQL-001
+  - SAP-ABAP-OO-001
+  - SAP-ABAP-UNIT-001
+  - SAP-CLOUD-ONPREM-001
+  - SAP-CLOUD-TOOLING-001
+  - SAP-SWE-DESIGN-001
+  - SAP-SWE-REVIEW-001
+  - SAP-SWE-REFACTOR-001
+  - SAP-SWE-DOCS-001
+  - SAP-REPL-CATALOGUE-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Guide applies to all releases; some recommendations need 7.40+ syntax"
+clean_core_status: not_applicable
+verification_status: documentation_verified
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: stable
+estimated_hours: 8
+tags: [clean-abap, style-guide, abap-cleaner, code-pal, code-review, naming, refactoring, readability]
+aliases: [Clean Code ABAP, SAP Clean ABAP style guide]
+sources: [SRC-ABAP-006, SRC-ABAP-007, SRC-ABAP-008, SRC-ABAP-003, SRC-ABAP-005]

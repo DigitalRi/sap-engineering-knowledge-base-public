@@ -1,0 +1,35 @@
+id: SAP-INT-SECURITY-001
+title: "Integration security and identity: OAuth 2.0, OpenID Connect, JWT, mutual TLS, principal propagation, technical vs business users"
+domain: INT
+type: module
+difficulty: advanced
+priority: P1
+prerequisites:
+  - SAP-INT-OVERVIEW-001
+  - SAP-INT-API-CONSUMPTION-001
+related_topics:
+  - SAP-INT-OVERVIEW-001
+  - SAP-INT-API-CONSUMPTION-001
+  - SAP-INT-SUITE-001
+  - SAP-INT-EVENTS-001
+  - SAP-INT-PATTERNS-001
+  - SAP-BTP-CONNECTIVITY-001
+  - SAP-BTP-IDENTITY-SECURITY-001
+  - SAP-AI-GOVERNANCE-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+  - BTP_CLOUD_FOUNDRY
+  - ECC
+minimum_release: "Standards-based; ABAP-side features depend on SAP_BASIS release (verify OAuth 2.0 server and SAML bearer support per release)"
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 8
+tags: [oauth2, openid-connect, jwt, mtls, x509, principal-propagation, saml-bearer, technical-user, communication-user, communication-arrangement, cloud-connector, certificate-mapping, api-security]
+aliases: [OAuth 2.0, OIDC, JWT, mutual TLS, client certificate, principal propagation, communication user, technical user vs business user, STRUST, CERTRULE]
+sources: [SRC-INT-003, SRC-INT-006, SRC-INT-015, SRC-INT-016, SRC-INT-009]

@@ -1,0 +1,29 @@
+id: SAP-MIG-PLAN-001
+title: Custom Code Migration Project Plan and Estimation Model (Expert Judgment)
+domain: MIG
+type: guide
+difficulty: advanced
+priority: P1
+prerequisites:
+  - SAP-MIG-CUSTOM-CODE-001
+related_topics:
+  - SAP-MIG-PATHS-001
+  - SAP-MIG-CUSTOM-CODE-001
+  - SAP-MIG-REMEDIATION-001
+  - SAP-MIG-ABAP-CLOUD-PATH-001
+  - SAP-CC-BROWNFIELD-001
+  - SAP-AI-MIGRATION-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+minimum_release: "Not release-specific"
+clean_core_status: context_dependent
+verification_status: expert_judgment
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: moderate
+estimated_hours: 4
+tags: [migration, project-plan, estimation, effort-model, custom-code, conversion, rehearsal, risk, test-planning, sap-activate]
+aliases: [custom code effort estimate, conversion plan, migration workplan, estimation worksheet]
+sources: [SRC-MIG-001, SRC-MIG-002, SRC-MIG-015, SRC-MIG-016, SRC-AI-010]

@@ -1,28 +1,11 @@
----
-id: SAP-PLAN-TWELVE-MONTH-ROADMAP-001
-title: Twelve-month SAP engineering roadmap
-domain: PLAN
-type: plan
-difficulty: advanced
-priority: P1
-prerequisites: [SAP-PLAN-SIX-MONTH-ROADMAP-001]
-deployment_models: [ECC, S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT, BTP_CLOUD_FOUNDRY]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: quarterly
-volatility: moderate
-tags: [learning-plan, roadmap, architecture, abap, portfolio]
-sources: [SRC-EA-001, SRC-CAP-001, SRC-INT-014]
----
-
 # Twelve-month SAP engineering roadmap
 
 **Outcome:** Present an architecture recommendation, evidence from at least
 one vertical slice, and a migration and operations plan that a second
 engineer can challenge. This sequence develops architecture judgment; it
 does not award an architect competency level on elapsed time.
+
+**Jump to:** [Weekly budget and quarterly review](#weekly-budget-and-quarterly-review) · [Track choices for the capstone](#track-choices-for-the-capstone)
 
 ## Months 1–6: Build a credible baseline
 
@@ -87,3 +70,5 @@ adding new scope until the first gate has a clear verdict.
 - [SAP Learning: Investigating the SAP Enterprise Architecture Methodology](https://learning.sap.com/courses/sap-enterprise-architecture-framework-foundation-introduction/investigating-the-sap-enterprise-architecture-methodology) (SRC-EA-001).
 - [SAP CAP documentation: Getting Started](https://cap.cloud.sap/docs/get-started/) (SRC-CAP-001).
 - [SAP Support: integration monitoring content for SAP S/4HANA and SAP Business Suite](https://support.sap.com/en/alm/sap-cloud-alm/operations/expert-portal/integration-monitoring/calm-s4-onprem.html) (SRC-INT-014).
+
+[Machine-readable metadata (YAML)](04-twelve-month-roadmap.meta.yaml)

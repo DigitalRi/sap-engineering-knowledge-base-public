@@ -1,0 +1,16 @@
+id: SAP-ASSESS-SKILL-RUBRIC-001
+title: Skill rubric and personal gap assessment
+domain: ASSESS
+type: assessment
+difficulty: mixed
+priority: P1
+deployment_models: [NOT_APPLICABLE]
+minimum_release: not_applicable
+clean_core_status: not_applicable
+verification_status: expert_judgment
+last_verified: 2026-12-16
+review_frequency: semiannual
+volatility: moderate
+tags: [skill-assessment, gap, learning, evidence]
+aliases: [skills score, personal gap list, competency rubric]
+sources: [SRC-ASSESS-001, SRC-ASSESS-002]

@@ -1,52 +1,10 @@
----
-id: SAP-SEC-CODING-001
-title: Secure ABAP coding - SQL injection, dynamic calls, directory traversal, XSS, command and code injection
-domain: SEC
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-SEC-AUTH-001
-  - SAP-ABAP-SQL-001
-related_topics:
-  - SAP-SEC-AUTH-001
-  - SAP-SEC-CVA-001
-  - SAP-SEC-SECRETS-001
-  - SAP-SWE-REVIEW-001
-  - SAP-AI-GOVERNANCE-001
-  - SAP-ABAP-SQL-001
-  - SAP-CLOUD-MODEL-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Concepts: all releases; escape function and XSS formats: introduction release not verified; CL_ABAP_DYN_PRG=>CHECK_ALLOWLIST: release not verified (older CHECK_WHITELIST_* methods exist)"
-clean_core_status: context_dependent
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: stable
-estimated_hours: 14
-tags: [secure-coding, sql-injection, dynamic-sql, cl_abap_dyn_prg, xss, escape, directory-traversal, command-injection, code-injection, owasp, back-door, cross-client]
-aliases: [ABAP security notes, secure ABAP, ABAP injection]
-sources: [SRC-SEC-001, SRC-SEC-002, SRC-SEC-003, SRC-SEC-004, SRC-SEC-005, SRC-SEC-006, SRC-SEC-007, SRC-SEC-008, SRC-SEC-009, SRC-SEC-010, SRC-SEC-011, SRC-SEC-013, SRC-SEC-015]
----
-
 # Secure ABAP coding - SQL injection, dynamic calls, directory traversal, XSS, command and code injection
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 14 hours (at 10 h/week: about 1.5 weeks) |
-| Market relevance | High - security findings block go-lives and audits; secure-coding knowledge is expected from senior developers and architects. |
-| Future relevance | High - AI-generated code increases the volume of code that must be checked for the same weaknesses. |
-| Clean Core relevance | Context dependent - ABAP Cloud removes many dangerous statements; classic custom code still needs full care. |
-| Products and releases | All ABAP-based products |
-| Deployment models | All ABAP deployment models |
-
 ## 1. Executive summary
+
+**Applies to:** All ABAP-based products
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 The ABAP Keyword Documentation has a dedicated chapter, *ABAP - Security Notes*, that lists the risks that arise when **input from outside** reaches sensitive statements (SRC-SEC-001, SRC-SEC-002). "Outside" means anything the program does not control: user interface fields, parameters of RFC-enabled function modules and OData services, and even data read from the database that someone else could have written. The categories are:
 
@@ -576,3 +534,17 @@ ENDMETHOD.
 | Confidence | High for risk categories, defences and named classes/functions; medium for exact method signatures |
 | Verified against | SRC-SEC-001 to SRC-SEC-011, SRC-SEC-013 |
 | Not verified | Release availability of `CHECK_ALLOWLIST`; release state of `CL_ABAP_DYN_PRG` for ABAP Cloud; parameter and exception names of `FILE_GET_NAME` and `FILE_VALIDATE_NAME`; exact ABAP for Cloud Development statement scope (section 4.9 is expert judgment); keyword documentation deep links (edition entry page cited). No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 14 hours (at 10 h/week: about 1.5 weeks) |
+| Market relevance | High - security findings block go-lives and audits; secure-coding knowledge is expected from senior developers and architects. |
+| Future relevance | High - AI-generated code increases the volume of code that must be checked for the same weaknesses. |
+| Clean Core relevance | Context dependent - ABAP Cloud removes many dangerous statements; classic custom code still needs full care. |
+| Products and releases | All ABAP-based products |
+| Deployment models | All ABAP deployment models |
+
+[Machine-readable metadata (YAML)](02-secure-abap-coding.meta.yaml)

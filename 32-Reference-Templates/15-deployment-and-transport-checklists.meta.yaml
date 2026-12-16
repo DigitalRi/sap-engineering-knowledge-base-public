@@ -1,0 +1,16 @@
+id: SAP-TMPL-DEPLOYMENT-AND-TRANSPORT-001
+title: "Deployment and transport checklists"
+domain: TMPL
+type: template
+difficulty: intermediate
+priority: n/a
+prerequisites: [SAP-DEVOPS-TRANSPORT-001]
+deployment_models: [NOT_APPLICABLE]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: expert_judgment
+last_verified: '2026-12-16'
+review_frequency: annual
+volatility: stable
+tags: [template, deployment]
+sources: [SRC-DEVOPS-008, SRC-DEVOPS-016]

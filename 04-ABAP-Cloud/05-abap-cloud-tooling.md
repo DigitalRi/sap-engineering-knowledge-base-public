@@ -1,51 +1,4 @@
----
-id: SAP-CLOUD-TOOLING-001
-title: ABAP Cloud tooling - ADT, abapGit, ABAP Cleaner, ATC and trial systems
-domain: CLOUD
-type: module
-difficulty: foundation
-priority: P1
-prerequisites:
-  - SAP-CLOUD-MODEL-001
-related_topics:
-  - SAP-CLOUD-MODEL-001
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-CLOUD-ONPREM-001
-  - SAP-CLOUD-BTP-ABAP-001
-  - SAP-ABAP-UNIT-001
-  - SAP-ABAP-CLEAN-001
-  - SAP-CAP-TOOLING-001
-  - SAP-ENH-FINDING-001
-  - SAP-ENH-DEBUGGER-001
-  - SAP-DEVOPS-GIT-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "ADT works from SAP NetWeaver 7.31 onwards; ABAP Cloud features need S/4HANA 2022+ or BTP"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 5
-tags: [adt, eclipse, vs-code, abapgit, abap-cleaner, atc, trial, docker, mcp, tooling]
-aliases: [ABAP Development Tools, ADT for VS Code, ABAP Cloud Developer Trial]
-sources: [SRC-CLOUD-002, SRC-CLOUD-003, SRC-CLOUD-009, SRC-CLOUD-010, SRC-CLOUD-011, SRC-CLOUD-012, SRC-ABAP-007, SRC-ABAP-008, SRC-CC-002, SRC-AI-001]
----
-
 # ABAP Cloud tooling - ADT, abapGit, ABAP Cleaner, ATC and trial systems
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Foundation |
-| Estimated effort | 5 hours (installation and practice) |
-| Market relevance | High - ADT is mandatory for ABAP Cloud; SAP GUI (SE80/SE24) cannot edit CDS, RAP or ABAP Cloud objects. |
-| Future relevance | High - the IDE landscape is changing (VS Code, AI assistants, MCP). |
-| Clean Core relevance | Indirect: ATC and the language version checks are the enforcement tools of Clean Core. |
-| Products and releases | ADT for Eclipse; ADT for VS Code (first release June 2026); abapGit; ABAP Cleaner; ATC |
-| Deployment models | All |
 
 > **Release note:** Tool versions change monthly. This module records the
 > state verified on 2026-12-15 and is marked `volatile`.
@@ -62,6 +15,10 @@ ABAP Cloud readiness and Clean Core checks), **ABAP Unit** for tests,
 For ABAP Cloud practice, check the **BTP trial** and the separate **free tier
 plan**. SAP retired the local **ABAP Cloud Developer Trial** image on
 2026-11-17 (SRC-CLOUD-010).
+
+**Applies to:** ADT for Eclipse; ADT for VS Code (first release June 2026); abapGit; ABAP Cleaner; ATC
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 ## 2. Learning objectives
 
@@ -471,3 +428,17 @@ or *keep as classic code*.
 - Confidence: Medium. ADT for VS Code facts come from SAP's June 2026 announcement and tutorial; later releases may have changed scope.
 - Verified against: SRC-CLOUD-010, SRC-CLOUD-011, SRC-CLOUD-012, SRC-ABAP-007, SRC-CC-002
 - Not verified: ADT update site URL and supported Eclipse versions; some ADT shortcuts (ATC, format); VS Code extension ID; current trial availability.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Foundation |
+| Estimated effort | 5 hours (installation and practice) |
+| Market relevance | High - ADT is mandatory for ABAP Cloud; SAP GUI (SE80/SE24) cannot edit CDS, RAP or ABAP Cloud objects. |
+| Future relevance | High - the IDE landscape is changing (VS Code, AI assistants, MCP). |
+| Clean Core relevance | Indirect: ATC and the language version checks are the enforcement tools of Clean Core. |
+| Products and releases | ADT for Eclipse; ADT for VS Code (first release June 2026); abapGit; ABAP Cleaner; ATC |
+| Deployment models | All |
+
+[Machine-readable metadata (YAML)](05-abap-cloud-tooling.meta.yaml)

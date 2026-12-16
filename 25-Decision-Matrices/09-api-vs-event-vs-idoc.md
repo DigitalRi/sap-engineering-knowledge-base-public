@@ -1,41 +1,3 @@
----
-id: SAP-DM-API-VS-EVENT-VS-IDOC-001
-title: API vs event vs IDoc
-domain: DM
-type: matrix
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-INT-EVENTS-001
-- SAP-RAP-EVENTS-001
-- SAP-INT-IDOC-RFC-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- decision-matrix
-- api-events-idoc
-sources:
-- SRC-PHASE-002
-- SRC-INT-001
-- SRC-INT-002
-- SRC-RAP-002
-- SRC-RAP-003
-- SRC-PHASE-001
-- SRC-CC-002
----
-
 # API vs event vs IDoc
 
 ## Scenario and assumptions
@@ -81,3 +43,5 @@ sources:
 - [Business Event Consumption (RAP development guide)](https://help.sap.com/docs/abap-cloud/abap-rap/business-event-consumption) (SRC-RAP-003)
 - [Explaining Developer Extensibility](https://learning.sap.com/courses/practicing-clean-core-extensibility-for-sap-s-4hana-cloud/explaining-developer-extensibility_f2683861-d69e-4a59-9e3e-01e3cc20fb0f) (SRC-PHASE-001)
 - [ABAP test cockpit (ATC) recommendations for governance of clean core ABAP development](https://community.sap.com/t5/technology-blog-posts-by-sap/abap-test-cockpit-atc-recommendations-for-governance-of-clean-core-abap/ba-p/14186130) (SRC-CC-002)
+
+[Machine-readable metadata (YAML)](09-api-vs-event-vs-idoc.meta.yaml)

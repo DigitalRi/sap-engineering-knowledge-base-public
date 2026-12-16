@@ -1,27 +1,10 @@
----
-id: SAP-CASE-CLEAN-CORE-EXCEPTION-RETIREMENT-001
-title: "Retiring a Clean Core exception without widening its scope"
-domain: CASE
-type: case-study
-difficulty: advanced
-priority: P1
-prerequisites: ["SAP-CC-LEVELS-001","SAP-CC-ATC-001","SAP-CC-WRAPPER-001","SAP-CLOUD-RELEASED-APIS-001"]
-deployment_models: ["S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD"]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-16'
-review_frequency: quarterly
-volatility: moderate
-tags: ["case-study","clean-core","atc","exceptions","classic-api"]
-sources: ["SRC-CASE-020","SRC-CASE-021","SRC-EDITION-001","SRC-CLOUD-001"]
----
-
 # Retiring a Clean Core exception without widening its scope
 
 ## Context
 
 > **Illustrative case, not a customer account:** In a synthetic Private Edition landscape, a confirmed internal dependency supplies eligibility information used by a purchasing extension. A newly found released API looks promising but does not yet show parity for all document states.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -67,3 +50,5 @@ Identify target ATC check/variant, exact object and classifications, target API 
 - [Setting Up For Clean Core Development](https://learning.sap.com/courses/practicing-clean-core-extensibility-for-sap-s-4hana-cloud/creating-tier-2-cloud-apis_a75bf2cd-815c-42bb-8d3b-2bba4931ecad) (SRC-CASE-021)
 - [Finding Released APIs and Deprecated Objects](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/finding-released-apis-and-deprecated-objects) (SRC-EDITION-001)
 - [ABAP Keyword Documentation - glossary entry 'release contract' (ABAP Cloud)](https://help.sap.com/docs/abap-cloud/abap-keyword/release-contract) (SRC-CLOUD-001)
+
+[Machine-readable metadata (YAML)](14-clean-core-exception-retirement.meta.yaml)

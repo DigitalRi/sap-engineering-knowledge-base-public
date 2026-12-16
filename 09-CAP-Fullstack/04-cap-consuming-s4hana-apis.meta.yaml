@@ -1,0 +1,33 @@
+id: SAP-CAP-REMOTE-S4-001
+title: "Consuming S/4HANA APIs and events from CAP: remote services, SAP Cloud SDK, mocking and hybrid testing"
+domain: CAP
+type: module
+difficulty: advanced
+priority: P1
+prerequisites:
+  - SAP-CAP-OVERVIEW-001
+  - SAP-BTP-CONNECTIVITY-001
+related_topics:
+  - SAP-CAP-OVERVIEW-001
+  - SAP-CAP-HANA-SERVICE-001
+  - SAP-CAP-RAP-DECISION-001
+  - SAP-BTP-CONNECTIVITY-001
+  - SAP-BTP-SERVICES-001
+  - SAP-CLOUD-RELEASED-APIS-001
+  - SAP-RAP-EVENTS-001
+deployment_models:
+  - BTP_CLOUD_FOUNDRY
+  - BTP_KYMA
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+minimum_release: "@sap/cds 10.x; SAP Cloud SDK JS 4.x / Java 5.x; S/4HANA with released OData APIs"
+clean_core_status: level_a
+verification_status: documentation_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 6
+tags: [cap, remote-services, cds-import, odata-v2, odata-v4, openapi, asyncapi, sap-cloud-sdk, destination, business-accelerator-hub, api-business-partner, mocking, hybrid-testing, events, s4hana-business-events, resilience, side-by-side]
+aliases: [CAP remote service, cds import, consuming S/4HANA from CAP, SAP Cloud SDK, CAP mock remote services]
+sources: [SRC-CAP-008, SRC-CAP-007, SRC-CAP-006, SRC-CAP-010, SRC-CAP-012, SRC-CAP-016, SRC-CAP-017, SRC-BTP-018, SRC-BTP-020, SRC-RAP-025]

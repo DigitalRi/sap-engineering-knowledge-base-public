@@ -1,0 +1,16 @@
+id: SAP-TMPL-TECHNICAL-DEBT-REGISTER-001
+title: "Technical debt register template"
+domain: TMPL
+type: template
+difficulty: intermediate
+priority: n/a
+prerequisites: [SAP-CC-BROWNFIELD-001]
+deployment_models: [NOT_APPLICABLE]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: expert_judgment
+last_verified: '2026-12-16'
+review_frequency: annual
+volatility: stable
+tags: [template, technical-debt]
+sources: [SRC-CC-002]

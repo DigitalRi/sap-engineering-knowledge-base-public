@@ -1,38 +1,6 @@
----
-id: SAP-PROJECT-CDC-EXTRACTION-RECONCILIATION-001
-title: CDC extraction reconciliation
-domain: PROJECT
-type: project
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-CDS-CDC-001
-- SAP-DATA-REPLICATION-001
-- SAP-CDS-ASSOCIATIONS-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: illustrative
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- hands-on
-- advanced
-sources:
-- SRC-CDS-008
-- SRC-DATA-006
-- SRC-CDS-001
-- SRC-CDS-003
-estimated_hours: 13
----
-
 # CDC extraction reconciliation
+
+**Jump to:** [Acceptance criteria](#acceptance-criteria) · [Implementation steps and fixtures](#implementation-steps-and-fixtures)
 
 ## Goal and scope
 
@@ -82,3 +50,5 @@ No new extraction code; verify object and annotation names in the target. **Illu
 - [Working with Replication Flows (SAP Learning, Exploring SAP Datasphere)](https://learning.sap.com/courses/exploring-sap-datasphere-1/working-with-replication-flows_f38ca7cf-56b7-43a0-a8ae-62da2e0613b2) (SRC-DATA-006)
 - [ABAP Keyword Documentation (latest) - ABAP CDS chapters](https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/index.htm) (SRC-CDS-001)
 - [ABAP Keyword Documentation - CDS View Entity, cardinality](https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/ABENCDS_CARDINALITY_V2.html) (SRC-CDS-003)
+
+[Machine-readable metadata (YAML)](07-cdc-extraction-reconciliation.meta.yaml)

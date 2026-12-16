@@ -1,22 +1,3 @@
----
-id: SAP-CHEAT-TOOLS-001
-title: SAP engineering transactions and tools quick reference
-domain: CHEAT
-type: reference
-difficulty: intermediate
-priority: P0
-prerequisites: [SAP-ENH-TRACES-001, SAP-ENH-DUMPS-LOGS-001]
-deployment_models: [ECC, S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT, BTP_CLOUD_FOUNDRY]
-minimum_release: requires_verification
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-16
-review_frequency: quarterly
-volatility: moderate
-tags: [cheat-sheet, transactions, adt, troubleshooting]
-sources: [SRC-ENH-013, SRC-ENH-014, SRC-ENH-015, SRC-HANA-002, SRC-CHEAT-009, SRC-CHEAT-010, SRC-CHEAT-011, SRC-CHEAT-012, SRC-CHEAT-013, SRC-CHEAT-014]
----
-
 # SAP engineering transactions and tools
 
 Pick the tool by the question. The classic column assumes the relevant component, transaction and role are available. Public cloud and BTP do not imply classic GUI access; cloud tools below are starting points, not one-for-one replacements.
@@ -33,3 +14,5 @@ Pick the tool by the question. The classic column assumes the relevant component
 **Trace discipline:** Record exact edition/release, UTC time, sanitized correlation ID and failing boundary. Scope traces to a short authorized reproduction; stop them afterward. Do not share payloads, cookies, credentials or unrestricted trace exports.
 
 **References:** [SAP ABAP test and analysis tools](https://help.sap.com/saphelp_em900/helpdata/en/49/1aa66f87041903e10000000a42189c/content.htm?no_cache=true) · [SAP Gateway logs](https://help.sap.com/docs/SUPPORT_CONTENT/abapconn/3354079375.html) · [SAP Integration Suite monitor](https://help.sap.com/docs/cloud-integration/sap-cloud-integration/monitor-message-processing) · [Trace module](../13-Enhancements-Debugging/04-runtime-analysis-and-traces.md)
+
+[Machine-readable metadata (YAML)](06-transactions-and-tools.meta.yaml)

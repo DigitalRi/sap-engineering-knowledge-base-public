@@ -1,0 +1,33 @@
+id: SAP-DEVOPS-GIT-001
+title: Git for ABAP - abapGit, gCTS and software components in the ABAP environment
+domain: DEVOPS
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites:
+  - SAP-DEVOPS-TRANSPORT-001
+related_topics:
+  - SAP-DEVOPS-TRANSPORT-001
+  - SAP-DEVOPS-BRANCHING-001
+  - SAP-DEVOPS-CICD-001
+  - SAP-CLOUD-TOOLING-001
+  - SAP-CLOUD-BTP-ABAP-001
+  - SAP-SWE-REVIEW-001
+  - SAP-SWE-DESIGN-001
+  - SAP-SWE-DOCS-001
+  - SAP-SEC-SECRETS-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "abapGit: ABAP 7.02 SP08+; gCTS: S/4HANA 1909+ (2023 and 2025 add features); ABAP environment: software components (current)"
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 12
+tags: [git, abapgit, gcts, software-component, byog, manage-software-components, github, gitlab, devops, version-control]
+aliases: [Git-enabled CTS, gCTS, abapGit, Bring Your Own Git, BYOG, Manage Software Components]
+sources: [SRC-DEVOPS-001, SRC-DEVOPS-002, SRC-DEVOPS-006, SRC-DEVOPS-011, SRC-DEVOPS-012, SRC-DEVOPS-013, SRC-DEVOPS-014, SRC-SWE-004, SRC-REL-010]

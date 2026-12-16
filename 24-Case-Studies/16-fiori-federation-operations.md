@@ -1,27 +1,10 @@
----
-id: SAP-CASE-FIORI-FEDERATION-OPERATIONS-001
-title: "Diagnosing a federated Fiori app after a catalog change"
-domain: CASE
-type: case-study
-difficulty: advanced
-priority: P1
-prerequisites: ["SAP-TRBL-FIORI-ODATA-001","SAP-BTP-IDENTITY-SECURITY-001","SAP-RAP-ODATA-001"]
-deployment_models: ["BTP_CLOUD_FOUNDRY","S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD","S4HANA_PUBLIC_CLOUD"]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-16'
-review_frequency: quarterly
-volatility: moderate
-tags: ["case-study","fiori","work-zone","routing","operations"]
-sources: ["SRC-CASE-010","SRC-CASE-011","SRC-TRBL-015","SRC-TRBL-029"]
----
-
 # Diagnosing a federated Fiori app after a catalog change
 
 ## Context
 
 > **Illustrative case, not a customer account:** A synthetic operations app still works in its SAP S/4HANA test launchpad. After the provider changes a catalog, one permitted user no longer sees it in SAP Build Work Zone, standard edition. A second user can launch the app but gets an error when reading a worklist.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -64,3 +47,5 @@ Confirm provider release, Work Zone product and content federation prerequisites
 - [Manage Content Providers (Cloud)](https://help.sap.com/docs/Launchpad_Service/8c8e1958338140699bd4811b37b82ece/3cf52387374d4f91892e48c5fc3c4a01.html) (SRC-CASE-011)
 - [Spaces and Pages in S/4HANA Cloud Public Edition](https://help.sap.com/docs/SAP_S4HANA_CLOUD/4fc8d03390c342da8a60f8ee387bca1a/f78a65b96121447e8b276c6dec94d637.html) (SRC-TRBL-015)
 - [SAP Gateway Error Log](https://help.sap.com/docs/SUPPORT_CONTENT/abapconn/3354079375.html) (SRC-TRBL-029)
+
+[Machine-readable metadata (YAML)](16-fiori-federation-operations.meta.yaml)

@@ -1,0 +1,33 @@
+id: SAP-SWE-DESIGN-001
+title: Design principles and modularisation for ABAP - packages, software components, package interfaces and layering
+domain: SWE
+type: module
+difficulty: advanced
+priority: P1
+prerequisites:
+  - SAP-ABAP-OO-001
+related_topics:
+  - SAP-SWE-TEST-001
+  - SAP-SWE-REVIEW-001
+  - SAP-SWE-REFACTOR-001
+  - SAP-SWE-DOCS-001
+  - SAP-DEVOPS-GIT-001
+  - SAP-DEVOPS-TRANSPORT-001
+  - SAP-ABAP-OO-001
+  - SAP-ABAP-CLEAN-001
+  - SAP-CC-WRAPPER-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Packages and package interfaces: all current releases; software components in the ABAP environment: current"
+clean_core_status: context_dependent
+verification_status: expert_judgment
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: stable
+estimated_hours: 8
+tags: [design-principles, modularisation, packages, package-interface, package-check, software-component, layering, solid, dependency-inversion, cohesion, coupling, domain-driven-design]
+aliases: [ABAP package concept, package encapsulation, ABAP architecture, structure package]
+sources: [SRC-ABAP-004, SRC-ABAP-006, SRC-DEVOPS-011, SRC-SEC-018]

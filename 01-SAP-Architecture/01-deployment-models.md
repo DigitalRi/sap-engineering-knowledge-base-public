@@ -1,43 +1,4 @@
----
-id: SAP-ARCH-DEPLOYMENT-001
-title: "SAP deployment models: S/4HANA on-premise, Private Edition (RISE), Public Edition (GROW), SAP Business AI Platform (formerly BTP) and ECC end of maintenance"
-domain: ARCH
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites: []
-related_topics:
-  - SAP-ARCH-RELEASES-001
-  - SAP-ARCH-EXTENSIONS-001
-  - SAP-ARCH-LANDSCAPE-001
-  - SAP-REL-MATRIX-001
-  - SAP-RADAR-OVERVIEW-001
-  - SAP-BTP-ACCOUNT-MODEL-001
-  - SAP-MIG-PATHS-001
-deployment_models: [ECC, S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT, BTP_CLOUD_FOUNDRY, BTP_KYMA]
-minimum_release: "SAP ERP 6.0 EhP8; SAP S/4HANA 2023; S/4HANA Cloud Public Edition 2602"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 8
-tags: [architecture, deployment, rise, grow, public-edition, private-edition, on-premise, btp, business-ai-platform, ecc, maintenance, extensibility]
-aliases: [deployment options, RISE with SAP, GROW with SAP, SAP Cloud ERP, SAP Cloud ERP Private, ECC end of maintenance, 2027 deadline]
-sources: [SRC-ARCH-001, SRC-ARCH-002, SRC-ARCH-003, SRC-ARCH-004, SRC-ARCH-005, SRC-ARCH-006, SRC-ARCH-007, SRC-ARCH-010, SRC-REL-001, SRC-REL-004, SRC-CC-001, SRC-CC-002, SRC-AI-002, SRC-RADAR-001, SRC-RADAR-002]
----
-
 # SAP deployment models and ECC end of maintenance
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
-| Market relevance | High - every S/4HANA project starts by choosing a deployment model, and the ECC 2027/2030 deadlines drive most ABAP work in 2026-2030 |
-| Future relevance | High - the deployment model decides which extension techniques you may use for the next decade |
-| Clean Core relevance | Context dependent - Public Edition enforces Level A; Private Edition and on-premise allow Levels A-D with governance |
-| Products and releases | SAP ERP 6.0 EhP6-8, SAP S/4HANA 2023/2025 (on-premise and Private Edition), S/4HANA Cloud Public Edition (2602, 2608), SAP Business AI Platform (formerly SAP BTP) |
-| Deployment models | ECC, on-premise, private cloud, public cloud, BTP ABAP environment, BTP Cloud Foundry, Kyma |
 
 > **Release note:** In 2026 SAP renamed SAP Business Technology Platform (BTP) to
 > **SAP Business AI Platform**, and the *SAP BTP ABAP environment* became *SAP Business
@@ -46,6 +7,10 @@ sources: [SRC-ARCH-001, SRC-ARCH-002, SRC-ARCH-003, SRC-ARCH-004, SRC-ARCH-005, 
 > the text says "BTP" where older documentation, job postings and certifications still do.
 
 ## 1. Executive summary
+
+**Applies to:** SAP ERP 6.0 EhP6-8, SAP S/4HANA 2023/2025 (on-premise and Private Edition), S/4HANA Cloud Public Edition (2602, 2608), SAP Business AI Platform (formerly SAP BTP)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 SAP sells its ERP in four shapes, and each shape fixes what an ABAP developer may do:
 
@@ -689,3 +654,17 @@ check (SRC-CC-002).
   mainstream maintenance for S/4HANA 2023 and 2025 (PAM); whether "SAP Cloud ERP" and
   "SAP Cloud ERP Private" have fully replaced the edition names in contracts.
 - Code: no example executed; labels as stated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
+| Market relevance | High - every S/4HANA project starts by choosing a deployment model, and the ECC 2027/2030 deadlines drive most ABAP work in 2026-2030 |
+| Future relevance | High - the deployment model decides which extension techniques you may use for the next decade |
+| Clean Core relevance | Context dependent - Public Edition enforces Level A; Private Edition and on-premise allow Levels A-D with governance |
+| Products and releases | SAP ERP 6.0 EhP6-8, SAP S/4HANA 2023/2025 (on-premise and Private Edition), S/4HANA Cloud Public Edition (2602, 2608), SAP Business AI Platform (formerly SAP BTP) |
+| Deployment models | ECC, on-premise, private cloud, public cloud, BTP ABAP environment, BTP Cloud Foundry, Kyma |
+
+[Machine-readable metadata (YAML)](01-deployment-models.meta.yaml)

@@ -1,0 +1,31 @@
+id: SAP-CASE-EVENT-DRIVEN-SHIPPING-HANDOFF-001
+title: Event-driven shipping handoff
+domain: CASE
+type: case-study
+difficulty: advanced
+priority: P1
+prerequisites:
+- SAP-INT-EVENTS-001
+- SAP-INT-PATTERNS-001
+- SAP-RAP-EVENTS-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- BTP_CLOUD_FOUNDRY
+- BTP_KYMA
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- case-study
+- cross-edition
+sources:
+- SRC-EDITION-005
+- SRC-INT-001
+- SRC-RAP-002

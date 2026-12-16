@@ -1,0 +1,18 @@
+id: SAP-CODE-ABAP-BOUNDARIES-001
+title: 'ABAP boundary examples: labels, currencies and optional values'
+domain: CODE
+type: guide
+difficulty: foundation
+priority: P1
+prerequisites: [SAP-CODE-ABAP-KATAS-001]
+deployment_models: [BTP_ABAP_ENVIRONMENT]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: requires_verification
+last_verified: '2026-12-16'
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 2
+tags: [abap, abap-cloud, abap-unit, examples, class-run, boundary-cases]
+aliases: [ABAP boundary katas, input boundaries, optional ABAP values]
+sources: [SRC-CODE-003-CLASSRUN-001, SRC-CODE-003-TABLES-002, SRC-ABAP-003, SRC-CODE-004-STRINGS-001, SRC-CODE-004-OPTIONAL-002, SRC-CODE-004-KEYS-003]

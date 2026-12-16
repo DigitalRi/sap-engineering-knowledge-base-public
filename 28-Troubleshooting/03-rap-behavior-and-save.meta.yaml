@@ -1,0 +1,19 @@
+id: SAP-TRBL-RAP-SAVE-001
+title: "RAP behavior, save and concurrency troubleshooting"
+domain: TRBL
+type: guide
+difficulty: intermediate
+priority: P1
+prerequisites: ["SAP-RAP-BEHAVIOR-001","SAP-RAP-EML-001"]
+related_topics: []
+deployment_models: ["S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD","S4HANA_PUBLIC_CLOUD","BTP_ABAP_ENVIRONMENT"]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-16
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 1
+tags: ["rap","eml","draft","etag","save-sequence"]
+aliases: ["RAP save failed","RAP action disabled","draft activation failed"]
+sources: ["SRC-TRBL-008","SRC-TRBL-009","SRC-TRBL-010","SRC-TRBL-011","SRC-RAP-006","SRC-RAP-015","SRC-ENH-014"]

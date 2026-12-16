@@ -1,18 +1,3 @@
----
-id: SAP-IDX-BTP-001
-title: "SAP Business Technology Platform"
-domain: IDX
-type: index
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-tags: [index, btp]
-sources: []
----
-
 # SAP Business Technology Platform
 
 BTP account model, runtimes (ABAP environment, Cloud Foundry, Kyma), services, destinations, security and cost awareness.
@@ -37,3 +22,5 @@ Status of each document is tracked in [PROJECT-STATUS.md](../PROJECT-STATUS.md).
 ## Related folders
 
 See the full map in the [README](../README.md) and the generated [INDEX.md](../INDEX.md).
+
+[Machine-readable metadata (YAML)](README.meta.yaml)

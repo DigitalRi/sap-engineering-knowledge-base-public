@@ -1,41 +1,10 @@
----
-id: SAP-CASE-PRIVATE-EDITION-PHASED-RAP-FACADE-001
-title: Private Edition phased RAP facade
-domain: CASE
-type: case-study
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-RAP-UNMANAGED-001
-- SAP-RAP-BEHAVIOR-001
-- SAP-CC-WRAPPER-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- case-study
-- cross-edition
-sources:
-- SRC-EDITION-003
-- SRC-EDITION-008
-- SRC-RAP-022
-- SRC-RAP-015
-- SRC-EDITION-004
----
-
 # Private Edition phased RAP facade
 
 ## Context
 
 > **Illustrative case, not a customer account:** An existing Private Edition service saves purchase requests. A team wants a RAP/Fiori experience without duplicating its business rule engine. No coordinates, hostnames or business data represent a live project.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -76,3 +45,5 @@ Target implementation type, release, auth/locking, commit ownership, legacy comm
 - [Implement a Wrapper for the Create Purchase Requisition (BAPI_PR_CREATE) function module](https://developers.sap.com/tutorials/abap-s4hanacloud-purchasereq-create-wrapper) (SRC-RAP-022)
 - [ABAP cheat sheet - ABAP for RAP: Entity Manipulation Language (ABAP EML)](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/08_EML_ABAP_for_RAP.md) (SRC-RAP-015)
 - [Developer Extensibility in SAP S/4HANA Cloud Public Edition](https://help.sap.com/docs/SAP_S4HANA_CLOUD/6aa39f1ac05441e5a23f484f31e477e7/657285a09f7148d894c27bb8e17827cf.html) (SRC-EDITION-004)
+
+[Machine-readable metadata (YAML)](04-private-edition-phased-rap-facade.meta.yaml)

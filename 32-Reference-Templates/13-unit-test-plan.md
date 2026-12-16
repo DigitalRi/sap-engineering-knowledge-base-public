@@ -1,22 +1,3 @@
----
-id: SAP-TMPL-UNIT-TEST-PLAN-001
-title: "Unit test plan template"
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-prerequisites: [SAP-ABAP-UNIT-001]
-deployment_models: [NOT_APPLICABLE]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, unit-testing]
-sources: [SRC-ABAP-003]
----
-
 # Unit test plan template
 
 Use this form for deterministic behavior of one unit. Doubles can isolate
@@ -56,3 +37,5 @@ the runner, test results and any skipped cases rather than a coverage number alo
 
 See [ABAP Unit and test doubles](../02-Modern-ABAP/04-abap-unit-and-test-doubles.md)
 and [SAP-samples ABAP Unit Tests](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/14_ABAP_Unit_Tests.md) (SRC-ABAP-003).
+
+[Machine-readable metadata (YAML)](13-unit-test-plan.meta.yaml)

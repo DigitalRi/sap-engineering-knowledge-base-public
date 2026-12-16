@@ -1,0 +1,33 @@
+id: SAP-EA-NFR-001
+title: "Non-functional requirements for SAP extensions: performance, scalability, availability, reliability, security, upgrade stability, operability and cost"
+domain: EA
+type: module
+difficulty: advanced
+priority: P1
+prerequisites:
+  - SAP-EA-ROLE-001
+  - SAP-ARCH-EXTENSIONS-001
+related_topics:
+  - SAP-EA-ROLE-001
+  - SAP-EA-ADR-001
+  - SAP-EA-FRAMEWORKS-001
+  - SAP-EA-STAKEHOLDERS-001
+  - SAP-PATTERN-CATALOGUE-001
+  - SAP-PATTERN-EXTENSION-001
+  - SAP-PATTERN-INTEGRATION-001
+  - SAP-PATTERN-DATA-001
+  - SAP-HANA-PUSHDOWN-001
+  - SAP-HANA-SQL-ANALYSIS-001
+  - SAP-CC-LEVELS-001
+  - SAP-INT-PATTERNS-001
+deployment_models: [S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT, BTP_CLOUD_FOUNDRY, BTP_KYMA]
+minimum_release: not applicable
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: moderate
+estimated_hours: 6
+tags: [nfr, non-functional-requirements, performance, scalability, availability, reliability, disaster-recovery, security, upgrade-stability, cost-optimization, operability]
+aliases: [NFR, quality attributes, quality requirements, -ilities]
+sources: [SRC-CC-001, SRC-CC-002, SRC-CC-006, SRC-PATTERN-001, SRC-PATTERN-002, SRC-PATTERN-014, SRC-HANA-001, SRC-HANA-006, SRC-EA-001]

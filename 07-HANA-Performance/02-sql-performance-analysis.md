@@ -1,56 +1,14 @@
----
-id: SAP-HANA-SQL-ANALYSIS-001
-title: SQL performance analysis for ABAP on SAP HANA
-domain: HANA
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-HANA-PUSHDOWN-001
-related_topics:
-  - SAP-CDS-CDC-001
-  - SAP-HANA-PUSHDOWN-001
-  - SAP-HANA-CDS-PERF-001
-  - SAP-HANA-AMDP-001
-  - SAP-ENH-DEBUGGER-001
-  - SAP-ENH-TRACES-001
-  - SAP-MIG-CUSTOM-CODE-001
-  - SAP-EA-NFR-001
-  - SAP-PATTERN-DATA-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Tool availability differs by deployment model; ADT SQL trace and Technical Monitoring Cockpit for ABAP Cloud"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 10
-tags: [hana, performance, st05, sat, sqlm, swlt, st12, planviz, explain-plan, sql-trace, abap-profiler, technical-monitoring-cockpit, abap-cloud]
-aliases: [SQL trace, ST05, ABAP runtime analysis, SAT, SQL Monitor, SQLM, SWLT, PlanViz, plan visualizer, SQL Analyzer, TMC]
-sources: [SRC-HANA-001, SRC-HANA-002, SRC-HANA-003, SRC-HANA-004, SRC-HANA-005, SRC-HANA-006, SRC-HANA-007, SRC-HANA-008]
----
-
 # SQL performance analysis for ABAP on SAP HANA
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 10 hours (at 10 h/week: 1 week) |
-| Market relevance | High - performance tuning is a core senior consultant skill |
-| Future relevance | High - tools move to ADT and cloud monitoring apps; the method stays |
-| Clean Core relevance | Not applicable - analysis tools do not change Clean Core levels |
-| Products and releases | S/4HANA on-premise and private cloud (full SAP GUI toolset); S/4HANA Cloud public and BTP ABAP environment (ADT and Fiori tools) |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
 
 ## 1. Executive summary
 
 Performance analysis follows one method regardless of tools: measure the whole request, find where time
 goes (ABAP, network, database), drill into the top consumers, understand why (plan, data volume, access
 pattern), fix, and measure again.
+
+**Applies to:** S/4HANA on-premise and private cloud (full SAP GUI toolset); S/4HANA Cloud public and BTP ABAP environment (ADT and Fiori tools)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 The tools differ by deployment model:
 
@@ -454,3 +412,17 @@ Technical Monitoring Cockpit and SQL Analyzer, ABAP Profiler, ABAP Cross Trace.
 - Not verified: SQLM and SWLT availability in private and public cloud; whether `CL_ABAP_RUNTIME` is
   released for cloud development; exact menu paths in ADT; schema names. Figures are SAP-reported, not
   measured here. No code was executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 10 hours (at 10 h/week: 1 week) |
+| Market relevance | High - performance tuning is a core senior consultant skill |
+| Future relevance | High - tools move to ADT and cloud monitoring apps; the method stays |
+| Clean Core relevance | Not applicable - analysis tools do not change Clean Core levels |
+| Products and releases | S/4HANA on-premise and private cloud (full SAP GUI toolset); S/4HANA Cloud public and BTP ABAP environment (ADT and Fiori tools) |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](02-sql-performance-analysis.meta.yaml)

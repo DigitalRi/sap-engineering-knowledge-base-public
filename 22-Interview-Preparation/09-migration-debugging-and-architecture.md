@@ -1,49 +1,10 @@
----
-id: SAP-INTV-MIGRATION-DEBUGGING-AND-ARCHITECTURE-001
-title: Migration debugging and architecture
-domain: INTV
-type: question-bank
-difficulty: mixed
-priority: P1
-prerequisites:
-- SAP-MIG-CUSTOM-CODE-001
-- SAP-CC-BROWNFIELD-001
-- SAP-ENH-RCA-001
-- SAP-ENH-TRACES-001
-- SAP-EA-ADR-001
-- SAP-EA-NFR-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- interview
-- question-bank
-sources:
-- SRC-MIG-002
-- SRC-PHASE-001
-- SRC-CC-002
-- SRC-ENH-008
-- SRC-ENH-001
-- SRC-EA-001
-- SRC-EA-008
----
-
 # Migration debugging and architecture
 
 ## How to use this set
 
 Answer against a named product/edition, deployment and target release when the scenario depends on them. Treat the model answers as reasoning guides, not proof of runtime or entitlement. For a follow-up, ask the candidate to name the smallest fixture, trace, target-system check or ADR that would prove the critical part of their answer. For Architect-level questions, also ask what would reverse the decision.
+
+**Jump to:** [Intermediate](#intermediate) · [Advanced](#advanced) · [Expert](#expert)
 
 ## Foundation
 
@@ -378,3 +339,5 @@ Answer against a named product/edition, deployment and target release when the s
 - [Troubleshooting Tools for RAP-based Apps (SAP Community topic page)](https://pages.community.sap.com/topics/abap-testing-analysis/troubleshooting) (SRC-ENH-001)
 - [Investigating the SAP Enterprise Architecture Methodology (SAP Learning, SAP Enterprise Architecture Framework foundation)](https://learning.sap.com/courses/sap-enterprise-architecture-framework-foundation-introduction/investigating-the-sap-enterprise-architecture-methodology) (SRC-EA-001)
 - [Architectural Decision Records (adr.github.io)](https://adr.github.io/) (SRC-EA-008)
+
+[Machine-readable metadata (YAML)](09-migration-debugging-and-architecture.meta.yaml)

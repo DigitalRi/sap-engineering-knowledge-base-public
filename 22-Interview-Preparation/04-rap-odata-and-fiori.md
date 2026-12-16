@@ -1,48 +1,10 @@
----
-id: SAP-INTV-RAP-ODATA-AND-FIORI-001
-title: RAP OData and Fiori
-domain: INTV
-type: question-bank
-difficulty: mixed
-priority: P1
-prerequisites:
-- SAP-RAP-MANAGED-001
-- SAP-RAP-UNMANAGED-001
-- SAP-RAP-DRAFT-001
-- SAP-RAP-ODATA-001
-- SAP-RAP-TESTING-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- interview
-- question-bank
-sources:
-- SRC-RAP-009
-- SRC-RAP-010
-- SRC-RAP-022
-- SRC-RAP-023
-- SRC-RAP-004
-- SRC-RAP-005
-- SRC-RAP-006
-- SRC-RAP-007
-- SRC-RAP-008
-- SRC-RAP-015
----
-
 # RAP OData and Fiori
 
 ## How to use this set
 
 Answer against a named product/edition, deployment and target release when the scenario depends on them. Treat the model answers as reasoning guides, not proof of runtime or entitlement. For a follow-up, ask the candidate to name the smallest fixture, trace, target-system check or ADR that would prove the critical part of their answer. For Architect-level questions, also ask what would reverse the decision.
+
+**Jump to:** [Intermediate](#intermediate) · [Advanced](#advanced) · [Expert](#expert)
 
 ## Foundation
 
@@ -379,3 +341,5 @@ Answer against a named product/edition, deployment and target release when the s
 - [Side Effects (RAP development guide)](https://help.sap.com/docs/abap-cloud/abap-rap/side-effects) (SRC-RAP-007)
 - [Test (RAP development guide), including Used Frameworks and Tools and managed scenario test examples](https://help.sap.com/docs/abap-cloud/abap-rap/test) (SRC-RAP-008)
 - [ABAP cheat sheet - ABAP for RAP: Entity Manipulation Language (ABAP EML)](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/08_EML_ABAP_for_RAP.md) (SRC-RAP-015)
+
+[Machine-readable metadata (YAML)](04-rap-odata-and-fiori.meta.yaml)

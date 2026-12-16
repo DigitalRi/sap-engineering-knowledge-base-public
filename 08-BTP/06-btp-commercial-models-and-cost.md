@@ -1,33 +1,3 @@
----
-id: SAP-BTP-COMMERCIAL-001
-title: "BTP commercial models and cost estimation: CPEA, BTPEA, Pay-As-You-Go, subscription, free tier"
-domain: BTP
-type: reference
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-BTP-ACCOUNT-MODEL-001
-related_topics:
-  - SAP-BTP-ACCOUNT-MODEL-001
-  - SAP-BTP-SERVICES-001
-  - SAP-BTP-EXTENSION-DECISION-001
-  - SAP-CLOUD-BTP-ABAP-001
-deployment_models:
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-  - BTP_KYMA
-minimum_release: "Commercial terms as documented on 2026-12-15"
-clean_core_status: not_applicable
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 2
-tags: [btp, commercial-model, cpea, btpea, pay-as-you-go, subscription, cloud-credits, free-tier, trial, discovery-center, estimator, cost-control, finops]
-aliases: [Cloud Platform Enterprise Agreement, BTP Enterprise Agreement, BTP pricing models, BTP free tier, BTP cost estimation]
-sources: [SRC-BTP-003, SRC-BTP-004, SRC-BTP-005, SRC-BTP-006, SRC-BTP-007, SRC-BTP-002, SRC-BTP-001]
----
-
 # BTP commercial models and cost estimation
 
 > **Technical restriction:** This document deliberately contains **no prices**.
@@ -144,3 +114,5 @@ tags.
 - Not verified: BTPEA versus CPEA detail; current trial quota numbers beyond
   those listed in SRC-BTP-006; whether HANA Cloud stop/start applies to every
   plan.
+
+[Machine-readable metadata (YAML)](06-btp-commercial-models-and-cost.meta.yaml)

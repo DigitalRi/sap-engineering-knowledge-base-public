@@ -1,40 +1,3 @@
----
-id: SAP-CAP-CDS-VS-ABAP-CDS-001
-title: "CAP CDS vs ABAP CDS: same name, different dialects"
-domain: CAP
-type: matrix
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-CDS-VIEW-ENTITIES-001
-  - SAP-CAP-OVERVIEW-001
-related_topics:
-  - SAP-CAP-OVERVIEW-001
-  - SAP-CAP-HANA-SERVICE-001
-  - SAP-CAP-RAP-DECISION-001
-  - SAP-CDS-VIEW-ENTITIES-001
-  - SAP-CDS-ASSOCIATIONS-001
-  - SAP-CDS-ANNOTATIONS-001
-  - SAP-CDS-DCL-001
-deployment_models:
-  - BTP_CLOUD_FOUNDRY
-  - BTP_KYMA
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "CAP @sap/cds 10.x; ABAP CDS view entities as of S/4HANA 2020 or higher"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: stable
-estimated_hours: 3
-tags: [cds, cap-cds, abap-cds, cdl, cql, csn, view-entity, associations, compositions, aspects, annotations, access-control, hdi, comparison]
-aliases: [CAP CDS vs ABAP CDS, CDS dialects, CDL vs DDL]
-sources: [SRC-CAP-002, SRC-CAP-003, SRC-CAP-005, SRC-CAP-009, SRC-CAP-011]
----
-
 # CAP CDS vs ABAP CDS: same name, different dialects
 
 ## 1. Summary
@@ -217,3 +180,5 @@ annotate CommitmentService.Commitments with @(restrict: [
   linked CDS modules of this knowledge base.
 - Not verified: the ABAP DCL example uses an invented authorisation object for
   illustration; neither snippet was activated or compiled.
+
+[Machine-readable metadata (YAML)](02-cap-cds-vs-abap-cds.meta.yaml)

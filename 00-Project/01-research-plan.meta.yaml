@@ -1,0 +1,16 @@
+id: SAP-PROJ-RESEARCH-PLAN-001
+title: Phase 1 research plan and scope validation
+domain: PROJ
+type: plan
+difficulty: mixed
+priority: n/a
+related_topics: [SAP-PROJ-SPECIFICATION-001, SAP-PROJ-CONTINUATION-001]
+deployment_models: [NOT_APPLICABLE]
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+tags: [research-plan, scope, methodology, governance]
+aliases: [phase 1, scope validation]
+sources: [SRC-CC-001, SRC-CC-002, SRC-AI-001]

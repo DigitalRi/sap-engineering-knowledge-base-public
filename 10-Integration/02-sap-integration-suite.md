@@ -1,57 +1,14 @@
----
-id: SAP-INT-SUITE-001
-title: "SAP Integration Suite capabilities and current naming: Cloud Integration, API Management, Event Mesh, advanced event mesh, Integration Advisor, Edge Integration Cell"
-domain: INT
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-INT-OVERVIEW-001
-related_topics:
-  - SAP-INT-OVERVIEW-001
-  - SAP-INT-EVENTS-001
-  - SAP-INT-PATTERNS-001
-  - SAP-INT-SECURITY-001
-  - SAP-INT-IDOC-RFC-001
-  - SAP-BTP-CONNECTIVITY-001
-  - SAP-BTP-SERVICES-001
-  - SAP-AI-MCP-001
-  - SAP-ARCH-LANDSCAPE-001
-deployment_models:
-  - BTP_CLOUD_FOUNDRY
-  - S4HANA_PUBLIC_CLOUD
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_ON_PREMISE
-  - ECC
-minimum_release: "SAP Integration Suite (cloud service, continuous delivery); SAP Learning course content version 2610 used for naming"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 8
-tags: [integration-suite, cloud-integration, cpi, api-management, event-mesh, advanced-event-mesh, integration-advisor, trading-partner-management, edge-integration-cell, open-connectors, migration-assessment, pi-po-migration, mcp-gateway, agent-gateway]
-aliases: [CPI, SAP Cloud Platform Integration, HCI, SAP Integration Suite, AEM, Edge Integration Cell, ISA-M, PI/PO migration]
-sources: [SRC-INT-001, SRC-INT-002, SRC-ARCH-010, SRC-ARCH-012, SRC-INT-009, SRC-INT-010]
----
-
 # SAP Integration Suite: capabilities and current naming
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 8 hours |
-| Market relevance | Very high - PI/PO migration and cloud integration projects create strong demand for Integration Suite skills |
-| Future relevance | High - SAP's strategic integration platform |
-| Clean Core relevance | Indirect: middleware keeps mappings and partner logic out of the ERP core |
-| Products and releases | SAP Integration Suite (cloud), Edge Integration Cell (customer-managed runtime) |
-| Deployment models | BTP (Cloud Foundry environment); integrates all S/4HANA editions and ECC |
 
 > **Release note:** At Sapphire 2026 SAP renamed SAP BTP to **SAP Business AI Platform** (SRC-ARCH-010).
 > Integration Suite is delivered as a service of that platform. Older material says "SAP BTP"; both names
 > refer to the same platform in this knowledge base.
 
 ## 1. Executive summary
+
+**Applies to:** SAP Integration Suite (cloud), Edge Integration Cell (customer-managed runtime)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 SAP Integration Suite is SAP's integration platform as a service. It bundles several **capabilities** that a
 customer activates in one tenant (SRC-INT-001):
@@ -460,3 +417,17 @@ developer portal for onboarding.
 - Not verified: current adapter scope on Edge Integration Cell, supported Kubernetes platforms, service plan
   limits, transport options, availability and licensing of MCP Gateway and Agent Gateway, Open Connectors
   connector count after the research date.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 8 hours |
+| Market relevance | Very high - PI/PO migration and cloud integration projects create strong demand for Integration Suite skills |
+| Future relevance | High - SAP's strategic integration platform |
+| Clean Core relevance | Indirect: middleware keeps mappings and partner logic out of the ERP core |
+| Products and releases | SAP Integration Suite (cloud), Edge Integration Cell (customer-managed runtime) |
+| Deployment models | BTP (Cloud Foundry environment); integrates all S/4HANA editions and ECC |
+
+[Machine-readable metadata (YAML)](02-sap-integration-suite.meta.yaml)

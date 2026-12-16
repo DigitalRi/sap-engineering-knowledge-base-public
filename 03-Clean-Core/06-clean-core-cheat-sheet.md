@@ -1,34 +1,3 @@
----
-id: SAP-CC-CHEATSHEET-001
-title: Clean core cheat sheet
-domain: CC
-type: reference
-difficulty: intermediate
-priority: P0
-prerequisites: []
-related_topics:
-  - SAP-CC-LEVELS-001
-  - SAP-CC-ATC-001
-  - SAP-CC-DECISIONS-001
-  - SAP-CC-WRAPPER-001
-  - SAP-CC-BROWNFIELD-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-  - ECC
-minimum_release: "Level concept: all supported S/4HANA releases; ATC variant per row below"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-tags: [clean-core, cheat-sheet, levels, atc, release-contracts, quick-reference]
-aliases: [clean core one-pager, clean core quick reference]
-sources: [SRC-CC-001, SRC-CC-002, SRC-CC-003, SRC-CC-006, SRC-CC-007, SRC-CC-008, SRC-CC-013, SRC-CC-014, SRC-CC-016, SRC-CC-017, SRC-CC-024]
----
-
 # Clean core cheat sheet
 
 One-page summary. Details and sources in the linked documents. Verify volatile facts (variants, Notes, releases) before use.
@@ -143,3 +112,5 @@ These Notes require an SAP for Me login; titles above paraphrase the citing sour
 - [Clean core decision trees](03-clean-core-decision-trees.md) (SAP-CC-DECISIONS-001)
 - [Wrapper pattern](04-wrapper-pattern.md) (SAP-CC-WRAPPER-001)
 - [Clean core brownfield remediation](05-clean-core-brownfield-remediation.md) (SAP-CC-BROWNFIELD-001)
+
+[Machine-readable metadata (YAML)](06-clean-core-cheat-sheet.meta.yaml)

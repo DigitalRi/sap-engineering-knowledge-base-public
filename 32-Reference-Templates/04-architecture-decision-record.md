@@ -1,20 +1,3 @@
----
-id: SAP-TMPL-ARCHITECTURE-DECISION-RECORD-001
-title: Architecture decision record template
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, adr, architecture, trade-offs]
-sources: [SRC-EA-008, SRC-SWE-002]
----
-
 # Architecture decision record template
 
 Record one decision and why it was made. Preserve the older record if a later
@@ -56,3 +39,5 @@ decision supersedes it.
 
 See [SAP ADRs](../19-Enterprise-Architecture/03-architecture-decision-records.md)
 and [RAP vs CAP](../25-Decision-Matrices/04-rap-vs-cap.md).
+
+[Machine-readable metadata (YAML)](04-architecture-decision-record.meta.yaml)

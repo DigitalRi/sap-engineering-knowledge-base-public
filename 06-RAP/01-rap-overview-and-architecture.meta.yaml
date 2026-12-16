@@ -1,0 +1,40 @@
+id: SAP-RAP-OVERVIEW-001
+title: RAP overview and architecture
+domain: RAP
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites:
+  - SAP-CLOUD-MODEL-001
+related_topics:
+  - SAP-RAP-MANAGED-001
+  - SAP-RAP-BEHAVIOR-001
+  - SAP-RAP-DRAFT-001
+  - SAP-RAP-EML-001
+  - SAP-RAP-UNMANAGED-001
+  - SAP-RAP-EVENTS-001
+  - SAP-RAP-ODATA-001
+  - SAP-RAP-PROJECTS-001
+  - SAP-RAP-TESTING-001
+  - SAP-CLOUD-MODEL-001
+  - SAP-BTP-RUNTIMES-001
+  - SAP-CAP-OVERVIEW-001
+  - SAP-CAP-RAP-DECISION-001
+  - SAP-ENH-DEBUGGER-001
+  - SAP-ENH-DUMPS-LOGS-001
+  - SAP-REPL-CATALOGUE-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "First managed RAP scenarios with ABAP Platform 7.54 (S/4HANA 1909); this module assumes S/4HANA 2022 or higher on-premise/Private Cloud, or BTP ABAP environment. Feature-by-release details: requires_verification"
+clean_core_status: level_a
+verification_status: documentation_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 6
+tags: [rap, business-object, bdef, behavior-pool, transactional-buffer, save-sequence, managed, unmanaged, architecture]
+aliases: [ABAP RESTful Application Programming Model, RAP architecture, RAP runtime phases, RAP save sequence]
+sources: [SRC-RAP-001, SRC-RAP-009, SRC-RAP-010, SRC-RAP-011, SRC-RAP-015, SRC-RAP-016, SRC-RAP-020, SRC-RAP-018, SRC-RAP-006, SRC-CC-001]

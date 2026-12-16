@@ -1,34 +1,3 @@
----
-id: SAP-DM-CLEAN-CORE-EXCEPTION-VS-ALTERNATIVE-001
-title: Clean Core exception vs alternative
-domain: DM
-type: matrix
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-CC-LEVELS-001
-- SAP-CC-ATC-001
-- SAP-CC-WRAPPER-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- decision-matrix
-- exception-alternative
-sources:
-- SRC-PHASE-001
-- SRC-CC-002
----
-
 # Clean Core exception vs alternative
 
 ## Scenario and assumptions
@@ -69,3 +38,5 @@ sources:
 
 - [Explaining Developer Extensibility](https://learning.sap.com/courses/practicing-clean-core-extensibility-for-sap-s-4hana-cloud/explaining-developer-extensibility_f2683861-d69e-4a59-9e3e-01e3cc20fb0f) (SRC-PHASE-001)
 - [ABAP test cockpit (ATC) recommendations for governance of clean core ABAP development](https://community.sap.com/t5/technology-blog-posts-by-sap/abap-test-cockpit-atc-recommendations-for-governance-of-clean-core-abap/ba-p/14186130) (SRC-CC-002)
+
+[Machine-readable metadata (YAML)](21-clean-core-exception-vs-alternative.meta.yaml)

@@ -1,25 +1,3 @@
----
-id: SAP-RADAR-METHOD-001
-title: "Technology radar method: how entries are placed, labelled, reviewed and retired"
-domain: RADAR
-type: guide
-difficulty: foundation
-priority: P1
-related_topics:
-  - SAP-RADAR-OVERVIEW-001
-  - SAP-REL-MATRIX-001
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: stable
-estimated_hours: 1
-tags: [technology-radar, method, governance, review-process, forecast, evidence]
-aliases: [radar process, how the radar works]
-sources: [SRC-REL-003, SRC-CC-001, SRC-AI-002]
----
-
 # Technology radar method
 
 This guide explains how the [Technology radar](01-technology-radar.md) (SAP-RADAR-OVERVIEW-001) is built and kept current. It also covers how the radar uses the [Release compatibility matrix](../36-Release-Compatibility/01-release-compatibility-matrix.md) (SAP-REL-MATRIX-001). Anyone changing [`metadata/technology-radar.json`](../metadata/technology-radar.json) should follow it.
@@ -142,3 +120,5 @@ Steps in words:
 | Verification status | Expert judgment (method) |
 | Last verified | 2026-12-15 |
 | Review frequency | Annual, or when the radar schema changes |
+
+[Machine-readable metadata (YAML)](02-radar-method.meta.yaml)

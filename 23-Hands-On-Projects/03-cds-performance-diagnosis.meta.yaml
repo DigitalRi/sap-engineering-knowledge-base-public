@@ -1,0 +1,30 @@
+id: SAP-PROJECT-CDS-PERFORMANCE-DIAGNOSIS-001
+title: CDS performance diagnosis
+domain: PROJECT
+type: project
+difficulty: intermediate
+priority: P1
+prerequisites:
+- SAP-HANA-SQL-ANALYSIS-001
+- SAP-HANA-CDS-PERF-001
+- SAP-CDS-ASSOCIATIONS-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: illustrative
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- hands-on
+- intermediate
+sources:
+- SRC-HANA-006
+- SRC-HANA-002
+- SRC-CDS-003
+- SRC-CDS-001
+estimated_hours: 10

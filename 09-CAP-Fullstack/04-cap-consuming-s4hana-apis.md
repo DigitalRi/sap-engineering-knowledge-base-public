@@ -1,52 +1,10 @@
----
-id: SAP-CAP-REMOTE-S4-001
-title: "Consuming S/4HANA APIs and events from CAP: remote services, SAP Cloud SDK, mocking and hybrid testing"
-domain: CAP
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-CAP-OVERVIEW-001
-  - SAP-BTP-CONNECTIVITY-001
-related_topics:
-  - SAP-CAP-OVERVIEW-001
-  - SAP-CAP-HANA-SERVICE-001
-  - SAP-CAP-RAP-DECISION-001
-  - SAP-BTP-CONNECTIVITY-001
-  - SAP-BTP-SERVICES-001
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-RAP-EVENTS-001
-deployment_models:
-  - BTP_CLOUD_FOUNDRY
-  - BTP_KYMA
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-minimum_release: "@sap/cds 10.x; SAP Cloud SDK JS 4.x / Java 5.x; S/4HANA with released OData APIs"
-clean_core_status: level_a
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 6
-tags: [cap, remote-services, cds-import, odata-v2, odata-v4, openapi, asyncapi, sap-cloud-sdk, destination, business-accelerator-hub, api-business-partner, mocking, hybrid-testing, events, s4hana-business-events, resilience, side-by-side]
-aliases: [CAP remote service, cds import, consuming S/4HANA from CAP, SAP Cloud SDK, CAP mock remote services]
-sources: [SRC-CAP-008, SRC-CAP-007, SRC-CAP-006, SRC-CAP-010, SRC-CAP-012, SRC-CAP-016, SRC-CAP-017, SRC-BTP-018, SRC-BTP-020, SRC-RAP-025]
----
-
 # Consuming S/4HANA APIs and events from CAP
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 6 hours |
-| Market relevance | Very high - this is the core of every CAP side-by-side extension |
-| Future relevance | High |
-| Clean Core relevance | Very high - only released APIs and events keep the extension Level A |
-| Products and releases | CAP remote services; SAP Cloud SDK for JavaScript 4.x (4.10.0 observed) and for Java 5.x (5.35.0 observed) (SRC-CAP-017, SRC-CAP-016) |
-| Deployment models | BTP Cloud Foundry, Kyma; S/4HANA any edition as back end |
-
 ## 1. Executive summary
+
+**Applies to:** CAP remote services; SAP Cloud SDK for JavaScript 4.x (4.10.0 observed) and for Java 5.x (5.35.0 observed) (SRC-CAP-017, SRC-CAP-016)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 CAP treats an external API exactly like a local service. The workflow
 (SRC-CAP-008):
@@ -473,3 +431,17 @@ SRC-RAP-025.
 - Not verified: field names of API_BUSINESS_PARTNER in the example; exact event
   names; whether the SRC-CAP-008 GitHub page mirrors the current capire page
   exactly.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 6 hours |
+| Market relevance | Very high - this is the core of every CAP side-by-side extension |
+| Future relevance | High |
+| Clean Core relevance | Very high - only released APIs and events keep the extension Level A |
+| Products and releases | CAP remote services; SAP Cloud SDK for JavaScript 4.x (4.10.0 observed) and for Java 5.x (5.35.0 observed) (SRC-CAP-017, SRC-CAP-016) |
+| Deployment models | BTP Cloud Foundry, Kyma; S/4HANA any edition as back end |
+
+[Machine-readable metadata (YAML)](04-cap-consuming-s4hana-apis.meta.yaml)

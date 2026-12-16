@@ -1,0 +1,37 @@
+id: SAP-REL-CROSS-EDITION-EVIDENCE-PLAYBOOK-001
+title: Cross-edition evidence playbook
+domain: REL
+type: guide
+difficulty: mixed
+priority: P1
+prerequisites:
+- SAP-ARCH-DEPLOYMENT-001
+- SAP-CLOUD-RELEASED-APIS-001
+- SAP-BTP-RUNTIMES-001
+- SAP-REL-MATRIX-001
+deployment_models:
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+- BTP_ABAP_ENVIRONMENT
+- BTP_CLOUD_FOUNDRY
+- BTP_KYMA
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- release-evidence
+- deployment
+- verification
+sources:
+- SRC-EDITION-001
+- SRC-EDITION-002
+- SRC-EDITION-003
+- SRC-EDITION-004
+- SRC-EDITION-005
+- SRC-EDITION-006
+- SRC-EDITION-008

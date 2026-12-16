@@ -1,51 +1,4 @@
----
-id: SAP-RETAIL-LANDSCAPE-001
-title: "S/4HANA Retail and S/4HANA for fashion and vertical business: product names, history and solution architecture"
-domain: RETAIL
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-ARCH-DEPLOYMENT-001
-  - SAP-CC-LEVELS-001
-related_topics:
-  - SAP-RETAIL-ARTICLE-001
-  - SAP-SCM-PROCESSES-001
-  - SAP-RETAIL-INTEGRATION-001
-  - SAP-RETAIL-FUTURE-001
-  - SAP-RETAIL-COOKBOOK-001
-  - SAP-IBP-INTEGRATION-001
-  - SAP-IBP-MODEL-001
-  - SAP-ARCH-LANDSCAPE-001
-  - SAP-ARCH-EXTENSIONS-001
-  - SAP-MIG-REMEDIATION-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-minimum_release: "S/4HANA for fashion and vertical business from 2017 (per SAP Learning); public edition retail, fashion and vertical business GA January 2025"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 5
-tags: [retail, fashion, vertical-business, s4hana, architecture, product-landscape, lo-rfm, afs, fms, public-cloud, private-cloud]
-aliases: [S/4HANA Retail, IS-Retail successor, S/4HANA Fashion, FVB, SAP Cloud ERP Private for fashion and vertical business, RFM]
-sources: [SRC-RETAIL-017, SRC-RETAIL-020, SRC-RETAIL-021, SRC-RETAIL-023, SRC-RETAIL-024, SRC-RETAIL-026, SRC-RETAIL-027, SRC-RETAIL-028, SRC-RETAIL-019]
----
-
 # S/4HANA Retail and S/4HANA for fashion and vertical business: product names, history and solution architecture
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced (functional breadth; little code) |
-| Estimated effort | 5 hours (at 10 h/week: half a week) |
-| Market relevance | High in retail and fashion companies; retail and fashion S/4HANA skills combined with ABAP are a niche with few specialists (expert judgment, no market sample for this niche) |
-| Future relevance | High - SAP extended the retail, fashion and vertical business scope to the public edition in 2025 and keeps shipping per-release highlights (SRC-RETAIL-023, SRC-RETAIL-026) |
-| Clean Core relevance | Context dependent - the public edition allows Level A only; private cloud and on-premise retail systems carry much classic code |
-| Products and releases | SAP S/4HANA Retail for merchandise management, SAP S/4HANA for fashion and vertical business (on-premise and SAP Cloud ERP Private), SAP S/4HANA Cloud Public Edition retail, fashion and vertical business (SAP Cloud ERP) |
-| Deployment models | On-premise, private cloud, public cloud |
 
 ## 1. Executive summary
 
@@ -54,6 +7,10 @@ solutions on ECC (IS-Retail, SAP Apparel and Footwear (AFS) and SAP Fashion Mana
 set of capabilities inside S/4HANA that are switched on by configuration and business functions.
 SAP Learning describes S/4HANA for fashion and vertical business as built on the SAP Retail solution
 architecture and covering "mill to till" processes (SRC-RETAIL-020).
+
+**Applies to:** SAP S/4HANA Retail for merchandise management, SAP S/4HANA for fashion and vertical business (on-premise and SAP Cloud ERP Private), SAP S/4HANA Cloud Public Edition retail, fashion and vertical business (SAP Cloud ERP)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 You can see this unity in the technical layer as well: the released objects for both retail and fashion
 sit under one application component hierarchy, `LO-RFM` (Retail and Fashion Management), in the
@@ -397,3 +354,17 @@ SAP-RETAIL-INTEGRATION-001, SAP-RETAIL-FUTURE-001, SAP-RETAIL-COOKBOOK-001, SAP-
 - Confidence: Medium (names and history from SAP Learning and SAP News; architecture is expert judgment)
 - Verified against: SRC-RETAIL-017, SRC-RETAIL-019, SRC-RETAIL-020, SRC-RETAIL-021, SRC-RETAIL-023, SRC-RETAIL-024
 - Not verified: exact business functions for retail activation; detailed content of the 2508 and 2602 highlights (titles only); no code executed.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced (functional breadth; little code) |
+| Estimated effort | 5 hours (at 10 h/week: half a week) |
+| Market relevance | High in retail and fashion companies; retail and fashion S/4HANA skills combined with ABAP are a niche with few specialists (expert judgment, no market sample for this niche) |
+| Future relevance | High - SAP extended the retail, fashion and vertical business scope to the public edition in 2025 and keeps shipping per-release highlights (SRC-RETAIL-023, SRC-RETAIL-026) |
+| Clean Core relevance | Context dependent - the public edition allows Level A only; private cloud and on-premise retail systems carry much classic code |
+| Products and releases | SAP S/4HANA Retail for merchandise management, SAP S/4HANA for fashion and vertical business (on-premise and SAP Cloud ERP Private), SAP S/4HANA Cloud Public Edition retail, fashion and vertical business (SAP Cloud ERP) |
+| Deployment models | On-premise, private cloud, public cloud |
+
+[Machine-readable metadata (YAML)](01-retail-fashion-product-landscape.meta.yaml)

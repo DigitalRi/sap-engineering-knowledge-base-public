@@ -1,0 +1,21 @@
+id: SAP-PROJ-PUBLIC-RELEASE-READINESS-CHECKLIST-001
+title: Public release readiness checklist
+domain: PROJ
+type: guide
+difficulty: mixed
+priority: P1
+prerequisites:
+- SAP-PROJ-CONTINUATION-001
+deployment_models:
+- NOT_APPLICABLE
+minimum_release: requires_verification
+clean_core_status: not_applicable
+verification_status: expert_judgment
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- publication
+- review
+- provenance
+sources: []

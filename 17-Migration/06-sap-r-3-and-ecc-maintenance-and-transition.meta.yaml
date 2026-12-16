@@ -1,0 +1,33 @@
+id: SAP-MIG-SAP-R-3-AND-ECC-MAINTENANCE-AND-TRANSITION-001
+title: SAP R/3 and ECC maintenance and transition
+domain: MIG
+type: guide
+difficulty: mixed
+priority: P1
+prerequisites:
+- SAP-ARCH-DEPLOYMENT-001
+- SAP-MIG-PATHS-001
+- SAP-MIG-CUSTOM-CODE-001
+deployment_models:
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- r3
+- r/3
+- ecc
+- legacy-abap
+- migration
+sources:
+- SRC-EDITION-009
+- SRC-EDITION-010
+- SRC-EDITION-011
+- SRC-EDITION-012
+- SRC-EDITION-013
+- SRC-EDITION-014

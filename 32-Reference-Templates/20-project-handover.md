@@ -1,22 +1,3 @@
----
-id: SAP-TMPL-PROJECT-HANDOVER-001
-title: "Project handover template"
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-prerequisites: [SAP-SWE-DOCS-001]
-deployment_models: [NOT_APPLICABLE]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, handover]
-sources: []
----
-
 # Project handover template
 
 Make the receiving team prove it can operate and recover the service.
@@ -52,3 +33,5 @@ Illustrative; no operating service or drills were verified.
 
 See [technical documentation and ADRs](../14-Software-Engineering/05-technical-documentation-and-adrs.md)
 and [secrets, privacy and audit logging](../16-Security/05-secrets-privacy-and-audit-logging.md).
+
+[Machine-readable metadata (YAML)](20-project-handover.meta.yaml)

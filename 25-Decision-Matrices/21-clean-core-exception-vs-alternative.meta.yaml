@@ -1,0 +1,28 @@
+id: SAP-DM-CLEAN-CORE-EXCEPTION-VS-ALTERNATIVE-001
+title: Clean Core exception vs alternative
+domain: DM
+type: matrix
+difficulty: advanced
+priority: P1
+prerequisites:
+- SAP-CC-LEVELS-001
+- SAP-CC-ATC-001
+- SAP-CC-WRAPPER-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- decision-matrix
+- exception-alternative
+sources:
+- SRC-PHASE-001
+- SRC-CC-002

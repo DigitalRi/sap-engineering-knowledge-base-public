@@ -1,0 +1,30 @@
+id: SAP-DM-RELEASED-API-VS-WRAPPER-VS-REDESIGN-001
+title: Released API vs wrapper vs redesign
+domain: DM
+type: matrix
+difficulty: advanced
+priority: P1
+prerequisites:
+- SAP-CLOUD-RELEASED-APIS-001
+- SAP-CC-WRAPPER-001
+- SAP-CC-LEVELS-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- decision-matrix
+- api-wrapper-redesign
+sources:
+- SRC-CLOUD-001
+- SRC-CLOUD-002
+- SRC-PHASE-001
+- SRC-CC-002

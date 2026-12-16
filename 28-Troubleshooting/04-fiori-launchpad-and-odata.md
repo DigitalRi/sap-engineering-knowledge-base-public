@@ -1,25 +1,3 @@
----
-id: SAP-TRBL-FIORI-ODATA-001
-title: "Fiori launchpad, metadata and OData troubleshooting"
-domain: TRBL
-type: guide
-difficulty: intermediate
-priority: P1
-prerequisites: ["SAP-RAP-ODATA-001","SAP-SEC-AUTH-001"]
-related_topics: []
-deployment_models: ["S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD","S4HANA_PUBLIC_CLOUD","BTP_ABAP_ENVIRONMENT","BTP_CLOUD_FOUNDRY"]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-16
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 1
-tags: ["fiori","launchpad","odata","ui5","target-mapping","annotations"]
-aliases: ["Fiori tile missing","cannot resolve navigation target","Fiori metadata mismatch"]
-sources: ["SRC-TRBL-012","SRC-TRBL-013","SRC-TRBL-014","SRC-TRBL-015","SRC-TRBL-026","SRC-TRBL-027","SRC-TRBL-029","SRC-RAP-006","SRC-ENH-001"]
----
-
 # Fiori launchpad, metadata and OData troubleshooting
 
 Identify which surface fails: launchpad routing, app bootstrap, service metadata or a specific business request. Capture the URL path and status without query secrets, personal data, tokens or cookies. Compare the deployed app and service in the same edition and landscape.
@@ -63,3 +41,5 @@ See [RAP service bindings and Fiori elements](../06-RAP/08-odata-v4-and-fiori-el
 - SRC-TRBL-029: [SAP Gateway Error Log](https://help.sap.com/docs/SUPPORT_CONTENT/abapconn/3354079375.html)
 - SRC-RAP-006: [Service Binding (RAP development guide)](https://help.sap.com/docs/abap-cloud/abap-rap/service-binding)
 - SRC-ENH-001: [Troubleshooting Tools for RAP-based Apps (SAP Community topic page)](https://pages.community.sap.com/topics/abap-testing-analysis/troubleshooting)
+
+[Machine-readable metadata (YAML)](04-fiori-launchpad-and-odata.meta.yaml)

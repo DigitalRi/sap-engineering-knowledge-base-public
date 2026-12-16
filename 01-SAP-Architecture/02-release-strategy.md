@@ -1,47 +1,10 @@
----
-id: SAP-ARCH-RELEASES-001
-title: "SAP release strategy: S/4HANA releases and feature packs, Public Edition and ABAP environment cycles, and what they mean for developers"
-domain: ARCH
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites: [SAP-ARCH-DEPLOYMENT-001]
-related_topics:
-  - SAP-ARCH-DEPLOYMENT-001
-  - SAP-ARCH-EXTENSIONS-001
-  - SAP-ARCH-LANDSCAPE-001
-  - SAP-REL-MATRIX-001
-  - SAP-RADAR-OVERVIEW-001
-  - SAP-DATA-BW-001
-  - SAP-RETAIL-FUTURE-001
-  - SAP-MIG-PATHS-001
-  - SAP-MIG-CUSTOM-CODE-001
-deployment_models: [S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT]
-minimum_release: "SAP S/4HANA 2023; S/4HANA Cloud Public Edition 2602; ABAP environment 2611"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 6
-tags: [architecture, release-strategy, feature-pack, fps, maintenance, public-edition, abap-environment, upgrade, roadmap]
-aliases: [release cadence, FPS, feature package stack, 2-year release cycle, "2602", "2608", "2611", S/4HANA 2027]
-sources: [SRC-ARCH-003, SRC-ARCH-004, SRC-ARCH-005, SRC-ARCH-006, SRC-ARCH-010, SRC-ARCH-011, SRC-REL-001, SRC-REL-002, SRC-REL-003, SRC-REL-004, SRC-REL-005, SRC-REL-006, SRC-CC-002]
----
-
 # SAP release strategy and what it means for developers
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 6 hours (at 10 h/week: under 1 week) |
-| Market relevance | High - every project plan, upgrade and feature availability question depends on it |
-| Future relevance | High - the gap between cloud and on-premise feature timing shapes skills and architecture |
-| Clean Core relevance | Context dependent - upgrade stability is the purpose of clean core |
-| Products and releases | S/4HANA 2023, 2025 (next planned 2027); Public Edition 2602, 2608 (next planned 2702); ABAP environment 2608, 2611 (next planned 2702) |
-| Deployment models | On-premise, Private Edition, Public Edition, ABAP environment |
-
 ## 1. Executive summary
+
+**Applies to:** S/4HANA 2023, 2025 (next planned 2027); Public Edition 2602, 2608 (next planned 2702); ABAP environment 2608, 2611 (next planned 2702)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 SAP ships ABAP-based ERP features on three calendars:
 
@@ -481,3 +444,17 @@ side-by-side on the ABAP environment.
 - Not verified: exact maintenance end dates per release (PAM, Note 2900388); GA date of
   S/4HANA 2027; whether every 2611 roadmap item shipped in 2611.
 - Code: no example executed.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 6 hours (at 10 h/week: under 1 week) |
+| Market relevance | High - every project plan, upgrade and feature availability question depends on it |
+| Future relevance | High - the gap between cloud and on-premise feature timing shapes skills and architecture |
+| Clean Core relevance | Context dependent - upgrade stability is the purpose of clean core |
+| Products and releases | S/4HANA 2023, 2025 (next planned 2027); Public Edition 2602, 2608 (next planned 2702); ABAP environment 2608, 2611 (next planned 2702) |
+| Deployment models | On-premise, Private Edition, Public Edition, ABAP environment |
+
+[Machine-readable metadata (YAML)](02-release-strategy.meta.yaml)

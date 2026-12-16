@@ -1,0 +1,15 @@
+id: SAP-TMPL-LEARNING-MODULE-001
+title: Learning module template
+domain: TMPL
+type: template
+difficulty: foundation
+priority: n/a
+deployment_models: [NOT_APPLICABLE]
+clean_core_status: not_applicable
+verification_status: expert_judgment
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: stable
+tags: [template, authoring]
+aliases: [module template]
+sources: []

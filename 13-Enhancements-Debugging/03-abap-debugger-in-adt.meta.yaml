@@ -1,0 +1,33 @@
+id: SAP-ENH-DEBUGGER-001
+title: The ABAP Debugger in ADT - Breakpoints, Watchpoints, External, Update, Background, RAP, CDS and AMDP Debugging
+domain: ENH
+type: module
+difficulty: intermediate
+priority: P1
+prerequisites: []
+related_topics:
+  - SAP-ENH-FINDING-001
+  - SAP-ENH-TRACES-001
+  - SAP-ENH-DUMPS-LOGS-001
+  - SAP-ENH-RCA-001
+  - SAP-ENH-CATALOGUE-001
+  - SAP-HANA-AMDP-001
+  - SAP-HANA-SQL-ANALYSIS-001
+  - SAP-RAP-OVERVIEW-001
+  - SAP-CLOUD-TOOLING-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+  - ECC
+minimum_release: "ADT debugger: any ADT-enabled AS ABAP. Background job debugging from SM37: SAP_BASIS 7.55 (SRC-ENH-006). Dynamic logpoints: on-premise only."
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: moderate
+estimated_hours: 8
+tags: [debugging, adt, debugger, breakpoint, watchpoint, conditional-breakpoint, external-debugging, update-debugging, background-job, rfc, odata, rap, cds, amdp, call-stack]
+aliases: [ABAP debugger, ADT debugger, debug OData, debug RAP, debug update task, debug background job, breakpoint does not stop, external breakpoint]
+sources: [SRC-ENH-001, SRC-ENH-004, SRC-ENH-006, SRC-ENH-007, SRC-ENH-008, SRC-ENH-013, SRC-HANA-001]

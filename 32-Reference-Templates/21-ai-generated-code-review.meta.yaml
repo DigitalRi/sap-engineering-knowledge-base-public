@@ -1,0 +1,16 @@
+id: SAP-TMPL-AI-GENERATED-CODE-REVIEW-001
+title: "AI-generated code review template"
+domain: TMPL
+type: template
+difficulty: intermediate
+priority: n/a
+prerequisites: [SAP-AI-GOVERNANCE-001]
+deployment_models: [NOT_APPLICABLE]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: expert_judgment
+last_verified: '2026-12-16'
+review_frequency: annual
+volatility: stable
+tags: [template, ai-review]
+sources: [SRC-AI-005, SRC-EDITION-001, SRC-CC-002]

@@ -1,0 +1,18 @@
+id: SAP-CAREER-DATA-001
+title: "Job postings sample: data dictionary"
+domain: CAREER
+type: reference
+difficulty: foundation
+priority: n/a
+related_topics:
+  - SAP-CAREER-METHOD-001
+  - SAP-CAREER-DEMAND-001
+deployment_models: [NOT_APPLICABLE]
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+tags: [career, job-market, dataset, csv, data-dictionary]
+aliases: [job postings CSV, market sample data]
+sources: [SRC-MKT-014, SRC-MKT-015, SRC-MKT-016, SRC-MKT-017]

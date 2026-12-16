@@ -1,0 +1,33 @@
+id: SAP-CASE-R-3-WAREHOUSE-CLOSE-TO-S-4HANA-001
+title: R/3 warehouse close to S/4HANA
+domain: CASE
+type: case-study
+difficulty: advanced
+priority: P1
+prerequisites:
+- SAP-MIG-SAP-R-3-AND-ECC-MAINTENANCE-AND-TRANSITION-001
+- SAP-MIG-PATHS-001
+- SAP-INT-IDOC-RFC-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- case-study
+- cross-edition
+sources:
+- SRC-EDITION-009
+- SRC-EDITION-010
+- SRC-EDITION-011
+- SRC-EDITION-012
+- SRC-EDITION-014
+- SRC-MIG-003
+- SRC-EDITION-004

@@ -94,11 +94,15 @@ Work is staged as seven review checkpoints on the continuation branch.
 
 - Audited 266 embedded Mermaid diagrams and the generated dependency graph. Diagrams with HTML labels now use native SVG text, and the quadrant and Gantt charts were adjusted for label fit. See the [local browser audit](CONTRIBUTING.md#9-diagrams).
 
-## Reader-first layout pilot
+## Reader-first guide layout
 
-- [CDS view entities](05-CDS/01-cds-view-entities.md) opens with a takeaway,
-  release scope, diagram and syntax sketch. Its metadata remains indexed;
-  other modules keep their existing layout pending review.
+- All 288 indexed guide pages now open on the article, not GitHub's
+  metadata tables. The [CDS preview](05-CDS/01-cds-view-entities.md) is the
+  model for long technical modules. Optional details move down; long
+  articles link to examples and decision sections near the top.
+- IDs, source references, release metadata and verification dates are
+  preserved in adjacent YAML files. The validators, indexes and local
+  docs build use the same schema.
 
 ## Known gaps and risks
 

@@ -1,0 +1,33 @@
+id: SAP-SEC-AUTH-001
+title: ABAP authorization concept - authorization objects, roles, AUTHORITY-CHECK, and the ABAP Cloud IAM model
+domain: SEC
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites:
+  - SAP-ABAP-OO-001
+related_topics:
+  - SAP-SEC-CODING-001
+  - SAP-SEC-CVA-001
+  - SAP-SEC-BTP-001
+  - SAP-SEC-SECRETS-001
+  - SAP-CDS-DCL-001
+  - SAP-RAP-BEHAVIOR-001
+  - SAP-CLOUD-ONPREM-001
+  - SAP-SWE-TEST-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "AUTHORITY-CHECK: all releases; CDS access control: 7.40 SP10+; IAM apps and business catalogs: ABAP environment and S/4HANA Cloud (ADT 2.96+ for the tutorial flow)"
+clean_core_status: context_dependent
+verification_status: documentation_verified
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: stable
+estimated_hours: 12
+tags: [authorization, authority-check, pfcg, su24, su53, authorization-object, actvt, iam-app, business-catalog, business-role, restriction-type, least-privilege, cds-access-control, rap-authorization]
+aliases: [SAP authorization concept, PFCG roles, IAM app, Identity and Access Management in ABAP Cloud]
+sources: [SRC-SEC-010, SRC-SEC-011, SRC-SEC-012, SRC-SEC-014, SRC-SEC-017, SRC-CDS-005]

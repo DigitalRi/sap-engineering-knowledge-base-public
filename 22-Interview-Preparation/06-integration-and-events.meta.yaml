@@ -1,0 +1,36 @@
+id: SAP-INTV-INTEGRATION-AND-EVENTS-001
+title: Integration and events
+domain: INTV
+type: question-bank
+difficulty: mixed
+priority: P1
+prerequisites:
+- SAP-INT-OVERVIEW-001
+- SAP-INT-EVENTS-001
+- SAP-INT-PATTERNS-001
+- SAP-INT-IDOC-RFC-001
+- SAP-INT-SECURITY-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- BTP_CLOUD_FOUNDRY
+- BTP_KYMA
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- interview
+- question-bank
+sources:
+- SRC-INT-001
+- SRC-INT-002
+- SRC-PHASE-001
+- SRC-CC-002
+- SRC-INT-003
+- SRC-INT-006

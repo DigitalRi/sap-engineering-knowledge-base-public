@@ -1,55 +1,12 @@
----
-id: SAP-DATA-DATASPHERE-001
-title: "SAP Datasphere and SAP HANA Cloud: spaces, semantic modeling, replication and transformation flows, catalog, governance, quality and lineage"
-domain: DATA
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-DATA-BDC-001
-related_topics:
-  - SAP-DATA-BDC-001
-  - SAP-DATA-REPLICATION-001
-  - SAP-DATA-BW-001
-  - SAP-DATA-SAC-001
-  - SAP-DATA-EMBEDDED-001
-  - SAP-CDS-ANALYTICS-001
-  - SAP-CDS-CDC-001
-  - SAP-HANA-PUSHDOWN-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - ECC
-  - BTP_CLOUD_FOUNDRY
-minimum_release: "SAP Datasphere (SaaS, continuous delivery); standalone or as part of SAP Business Data Cloud"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 8
-tags: [datasphere, hana-cloud, spaces, semantic-modeling, analytic-model, replication-flow, transformation-flow, federation, catalog, data-governance, data-quality, data-lineage, data-marketplace, business-data-fabric]
-aliases: [SAP Datasphere, SAP Data Warehouse Cloud, DWC, HANA Cloud, analytic model, transformation flow, data catalog]
-sources: [SRC-DATA-001, SRC-DATA-004, SRC-DATA-005, SRC-DATA-006, SRC-CDS-010, SRC-CDS-018]
----
-
 # SAP Datasphere and SAP HANA Cloud
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 8 hours |
-| Market relevance | High - central data layer in SAP analytics and in BDC |
-| Future relevance | High |
-| Clean Core relevance | Moves analytics modelling and data persistence out of the ERP |
-| Products | SAP Datasphere (formerly SAP Data Warehouse Cloud), SAP HANA Cloud |
 
 ## 1. Executive summary
 
 **SAP Datasphere** is SAP's cloud data management service. It was previously called SAP Data Warehouse Cloud.
 It is available **standalone** and as a **core component of SAP Business Data Cloud** (SRC-DATA-001,
 SRC-DATA-004). It runs on **SAP HANA Cloud**, which provides in-memory storage and a data lake.
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 Main building blocks:
 
@@ -345,3 +302,16 @@ model.
 - Confidence: Medium.
 - Not verified: Spark compute availability per tenant; data quality features; catalog crawling of external systems;
   remote table replication positioning; SQL service container prerequisites; capacity unit model.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 8 hours |
+| Market relevance | High - central data layer in SAP analytics and in BDC |
+| Future relevance | High |
+| Clean Core relevance | Moves analytics modelling and data persistence out of the ERP |
+| Products | SAP Datasphere (formerly SAP Data Warehouse Cloud), SAP HANA Cloud |
+
+[Machine-readable metadata (YAML)](02-sap-datasphere.meta.yaml)

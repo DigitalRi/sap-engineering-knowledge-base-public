@@ -1,22 +1,3 @@
----
-id: SAP-TMPL-TECHNICAL-DEBT-REGISTER-001
-title: "Technical debt register template"
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-prerequisites: [SAP-CC-BROWNFIELD-001]
-deployment_models: [NOT_APPLICABLE]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, technical-debt]
-sources: [SRC-CC-002]
----
-
 # Technical debt register template
 
 Keep the register for deliberate compromises or known structural problems.
@@ -52,3 +33,5 @@ shows the consequence is removed or a revised acceptance has a real owner.
 
 See [Clean Core brownfield remediation](../03-Clean-Core/05-clean-core-brownfield-remediation.md)
 and [SAP ATC governance recommendations](https://community.sap.com/t5/technology-blog-posts-by-sap/abap-test-cockpit-atc-recommendations-for-governance-of-clean-core-abap/ba-p/14186130) (SRC-CC-002).
+
+[Machine-readable metadata (YAML)](17-technical-debt-register.meta.yaml)

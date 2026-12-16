@@ -1,58 +1,10 @@
----
-id: SAP-RAP-ODATA-001
-title: Services, OData V4 and SAP Fiori elements for RAP
-domain: RAP
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-RAP-MANAGED-001
-  - SAP-CDS-ANNOTATIONS-001
-related_topics:
-  - SAP-RAP-OVERVIEW-001
-  - SAP-RAP-MANAGED-001
-  - SAP-RAP-BEHAVIOR-001
-  - SAP-RAP-DRAFT-001
-  - SAP-RAP-EVENTS-001
-  - SAP-RAP-PROJECTS-001
-  - SAP-RAP-TESTING-001
-  - SAP-RAP-EML-001
-  - SAP-RAP-UNMANAGED-001
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-CAP-UI5-FIORI-001
-  - SAP-INT-OVERVIEW-001
-  - SAP-INT-API-CONSUMPTION-001
-  - SAP-DATA-SAC-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "OData V4 service bindings for RAP: requires_verification per on-premise release; this module assumes S/4HANA 2022+ or BTP ABAP environment"
-clean_core_status: level_a
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 8
-tags: [rap, odata, odata-v4, odata-v2, service-definition, service-binding, fiori-elements, ui-annotations, metadata-extension, list-report, object-page, value-help, web-api]
-aliases: [RAP service binding, RAP OData V4, Fiori elements preview, UI annotations, metadata extension]
-sources: [SRC-RAP-006, SRC-RAP-007, SRC-RAP-001, SRC-RAP-018, SRC-RAP-019, SRC-RAP-016]
----
-
 # Services, OData V4 and SAP Fiori elements for RAP
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
-| Market relevance | High - every RAP project ends in a service binding; Fiori elements is SAP's default UI technology for transactional apps. |
-| Future relevance | High - OData V4 is SAP's recommended protocol for RAP services (SRC-RAP-006). |
-| Clean Core relevance | Level A - services and annotations are part of the ABAP Cloud model. |
-| Products and releases | S/4HANA 2022+, S/4HANA Cloud Public Edition, BTP ABAP environment |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
-
 ## 1. Executive summary
+
+**Applies to:** S/4HANA 2022+, S/4HANA Cloud Public Edition, BTP ABAP environment
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 A RAP business object becomes usable from outside ABAP through a
 **business service**: a **service definition** lists the projection
@@ -631,3 +583,17 @@ definition on the same BO; the same BO can be exposed through V2 and V4
 | Confidence | High for service binding facts (SAP Help read in full); medium for UI annotation details (common usage, not checked against the annotation reference in this session) |
 | Verified against | SRC-RAP-006, SRC-RAP-007, SRC-RAP-001 |
 | Not verified | Exact UI annotation syntax and value help view names; OData V4 URL pattern per release; Fiori tools deployment steps; minimum on-premise release for OData V4 RAP bindings. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
+| Market relevance | High - every RAP project ends in a service binding; Fiori elements is SAP's default UI technology for transactional apps. |
+| Future relevance | High - OData V4 is SAP's recommended protocol for RAP services (SRC-RAP-006). |
+| Clean Core relevance | Level A - services and annotations are part of the ABAP Cloud model. |
+| Products and releases | S/4HANA 2022+, S/4HANA Cloud Public Edition, BTP ABAP environment |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](08-odata-v4-and-fiori-elements.meta.yaml)

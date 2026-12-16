@@ -1,50 +1,4 @@
----
-id: SAP-ARCH-LANDSCAPE-001
-title: "SAP landscape overview: S/4HANA, SAP Business AI Platform (formerly BTP), Integration Suite, Business Data Cloud and Datasphere, SAP Build and Joule"
-domain: ARCH
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites: [SAP-ARCH-DEPLOYMENT-001]
-related_topics:
-  - SAP-ARCH-DEPLOYMENT-001
-  - SAP-ARCH-RELEASES-001
-  - SAP-ARCH-EXTENSIONS-001
-  - SAP-RADAR-OVERVIEW-001
-  - SAP-BTP-ACCOUNT-MODEL-001
-  - SAP-BTP-CONNECTIVITY-001
-  - SAP-INT-OVERVIEW-001
-  - SAP-INT-SUITE-001
-  - SAP-DATA-BDC-001
-  - SAP-RETAIL-LANDSCAPE-001
-  - SAP-IBP-INTEGRATION-001
-  - SAP-DEVOPS-TRANSPORT-001
-  - SAP-EA-ROLE-001
-  - SAP-EA-FRAMEWORKS-001
-deployment_models: [S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT, BTP_CLOUD_FOUNDRY, BTP_KYMA]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 4
-tags: [architecture, landscape, business-ai-platform, btp, integration-suite, business-data-cloud, datasphere, sap-build, joule, ai, business-suite]
-aliases: [SAP Business Suite landscape, BTP landscape, BAIP, SAP Business AI Platform, intelligent enterprise map]
-sources: [SRC-ARCH-007, SRC-ARCH-008, SRC-ARCH-009, SRC-ARCH-010, SRC-ARCH-012, SRC-REL-004, SRC-REL-006, SRC-REL-007, SRC-AI-001, SRC-AI-002, SRC-CC-002, SRC-RADAR-003]
----
-
 # SAP landscape overview
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 4 hours |
-| Market relevance | High - architects and senior consultants are expected to place S/4HANA in this picture |
-| Future relevance | High - SAP's AI and data strategy is built on these components |
-| Clean Core relevance | Context dependent - the platform is where Level A side-by-side extensions live |
-| Products and releases | SAP Cloud ERP (S/4HANA editions), SAP Business AI Platform, Integration Suite, Business Data Cloud, SAP Build, Joule (state as of 2026-12-15) |
-| Deployment models | All S/4HANA editions plus platform runtimes |
 
 > **Forecast / volatility warning:** Product names and bundles in this area changed
 > several times between 2023 and 2026 (BTP became SAP Business AI Platform in 2026;
@@ -53,6 +7,10 @@ sources: [SRC-ARCH-007, SRC-ARCH-008, SRC-ARCH-009, SRC-ARCH-010, SRC-ARCH-012, 
 > SAP announcements, not delivered features.
 
 ## 1. Executive summary
+
+**Applies to:** SAP Cloud ERP (S/4HANA editions), SAP Business AI Platform, Integration Suite, Business Data Cloud, SAP Build, Joule (state as of 2026-12-15)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 From an ABAP developer's point of view, the SAP landscape in late 2026 has five layers:
 
@@ -375,3 +333,17 @@ third-party agentic IDEs, orchestrators and LLMs side-by-side (SRC-AI-001).
   SRC-REL-006, SRC-REL-007.
 - Not verified: current GA state of Joule Studio and Integration Suite items announced for
   Q2-Q4 2026; exact BDC component composition.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 4 hours |
+| Market relevance | High - architects and senior consultants are expected to place S/4HANA in this picture |
+| Future relevance | High - SAP's AI and data strategy is built on these components |
+| Clean Core relevance | Context dependent - the platform is where Level A side-by-side extensions live |
+| Products and releases | SAP Cloud ERP (S/4HANA editions), SAP Business AI Platform, Integration Suite, Business Data Cloud, SAP Build, Joule (state as of 2026-12-15) |
+| Deployment models | All S/4HANA editions plus platform runtimes |
+
+[Machine-readable metadata (YAML)](04-landscape-overview.meta.yaml)

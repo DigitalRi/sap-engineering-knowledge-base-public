@@ -1,43 +1,10 @@
----
-id: SAP-CERT-ROADMAP-001
-title: "SAP certification roadmap for the ABAP-to-architect path (December 2026)"
-domain: CERT
-type: plan
-difficulty: mixed
-priority: P2
-related_topics:
-  - SAP-CERT-CABAPD-001
-  - SAP-CERT-PRACTICE-001
-  - SAP-CAREER-PATHS-001
-  - SAP-CAREER-DEMAND-001
-  - SAP-EA-ROLE-001
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 1
-tags: [certification, c-abapd, abap-cloud, generative-ai, solution-architect, learning-hub, stay-certified, practical-exam]
-aliases: [SAP certification plan, which SAP certification, C_ABAPD roadmap]
-sources: [SRC-CERT-001, SRC-CERT-002, SRC-CERT-003, SRC-CERT-004, SRC-CERT-005, SRC-CERT-006, SRC-CERT-007, SRC-CERT-008, SRC-CERT-009, SRC-MKT-001]
----
-
 # SAP certification roadmap for the ABAP-to-architect path (December 2026)
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Mixed |
-| Estimated effort | 1 hour to read; each exam 6 to 12 weeks of preparation (judgment) |
-| Market relevance | Medium - only 6 percent of sampled postings mention certification ([02-skill-demand-analysis.md](../20-Career-Market-Research/02-skill-demand-analysis.md)) |
-| Future relevance | Medium - SAP is moving all exams to practical formats, which makes them a stronger skill signal |
-| Clean Core relevance | The ABAP Cloud exam covers clean core extensibility through its learning journey |
-| Products and releases | ABAP Cloud (SAP BTP ABAP environment, S/4HANA 2020 or later per course description), SAP generative AI hub, SAP Business AI Platform |
-| Deployment models | Not applicable |
 
 > **Release note:** Certification names, codes, formats and prices change several times a year, and SAP is in the middle of moving every exam to a practical format. Everything below was read on **2026-12-15** on learning.sap.com and sap.com. Re-check the certification page before booking.
 
 ## 1. Executive summary
+
+**Applies to:** ABAP Cloud (SAP BTP ABAP environment, S/4HANA 2020 or later per course description), SAP generative AI hub, SAP Business AI Platform
 
 - The core certification for this path is **SAP Certified - Backend Developer - ABAP Cloud (Beta Version)**, exam code **C_ABAPD**: a 3-hour, system-based practical exam with a 67 percent pass score, taken in your own Eclipse with ABAP Development Tools, covering core ABAP, RAP and Joule for developers (SRC-CERT-001, SRC-CERT-002).
 - SAP now runs **performance-based, open-book practical exams** (system-based or scenario-based) instead of multiple choice, rolling out since November 2025 (SRC-CERT-005).
@@ -117,3 +84,17 @@ Detailed plan for the first exam: [02-c-abapd-preparation.md](02-c-abapd-prepara
 ## Sources
 
 SRC-CERT-001 to SRC-CERT-009; exchange rate SRC-MKT-001.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Mixed |
+| Estimated effort | 1 hour to read; each exam 6 to 12 weeks of preparation (judgment) |
+| Market relevance | Medium - only 6 percent of sampled postings mention certification ([02-skill-demand-analysis.md](../20-Career-Market-Research/02-skill-demand-analysis.md)) |
+| Future relevance | Medium - SAP is moving all exams to practical formats, which makes them a stronger skill signal |
+| Clean Core relevance | The ABAP Cloud exam covers clean core extensibility through its learning journey |
+| Products and releases | ABAP Cloud (SAP BTP ABAP environment, S/4HANA 2020 or later per course description), SAP generative AI hub, SAP Business AI Platform |
+| Deployment models | Not applicable |
+
+[Machine-readable metadata (YAML)](01-certification-roadmap.meta.yaml)

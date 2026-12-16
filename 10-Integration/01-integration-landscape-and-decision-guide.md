@@ -1,57 +1,4 @@
----
-id: SAP-INT-OVERVIEW-001
-title: "SAP integration technology landscape and decision guide: RFC, BAPI, IDoc, SOAP, REST, OData V2/V4, events, files and APIs with their Clean Core level"
-domain: INT
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-CC-LEVELS-001
-  - SAP-CLOUD-RELEASED-APIS-001
-related_topics:
-  - SAP-INT-SUITE-001
-  - SAP-INT-API-CONSUMPTION-001
-  - SAP-INT-EVENTS-001
-  - SAP-INT-IDOC-RFC-001
-  - SAP-INT-SECURITY-001
-  - SAP-INT-PATTERNS-001
-  - SAP-DATA-REPLICATION-001
-  - SAP-CC-DECISIONS-001
-  - SAP-RAP-ODATA-001
-  - SAP-RAP-EVENTS-001
-  - SAP-ARCH-LANDSCAPE-001
-  - SAP-ARCH-EXTENSIONS-001
-  - SAP-PATTERN-INTEGRATION-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-minimum_release: "Technology-dependent; RAP business events from S/4HANA 2022 on-premise (SRC-INT-011); bgPF from 2023 on-premise (SRC-INT-008)"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 12
-tags: [integration, decision-guide, rfc, bapi, idoc, ale, soap, rest, odata, odata-v4, events, file-interface, api-policy, clean-core, synchronous, asynchronous, api-lifecycle, versioning]
-aliases: [integration decision tree, integration technology selection, interface technology matrix, which integration technology, SAP API strategy]
-sources: [SRC-INT-001, SRC-INT-008, SRC-INT-009, SRC-INT-010, SRC-INT-011, SRC-INT-012, SRC-INT-013, SRC-CC-001, SRC-ARCH-012, SRC-RAP-002, SRC-CLOUD-004]
----
-
 # SAP integration technology landscape and decision guide
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 12 hours (at 10 h/week: a bit over 1 week) |
-| Market relevance | High - every S/4HANA programme has dozens to hundreds of interfaces; integration design is a core expectation for senior technical consultants and architects |
-| Future relevance | High - SAP's API Policy (2026), the move from PI/PO to Integration Suite and event-driven patterns are changing how interfaces must be built |
-| Clean Core relevance | Context dependent - released APIs and events are Level A; IDocs and classic BAPIs are Level B; custom RFC modules on SAP tables are Level C or D |
-| Products and releases | S/4HANA on-premise and Private Edition 2022+, Public Edition, BTP ABAP environment, ECC (assessment and legacy) |
-| Deployment models | All; public cloud and the ABAP environment allow only released interfaces |
 
 > **Volatility warning:** Product names in this area changed in 2025 and 2026 (BTP is now SAP Business AI
 > Platform; S/4HANA Cloud editions are marketed as SAP Cloud ERP and SAP Cloud ERP Private). The SAP API
@@ -62,6 +9,10 @@ sources: [SRC-INT-001, SRC-INT-008, SRC-INT-009, SRC-INT-010, SRC-INT-011, SRC-I
 An SAP integration design answers five questions: **who starts the exchange, how fast the answer is
 needed, how much data moves, which contract SAP guarantees, and who runs it in production**. The
 technology follows from the answers, not the other way round.
+
+**Applies to:** S/4HANA on-premise and Private Edition 2022+, Public Edition, BTP ABAP environment, ECC (assessment and legacy)
+
+**Jump to:** [Code examples](#9-code-examples) · [Best practices](#12-best-practices) · [Official documentation and references](#26-official-documentation-and-references)
 
 The technology families an ABAP developer and architect must master are:
 
@@ -785,3 +736,17 @@ DPC reads `EKPO`; (3) inbound IDoc ORDRSP with a custom segment; (4) custom RFC 
   minimum deprecation period for released cloud APIs; exact release in which OData V4 client proxies are
   available in ABAP Cloud on-premise; public cloud IDoc scope; service and event names used as examples
   (check each on the Business Accelerator Hub).
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 12 hours (at 10 h/week: a bit over 1 week) |
+| Market relevance | High - every S/4HANA programme has dozens to hundreds of interfaces; integration design is a core expectation for senior technical consultants and architects |
+| Future relevance | High - SAP's API Policy (2026), the move from PI/PO to Integration Suite and event-driven patterns are changing how interfaces must be built |
+| Clean Core relevance | Context dependent - released APIs and events are Level A; IDocs and classic BAPIs are Level B; custom RFC modules on SAP tables are Level C or D |
+| Products and releases | S/4HANA on-premise and Private Edition 2022+, Public Edition, BTP ABAP environment, ECC (assessment and legacy) |
+| Deployment models | All; public cloud and the ABAP environment allow only released interfaces |
+
+[Machine-readable metadata (YAML)](01-integration-landscape-and-decision-guide.meta.yaml)

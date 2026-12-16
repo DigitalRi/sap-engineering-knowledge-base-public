@@ -1,54 +1,12 @@
----
-id: SAP-SWE-TEST-001
-title: Test strategy and the test pyramid for SAP development
-domain: SWE
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-ABAP-UNIT-001
-related_topics:
-  - SAP-ABAP-UNIT-001
-  - SAP-RAP-TESTING-001
-  - SAP-SWE-REFACTOR-001
-  - SAP-SWE-REVIEW-001
-  - SAP-SWE-DESIGN-001
-  - SAP-DEVOPS-CICD-001
-  - SAP-DEVOPS-TRANSPORT-001
-  - SAP-SEC-AUTH-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-minimum_release: "ABAP Unit: all current releases; ABAP SQL and CDS test double frameworks: release-dependent (see SAP-ABAP-UNIT-001)"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: moderate
-estimated_hours: 12
-tags: [testing, test-strategy, test-pyramid, abap-unit, test-doubles, cds-test-environment, osql-test-environment, rap-testing, integration-testing, regression-testing, test-data, characterization-tests, fiori-testing]
-aliases: [SAP test strategy, ABAP test pyramid, testing in S/4HANA projects]
-sources: [SRC-ABAP-003, SRC-CDS-014, SRC-CC-002, SRC-DEVOPS-017, SRC-DEVOPS-006]
----
-
 # Test strategy and the test pyramid for SAP development
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 12 hours (at 10 h/week: about 1.5 weeks) |
-| Market relevance | High - SAP projects spend a large share of effort in manual testing; teams that automate the lower layers ship faster and upgrade with less risk. |
-| Future relevance | High - Clean Core, frequent upgrades and AI-generated code all depend on automated regression safety. |
-| Clean Core relevance | Not applicable directly, but automated tests are what make Clean Core refactoring and upgrades affordable. |
-| Products and releases | ABAP Unit on all current ABAP platforms; CDS and ABAP SQL test doubles; RAP test doubles; CAP and Fiori tooling on SAP Business AI Platform (formerly SAP BTP) |
-| Deployment models | On-premise, private cloud, public cloud, ABAP environment, Cloud Foundry |
 
 ## 1. Executive summary
 
 A **test strategy** says which risks you test, at which level, with which tools, by whom, and when in the transport path. The **test pyramid** is the heuristic behind it: many fast, isolated tests at the bottom; fewer, slower integration tests in the middle; very few end-to-end tests at the top. Typical SAP projects invert it - weeks of manual end-to-end tests in QAS, almost no unit tests - and pay for it at every upgrade.
+
+**Applies to:** ABAP Unit on all current ABAP platforms; CDS and ABAP SQL test doubles; RAP test doubles; CAP and Fiori tooling on SAP Business AI Platform (formerly SAP BTP)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 For ABAP the pyramid maps as follows:
 
@@ -581,3 +539,17 @@ Metrics:          tests per package, failures, escaped defects, time to feedback
 | Confidence | High for the strategy; medium for exact test-double method signatures (documented in the linked module) |
 | Verified against | SRC-ABAP-003, SRC-CDS-014 (via SAP-ABAP-UNIT-001), SRC-CC-002, SRC-DEVOPS-006, SRC-DEVOPS-017 |
 | Not verified | `CL_CDS_TEST_ENVIRONMENT` method signatures in example 9.1 for every release; current SAP tooling for automated business process tests; the pyramid literature was not re-read in this session. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 12 hours (at 10 h/week: about 1.5 weeks) |
+| Market relevance | High - SAP projects spend a large share of effort in manual testing; teams that automate the lower layers ship faster and upgrade with less risk. |
+| Future relevance | High - Clean Core, frequent upgrades and AI-generated code all depend on automated regression safety. |
+| Clean Core relevance | Not applicable directly, but automated tests are what make Clean Core refactoring and upgrades affordable. |
+| Products and releases | ABAP Unit on all current ABAP platforms; CDS and ABAP SQL test doubles; RAP test doubles; CAP and Fiori tooling on SAP Business AI Platform (formerly SAP BTP) |
+| Deployment models | On-premise, private cloud, public cloud, ABAP environment, Cloud Foundry |
+
+[Machine-readable metadata (YAML)](02-test-strategy-and-test-pyramid.meta.yaml)

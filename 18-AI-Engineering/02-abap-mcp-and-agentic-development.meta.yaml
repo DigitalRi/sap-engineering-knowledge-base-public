@@ -1,0 +1,33 @@
+id: SAP-AI-MCP-001
+title: ABAP MCP server and agentic ABAP development
+domain: AI
+type: module
+difficulty: advanced
+priority: P0
+prerequisites:
+  - SAP-AI-JOULE-001
+related_topics:
+  - SAP-AI-JOULE-001
+  - SAP-AI-ASSISTANTS-001
+  - SAP-AI-GOVERNANCE-001
+  - SAP-AI-MIGRATION-001
+  - SAP-AI-BUSINESS-AI-001
+  - SAP-PROMPT-SKILLS-001
+  - SAP-CAP-OVERVIEW-001
+  - SAP-CAP-TOOLING-001
+  - SAP-INT-SUITE-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "ADT for Eclipse with MCP server capability (SAP blog names ADT 3.60) or ADT for VS Code (June 2026+); agentic tools need J4D entitlement"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 10
+tags: [mcp, model-context-protocol, abap-mcp-server, adt, agents, agentic, claude-code, github-copilot, cursor, gemini-cli, antigravity, security, authorization]
+aliases: [ADT MCP server, ABAP MCP, agentic ABAP, MCP for ABAP]
+sources: [SRC-AI-001, SRC-AI-002, SRC-AI-004, SRC-AI-005, SRC-AI-008, SRC-AI-009, SRC-AI-010, SRC-AI-012, SRC-AI-013, SRC-AI-014, SRC-AI-015, SRC-AI-016, SRC-AI-019, SRC-AI-020, SRC-AI-025, SRC-AI-028, SRC-AI-029, SRC-AI-030, SRC-AI-031, SRC-AI-032]

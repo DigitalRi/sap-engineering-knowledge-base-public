@@ -1,45 +1,10 @@
----
-id: SAP-SWE-DOCS-001
-title: Technical documentation and architecture decision records for SAP teams
-domain: SWE
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites: []
-related_topics:
-  - SAP-SWE-DESIGN-001
-  - SAP-SWE-REVIEW-001
-  - SAP-SWE-REFACTOR-001
-  - SAP-DEVOPS-GIT-001
-  - SAP-DEVOPS-BRANCHING-001
-  - SAP-ABAP-CLEAN-001
-deployment_models:
-  - NOT_APPLICABLE
-minimum_release: "Not release-bound; ABAP Doc requires ADT"
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: stable
-estimated_hours: 4
-tags: [documentation, adr, architecture-decision-record, abap-doc, docs-as-code, arc42, c4-model, knowledge-transfer, runbook]
-aliases: [ADR, decision log, docs as code, technical design document]
-sources: [SRC-SWE-001, SRC-SWE-002, SRC-SWE-004, SRC-ABAP-006]
----
-
 # Technical documentation and architecture decision records for SAP teams
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 4 hours |
-| Market relevance | High - SAP landscapes outlive their teams; documentation quality decides handover cost. |
-| Future relevance | High - documentation in Git is also the best context for AI assistants. |
-| Clean Core relevance | Indirect - ADRs record why an extension uses a given level (A-D) and when to revisit. |
-| Products and releases | Any |
-| Deployment models | Not applicable |
-
 ## 1. Executive summary
+
+**Applies to:** Any
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 SAP teams traditionally write long functional and technical specification documents that are outdated soon after go-live. A more durable approach separates documentation by **lifetime and audience**:
 
@@ -322,3 +287,17 @@ A retail team took over a replenishment solution with no documentation. They bac
 | Confidence | Medium - practice guidance is expert judgment; ADR structure cited |
 | Verified against | SRC-SWE-001 (read partially), SRC-ABAP-006 |
 | Not verified | Original Nygard article (host unreachable); arc42/C4 current versions; ABAP Doc tag syntax beyond the common tags shown. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 4 hours |
+| Market relevance | High - SAP landscapes outlive their teams; documentation quality decides handover cost. |
+| Future relevance | High - documentation in Git is also the best context for AI assistants. |
+| Clean Core relevance | Indirect - ADRs record why an extension uses a given level (A-D) and when to revisit. |
+| Products and releases | Any |
+| Deployment models | Not applicable |
+
+[Machine-readable metadata (YAML)](05-technical-documentation-and-adrs.meta.yaml)

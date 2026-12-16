@@ -1,49 +1,12 @@
----
-id: SAP-CAREER-PATHS-001
-title: "Career path: ABAP developer to Solution and Enterprise Architect"
-domain: CAREER
-type: guide
-difficulty: mixed
-priority: P1
-related_topics:
-  - SAP-CAREER-METHOD-001
-  - SAP-CAREER-DEMAND-001
-  - SAP-CAREER-SALARY-001
-  - SAP-CAREER-COUNTRIES-001
-  - SAP-CERT-ROADMAP-001
-  - SAP-CERT-CABAPD-001
-  - SAP-CAP-RAP-DECISION-001
-  - SAP-EA-ROLE-001
-  - SAP-EA-STAKEHOLDERS-001
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: volatile
-estimated_hours: 1.5
-tags: [career, career-path, technical-lead, clean-core-architect, solution-architect, enterprise-architect, abap-cloud]
-aliases: [career ladder, SAP architect path, ABAP career progression]
-sources: [SRC-MKT-003, SRC-MKT-005, SRC-MKT-007, SRC-MKT-014, SRC-MKT-015, SRC-MKT-016, SRC-MKT-017, SRC-CERT-001, SRC-CERT-004]
----
-
 # Career path: ABAP developer to Solution and Enterprise Architect
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Mixed (foundation to expert, by stage) |
-| Estimated effort | 1.5 hours to read; the path itself takes years |
-| Market relevance | High - every stage appears in the December 2026 job sample |
-| Future relevance | High - architecture and governance roles benefit from AI rather than being replaced by it (judgment) |
-| Clean Core relevance | Central from stage 3 onward |
-| Products and releases | S/4HANA (on-premise and private cloud), SAP BTP, ABAP Cloud, RAP, CAP, Integration Suite |
-| Deployment models | Not applicable |
 
 > **Expert judgment:** The role expectations and time ranges in this document are judgment, informed by the job sample ([02-skill-demand-analysis.md](02-skill-demand-analysis.md)) and the salary bands ([03-salary-report.md](03-salary-report.md)). Time ranges assume about 10 hours of deliberate study a week beside project work. They are not SAP or employer standards.
 
 ## 1. Executive summary
 
 The target path is **ABAP developer -> senior technical consultant -> ABAP Cloud specialist -> technical lead -> clean core architect -> solution or enterprise architect**. The learner starts with an unusually strong base for stage 2 (S/4HANA on-premise development, CDS, delta extraction, IBP integration, Retail and Fashion, purchasing and supply chain, BAdIs, performance tuning). The main gaps for the later stages are **ABAP Cloud and RAP in production, BTP side-by-side design, clean core governance with ATC, leading people, and owning architecture decisions in writing**.
+
+**Applies to:** S/4HANA (on-premise and private cloud), SAP BTP, ABAP Cloud, RAP, CAP, Integration Suite
 
 In the job sample, architect and lead titles make up 62 of 194 postings, and their skill profile shifts from code-level skills to S/4HANA, BTP, migration, clean core, integration and security.
 
@@ -138,3 +101,17 @@ Each stage lists what the role is expected to do, the evidence that shows readin
 ## Sources
 
 Job sample: SRC-MKT-014 to SRC-MKT-017. Salary bands: SRC-MKT-003, SRC-MKT-005, SRC-MKT-007. Certifications: SRC-CERT-001, SRC-CERT-004.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Mixed (foundation to expert, by stage) |
+| Estimated effort | 1.5 hours to read; the path itself takes years |
+| Market relevance | High - every stage appears in the December 2026 job sample |
+| Future relevance | High - architecture and governance roles benefit from AI rather than being replaced by it (judgment) |
+| Clean Core relevance | Central from stage 3 onward |
+| Products and releases | S/4HANA (on-premise and private cloud), SAP BTP, ABAP Cloud, RAP, CAP, Integration Suite |
+| Deployment models | Not applicable |
+
+[Machine-readable metadata (YAML)](05-career-paths.meta.yaml)

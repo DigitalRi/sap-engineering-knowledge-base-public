@@ -1,0 +1,14 @@
+id: SAP-TMPL-CLEAN-CORE-EXCEPTION-001
+title: Clean Core exception request template
+domain: TMPL
+type: template
+difficulty: intermediate
+priority: n/a
+deployment_models: [NOT_APPLICABLE]
+clean_core_status: context_dependent
+verification_status: expert_judgment
+last_verified: '2026-12-16'
+review_frequency: annual
+volatility: stable
+tags: [template, clean-core, exception, retirement]
+sources: [SRC-CC-002, SRC-CC-003]

@@ -1,0 +1,30 @@
+id: SAP-PLAN-TWELVE-WEEK-LEARNING-AND-EVIDENCE-PLAN-001
+title: Twelve week learning and evidence plan
+domain: PLAN
+type: plan
+difficulty: mixed
+priority: P1
+prerequisites:
+- SAP-CC-LEVELS-001
+- SAP-SWE-TEST-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- BTP_CLOUD_FOUNDRY
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- learning-plan
+- tracker
+sources:
+- SRC-CC-001
+- SRC-CC-002
+- SRC-ABAP-003
+- SRC-CDS-014

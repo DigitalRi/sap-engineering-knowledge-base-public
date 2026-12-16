@@ -1,0 +1,28 @@
+id: SAP-ARCH-RELEASES-001
+title: "SAP release strategy: S/4HANA releases and feature packs, Public Edition and ABAP environment cycles, and what they mean for developers"
+domain: ARCH
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites: [SAP-ARCH-DEPLOYMENT-001]
+related_topics:
+  - SAP-ARCH-DEPLOYMENT-001
+  - SAP-ARCH-EXTENSIONS-001
+  - SAP-ARCH-LANDSCAPE-001
+  - SAP-REL-MATRIX-001
+  - SAP-RADAR-OVERVIEW-001
+  - SAP-DATA-BW-001
+  - SAP-RETAIL-FUTURE-001
+  - SAP-MIG-PATHS-001
+  - SAP-MIG-CUSTOM-CODE-001
+deployment_models: [S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT]
+minimum_release: "SAP S/4HANA 2023; S/4HANA Cloud Public Edition 2602; ABAP environment 2611"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 6
+tags: [architecture, release-strategy, feature-pack, fps, maintenance, public-edition, abap-environment, upgrade, roadmap]
+aliases: [release cadence, FPS, feature package stack, 2-year release cycle, "2602", "2608", "2611", S/4HANA 2027]
+sources: [SRC-ARCH-003, SRC-ARCH-004, SRC-ARCH-005, SRC-ARCH-006, SRC-ARCH-010, SRC-ARCH-011, SRC-REL-001, SRC-REL-002, SRC-REL-003, SRC-REL-004, SRC-REL-005, SRC-REL-006, SRC-CC-002]

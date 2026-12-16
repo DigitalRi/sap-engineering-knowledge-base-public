@@ -1,0 +1,23 @@
+id: SAP-CAREER-DEMAND-001
+title: "SAP technical skill demand analysis (job postings sample, December 2026)"
+domain: CAREER
+type: report
+difficulty: intermediate
+priority: P1
+related_topics:
+  - SAP-CAREER-DATA-001
+  - SAP-CAREER-METHOD-001
+  - SAP-CAREER-SALARY-001
+  - SAP-CAREER-COUNTRIES-001
+  - SAP-CAREER-PATHS-001
+  - SAP-CERT-ROADMAP-001
+deployment_models: [NOT_APPLICABLE]
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 2
+tags: [career, job-market, skill-demand, abap-cloud, rap, btp, clean-core, ai, s4hana-migration]
+aliases: [skill demand, job market skills, what employers ask for]
+sources: [SRC-MKT-005, SRC-MKT-014, SRC-MKT-015, SRC-MKT-016, SRC-MKT-017]

@@ -1,20 +1,3 @@
----
-id: SAP-TMPL-ROOT-CAUSE-ANALYSIS-001
-title: Root cause analysis template
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, root-cause-analysis, incident-review, prevention]
-sources: [SRC-ENH-013, SRC-ENH-015]
----
-
 # Root cause analysis template
 
 Distinguish what triggered the incident, what allowed it, and why it was
@@ -57,3 +40,5 @@ not detected earlier. Evidence is stronger than timing alone.
 
 See [root cause and incident preparation](../13-Enhancements-Debugging/06-root-cause-analysis-and-incident-preparation.md)
 and [integration delivery and recovery](../28-Troubleshooting/06-integration-delivery-and-recovery.md).
+
+[Machine-readable metadata (YAML)](10-root-cause-analysis.meta.yaml)

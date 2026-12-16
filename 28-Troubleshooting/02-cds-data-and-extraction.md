@@ -1,25 +1,3 @@
----
-id: SAP-TRBL-CDS-DATA-001
-title: "CDS data, access and extraction troubleshooting"
-domain: TRBL
-type: guide
-difficulty: intermediate
-priority: P1
-prerequisites: ["SAP-CDS-VIEW-ENTITIES-001","SAP-CDS-ASSOCIATIONS-001"]
-related_topics: []
-deployment_models: ["S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD","S4HANA_PUBLIC_CLOUD","BTP_ABAP_ENVIRONMENT"]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-16
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 1
-tags: ["cds","dcl","cardinality","odqmon","cdc"]
-aliases: ["CDS row multiplication","CDS empty results","delta missing"]
-sources: ["SRC-TRBL-005","SRC-TRBL-006","SRC-TRBL-007","SRC-CDS-003","SRC-HANA-002","SRC-CDS-017"]
----
-
 # CDS data, access and extraction troubleshooting
 
 Find the failing boundary first: activation, read, authorization or extraction. A correct interactive preview does not establish the consumer's observed cardinality, access or delta contract.
@@ -68,3 +46,5 @@ See [CDS performance](../07-HANA-Performance/04-cds-performance.md), [CDS access
 - SRC-CDS-003: [ABAP Keyword Documentation - CDS View Entity, cardinality](https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/ABENCDS_CARDINALITY_V2.html)
 - SRC-HANA-002: [Analyzing SQL statements (ABAP Development Tools user guide)](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/analyzing-sql-statements)
 - SRC-CDS-017: [Loading and replicating data from ABAP CDS views in SAP S/4HANA (SAP Data Intelligence ABAP integration guide)](https://help.sap.com/docs/data-intelligence-cloud/sap-data-intelligence-abap-integration-guide/loading-and-replicating-data-from-abap-cds-views-in-sap-s-4hana)
+
+[Machine-readable metadata (YAML)](02-cds-data-and-extraction.meta.yaml)

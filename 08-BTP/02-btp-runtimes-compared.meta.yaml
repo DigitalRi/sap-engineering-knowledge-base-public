@@ -1,0 +1,32 @@
+id: SAP-BTP-RUNTIMES-001
+title: "BTP runtimes compared: ABAP environment, Cloud Foundry and Kyma"
+domain: BTP
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites:
+  - SAP-BTP-ACCOUNT-MODEL-001
+related_topics:
+  - SAP-BTP-ACCOUNT-MODEL-001
+  - SAP-BTP-CONNECTIVITY-001
+  - SAP-BTP-SERVICES-001
+  - SAP-BTP-EXTENSION-DECISION-001
+  - SAP-CAP-OVERVIEW-001
+  - SAP-CAP-HANA-SERVICE-001
+  - SAP-CAP-RAP-DECISION-001
+  - SAP-CLOUD-BTP-ABAP-001
+  - SAP-RAP-OVERVIEW-001
+deployment_models:
+  - BTP_ABAP_ENVIRONMENT
+  - BTP_CLOUD_FOUNDRY
+  - BTP_KYMA
+minimum_release: "Cloud service (continuous delivery); state as of 2026-12-15"
+clean_core_status: not_applicable
+verification_status: documentation_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 6
+tags: [btp, runtime, cloud-foundry, kyma, kubernetes, abap-environment, steampunk, neo, buildpack, mta, multitarget-application, helm, environment-instance, cap, rap]
+aliases: [BTP environments, Cloud Foundry vs Kyma, Kyma runtime, Cloud Foundry runtime, ABAP environment vs Cloud Foundry, BTP runtime decision]
+sources: [SRC-BTP-008, SRC-BTP-009, SRC-BTP-010, SRC-BTP-011, SRC-BTP-012, SRC-BTP-026, SRC-BTP-002, SRC-CAP-001, SRC-CAP-010, SRC-CAP-019, SRC-ARCH-010, SRC-CLOUD-006]

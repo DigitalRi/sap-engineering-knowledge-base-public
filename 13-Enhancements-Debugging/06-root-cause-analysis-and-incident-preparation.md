@@ -1,53 +1,10 @@
----
-id: SAP-ENH-RCA-001
-title: Root Cause Analysis - Configuration versus Code, Standard SAP Issues, Where-Used Analysis and SAP Incident Preparation
-domain: ENH
-type: guide
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-ENH-DEBUGGER-001
-related_topics:
-  - SAP-ENH-CATALOGUE-001
-  - SAP-ENH-FINDING-001
-  - SAP-ENH-DEBUGGER-001
-  - SAP-ENH-TRACES-001
-  - SAP-ENH-DUMPS-LOGS-001
-  - SAP-AI-ASSISTANTS-001
-  - SAP-CC-ATC-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Not release-specific"
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: stable
-estimated_hours: 5
-tags: [root-cause-analysis, incident, sap-notes, snote, where-used, configuration-vs-code, standard-issue, support, troubleshooting]
-aliases: [RCA, is it customizing or code, SAP incident, OSS message, SAP Note search, where-used list, impact analysis]
-sources: [SRC-ENH-006, SRC-ENH-001, SRC-CC-006]
----
-
 # Root Cause Analysis and SAP Incident Preparation
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced (the tools are simple; the judgment is not) |
-| Estimated effort | 5 hours |
-| Market relevance | High - senior developers and architects are judged on how fast they find the real cause |
-| Future relevance | High; AI assistants speed up reading dumps and notes but not the reasoning |
-| Clean Core relevance | Indirect: a clean core makes "is it SAP or us?" easier to answer, because custom code sits behind defined hooks |
-| Products and releases | All |
-| Deployment models | All; in public cloud the customer cannot change SAP code or implement notes, so incidents are the main route |
 
 > **Expert judgment:** This guide is a method distilled from practice. It is labelled `expert_judgment` because no single SAP source prescribes it. Tool facts are cited where they come from a source.
 
 ## 1. Executive summary
+
+**Jump to:** [Mastery checklist](#13-mastery-checklist) · [Exercises with reference solutions](#11-exercises-with-reference-solutions)
 
 Every defect report hides one of four causes: **data**, **configuration (Customizing)**, **custom code**, or **SAP code**. Most time is lost by guessing the category instead of testing it. The method:
 
@@ -245,3 +202,17 @@ flowchart TD
 - Confidence: Medium. The method is expert judgment; incident components for ADT and debugger issues are from SRC-ENH-006.
 - Verified against: SRC-ENH-001, SRC-ENH-006, SRC-CC-006.
 - Not verified: how the Fiori *About* dialog shows the component in each release; ADT shortcut for where-used; transport-based correction instructions process details.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced (the tools are simple; the judgment is not) |
+| Estimated effort | 5 hours |
+| Market relevance | High - senior developers and architects are judged on how fast they find the real cause |
+| Future relevance | High; AI assistants speed up reading dumps and notes but not the reasoning |
+| Clean Core relevance | Indirect: a clean core makes "is it SAP or us?" easier to answer, because custom code sits behind defined hooks |
+| Products and releases | All |
+| Deployment models | All; in public cloud the customer cannot change SAP code or implement notes, so incidents are the main route |
+
+[Machine-readable metadata (YAML)](06-root-cause-analysis-and-incident-preparation.meta.yaml)

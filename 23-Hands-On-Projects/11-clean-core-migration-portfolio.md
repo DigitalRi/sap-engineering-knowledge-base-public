@@ -1,39 +1,6 @@
----
-id: SAP-PROJECT-CLEAN-CORE-MIGRATION-PORTFOLIO-001
-title: Clean Core migration portfolio
-domain: PROJECT
-type: project
-difficulty: expert
-priority: P1
-prerequisites:
-- SAP-MIG-CUSTOM-CODE-001
-- SAP-CC-ATC-001
-- SAP-CC-BROWNFIELD-001
-- SAP-EA-ADR-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: illustrative
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- hands-on
-- expert
-sources:
-- SRC-MIG-002
-- SRC-PHASE-001
-- SRC-CC-002
-- SRC-EA-001
-- SRC-EA-008
-estimated_hours: 18
----
-
 # Clean Core migration portfolio
+
+**Jump to:** [Acceptance criteria](#acceptance-criteria) · [Implementation steps and fixtures](#implementation-steps-and-fixtures)
 
 ## Goal and scope
 
@@ -87,3 +54,5 @@ No custom SAP code needed for this architecture exercise. **Illustrative; not ex
 - [ABAP test cockpit (ATC) recommendations for governance of clean core ABAP development](https://community.sap.com/t5/technology-blog-posts-by-sap/abap-test-cockpit-atc-recommendations-for-governance-of-clean-core-abap/ba-p/14186130) (SRC-CC-002)
 - [Investigating the SAP Enterprise Architecture Methodology (SAP Learning, SAP Enterprise Architecture Framework foundation)](https://learning.sap.com/courses/sap-enterprise-architecture-framework-foundation-introduction/investigating-the-sap-enterprise-architecture-methodology) (SRC-EA-001)
 - [Architectural Decision Records (adr.github.io)](https://adr.github.io/) (SRC-EA-008)
+
+[Machine-readable metadata (YAML)](11-clean-core-migration-portfolio.meta.yaml)

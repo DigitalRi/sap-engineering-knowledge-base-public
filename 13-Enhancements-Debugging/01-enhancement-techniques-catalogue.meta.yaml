@@ -1,0 +1,37 @@
+id: SAP-ENH-CATALOGUE-001
+title: Enhancement Techniques Catalogue with Clean Core Levels
+domain: ENH
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites:
+  - SAP-CC-LEVELS-001
+related_topics:
+  - SAP-ENH-FINDING-001
+  - SAP-ENH-DEBUGGER-001
+  - SAP-ENH-RCA-001
+  - SAP-MIG-CUSTOM-CODE-001
+  - SAP-MIG-ABAP-CLOUD-PATH-001
+  - SAP-CC-LEVELS-001
+  - SAP-CC-ATC-001
+  - SAP-CC-DECISIONS-001
+  - SAP-CC-BROWNFIELD-001
+  - SAP-ARCH-EXTENSIONS-001
+  - SAP-CLOUD-RELEASED-APIS-001
+  - SAP-CLOUD-ONPREM-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Kernel BAdIs and the Enhancement Framework: SAP NetWeaver 7.0 (general knowledge). Released BAdIs in ABAP Cloud on-stack: S/4HANA 2022."
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 10
+tags: [enhancements, badi, user-exit, customer-exit, bte, enhancement-framework, enhancement-spot, implicit-enhancement, explicit-enhancement, modification, key-user, released-badi, switch-framework, clean-core]
+aliases: [enhancement catalogue, BAdI vs user exit, kernel BAdI, new BAdI, classic BAdI, enhancement point, enhancement section, CMOD, SMOD, SE18, SE19, custom logic]
+sources: [SRC-ENH-002, SRC-ENH-003, SRC-ENH-005, SRC-ENH-009, SRC-ENH-010, SRC-ENH-011, SRC-CC-001, SRC-CC-002, SRC-CC-018, SRC-CC-022]

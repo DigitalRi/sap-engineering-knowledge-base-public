@@ -1,0 +1,29 @@
+id: SAP-REPL-SUCCESSORS-001
+title: "How to find the released successor of a legacy SAP object"
+domain: REPL
+type: guide
+difficulty: intermediate
+priority: P0
+prerequisites:
+  - SAP-CC-LEVELS-001
+related_topics:
+  - SAP-REPL-CATALOGUE-001
+  - SAP-CC-DECISIONS-001
+  - SAP-CC-ATC-001
+  - SAP-CC-WRAPPER-001
+  - SAP-CLOUD-RELEASED-APIS-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Any SAP S/4HANA release for the repository lookup; in-system views need a release where they are delivered"
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 4
+tags: [cloudification-repository, successor, released-api, classic-api, atc, clean-core, method]
+aliases: [find successor API, Cloudification Repository lookup, successor lookup method]
+sources: [SRC-REPL-001, SRC-CLOUD-004, SRC-CC-003, SRC-CC-001, SRC-CC-002, SRC-CC-006, SRC-CLOUD-003, SRC-CLOUD-017]

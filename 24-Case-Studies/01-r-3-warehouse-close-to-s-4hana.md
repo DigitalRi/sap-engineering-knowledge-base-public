@@ -1,44 +1,10 @@
----
-id: SAP-CASE-R-3-WAREHOUSE-CLOSE-TO-S-4HANA-001
-title: R/3 warehouse close to S/4HANA
-domain: CASE
-type: case-study
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-MIG-SAP-R-3-AND-ECC-MAINTENANCE-AND-TRANSITION-001
-- SAP-MIG-PATHS-001
-- SAP-INT-IDOC-RFC-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- case-study
-- cross-edition
-sources:
-- SRC-EDITION-009
-- SRC-EDITION-010
-- SRC-EDITION-011
-- SRC-EDITION-012
-- SRC-EDITION-014
-- SRC-MIG-003
-- SRC-EDITION-004
----
-
 # R/3 warehouse close to S/4HANA
 
 ## Context
 
 > **Illustrative case, not a customer account:** A distributor calls its warehouse system R/3. It has a nightly posting interface and one month-end reconciliation that a generic test plan omitted. No coordinates, hostnames or business data represent a live project.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -81,3 +47,5 @@ Confirmed fallback route, accessible business history, outage plan, duplicate ha
 - [Unicode aspects of conversion using SUM](https://help.sap.com/docs/SLTOOLSET/e239e55723bc4d8ca923bba137df205b/09733a34c7a14ae7b975c896fcc94da4.html) (SRC-EDITION-014)
 - [Simplification List for SAP S/4HANA 2025 FPS02 and SAP S/4HANA Cloud Private Edition 2025 FPS02 (SIMPL_OP2025.pdf)](https://help.sap.com/doc/0df2ffddebab40cf9338488b2f18dc41/2025.latest/en-US/SIMPL_OP2025.pdf) (SRC-MIG-003)
 - [Developer Extensibility in SAP S/4HANA Cloud Public Edition](https://help.sap.com/docs/SAP_S4HANA_CLOUD/6aa39f1ac05441e5a23f484f31e477e7/657285a09f7148d894c27bb8e17827cf.html) (SRC-EDITION-004)
+
+[Machine-readable metadata (YAML)](01-r-3-warehouse-close-to-s-4hana.meta.yaml)

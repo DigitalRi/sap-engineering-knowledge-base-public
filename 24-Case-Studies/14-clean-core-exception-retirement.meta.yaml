@@ -1,0 +1,16 @@
+id: SAP-CASE-CLEAN-CORE-EXCEPTION-RETIREMENT-001
+title: "Retiring a Clean Core exception without widening its scope"
+domain: CASE
+type: case-study
+difficulty: advanced
+priority: P1
+prerequisites: ["SAP-CC-LEVELS-001","SAP-CC-ATC-001","SAP-CC-WRAPPER-001","SAP-CLOUD-RELEASED-APIS-001"]
+deployment_models: ["S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD"]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-16'
+review_frequency: quarterly
+volatility: moderate
+tags: ["case-study","clean-core","atc","exceptions","classic-api"]
+sources: ["SRC-CASE-020","SRC-CASE-021","SRC-EDITION-001","SRC-CLOUD-001"]

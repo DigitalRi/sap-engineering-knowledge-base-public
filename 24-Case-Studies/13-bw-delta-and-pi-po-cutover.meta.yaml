@@ -1,0 +1,16 @@
+id: SAP-CASE-BW-DELTA-AND-PI-PO-CUTOVER-001
+title: "Moving a PI/PO interface without breaking BW delta continuity"
+domain: CASE
+type: case-study
+difficulty: advanced
+priority: P1
+prerequisites: ["SAP-CDS-CDC-001","SAP-INT-SUITE-001","SAP-TRBL-INTEGRATION-RECOVERY-001"]
+deployment_models: ["BTP_CLOUD_FOUNDRY","ECC","S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD"]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-16'
+review_frequency: quarterly
+volatility: moderate
+tags: ["case-study","bw","odp","pi-po","integration-suite","cutover"]
+sources: ["SRC-CASE-005","SRC-CASE-006","SRC-CASE-007","SRC-TRBL-006"]

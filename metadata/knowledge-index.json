@@ -43,7 +43,7 @@
         "Evidence prompts across the modules",
         "Sources"
       ],
-      "word_count": 1348
+      "word_count": 1360
     },
     {
       "id": "SAP-IDX-ASSESSMENT-001",
@@ -75,7 +75,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 99
+      "word_count": 106
     },
     {
       "id": "SAP-PROJ-RESEARCH-PLAN-001",
@@ -123,7 +123,7 @@
         "5. Review responsibilities",
         "6. Definition of done for a module"
       ],
-      "word_count": 1206
+      "word_count": 1215
     },
     {
       "id": "SAP-PROJ-PUBLIC-RELEASE-READINESS-CHECKLIST-001",
@@ -159,7 +159,7 @@
         "Checks before changing visibility",
         "Practise or review these modules"
       ],
-      "word_count": 339
+      "word_count": 350
     },
     {
       "id": "SAP-PROJ-CONTINUATION-001",
@@ -206,7 +206,7 @@
         "5. Releases",
         "6. If you are short on time or context"
       ],
-      "word_count": 573
+      "word_count": 580
     },
     {
       "id": "SAP-PROJ-SPECIFICATION-001",
@@ -297,7 +297,7 @@
         "25.7 Continuous Research",
         "25.8 Execution and Persistence"
       ],
-      "word_count": 7065
+      "word_count": 7073
     },
     {
       "id": "SAP-IDX-PROJECT-001",
@@ -329,7 +329,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 119
+      "word_count": 126
     },
     {
       "id": "SAP-PROJ-CONSUMPTION-001",
@@ -374,7 +374,7 @@
         "SAP knowledge base",
         "MCP server sketch (future option)"
       ],
-      "word_count": 472
+      "word_count": 482
     },
     {
       "id": "SAP-ARCH-DEPLOYMENT-001",
@@ -482,9 +482,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 5225
+      "word_count": 5283
     },
     {
       "id": "SAP-ARCH-RELEASES-001",
@@ -589,9 +590,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3247
+      "word_count": 3296
     },
     {
       "id": "SAP-ARCH-EXTENSIONS-001",
@@ -711,9 +713,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 4545
+      "word_count": 4603
     },
     {
       "id": "SAP-ARCH-LANDSCAPE-001",
@@ -821,9 +824,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2356
+      "word_count": 2408
     },
     {
       "id": "SAP-IDX-SAP-ARCHITECTURE-001",
@@ -855,7 +859,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 149
+      "word_count": 156
     },
     {
       "id": "SAP-ABAP-SYNTAX-001",
@@ -960,9 +964,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2821
+      "word_count": 2866
     },
     {
       "id": "SAP-ABAP-SQL-001",
@@ -1065,9 +1070,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2785
+      "word_count": 2826
     },
     {
       "id": "SAP-ABAP-OO-001",
@@ -1162,9 +1168,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2181
+      "word_count": 2217
     },
     {
       "id": "SAP-ABAP-UNIT-001",
@@ -1263,9 +1270,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2621
+      "word_count": 2663
     },
     {
       "id": "SAP-ABAP-CLEAN-001",
@@ -1360,9 +1368,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2352
+      "word_count": 2382
     },
     {
       "id": "SAP-IDX-MODERN-ABAP-001",
@@ -1394,7 +1403,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 165
+      "word_count": 172
     },
     {
       "id": "SAP-CC-LEVELS-001",
@@ -1509,9 +1518,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 5604
+      "word_count": 5663
     },
     {
       "id": "SAP-CC-ATC-001",
@@ -1632,9 +1642,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 4427
+      "word_count": 4492
     },
     {
       "id": "SAP-CC-DECISIONS-001",
@@ -1750,9 +1761,10 @@
         "17. Mastery checklist",
         "18. Related topics",
         "19. Official documentation and references",
-        "20. Verification"
+        "20. Verification",
+        "Module details"
       ],
-      "word_count": 3947
+      "word_count": 4006
     },
     {
       "id": "SAP-CC-WRAPPER-001",
@@ -1869,9 +1881,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 4019
+      "word_count": 4062
     },
     {
       "id": "SAP-CC-BROWNFIELD-001",
@@ -1972,9 +1985,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2614
+      "word_count": 2657
     },
     {
       "id": "SAP-CC-CHEATSHEET-001",
@@ -2044,7 +2058,7 @@
         "Interview one-liners",
         "Related"
       ],
-      "word_count": 813
+      "word_count": 824
     },
     {
       "id": "SAP-IDX-CLEAN-CORE-001",
@@ -2076,7 +2090,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 184
+      "word_count": 191
     },
     {
       "id": "SAP-CLOUD-MODEL-001",
@@ -2186,9 +2200,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 4337
+      "word_count": 4388
     },
     {
       "id": "SAP-CLOUD-RELEASED-APIS-001",
@@ -2308,9 +2323,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3368
+      "word_count": 3419
     },
     {
       "id": "SAP-CLOUD-ONPREM-001",
@@ -2414,9 +2430,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3123
+      "word_count": 3177
     },
     {
       "id": "SAP-CLOUD-BTP-ABAP-001",
@@ -2525,9 +2542,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2884
+      "word_count": 2927
     },
     {
       "id": "SAP-CLOUD-TOOLING-001",
@@ -2629,9 +2647,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2804
+      "word_count": 2852
     },
     {
       "id": "SAP-IDX-ABAP-CLOUD-001",
@@ -2663,7 +2682,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 181
+      "word_count": 188
     },
     {
       "id": "SAP-CDS-VIEW-ENTITIES-001",
@@ -2864,9 +2883,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3463
+      "word_count": 3509
     },
     {
       "id": "SAP-CDS-ANNOTATIONS-001",
@@ -2972,9 +2992,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3148
+      "word_count": 3187
     },
     {
       "id": "SAP-CDS-DCL-001",
@@ -3074,9 +3095,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3132
+      "word_count": 3174
     },
     {
       "id": "SAP-CDS-VDM-001",
@@ -3181,9 +3203,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3052
+      "word_count": 3101
     },
     {
       "id": "SAP-CDS-CDC-001",
@@ -3303,9 +3326,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 4595
+      "word_count": 4641
     },
     {
       "id": "SAP-CDS-ANALYTICS-001",
@@ -3409,9 +3433,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2344
+      "word_count": 2387
     },
     {
       "id": "SAP-CDS-TABLE-FUNCTIONS-001",
@@ -3495,9 +3520,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 1737
+      "word_count": 1785
     },
     {
       "id": "SAP-IDX-CDS-001",
@@ -3529,7 +3555,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 247
+      "word_count": 254
     },
     {
       "id": "SAP-RAP-OVERVIEW-001",
@@ -3646,9 +3672,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 5610
+      "word_count": 5663
     },
     {
       "id": "SAP-RAP-MANAGED-001",
@@ -3759,9 +3786,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 4421
+      "word_count": 4470
     },
     {
       "id": "SAP-RAP-BEHAVIOR-001",
@@ -3880,9 +3908,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 4561
+      "word_count": 4611
     },
     {
       "id": "SAP-RAP-DRAFT-001",
@@ -3992,9 +4021,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3631
+      "word_count": 3675
     },
     {
       "id": "SAP-RAP-EML-001",
@@ -4107,9 +4137,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3906
+      "word_count": 3948
     },
     {
       "id": "SAP-RAP-UNMANAGED-001",
@@ -4221,9 +4252,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3915
+      "word_count": 3969
     },
     {
       "id": "SAP-RAP-EVENTS-001",
@@ -4332,9 +4364,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2808
+      "word_count": 2852
     },
     {
       "id": "SAP-RAP-ODATA-001",
@@ -4447,9 +4480,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3237
+      "word_count": 3283
     },
     {
       "id": "SAP-RAP-PROJECTS-001",
@@ -4598,7 +4632,7 @@
         "P3.15 Deployment approach",
         "P3.16 Troubleshooting"
       ],
-      "word_count": 5347
+      "word_count": 5381
     },
     {
       "id": "SAP-RAP-TESTING-001",
@@ -4703,9 +4737,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2869
+      "word_count": 2915
     },
     {
       "id": "SAP-IDX-RAP-001",
@@ -4737,7 +4772,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 315
+      "word_count": 322
     },
     {
       "id": "SAP-HANA-PUSHDOWN-001",
@@ -4831,9 +4866,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2526
+      "word_count": 2568
     },
     {
       "id": "SAP-HANA-SQL-ANALYSIS-001",
@@ -4943,9 +4979,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2673
+      "word_count": 2729
     },
     {
       "id": "SAP-HANA-AMDP-001",
@@ -5035,9 +5072,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 1975
+      "word_count": 2018
     },
     {
       "id": "SAP-HANA-CDS-PERF-001",
@@ -5142,9 +5180,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2845
+      "word_count": 2885
     },
     {
       "id": "SAP-IDX-HANA-PERFORMANCE-001",
@@ -5176,7 +5215,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 155
+      "word_count": 162
     },
     {
       "id": "SAP-BTP-ACCOUNT-MODEL-001",
@@ -5286,9 +5325,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 4388
+      "word_count": 4437
     },
     {
       "id": "SAP-BTP-RUNTIMES-001",
@@ -5400,9 +5440,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3683
+      "word_count": 3730
     },
     {
       "id": "SAP-BTP-CONNECTIVITY-001",
@@ -5519,9 +5560,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3811
+      "word_count": 3862
     },
     {
       "id": "SAP-BTP-IDENTITY-SECURITY-001",
@@ -5632,9 +5674,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2316
+      "word_count": 2366
     },
     {
       "id": "SAP-BTP-SERVICES-001",
@@ -5738,7 +5781,7 @@
         "14. Related topics",
         "15. Verification"
       ],
-      "word_count": 1955
+      "word_count": 1966
     },
     {
       "id": "SAP-BTP-COMMERCIAL-001",
@@ -5811,7 +5854,7 @@
         "8. Related topics",
         "9. Verification"
       ],
-      "word_count": 977
+      "word_count": 989
     },
     {
       "id": "SAP-BTP-EXTENSION-DECISION-001",
@@ -5891,7 +5934,7 @@
         "9. Related topics",
         "10. Verification"
       ],
-      "word_count": 1197
+      "word_count": 1212
     },
     {
       "id": "SAP-IDX-BTP-001",
@@ -5923,7 +5966,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 204
+      "word_count": 211
     },
     {
       "id": "SAP-CAP-OVERVIEW-001",
@@ -6048,9 +6091,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3540
+      "word_count": 3604
     },
     {
       "id": "SAP-CAP-CDS-VS-ABAP-CDS-001",
@@ -6128,7 +6172,7 @@
         "7. Related topics",
         "8. Verification"
       ],
-      "word_count": 1200
+      "word_count": 1212
     },
     {
       "id": "SAP-CAP-HANA-SERVICE-001",
@@ -6227,9 +6271,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2009
+      "word_count": 2057
     },
     {
       "id": "SAP-CAP-REMOTE-S4-001",
@@ -6339,9 +6384,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2376
+      "word_count": 2439
     },
     {
       "id": "SAP-CAP-UI5-FIORI-001",
@@ -6450,9 +6496,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2049
+      "word_count": 2100
     },
     {
       "id": "SAP-CAP-TOOLING-001",
@@ -6531,7 +6578,7 @@
         "7. Related topics",
         "8. Verification"
       ],
-      "word_count": 1037
+      "word_count": 1050
     },
     {
       "id": "SAP-CAP-RAP-DECISION-001",
@@ -6641,9 +6688,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3498
+      "word_count": 3549
     },
     {
       "id": "SAP-IDX-CAP-FULLSTACK-001",
@@ -6675,7 +6723,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 196
+      "word_count": 203
     },
     {
       "id": "SAP-INT-OVERVIEW-001",
@@ -6809,9 +6857,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 5837
+      "word_count": 5891
     },
     {
       "id": "SAP-INT-SUITE-001",
@@ -6919,9 +6968,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2741
+      "word_count": 2784
     },
     {
       "id": "SAP-INT-API-CONSUMPTION-001",
@@ -7046,9 +7096,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 4686
+      "word_count": 4738
     },
     {
       "id": "SAP-INT-EVENTS-001",
@@ -7174,9 +7225,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 4241
+      "word_count": 4290
     },
     {
       "id": "SAP-INT-IDOC-RFC-001",
@@ -7291,9 +7343,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2434
+      "word_count": 2488
     },
     {
       "id": "SAP-INT-SECURITY-001",
@@ -7402,9 +7455,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2217
+      "word_count": 2245
     },
     {
       "id": "SAP-INT-PATTERNS-001",
@@ -7517,9 +7571,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2467
+      "word_count": 2496
     },
     {
       "id": "SAP-IDX-INTEGRATION-001",
@@ -7551,7 +7606,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 184
+      "word_count": 191
     },
     {
       "id": "SAP-DATA-BDC-001",
@@ -7655,9 +7710,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 1999
+      "word_count": 2027
     },
     {
       "id": "SAP-DATA-DATASPHERE-001",
@@ -7762,9 +7818,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 1699
+      "word_count": 1729
     },
     {
       "id": "SAP-DATA-BW-001",
@@ -7858,9 +7915,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 1366
+      "word_count": 1394
     },
     {
       "id": "SAP-DATA-EMBEDDED-001",
@@ -7958,9 +8016,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 1459
+      "word_count": 1491
     },
     {
       "id": "SAP-DATA-REPLICATION-001",
@@ -8089,9 +8148,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 4057
+      "word_count": 4101
     },
     {
       "id": "SAP-DATA-SAC-001",
@@ -8191,9 +8251,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 1429
+      "word_count": 1462
     },
     {
       "id": "SAP-IDX-DATA-ANALYTICS-001",
@@ -8225,7 +8286,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 178
+      "word_count": 185
     },
     {
       "id": "SAP-RETAIL-LANDSCAPE-001",
@@ -8328,9 +8389,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2805
+      "word_count": 2871
     },
     {
       "id": "SAP-RETAIL-ARTICLE-001",
@@ -8458,9 +8520,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 5151
+      "word_count": 5201
     },
     {
       "id": "SAP-SCM-PROCESSES-001",
@@ -8576,9 +8639,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2951
+      "word_count": 2989
     },
     {
       "id": "SAP-IBP-MODEL-001",
@@ -8697,9 +8761,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2569
+      "word_count": 2610
     },
     {
       "id": "SAP-IBP-INTEGRATION-001",
@@ -8839,9 +8904,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 4444
+      "word_count": 4507
     },
     {
       "id": "SAP-RETAIL-INTEGRATION-001",
@@ -8946,9 +9012,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2040
+      "word_count": 2082
     },
     {
       "id": "SAP-RETAIL-FUTURE-001",
@@ -9049,9 +9116,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 1348
+      "word_count": 1368
     },
     {
       "id": "SAP-RETAIL-COOKBOOK-001",
@@ -9172,9 +9240,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3125
+      "word_count": 3170
     },
     {
       "id": "SAP-IDX-IBP-RETAIL-FASHION-001",
@@ -9206,7 +9275,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 303
+      "word_count": 310
     },
     {
       "id": "SAP-ENH-CATALOGUE-001",
@@ -9336,9 +9405,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 6920
+      "word_count": 6974
     },
     {
       "id": "SAP-ENH-FINDING-001",
@@ -9424,9 +9494,10 @@
         "13. Mastery checklist",
         "14. Related topics",
         "15. Official documentation and references",
-        "16. Verification"
+        "16. Verification",
+        "Module details"
       ],
-      "word_count": 2289
+      "word_count": 2339
     },
     {
       "id": "SAP-ENH-DEBUGGER-001",
@@ -9537,9 +9608,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3309
+      "word_count": 3350
     },
     {
       "id": "SAP-ENH-TRACES-001",
@@ -9616,9 +9688,10 @@
         "12. Mastery checklist",
         "13. Related topics",
         "14. Official documentation and references",
-        "15. Verification"
+        "15. Verification",
+        "Module details"
       ],
-      "word_count": 1388
+      "word_count": 1425
     },
     {
       "id": "SAP-ENH-DUMPS-LOGS-001",
@@ -9719,9 +9792,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2896
+      "word_count": 2938
     },
     {
       "id": "SAP-ENH-RCA-001",
@@ -9804,9 +9878,10 @@
         "13. Mastery checklist",
         "14. Related topics",
         "15. Official documentation and references",
-        "16. Verification"
+        "16. Verification",
+        "Module details"
       ],
-      "word_count": 2143
+      "word_count": 2174
     },
     {
       "id": "SAP-IDX-ENHANCEMENTS-DEBUGGING-001",
@@ -9838,7 +9913,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 201
+      "word_count": 208
     },
     {
       "id": "SAP-SWE-DESIGN-001",
@@ -9935,9 +10010,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2256
+      "word_count": 2305
     },
     {
       "id": "SAP-SWE-TEST-001",
@@ -10044,9 +10120,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3672
+      "word_count": 3735
     },
     {
       "id": "SAP-SWE-REVIEW-001",
@@ -10146,9 +10223,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 1723
+      "word_count": 1769
     },
     {
       "id": "SAP-SWE-REFACTOR-001",
@@ -10238,9 +10316,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 1647
+      "word_count": 1688
     },
     {
       "id": "SAP-SWE-DOCS-001",
@@ -10328,9 +10407,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 1569
+      "word_count": 1604
     },
     {
       "id": "SAP-IDX-SOFTWARE-ENGINEERING-001",
@@ -10362,7 +10442,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 168
+      "word_count": 175
     },
     {
       "id": "SAP-DEVOPS-TRANSPORT-001",
@@ -10475,9 +10555,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 4236
+      "word_count": 4294
     },
     {
       "id": "SAP-DEVOPS-GIT-001",
@@ -10583,9 +10664,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3784
+      "word_count": 3838
     },
     {
       "id": "SAP-DEVOPS-BRANCHING-001",
@@ -10676,9 +10758,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 1930
+      "word_count": 1978
     },
     {
       "id": "SAP-DEVOPS-CICD-001",
@@ -10790,9 +10873,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3680
+      "word_count": 3739
     },
     {
       "id": "SAP-DEVOPS-BTP-CAP-001",
@@ -10882,9 +10966,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 1740
+      "word_count": 1793
     },
     {
       "id": "SAP-IDX-DEVOPS-001",
@@ -10916,7 +11001,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 173
+      "word_count": 180
     },
     {
       "id": "SAP-SEC-AUTH-001",
@@ -11027,9 +11112,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3841
+      "word_count": 3894
     },
     {
       "id": "SAP-SEC-CODING-001",
@@ -11143,9 +11229,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3674
+      "word_count": 3711
     },
     {
       "id": "SAP-SEC-CVA-001",
@@ -11233,9 +11320,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 1626
+      "word_count": 1682
     },
     {
       "id": "SAP-SEC-BTP-001",
@@ -11332,9 +11420,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2164
+      "word_count": 2215
     },
     {
       "id": "SAP-SEC-SECRETS-001",
@@ -11430,9 +11519,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 1912
+      "word_count": 1958
     },
     {
       "id": "SAP-IDX-SECURITY-001",
@@ -11464,7 +11554,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 161
+      "word_count": 168
     },
     {
       "id": "SAP-MIG-PATHS-001",
@@ -11562,9 +11652,10 @@
         "13. Mastery checklist",
         "14. Related topics",
         "15. Official documentation and references",
-        "16. Verification"
+        "16. Verification",
+        "Module details"
       ],
-      "word_count": 2316
+      "word_count": 2361
     },
     {
       "id": "SAP-MIG-CUSTOM-CODE-001",
@@ -11682,9 +11773,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 5068
+      "word_count": 5126
     },
     {
       "id": "SAP-MIG-REMEDIATION-001",
@@ -11819,9 +11911,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 5481
+      "word_count": 5532
     },
     {
       "id": "SAP-MIG-ABAP-CLOUD-PATH-001",
@@ -11906,9 +11999,10 @@
         "11. Mastery checklist",
         "12. Related topics",
         "13. Official documentation and references",
-        "14. Verification"
+        "14. Verification",
+        "Module details"
       ],
-      "word_count": 1750
+      "word_count": 1793
     },
     {
       "id": "SAP-MIG-PLAN-001",
@@ -11985,9 +12079,10 @@
         "11. Mastery checklist",
         "12. Related topics",
         "13. Official documentation and references",
-        "14. Verification"
+        "14. Verification",
+        "Module details"
       ],
-      "word_count": 1640
+      "word_count": 1682
     },
     {
       "id": "SAP-MIG-SAP-R-3-AND-ECC-MAINTENANCE-AND-TRANSITION-001",
@@ -12039,7 +12134,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 1024
+      "word_count": 1039
     },
     {
       "id": "SAP-IDX-MIGRATION-001",
@@ -12071,7 +12166,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 204
+      "word_count": 211
     },
     {
       "id": "SAP-AI-JOULE-001",
@@ -12174,9 +12269,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 5080
+      "word_count": 5110
     },
     {
       "id": "SAP-AI-MCP-001",
@@ -12297,9 +12393,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 5043
+      "word_count": 5103
     },
     {
       "id": "SAP-AI-ASSISTANTS-001",
@@ -12424,9 +12521,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 4304
+      "word_count": 4352
     },
     {
       "id": "SAP-AI-GOVERNANCE-001",
@@ -12530,9 +12628,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2737
+      "word_count": 2778
     },
     {
       "id": "SAP-AI-MIGRATION-001",
@@ -12630,9 +12729,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2210
+      "word_count": 2255
     },
     {
       "id": "SAP-AI-BUSINESS-AI-001",
@@ -12699,7 +12799,7 @@
         "8. Related topics",
         "9. Verification"
       ],
-      "word_count": 1071
+      "word_count": 1082
     },
     {
       "id": "SAP-IDX-AI-ENGINEERING-001",
@@ -12731,7 +12831,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 208
+      "word_count": 215
     },
     {
       "id": "SAP-EA-ROLE-001",
@@ -12829,9 +12929,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 5251
+      "word_count": 5308
     },
     {
       "id": "SAP-EA-FRAMEWORKS-001",
@@ -12936,9 +13037,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 3540
+      "word_count": 3589
     },
     {
       "id": "SAP-EA-ADR-001",
@@ -13067,7 +13169,7 @@
         "26. Official documentation and references",
         "27. Verification"
       ],
-      "word_count": 2720
+      "word_count": 2755
     },
     {
       "id": "SAP-EA-NFR-001",
@@ -13174,9 +13276,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 2964
+      "word_count": 3009
     },
     {
       "id": "SAP-EA-STAKEHOLDERS-001",
@@ -13251,9 +13354,10 @@
         "12. Mastery checklist",
         "13. Related topics",
         "14. References",
-        "15. Verification"
+        "15. Verification",
+        "Module details"
       ],
-      "word_count": 1964
+      "word_count": 1993
     },
     {
       "id": "SAP-IDX-ENTERPRISE-ARCHITECTURE-001",
@@ -13285,7 +13389,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 187
+      "word_count": 194
     },
     {
       "id": "SAP-CAREER-METHOD-001",
@@ -13359,9 +13463,10 @@
         "4. Exchange rates",
         "5. Known biases and limitations",
         "6. How to repeat the research",
-        "Sources"
+        "Sources",
+        "Module details"
       ],
-      "word_count": 1497
+      "word_count": 1521
     },
     {
       "id": "SAP-CAREER-DEMAND-001",
@@ -13423,9 +13528,10 @@
         "7. Mandatory versus preferred",
         "8. Rising and declining skills",
         "9. What this means for the learner",
-        "Sources"
+        "Sources",
+        "Module details"
       ],
-      "word_count": 1881
+      "word_count": 1905
     },
     {
       "id": "SAP-CAREER-SALARY-001",
@@ -13503,9 +13609,10 @@
         "2.8 Singapore (optional market)",
         "3. Contract and freelance rates",
         "4. What the numbers say for the learner",
-        "Sources"
+        "Sources",
+        "Module details"
       ],
-      "word_count": 1877
+      "word_count": 1888
     },
     {
       "id": "SAP-CAREER-COUNTRIES-001",
@@ -13578,9 +13685,10 @@
         "8. United States",
         "9. Remote work",
         "10. Optional markets",
-        "Sources"
+        "Sources",
+        "Module details"
       ],
-      "word_count": 1200
+      "word_count": 1211
     },
     {
       "id": "SAP-CAREER-PATHS-001",
@@ -13650,9 +13758,10 @@
         "3. Skills that change between stages",
         "4. Suggested route for this learner",
         "5. Risks and how to manage them",
-        "Sources"
+        "Sources",
+        "Module details"
       ],
-      "word_count": 1428
+      "word_count": 1456
     },
     {
       "id": "SAP-IDX-CAREER-MARKET-RESEARCH-001",
@@ -13684,7 +13793,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 160
+      "word_count": 167
     },
     {
       "id": "SAP-CAREER-DATA-001",
@@ -13731,7 +13840,7 @@
         "Skill labels",
         "Rules for changing this file"
       ],
-      "word_count": 611
+      "word_count": 618
     },
     {
       "id": "SAP-CERT-ROADMAP-001",
@@ -13796,9 +13905,10 @@
         "5. Cost model",
         "6. Recommended order and value",
         "7. Next document",
-        "Sources"
+        "Sources",
+        "Module details"
       ],
-      "word_count": 1343
+      "word_count": 1378
     },
     {
       "id": "SAP-CERT-CABAPD-001",
@@ -13862,9 +13972,10 @@
         "4. Practice systems",
         "5. Exam-day checklist",
         "6. After the exam",
-        "Sources"
+        "Sources",
+        "Module details"
       ],
-      "word_count": 1335
+      "word_count": 1374
     },
     {
       "id": "SAP-CERT-PRACTICE-001",
@@ -13927,9 +14038,10 @@
         "4. Retired local ABAP Cloud Developer Trial",
         "5. SAP Learning practice systems (paid)",
         "6. Which option to use",
-        "Sources"
+        "Sources",
+        "Module details"
       ],
-      "word_count": 1150
+      "word_count": 1176
     },
     {
       "id": "SAP-IDX-CERTIFICATIONS-001",
@@ -13961,7 +14073,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 100
+      "word_count": 107
     },
     {
       "id": "SAP-INTV-CLEAN-CORE-AND-ABAP-CLOUD-001",
@@ -14043,7 +14155,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 2645
+      "word_count": 2665
     },
     {
       "id": "SAP-INTV-MODERN-ABAP-AND-TESTING-001",
@@ -14127,7 +14239,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 2671
+      "word_count": 2690
     },
     {
       "id": "SAP-INTV-CDS-HANA-AND-EXTRACTION-001",
@@ -14213,7 +14325,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 2690
+      "word_count": 2709
     },
     {
       "id": "SAP-INTV-RAP-ODATA-AND-FIORI-001",
@@ -14301,7 +14413,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 2739
+      "word_count": 2758
     },
     {
       "id": "SAP-INTV-BTP-CAP-AND-PLATFORM-OPERATIONS-001",
@@ -14391,7 +14503,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 2769
+      "word_count": 2789
     },
     {
       "id": "SAP-INTV-INTEGRATION-AND-EVENTS-001",
@@ -14478,7 +14590,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 2732
+      "word_count": 2750
     },
     {
       "id": "SAP-INTV-IBP-RETAIL-AND-ANALYTICS-001",
@@ -14564,7 +14676,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 2746
+      "word_count": 2765
     },
     {
       "id": "SAP-INTV-SECURITY-DEVOPS-AND-DELIVERY-001",
@@ -14657,7 +14769,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 2774
+      "word_count": 2793
     },
     {
       "id": "SAP-INTV-MIGRATION-DEBUGGING-AND-ARCHITECTURE-001",
@@ -14746,7 +14858,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 2642
+      "word_count": 2661
     },
     {
       "id": "SAP-INTV-AI-ENGINEERING-AND-ENGINEERING-JUDGMENT-001",
@@ -14832,7 +14944,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 2594
+      "word_count": 2614
     },
     {
       "id": "SAP-INTV-INTERVIEW-COMPETENCY-RUBRIC-001",
@@ -14877,7 +14989,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 290
+      "word_count": 300
     },
     {
       "id": "SAP-IDX-INTERVIEW-PREPARATION-001",
@@ -14909,7 +15021,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 234
+      "word_count": 241
     },
     {
       "id": "SAP-PROJECT-REPORT-MODERNIZATION-001",
@@ -14964,7 +15076,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 557
+      "word_count": 580
     },
     {
       "id": "SAP-PROJECT-SEASON-MASTER-DATA-MODEL-001",
@@ -15016,7 +15128,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 514
+      "word_count": 539
     },
     {
       "id": "SAP-PROJECT-CDS-PERFORMANCE-DIAGNOSIS-001",
@@ -15067,7 +15179,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 467
+      "word_count": 491
     },
     {
       "id": "SAP-PROJECT-MANAGED-RAP-PURCHASE-REQUEST-001",
@@ -15123,7 +15235,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 576
+      "word_count": 601
     },
     {
       "id": "SAP-PROJECT-FIORI-ELEMENTS-OPERATIONS-WORKLIST-001",
@@ -15179,7 +15291,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 508
+      "word_count": 533
     },
     {
       "id": "SAP-PROJECT-UNMANAGED-RAP-LEGACY-BRIDGE-001",
@@ -15234,7 +15346,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 588
+      "word_count": 613
     },
     {
       "id": "SAP-PROJECT-CDC-EXTRACTION-RECONCILIATION-001",
@@ -15286,7 +15398,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 473
+      "word_count": 497
     },
     {
       "id": "SAP-PROJECT-CAP-SIDE-BY-SIDE-SUPPLIER-COMMITMENTS-001",
@@ -15344,7 +15456,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 630
+      "word_count": 657
     },
     {
       "id": "SAP-PROJECT-EVENT-DRIVEN-ORDER-CHANGE-PIPELINE-001",
@@ -15398,7 +15510,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 491
+      "word_count": 517
     },
     {
       "id": "SAP-PROJECT-RETAIL-VARIANT-AND-IBP-FEED-001",
@@ -15450,7 +15562,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 610
+      "word_count": 636
     },
     {
       "id": "SAP-PROJECT-CLEAN-CORE-MIGRATION-PORTFOLIO-001",
@@ -15503,7 +15615,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 546
+      "word_count": 571
     },
     {
       "id": "SAP-PROJECT-ARCHITECTURE-CAPSTONE-FOR-A-SPLIT-EXTENSION-001",
@@ -15560,7 +15672,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 644
+      "word_count": 671
     },
     {
       "id": "SAP-IDX-HANDS-ON-PROJECTS-001",
@@ -15592,7 +15704,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 264
+      "word_count": 271
     },
     {
       "id": "SAP-CASE-R-3-WAREHOUSE-CLOSE-TO-S-4HANA-001",
@@ -15646,7 +15758,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 518
+      "word_count": 542
     },
     {
       "id": "SAP-CASE-ECC-PURCHASE-RULE-REMEDIATION-001",
@@ -15698,7 +15810,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 466
+      "word_count": 487
     },
     {
       "id": "SAP-CASE-PUBLIC-EDITION-EXTRA-PURCHASE-DATA-001",
@@ -15752,7 +15864,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 473
+      "word_count": 495
     },
     {
       "id": "SAP-CASE-PRIVATE-EDITION-PHASED-RAP-FACADE-001",
@@ -15803,7 +15915,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 433
+      "word_count": 455
     },
     {
       "id": "SAP-CASE-BTP-SUPPLIER-COLLABORATION-ACROSS-ERPS-001",
@@ -15856,7 +15968,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 470
+      "word_count": 492
     },
     {
       "id": "SAP-CASE-CLOUD-CONNECTOR-WRONG-USER-INVESTIGATION-001",
@@ -15910,7 +16022,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 459
+      "word_count": 481
     },
     {
       "id": "SAP-CASE-RETAIL-SEASONS-AND-IBP-FEED-001",
@@ -15959,7 +16071,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 465
+      "word_count": 487
     },
     {
       "id": "SAP-CASE-CDS-STORE-TRANSFERS-AND-CALENDAR-CORRECTNESS-001",
@@ -16009,7 +16121,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 430
+      "word_count": 453
     },
     {
       "id": "SAP-CASE-EVENT-DRIVEN-SHIPPING-HANDOFF-001",
@@ -16061,7 +16173,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 409
+      "word_count": 430
     },
     {
       "id": "SAP-CASE-QUARTER-END-UPGRADE-REHEARSAL-001",
@@ -16117,7 +16229,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 467
+      "word_count": 488
     },
     {
       "id": "SAP-CASE-LEGACY-FORM-OUTPUT-TRANSITION-001",
@@ -16167,7 +16279,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 559
+      "word_count": 580
     },
     {
       "id": "SAP-CASE-FINANCE-AUTHORIZATION-BOUNDARY-001",
@@ -16216,7 +16328,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 576
+      "word_count": 596
     },
     {
       "id": "SAP-CASE-BW-DELTA-AND-PI-PO-CUTOVER-001",
@@ -16270,7 +16382,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 577
+      "word_count": 600
     },
     {
       "id": "SAP-CASE-CLEAN-CORE-EXCEPTION-RETIREMENT-001",
@@ -16322,7 +16434,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 609
+      "word_count": 630
     },
     {
       "id": "SAP-CASE-TRANSPORT-RECOVERY-AFTER-WRITE-001",
@@ -16373,7 +16485,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 560
+      "word_count": 581
     },
     {
       "id": "SAP-CASE-FIORI-FEDERATION-OPERATIONS-001",
@@ -16426,7 +16538,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 595
+      "word_count": 615
     },
     {
       "id": "SAP-CASE-APPLICATION-JOB-SAFE-RESTART-001",
@@ -16478,7 +16590,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 585
+      "word_count": 606
     },
     {
       "id": "SAP-CASE-RAP-TEST-EVIDENCE-GAP-001",
@@ -16532,7 +16644,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 574
+      "word_count": 595
     },
     {
       "id": "SAP-CASE-ANALYTICAL-MEASURE-OWNERSHIP-001",
@@ -16583,7 +16695,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 603
+      "word_count": 623
     },
     {
       "id": "SAP-CASE-BTP-REGION-RECOVERY-DRILL-001",
@@ -16634,7 +16746,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 628
+      "word_count": 649
     },
     {
       "id": "SAP-IDX-CASE-STUDIES-001",
@@ -16666,7 +16778,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 442
+      "word_count": 449
     },
     {
       "id": "SAP-DM-ABAP-SQL-VS-CDS-VS-AMDP-001",
@@ -16715,7 +16827,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 530
+      "word_count": 543
     },
     {
       "id": "SAP-DM-CDS-VIEW-ENTITY-VS-TABLE-FUNCTION-001",
@@ -16764,7 +16876,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 505
+      "word_count": 518
     },
     {
       "id": "SAP-DM-RAP-VS-CLASSIC-ABAP-APPLICATION-001",
@@ -16815,7 +16927,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 569
+      "word_count": 581
     },
     {
       "id": "SAP-DM-RAP-VS-CAP-001",
@@ -16867,7 +16979,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 557
+      "word_count": 567
     },
     {
       "id": "SAP-DM-MANAGED-VS-UNMANAGED-RAP-001",
@@ -16917,7 +17029,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 544
+      "word_count": 555
     },
     {
       "id": "SAP-DM-ODATA-V2-VS-ODATA-V4-001",
@@ -16969,7 +17081,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 509
+      "word_count": 521
     },
     {
       "id": "SAP-DM-REST-VS-SOAP-VS-RFC-VS-IDOC-001",
@@ -17021,7 +17133,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 647
+      "word_count": 661
     },
     {
       "id": "SAP-DM-SYNCHRONOUS-VS-ASYNCHRONOUS-INTEGRATION-001",
@@ -17072,7 +17184,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 556
+      "word_count": 567
     },
     {
       "id": "SAP-DM-API-VS-EVENT-VS-IDOC-001",
@@ -17126,7 +17238,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 598
+      "word_count": 610
     },
     {
       "id": "SAP-DM-ON-STACK-VS-SIDE-BY-SIDE-001",
@@ -17177,7 +17289,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 523
+      "word_count": 536
     },
     {
       "id": "SAP-DM-KEY-USER-VS-DEVELOPER-EXTENSIBILITY-001",
@@ -17228,7 +17340,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 505
+      "word_count": 517
     },
     {
       "id": "SAP-DM-RELEASED-API-VS-WRAPPER-VS-REDESIGN-001",
@@ -17277,7 +17389,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 496
+      "word_count": 509
     },
     {
       "id": "SAP-DM-FULL-VS-GENERIC-DELTA-VS-CDC-EXTRACTION-001",
@@ -17326,7 +17438,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 501
+      "word_count": 515
     },
     {
       "id": "SAP-DM-INTEGRATION-SUITE-VS-DIRECT-INTEGRATION-001",
@@ -17376,7 +17488,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 551
+      "word_count": 563
     },
     {
       "id": "SAP-DM-BTP-ABAP-VS-CLOUD-FOUNDRY-VS-KYMA-001",
@@ -17426,7 +17538,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 571
+      "word_count": 585
     },
     {
       "id": "SAP-DM-FIORI-ELEMENTS-VS-FREESTYLE-SAPUI5-001",
@@ -17479,7 +17591,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 520
+      "word_count": 532
     },
     {
       "id": "SAP-DM-HANA-CLOUD-VS-ERP-PERSISTENCE-001",
@@ -17530,7 +17642,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 529
+      "word_count": 541
     },
     {
       "id": "SAP-DM-STANDARD-FUNCTIONALITY-VS-CUSTOM-BUILD-001",
@@ -17581,7 +17693,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 514
+      "word_count": 526
     },
     {
       "id": "SAP-DM-BUILD-VS-BUY-001",
@@ -17633,7 +17745,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 575
+      "word_count": 585
     },
     {
       "id": "SAP-DM-REFACTOR-VS-REWRITE-001",
@@ -17683,7 +17795,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 486
+      "word_count": 496
     },
     {
       "id": "SAP-DM-CLEAN-CORE-EXCEPTION-VS-ALTERNATIVE-001",
@@ -17730,7 +17842,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 446
+      "word_count": 458
     },
     {
       "id": "SAP-IDX-DECISION-MATRICES-001",
@@ -17762,7 +17874,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 390
+      "word_count": 397
     },
     {
       "id": "SAP-REPL-CATALOGUE-001",
@@ -17890,9 +18002,10 @@
         "17. Mastery checklist",
         "18. Related topics",
         "19. Official documentation and references",
-        "20. Verification"
+        "20. Verification",
+        "Module details"
       ],
-      "word_count": 13940
+      "word_count": 13977
     },
     {
       "id": "SAP-REPL-SUCCESSORS-001",
@@ -17967,9 +18080,10 @@
         "15. Mastery checklist",
         "16. Related topics",
         "17. Official documentation and references",
-        "18. Verification"
+        "18. Verification",
+        "Module details"
       ],
-      "word_count": 1943
+      "word_count": 1995
     },
     {
       "id": "SAP-IDX-REPLACEMENT-CATALOGUE-001",
@@ -18004,7 +18118,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 143
+      "word_count": 150
     },
     {
       "id": "SAP-CHEAT-ABAP-CLOUD-SYNTAX-001",
@@ -18048,7 +18162,7 @@
         "SRC-CHEAT-001"
       ],
       "headings": [],
-      "word_count": 292
+      "word_count": 302
     },
     {
       "id": "SAP-CHEAT-CDS-ANNOTATIONS-001",
@@ -18092,7 +18206,7 @@
         "SRC-CHEAT-004"
       ],
       "headings": [],
-      "word_count": 272
+      "word_count": 281
     },
     {
       "id": "SAP-CHEAT-RAP-BDEF-001",
@@ -18135,7 +18249,7 @@
         "SRC-CHEAT-005"
       ],
       "headings": [],
-      "word_count": 269
+      "word_count": 279
     },
     {
       "id": "SAP-CHEAT-EML-001",
@@ -18176,7 +18290,7 @@
         "SRC-CHEAT-007"
       ],
       "headings": [],
-      "word_count": 283
+      "word_count": 291
     },
     {
       "id": "SAP-CHEAT-RELEASED-API-LOOKUP-001",
@@ -18218,7 +18332,7 @@
         "SRC-CHEAT-008"
       ],
       "headings": [],
-      "word_count": 328
+      "word_count": 338
     },
     {
       "id": "SAP-CHEAT-TOOLS-001",
@@ -18268,7 +18382,7 @@
         "SRC-CHEAT-014"
       ],
       "headings": [],
-      "word_count": 299
+      "word_count": 309
     },
     {
       "id": "SAP-IDX-CHEAT-SHEETS-001",
@@ -18300,7 +18414,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 140
+      "word_count": 147
     },
     {
       "id": "SAP-TRBL-ABAP-RUNTIME-001",
@@ -18359,7 +18473,7 @@
         "Background processing stops or leaves an object unposted",
         "Sources"
       ],
-      "word_count": 919
+      "word_count": 930
     },
     {
       "id": "SAP-TRBL-CDS-DATA-001",
@@ -18414,7 +18528,7 @@
         "Full extraction works, but later changes are missing",
         "Sources"
       ],
-      "word_count": 906
+      "word_count": 917
     },
     {
       "id": "SAP-TRBL-RAP-SAVE-001",
@@ -18469,7 +18583,7 @@
         "Draft resumes or updates fail after concurrent edits",
         "Sources"
       ],
-      "word_count": 762
+      "word_count": 773
     },
     {
       "id": "SAP-TRBL-FIORI-ODATA-001",
@@ -18528,7 +18642,7 @@
         "The app loads, but an OData operation fails",
         "Sources"
       ],
-      "word_count": 820
+      "word_count": 831
     },
     {
       "id": "SAP-TRBL-BTP-OPERATIONS-001",
@@ -18585,7 +18699,7 @@
         "A destination check succeeds, but the backend call still fails",
         "Sources"
       ],
-      "word_count": 906
+      "word_count": 918
     },
     {
       "id": "SAP-TRBL-INTEGRATION-RECOVERY-001",
@@ -18643,7 +18757,7 @@
         "A queue backlog grows or one event keeps returning",
         "Sources"
       ],
-      "word_count": 958
+      "word_count": 969
     },
     {
       "id": "SAP-IDX-TROUBLESHOOTING-001",
@@ -18677,7 +18791,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 499
+      "word_count": 506
     },
     {
       "id": "SAP-PROMPT-LIBRARY-001",
@@ -18803,7 +18917,7 @@
         "Related topics",
         "Verification"
       ],
-      "word_count": 3683
+      "word_count": 3692
     },
     {
       "id": "SAP-PROMPT-SKILLS-001",
@@ -18875,7 +18989,7 @@
         "10. Related topics",
         "11. Verification"
       ],
-      "word_count": 1594
+      "word_count": 1604
     },
     {
       "id": "SAP-IDX-PROMPT-LIBRARY-001",
@@ -18907,7 +19021,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 105
+      "word_count": 112
     },
     {
       "id": "SAP-CODE-TARGET-VERIFICATION-001",
@@ -18955,7 +19069,7 @@
         "Evidence to include with a reviewed example",
         "Sources"
       ],
-      "word_count": 684
+      "word_count": 693
     },
     {
       "id": "SAP-CODE-ABAP-KATAS-001",
@@ -19007,7 +19121,7 @@
         "Extend the tests",
         "Sources"
       ],
-      "word_count": 998
+      "word_count": 1009
     },
     {
       "id": "SAP-CODE-ABAP-BOUNDARIES-001",
@@ -19059,7 +19173,7 @@
         "Run and record evidence",
         "Sources"
       ],
-      "word_count": 972
+      "word_count": 982
     },
     {
       "id": "SAP-IDX-CODE-EXAMPLES-001",
@@ -19091,7 +19205,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 150
+      "word_count": 157
     },
     {
       "id": "SAP-PATTERN-CATALOGUE-001",
@@ -19178,9 +19292,10 @@
         "12. Mastery checklist",
         "13. Related topics",
         "14. References",
-        "15. Verification"
+        "15. Verification",
+        "Module details"
       ],
-      "word_count": 2126
+      "word_count": 2166
     },
     {
       "id": "SAP-PATTERN-EXTENSION-001",
@@ -19261,9 +19376,10 @@
         "Interview questions and answers",
         "Exercises with reference solutions",
         "References",
-        "Verification"
+        "Verification",
+        "Module details"
       ],
-      "word_count": 2869
+      "word_count": 2907
     },
     {
       "id": "SAP-PATTERN-INTEGRATION-001",
@@ -19346,9 +19462,10 @@
         "Interview questions and answers",
         "Exercises with reference solutions",
         "References",
-        "Verification"
+        "Verification",
+        "Module details"
       ],
-      "word_count": 2536
+      "word_count": 2583
     },
     {
       "id": "SAP-PATTERN-DATA-001",
@@ -19430,9 +19547,10 @@
         "Interview questions and answers",
         "Exercises with reference solutions",
         "References",
-        "Verification"
+        "Verification",
+        "Module details"
       ],
-      "word_count": 2055
+      "word_count": 2085
     },
     {
       "id": "SAP-IDX-ARCHITECTURE-PATTERNS-001",
@@ -19464,7 +19582,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 139
+      "word_count": 146
     },
     {
       "id": "SAP-TMPL-LEARNING-MODULE-001",
@@ -19524,7 +19642,7 @@
         "27. Verification",
         "Why this order"
       ],
-      "word_count": 117
+      "word_count": 127
     },
     {
       "id": "SAP-TMPL-TECHNICAL-SPECIFICATION-001",
@@ -19560,7 +19678,7 @@
         "Copy and fill in",
         "Worked example: delivery-exception register"
       ],
-      "word_count": 353
+      "word_count": 362
     },
     {
       "id": "SAP-TMPL-FUNCTIONAL-SPECIFICATION-REVIEW-001",
@@ -19596,7 +19714,7 @@
         "Copy and fill in",
         "Worked example: late delivery approval"
       ],
-      "word_count": 311
+      "word_count": 321
     },
     {
       "id": "SAP-TMPL-SOLUTION-DESIGN-001",
@@ -19633,7 +19751,7 @@
         "Copy and fill in",
         "Worked example: shipment-status notifications"
       ],
-      "word_count": 339
+      "word_count": 348
     },
     {
       "id": "SAP-TMPL-ARCHITECTURE-DECISION-RECORD-001",
@@ -19670,7 +19788,7 @@
         "Copy and fill in",
         "Worked example: on-stack or side-by-side approval"
       ],
-      "word_count": 291
+      "word_count": 301
     },
     {
       "id": "SAP-TMPL-CLEAN-CORE-ASSESSMENT-001",
@@ -19708,7 +19826,7 @@
         "Copy and fill in",
         "Worked example: read-only supplier flag"
       ],
-      "word_count": 315
+      "word_count": 325
     },
     {
       "id": "SAP-TMPL-CLEAN-CORE-EXCEPTION-001",
@@ -19745,7 +19863,7 @@
         "Copy and fill in",
         "Worked example: temporary read-only legacy reporting adapter"
       ],
-      "word_count": 309
+      "word_count": 320
     },
     {
       "id": "SAP-TMPL-API-DISCOVERY-001",
@@ -19783,7 +19901,7 @@
         "Copy and fill in",
         "Worked example: retrieve accepted delivery quantities"
       ],
-      "word_count": 299
+      "word_count": 309
     },
     {
       "id": "SAP-TMPL-ENHANCEMENT-ANALYSIS-001",
@@ -19821,7 +19939,7 @@
         "Copy and fill in",
         "Worked example: prevent a blank warehouse reason code on save"
       ],
-      "word_count": 320
+      "word_count": 329
     },
     {
       "id": "SAP-TMPL-PERFORMANCE-ANALYSIS-001",
@@ -19858,7 +19976,7 @@
         "Copy and fill in",
         "Worked example: report slowed by repeated SQL reads"
       ],
-      "word_count": 298
+      "word_count": 307
     },
     {
       "id": "SAP-TMPL-ROOT-CAUSE-ANALYSIS-001",
@@ -19895,7 +20013,7 @@
         "Copy and fill in",
         "Worked example: duplicate messages after a timeout"
       ],
-      "word_count": 308
+      "word_count": 318
     },
     {
       "id": "SAP-TMPL-SAP-INCIDENT-001",
@@ -19932,7 +20050,7 @@
         "Copy and fill in",
         "Worked example: standard delivery display fails for one fixture shape"
       ],
-      "word_count": 365
+      "word_count": 375
     },
     {
       "id": "SAP-TMPL-CODE-REVIEW-001",
@@ -19970,7 +20088,7 @@
         "Blank form",
         "Filled example: Request total calculation"
       ],
-      "word_count": 353
+      "word_count": 362
     },
     {
       "id": "SAP-TMPL-UNIT-TEST-PLAN-001",
@@ -20006,7 +20124,7 @@
         "Blank form",
         "Filled example: Reservation quantity rule"
       ],
-      "word_count": 271
+      "word_count": 281
     },
     {
       "id": "SAP-TMPL-INTEGRATION-TEST-PLAN-001",
@@ -20042,7 +20160,7 @@
         "Blank form",
         "Filled example: Synthetic fulfillment acknowledgement"
       ],
-      "word_count": 294
+      "word_count": 304
     },
     {
       "id": "SAP-TMPL-DEPLOYMENT-AND-TRANSPORT-001",
@@ -20083,7 +20201,7 @@
         "Blank transport form",
         "Filled transport example: Permission before action"
       ],
-      "word_count": 446
+      "word_count": 457
     },
     {
       "id": "SAP-TMPL-DATA-RECONCILIATION-001",
@@ -20119,7 +20237,7 @@
         "Blank form",
         "Filled example: Inventory snapshot at a matched cutoff"
       ],
-      "word_count": 266
+      "word_count": 276
     },
     {
       "id": "SAP-TMPL-TECHNICAL-DEBT-REGISTER-001",
@@ -20155,7 +20273,7 @@
         "Blank form",
         "Filled example: Duplicate inventory rules"
       ],
-      "word_count": 337
+      "word_count": 347
     },
     {
       "id": "SAP-TMPL-UPGRADE-IMPACT-ASSESSMENT-001",
@@ -20191,7 +20309,7 @@
         "Blank form",
         "Filled example: Outbound catalog upgrade"
       ],
-      "word_count": 331
+      "word_count": 341
     },
     {
       "id": "SAP-TMPL-DEVELOPMENT-ESTIMATION-001",
@@ -20225,7 +20343,7 @@
         "Blank form",
         "Filled example: Add a validation to a request workflow"
       ],
-      "word_count": 288
+      "word_count": 297
     },
     {
       "id": "SAP-TMPL-PROJECT-HANDOVER-001",
@@ -20259,7 +20377,7 @@
         "Blank form",
         "Filled example: Supplier status handover"
       ],
-      "word_count": 276
+      "word_count": 285
     },
     {
       "id": "SAP-TMPL-AI-GENERATED-CODE-REVIEW-001",
@@ -20297,7 +20415,7 @@
         "Blank form",
         "Filled example: Generated stock summary"
       ],
-      "word_count": 388
+      "word_count": 399
     },
     {
       "id": "SAP-IDX-REFERENCE-TEMPLATES-001",
@@ -20329,7 +20447,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 392
+      "word_count": 399
     },
     {
       "id": "SAP-PLAN-TWELVE-WEEK-LEARNING-AND-EVIDENCE-PLAN-001",
@@ -20377,7 +20495,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 671
+      "word_count": 702
     },
     {
       "id": "SAP-PLAN-THREE-MONTH-ROADMAP-001",
@@ -20426,7 +20544,7 @@
         "Weekly budget",
         "Sources"
       ],
-      "word_count": 806
+      "word_count": 816
     },
     {
       "id": "SAP-PLAN-SIX-MONTH-ROADMAP-001",
@@ -20474,7 +20592,7 @@
         "If you lack SAP access",
         "Sources"
       ],
-      "word_count": 870
+      "word_count": 880
     },
     {
       "id": "SAP-PLAN-TWELVE-MONTH-ROADMAP-001",
@@ -20523,7 +20641,7 @@
         "Weekly budget and quarterly review",
         "Sources"
       ],
-      "word_count": 1084
+      "word_count": 1116
     },
     {
       "id": "SAP-IDX-LEARNING-PLANS-001",
@@ -20555,7 +20673,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 203
+      "word_count": 210
     },
     {
       "id": "SAP-IDX-RESEARCH-SOURCES-001",
@@ -20587,7 +20705,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 74
+      "word_count": 81
     },
     {
       "id": "SAP-RADAR-OVERVIEW-001",
@@ -20704,9 +20822,10 @@
         "6. Personal action plan for the learner profile",
         "7. Review history",
         "8. Related topics",
-        "9. Verification"
+        "9. Verification",
+        "Module details"
       ],
-      "word_count": 5065
+      "word_count": 5076
     },
     {
       "id": "SAP-RADAR-METHOD-001",
@@ -20761,7 +20880,7 @@
         "9. Common mistakes",
         "10. Verification"
       ],
-      "word_count": 1139
+      "word_count": 1148
     },
     {
       "id": "SAP-IDX-TECHNOLOGY-RADAR-001",
@@ -20793,7 +20912,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 98
+      "word_count": 105
     },
     {
       "id": "SAP-REL-MATRIX-001",
@@ -20883,9 +21002,10 @@
         "6. Known gaps and open questions",
         "7. Related topics",
         "8. Sources",
-        "9. Verification"
+        "9. Verification",
+        "Module details"
       ],
-      "word_count": 4112
+      "word_count": 4124
     },
     {
       "id": "SAP-REL-CROSS-EDITION-EVIDENCE-PLAYBOOK-001",
@@ -20941,7 +21061,7 @@
         "Practise or review these modules",
         "Sources"
       ],
-      "word_count": 1063
+      "word_count": 1074
     },
     {
       "id": "SAP-REL-RELEASE-API-EVIDENCE-001",
@@ -21047,7 +21167,7 @@
         "Open API and catalogue claims",
         "Internal and remote purchase-order interfaces"
       ],
-      "word_count": 5321
+      "word_count": 5333
     },
     {
       "id": "SAP-IDX-RELEASE-COMPATIBILITY-001",
@@ -21079,7 +21199,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 120
+      "word_count": 127
     },
     {
       "id": "SAP-UPD-RELEASE-MAINTENANCE-001",
@@ -21131,7 +21251,7 @@
         "Optional AI update workflow",
         "Sources"
       ],
-      "word_count": 1563
+      "word_count": 1573
     },
     {
       "id": "SAP-IDX-UPDATES-001",
@@ -21163,7 +21283,7 @@
         "Reading order",
         "Related folders"
       ],
-      "word_count": 78
+      "word_count": 85
     }
   ]
 }

@@ -1,22 +1,3 @@
----
-id: SAP-CHEAT-RAP-BDEF-001
-title: RAP behavior definitions quick reference
-domain: CHEAT
-type: reference
-difficulty: intermediate
-priority: P0
-prerequisites: [SAP-RAP-MANAGED-001, SAP-RAP-BEHAVIOR-001]
-deployment_models: [S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: documentation_verified
-last_verified: 2026-12-16
-review_frequency: quarterly
-volatility: moderate
-tags: [cheat-sheet, rap, bdef, bdl]
-sources: [SRC-RAP-004, SRC-RAP-006, SRC-RAP-011, SRC-RAP-016, SRC-CHEAT-005]
----
-
 # RAP behavior definitions
 
 A behavior definition (BDEF) declares how a business object behaves. The behavior pool implements custom logic. The projection BDEF selects behavior to expose; service definition and binding expose entities and set up the protocol. This is a keyword map, not runnable BDL.
@@ -33,3 +14,5 @@ A behavior definition (BDEF) declares how a business object behaves. The behavio
 **Build order:** CDS model and composition → interface BDEF → behavior pool → projection BDEF → service definition/binding → EML and service-level tests. Verify the exact target supports your strict mode, draft style and binding type.
 
 **References:** [SAP BDL reference](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/36_RAP_Behavior_Definition_Language.md) · [SAP draft guide](https://help.sap.com/docs/abap-cloud/abap-rap/draft) · [SAP lock definition](https://help.sap.com/docs/abap-cloud/abap-rap/lock-definition) · [Behavior implementation](../06-RAP/03-behavior-implementation.md)
+
+[Machine-readable metadata (YAML)](03-rap-behavior-definitions.meta.yaml)

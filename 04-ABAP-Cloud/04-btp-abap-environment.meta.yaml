@@ -1,0 +1,35 @@
+id: SAP-CLOUD-BTP-ABAP-001
+title: SAP BTP ABAP environment (Steampunk)
+domain: CLOUD
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites:
+  - SAP-CLOUD-MODEL-001
+related_topics:
+  - SAP-CLOUD-MODEL-001
+  - SAP-CLOUD-RELEASED-APIS-001
+  - SAP-CLOUD-ONPREM-001
+  - SAP-CLOUD-TOOLING-001
+  - SAP-BTP-ACCOUNT-MODEL-001
+  - SAP-BTP-RUNTIMES-001
+  - SAP-BTP-CONNECTIVITY-001
+  - SAP-BTP-COMMERCIAL-001
+  - SAP-CAP-RAP-DECISION-001
+  - SAP-INT-API-CONSUMPTION-001
+  - SAP-DEVOPS-TRANSPORT-001
+  - SAP-DEVOPS-GIT-001
+  - SAP-SEC-BTP-001
+deployment_models:
+  - BTP_ABAP_ENVIRONMENT
+  - BTP_CLOUD_FOUNDRY
+minimum_release: "All current BTP ABAP environment releases (quarterly)"
+clean_core_status: level_a
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 6
+tags: [btp, abap-environment, steampunk, side-by-side, communication-arrangement, communication-scenario, free-tier, trial, acu, hcu, landscape-portal]
+aliases: [Steampunk, SAP BTP ABAP environment, SAP Business AI Platform ABAP environment, ABAP environment, SAP S/4HANA Cloud ABAP Environment]
+sources: [SRC-CLOUD-002, SRC-CLOUD-003, SRC-CLOUD-004, SRC-CLOUD-006, SRC-CLOUD-007, SRC-CLOUD-008, SRC-CLOUD-009, SRC-CLOUD-010, SRC-CLOUD-015, SRC-CLOUD-017, SRC-CLOUD-018, SRC-CC-002, SRC-AI-001]

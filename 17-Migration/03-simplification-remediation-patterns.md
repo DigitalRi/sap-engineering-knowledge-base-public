@@ -1,55 +1,12 @@
----
-id: SAP-MIG-REMEDIATION-001
-title: Simplification Remediation Patterns - Field Length Extensions, SD Status and Pricing, MATDOC, Universal Journal, Business Partner and Retail Items
-domain: MIG
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-MIG-CUSTOM-CODE-001
-related_topics:
-  - SAP-MIG-CUSTOM-CODE-001
-  - SAP-MIG-PATHS-001
-  - SAP-MIG-ABAP-CLOUD-PATH-001
-  - SAP-MIG-PLAN-001
-  - SAP-ENH-DUMPS-LOGS-001
-  - SAP-CC-BROWNFIELD-001
-  - SAP-CC-WRAPPER-001
-  - SAP-CDS-VDM-001
-  - SAP-ABAP-SQL-001
-  - SAP-RETAIL-LANDSCAPE-001
-  - SAP-AI-MIGRATION-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-minimum_release: "Target S/4HANA (patterns apply from 1511 onwards; amount field length extension from 1809 per SRC-MIG-011); reference release S/4HANA 2025 FPS02"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 14
-tags: [migration, simplification-items, remediation, matnr, material-number-40, afle, field-length-extension, vbuk, vbup, vbtyp, konv, prcd-elements, matdoc, mseg, mkpf, acdoca, bseg, universal-journal, compatibility-views, business-partner, cvi, retail, fashion, season]
-aliases: [MATNR 40, material number extension, amount field length extension, VBUK VBUP replacement, KONV PRCD_ELEMENTS, NSDM, MATDOC migration, ACDOCA, compatibility view, CVI, retail simplification items]
-sources: [SRC-MIG-001, SRC-MIG-002, SRC-MIG-003, SRC-MIG-004, SRC-MIG-005, SRC-MIG-006, SRC-MIG-007, SRC-MIG-008, SRC-MIG-009, SRC-MIG-010, SRC-MIG-011, SRC-MIG-016]
----
-
 # Simplification Remediation Patterns
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 14 hours (at 10 h/week: about 1.5 weeks) |
-| Market relevance | Very high - these patterns account for most findings in a typical ECC conversion |
-| Future relevance | High until the ECC installed base has converted; the thinking (data model change, compatibility layer, released successor) repeats in every upgrade |
-| Clean Core relevance | Each pattern has a "make it work" fix (often Level C) and a "make it clean" fix (released CDS view or API, Level A or B) |
-| Products and releases | Source SAP ERP 6.0; target S/4HANA on-premise or Private Edition; 2025 FPS02 Simplification List as reference (SRC-MIG-003) |
-| Deployment models | ECC (pre-conversion fixes), on-premise, private cloud |
 
 > **SAP official:** The Simplification List for each release is the inventory of changes between SAP ERP and S/4HANA. SAP recommends the Simplification Item Catalog on the support portal for the current, searchable version (SRC-MIG-003, SRC-MIG-004). This module explains the developer patterns behind the items that hit custom code most often. It is not a substitute for reading the item and its SAP Notes for your release.
 
 ## 1. Executive summary
+
+**Applies to:** Source SAP ERP 6.0; target S/4HANA on-premise or Private Edition; 2025 FPS02 Simplification List as reference (SRC-MIG-003)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 Most custom code findings in an ECC conversion fall into a small number of families:
 
@@ -590,3 +547,17 @@ Rewritten reports must keep their authorization checks; moving from a table read
 - Confidence: High for the existence and direction of the data model changes; Medium for field-level details and for the retail items (titles only).
 - Verified against: SRC-MIG-002, SRC-MIG-003 (table of contents), SRC-MIG-005, SRC-MIG-006, SRC-MIG-007, SRC-MIG-008, SRC-MIG-009, SRC-MIG-010, SRC-MIG-011, SRC-MIG-016.
 - Not verified: index tables `BSIS` and related as compatibility views; field names of `ACDOCA` and `FAGLFLEXT` in example 9.5; exact field list of `PRCD_ELEMENTS`; behaviour of `VBUK`/`VBUP` for other document categories; required actions of retail items; AFLE target lengths per domain; names of released successor views and Business Partner APIs. No code was executed.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 14 hours (at 10 h/week: about 1.5 weeks) |
+| Market relevance | Very high - these patterns account for most findings in a typical ECC conversion |
+| Future relevance | High until the ECC installed base has converted; the thinking (data model change, compatibility layer, released successor) repeats in every upgrade |
+| Clean Core relevance | Each pattern has a "make it work" fix (often Level C) and a "make it clean" fix (released CDS view or API, Level A or B) |
+| Products and releases | Source SAP ERP 6.0; target S/4HANA on-premise or Private Edition; 2025 FPS02 Simplification List as reference (SRC-MIG-003) |
+| Deployment models | ECC (pre-conversion fixes), on-premise, private cloud |
+
+[Machine-readable metadata (YAML)](03-simplification-remediation-patterns.meta.yaml)

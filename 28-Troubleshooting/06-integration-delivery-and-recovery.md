@@ -1,25 +1,3 @@
----
-id: SAP-TRBL-INTEGRATION-RECOVERY-001
-title: "Integration delivery, retries and recovery troubleshooting"
-domain: TRBL
-type: guide
-difficulty: intermediate
-priority: P1
-prerequisites: ["SAP-INT-PATTERNS-001","SAP-INT-SUITE-001"]
-related_topics: []
-deployment_models: ["ECC","S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD","S4HANA_PUBLIC_CLOUD","BTP_CLOUD_FOUNDRY"]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-16
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 1
-tags: ["integration","message-processing-log","idempotency","idoc","event-mesh","retry"]
-aliases: ["iFlow failure","IDoc status 51","duplicate message"]
-sources: ["SRC-TRBL-020","SRC-TRBL-021","SRC-TRBL-022","SRC-TRBL-023","SRC-TRBL-024","SRC-INT-014","SRC-INT-002"]
----
-
 # Integration delivery, retries and recovery troubleshooting
 
 Treat delivery and business posting as separate events. Join sender, middleware and receiver records using a sanitized correlation ID and business key. Capture transport status, final receiver outcome and whether a replay is safe before retrying.
@@ -69,3 +47,5 @@ See [integration patterns and monitoring](../10-Integration/07-integration-patte
 - SRC-TRBL-024: [HTTP Receiver Adapter](https://help.sap.com/docs/integration-suite/sap-integration-suite/http-receiver-adapter?locale=en)
 - SRC-INT-014: [SAP Cloud ALM integration monitoring: available monitoring content for SAP S/4HANA and SAP Business Suite](https://support.sap.com/en/alm/sap-cloud-alm/operations/expert-portal/integration-monitoring/calm-s4-onprem.html)
 - SRC-INT-002: [Understanding the Event Mesh Capability in SAP Integration Suite (SAP Learning, integration developer course)](https://learning.sap.com/courses/integration-developer/understanding-the-event-mesh-capability-in-sap-integration-suite_a436e2ab-c040-412f-b05a-9f2f7b9d5cf2)
+
+[Machine-readable metadata (YAML)](06-integration-delivery-and-recovery.meta.yaml)

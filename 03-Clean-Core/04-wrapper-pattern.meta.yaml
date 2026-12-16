@@ -1,0 +1,43 @@
+id: SAP-CC-WRAPPER-001
+title: Wrapper pattern for non-released SAP APIs
+domain: CC
+type: module
+difficulty: advanced
+priority: P0
+prerequisites:
+  - SAP-CC-LEVELS-001
+related_topics:
+  - SAP-CC-LEVELS-001
+  - SAP-CC-ATC-001
+  - SAP-CC-DECISIONS-001
+  - SAP-CC-BROWNFIELD-001
+  - SAP-CC-CHEATSHEET-001
+  - SAP-CLOUD-MODEL-001
+  - SAP-CLOUD-RELEASED-APIS-001
+  - SAP-CLOUD-ONPREM-001
+  - SAP-INT-IDOC-RFC-001
+  - SAP-RETAIL-ARTICLE-001
+  - SAP-IBP-INTEGRATION-001
+  - SAP-RETAIL-COOKBOOK-001
+  - SAP-SWE-DESIGN-001
+  - SAP-SWE-REFACTOR-001
+  - SAP-MIG-REMEDIATION-001
+  - SAP-MIG-ABAP-CLOUD-PATH-001
+  - SAP-EA-ADR-001
+  - SAP-REPL-CATALOGUE-001
+  - SAP-REPL-SUCCESSORS-001
+  - SAP-PATTERN-CATALOGUE-001
+  - SAP-PATTERN-EXTENSION-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+minimum_release: "S/4HANA 2022 (ABAP Cloud on-stack consumers of released wrappers)"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 8
+tags: [clean-core, wrapper, tier-2, classic-api, release-contract, c1, abap-cloud, governance, technical-debt]
+aliases: [tier 2 wrapper, cloud API enablement, custom wrapper, API wrapper, BAPI wrapper]
+sources: [SRC-CC-001, SRC-CC-002, SRC-CC-003, SRC-CC-004, SRC-CC-006, SRC-CC-013, SRC-CC-014, SRC-CC-024, SRC-CC-025, SRC-CC-026]

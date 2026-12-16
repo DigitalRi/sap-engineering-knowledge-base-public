@@ -1,27 +1,10 @@
----
-id: SAP-CASE-LEGACY-FORM-OUTPUT-TRANSITION-001
-title: "Retiring a legacy purchase-order form without losing dispatch"
-domain: CASE
-type: case-study
-difficulty: advanced
-priority: P1
-prerequisites: ["SAP-MIG-PLAN-001","SAP-REPL-CATALOGUE-001"]
-deployment_models: ["ECC","S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD","S4HANA_PUBLIC_CLOUD"]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-16'
-review_frequency: quarterly
-volatility: moderate
-tags: ["case-study","output-management","forms","migration","procurement"]
-sources: ["SRC-CASE-001","SRC-CASE-002"]
----
-
 # Retiring a legacy purchase-order form without losing dispatch
 
 ## Context
 
 > **Illustrative case, not a customer account:** A team replacing an ECC purchasing setup must preserve print for one warehouse and email to approved recipients. The source uses a legacy form and dispatch rules; the destination edition and exact purchasing app are selected before the output design.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -62,3 +45,5 @@ Check source and destination edition/release, supported output solution per docu
 
 - [Introducing Further Functionality of SAP S/4HANA Sourcing and Procurement](https://learning.sap.com/courses/sap-s-4hana-sourcing-procurement-innovations/introducing-further-functionality-of-sap-s-4hana-sourcing-and-procurement_d0ffa421-93d7-4fa6-8479-2ce524f81a12) (SRC-CASE-001)
 - [How Does Output Control Work?](https://help.sap.com/docs/SAP_S4HANA_CLOUD/cdccca8e03d74101a0135863bc522b49/05e1f995c35e4716b99ce6d8a04d1473.html?locale=en-US) (SRC-CASE-002)
+
+[Machine-readable metadata (YAML)](11-legacy-form-output-transition.meta.yaml)

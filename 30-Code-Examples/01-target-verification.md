@@ -1,36 +1,3 @@
----
-id: SAP-CODE-TARGET-VERIFICATION-001
-title: 'Before copying SAP code: target verification'
-domain: CODE
-type: guide
-difficulty: mixed
-priority: P0
-prerequisites:
-- SAP-CLOUD-RELEASED-APIS-001
-deployment_models:
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- activation
-- syntax
-- evidence
-- agent-review
-- copy-paste
-sources:
-- SRC-PROOF-001
----
-
 # Before copying SAP code: target verification
 
 ## Before copying code
@@ -95,3 +62,5 @@ accept the builder's verdict.
 - [Checking Syntax of DDL Source Code](https://help.sap.com/docs/ABAP_PLATFORM_NEW/f2e545608079437ab165c105649b89db/4ed273866e391014adc9fffe4e204223.html) (SRC-PROOF-001).
 - [Released APIs and release contracts](../04-ABAP-Cloud/02-released-apis-and-release-contracts.md).
 - [Release compatibility evidence playbook](../36-Release-Compatibility/02-cross-edition-evidence-playbook.md).
+
+[Machine-readable metadata (YAML)](01-target-verification.meta.yaml)

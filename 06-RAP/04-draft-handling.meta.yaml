@@ -1,0 +1,34 @@
+id: SAP-RAP-DRAFT-001
+title: Draft handling in RAP
+domain: RAP
+type: module
+difficulty: advanced
+priority: P0
+prerequisites:
+  - SAP-RAP-MANAGED-001
+  - SAP-RAP-BEHAVIOR-001
+related_topics:
+  - SAP-RAP-OVERVIEW-001
+  - SAP-RAP-MANAGED-001
+  - SAP-RAP-BEHAVIOR-001
+  - SAP-RAP-EML-001
+  - SAP-RAP-ODATA-001
+  - SAP-RAP-PROJECTS-001
+  - SAP-RAP-TESTING-001
+  - SAP-RAP-UNMANAGED-001
+  - SAP-CAP-UI5-FIORI-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Draft for managed BOs with ABAP Platform 7.55 (S/4HANA 2020) according to the flight reference scenario branches - requires_verification; collaborative draft: requires_verification"
+clean_core_status: level_a
+verification_status: documentation_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 8
+tags: [rap, draft, draft-table, total-etag, activate, prepare, edit, discard, resume, collaborative-draft, state-messages]
+aliases: [RAP draft, draft-enabled BO, collaborative draft, exclusive draft]
+sources: [SRC-RAP-004, SRC-RAP-005, SRC-RAP-016, SRC-RAP-015, SRC-RAP-007, SRC-RAP-018, SRC-RAP-019]

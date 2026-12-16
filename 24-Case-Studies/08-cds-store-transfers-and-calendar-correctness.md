@@ -1,40 +1,10 @@
----
-id: SAP-CASE-CDS-STORE-TRANSFERS-AND-CALENDAR-CORRECTNESS-001
-title: CDS store transfers and calendar correctness
-domain: CASE
-type: case-study
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-CDS-ASSOCIATIONS-001
-- SAP-CDS-DCL-001
-- SAP-HANA-SQL-ANALYSIS-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- case-study
-- cross-edition
-sources:
-- SRC-EDITION-001
-- SRC-EDITION-008
-- SRC-CDS-001
-- SRC-HANA-006
----
-
 # CDS store transfers and calendar correctness
 
 ## Context
 
 > **Illustrative case, not a customer account:** A distribution team wants daily outbound transfers by receiving store, controller and packaging category; one product may have plant-dependent attributes. No coordinates, hostnames or business data represent a live project.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -74,3 +44,5 @@ Product/API state, date definition, field-level semantics, authorization in the 
 - [ABAP Keyword Documentation: Release Contract](https://help.sap.com/docs/ABAP_Cloud/abap-cloud-docs_abap-keyword-documentation_abap-for-cloud-development/release-contract?locale=en-US&state=PRODUCTION&version=latest) (SRC-EDITION-008)
 - [ABAP Keyword Documentation (latest) - ABAP CDS chapters](https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/index.htm) (SRC-CDS-001)
 - [Tools for performance analysis (ABAP Data Models guide, ABAP Cloud documentation)](https://help.sap.com/docs/abap-cloud/abap-data-models/tools-for-performance-analysis) (SRC-HANA-006)
+
+[Machine-readable metadata (YAML)](08-cds-store-transfers-and-calendar-correctness.meta.yaml)
