@@ -94,6 +94,12 @@ Work is staged as seven review checkpoints on the continuation branch.
 
 - Audited 266 embedded Mermaid diagrams and the generated dependency graph. Diagrams with HTML labels now use native SVG text, and the quadrant and Gantt charts were adjusted for label fit. See the [local browser audit](CONTRIBUTING.md#9-diagrams).
 
+## Reader-first layout pilot
+
+- [CDS view entities](05-CDS/01-cds-view-entities.md) opens with a takeaway,
+  release scope, diagram and syntax sketch. Its metadata remains indexed;
+  other modules keep their existing layout pending review.
+
 ## Known gaps and risks
 
 - Historical Gitleaks false positives for one public CDS identifier are

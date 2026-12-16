@@ -1,48 +1,60 @@
----
-id: SAP-CDS-VIEW-ENTITIES-001
-title: CDS view entities and the modern CDS entity family
-domain: CDS
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites: []
-related_topics:
-  - SAP-CDS-ASSOCIATIONS-001
-  - SAP-CDS-ANNOTATIONS-001
-  - SAP-CDS-DCL-001
-  - SAP-CDS-VDM-001
-  - SAP-CDS-TABLE-FUNCTIONS-001
-  - SAP-HANA-CDS-PERF-001
-  - SAP-CC-LEVELS-001
-  - SAP-CAP-CDS-VS-ABAP-CDS-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "View entities: ABAP 7.55 (ABAP Platform 2020). Tool-based migration: 7.56 (2021). ADT migration wizard: 7.58 (2023). Table entities, writable view entities, aspects: 8.16 (2025)."
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 10
-tags: [cds, view-entity, ddic-based-view, migration, projection-view, custom-entity, abstract-entity, table-entity, abap-cloud]
-aliases: [CDS view entity, define view entity, CDS V2 view, DDIC-based view migration, CDS table entity]
-sources: [SRC-CDS-001, SRC-CDS-002, SRC-CDS-004, SRC-CDS-007, SRC-CDS-013, SRC-CDS-019]
----
-
 # CDS view entities and the modern CDS entity family
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate (advanced for the migration sections) |
-| Estimated effort | 10 hours (at 10 h/week: 1 week) |
-| Market relevance | High - every S/4HANA 2020+ and ABAP Cloud project builds on view entities |
-| Future relevance | High - SAP adds new CDS features only to view entities and the newer entity types |
-| Clean Core relevance | Context dependent - view entities on released views are Level A; on SAP tables they are classic (Level C) |
-| Products and releases | ABAP Platform 2020 (7.55) onwards; S/4HANA 2025 (8.16) for table entities |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+Use a CDS view entity (`DEFINE VIEW ENTITY`) for new ABAP CDS read models when
+your target release supports it. It does not create the separate DDIC SQL
+view that older CDS definitions did.
+
+- **For new development:** Start with a view entity. In ABAP Cloud, check
+  that your data sources are released for the intended use on your target.
+- **For migration:** An existing DDIC-based view does not have to be
+  migrated just because it is older. First check whether consumers depend
+  on its generated SQL view name.
+- **Release and tooling:** For S/4HANA on-premise or Private Edition, view
+  entities start with ABAP Platform 2020 (7.55). Public Edition and BTP
+  ABAP follow separate release cycles. Use ADT and check the
+  [release compatibility matrix](../36-Release-Compatibility/README.md)
+  for features beyond the basic view entity.
+
+**Jump to:** [Architecture](#5-internal-working-and-architecture) ·
+[Code examples](#9-code-examples) ·
+[Migration before and after](#98-migration-before-and-after) ·
+[Sources](#26-official-documentation-and-references)
+
+## From definition to consumption
+
+A DDL source activates an SQL view on SAP HANA. CDS metadata also lets RAP,
+analytics and extraction tooling consume the model where the relevant
+annotations and prerequisites are in place.
+
+```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
+flowchart LR
+  DDL[DDL source in ADT] --> Check[View entity syntax check]
+  Check --> SQLView[(SQL view on SAP HANA)]
+  Check --> Meta[CDS metadata: annotations, associations]
+  SQLView --> ABAPSQL[ABAP SQL consumer]
+  Meta --> OData[RAP / OData service]
+  Meta --> Analytics[Analytic engine / InA]
+  Meta --> Extraction[ODP and CDC extraction]
+  DCL[DCL role] --> ABAPSQL
+```
+
+## A minimal definition
+
+This is a **syntax sketch**, not copy-ready code. Replace the placeholders
+with objects and fields verified in your target system.
+
+```text
+define view entity <view_name>
+  as select from <data_source>
+{
+  key <key_element>,
+      <projected_element>
+}
+```
+
+See the [ABAP Cloud example](#92-the-same-idea-on-released-views-abap-cloud)
+for the longer pattern and its verification limits.
 
 ## 1. Executive summary
 
@@ -163,18 +175,7 @@ Associations are not joins until they are used. A path expression in the element
 becomes a left outer join (with the declared cardinality) in the generated SQL. Associations that are
 only exposed (published) cost nothing at runtime until a consumer follows them.
 
-```mermaid
-%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
-flowchart LR
-  DDL[DDL source in ADT] --> Check[View entity syntax check]
-  Check --> SQLView[(SQL view on SAP HANA)]
-  Check --> Meta[CDS metadata: annotations, associations]
-  SQLView --> ABAPSQL[ABAP SQL consumer]
-  Meta --> OData[RAP / OData service]
-  Meta --> Analytics[Analytic engine / InA]
-  Meta --> Extraction[ODP and CDC extraction]
-  DCL[DCL role] --> ABAPSQL
-```
+See [From definition to consumption](#from-definition-to-consumption) for the diagram.
 
 Old style for comparison: a DDIC-based view created both the CDS entity and the CDS-managed DDIC view,
 and ABAP code could select from either. That double identity is the reason for most migration blockers.
@@ -761,3 +762,17 @@ cannot express) or when you must combine sources that ABAP SQL cannot reach.
 - Not verified: element names of `I_PurchaseOrderItemAPI01` and `I_PurchaseOrderAPI01`; exact minimum
   release of each provider contract; client field declaration in client-dependent table entities;
   contents of SAP Note 3201681. No code in this module was executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate (advanced for the migration sections) |
+| Estimated effort | 10 hours (at 10 h/week: 1 week) |
+| Market relevance | High - every S/4HANA 2020+ and ABAP Cloud project builds on view entities |
+| Future relevance | High - SAP adds new CDS features only to view entities and the newer entity types |
+| Clean Core relevance | Context dependent - view entities on released views are Level A; on SAP tables they are classic (Level C) |
+| Products and releases | ABAP Platform 2020 (7.55) onwards; S/4HANA 2025 (8.16) for table entities |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](01-cds-view-entities.meta.yaml)

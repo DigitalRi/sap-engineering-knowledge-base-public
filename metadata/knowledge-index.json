@@ -2724,6 +2724,8 @@
         "SRC-CDS-019"
       ],
       "headings": [
+        "From definition to consumption",
+        "A minimal definition",
         "1. Executive summary",
         "2. Learning objectives",
         "3. Prerequisites",
@@ -2762,9 +2764,10 @@
         "24. Mastery checklist",
         "25. Related topics",
         "26. Official documentation and references",
-        "27. Verification"
+        "27. Verification",
+        "Module details"
       ],
-      "word_count": 4257
+      "word_count": 4527
     },
     {
       "id": "SAP-CDS-ASSOCIATIONS-001",

@@ -135,6 +135,14 @@ Rules:
 - `last_verified` is the date someone actually checked the sources, not the
   date the file was edited.
 
+### Reader-first page pilot
+
+The CDS view entities pilot stores the same schema in an adjacent
+`01-cds-view-entities.meta.yaml` file so GitHub shows the article title
+first. The validator, generated indexes and docs build read that metadata.
+Use either inline front matter or an adjacent sidecar, not both. Leave all
+other pages on inline front matter while the pilot is under review.
+
 ## 5. Code verification categories
 
 Every code block longer than five lines is preceded by a metadata table:
