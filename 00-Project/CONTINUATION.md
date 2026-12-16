@@ -89,11 +89,10 @@ Do not change the workflows or skip required checks just to avoid minutes.
 - Keep volatile facts (releases, prices, certification codes, salaries) in
   the volatile folders and link to them from stable modules.
 - Never upgrade a code example's verification label without running it in a
-  named SAP system. Free options to run examples: SAP BTP trial / free tier
-  ABAP environment (check current availability in SAP Discovery Center) and
-  the SAP ABAP Cloud Developer Trial (Docker image); see
-  [21-Certifications](../21-Certifications/README.md) for practice
-  environments.
+  named SAP system. Check the SAP BTP ABAP trial or free tier for cloud
+  practice, subject to availability. For on-stack or classic examples, use an
+  authorised sandbox matching the target release. See the
+  [practice environments guide](../21-Certifications/03-practice-environments.md).
 
 ## 5. Releases
 

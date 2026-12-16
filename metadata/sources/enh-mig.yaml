@@ -316,11 +316,11 @@
   used_by: [SAP-MIG-CUSTOM-CODE-001]
 - id: SRC-MIG-013
   title: "Describing the customer transition paths to SAP S/4HANA Cloud Private Edition (SAP Learning)"
-  url: https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition/describing-the-customer-transition-paths-to-sap-s-4hana-cloud-private-edition_b8aa0951-21d6-44d0-b9f5-81cd24b2b8bb
+  url: https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-private-edition/describing-the-customer-transition-paths-to-sap-s-4hana-cloud-private-edition_b8aa0951-21d6-44d0-b9f5-81cd24b2b8bb
   publisher: SAP Learning
   source_type: sap_learning
   authority_rank: 4
-  accessed: "2026-12-15"
+  accessed: "2026-12-16"
   access: public
   retrieval: read_partially
   notes: "New implementation (Migration Cockpit, open items and master data), system conversion (SUM, DMO, keeps data, processes and custom code), selective data transition (shell conversion, mix and match; SAP does not certify third-party SDT products)."

@@ -65,11 +65,11 @@
 
 - id: SRC-ARCH-006
   title: "Navigating Release Upgrades (Implementing SAP S/4HANA Cloud Public Edition)"
-  url: https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition/navigating-release-upgrades
+  url: https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition/navigating-release-upgrades_ef2ce865-cbc2-4132-8f9a-4a0ad567e6fc
   publisher: SAP Learning
   source_type: sap_learning
   authority_rank: 4
-  accessed: "2026-12-15"
+  accessed: "2026-12-16"
   access: public
   retrieval: read_partially
   notes: "Two major releases per year (February and August); naming YYMM plus feature delivery suffix (e.g. 2408.2); continuous feature delivery between majors; test system upgraded first, development and production about three weeks later; SAP pushes upgrades on scheduled dates."

@@ -59,8 +59,9 @@ Around ADT, a modern ABAP developer uses **ATC** for static checks (including
 ABAP Cloud readiness and Clean Core checks), **ABAP Unit** for tests,
 **ABAP Cleaner** for automated formatting and modernisation, and **abapGit**
 (or gCTS / software components in BTP) for Git-based source management.
-For practice, SAP offers the **BTP trial**, a **free tier plan**, and the
-**ABAP Cloud Developer Trial** Docker image.
+For ABAP Cloud practice, check the **BTP trial** and the separate **free tier
+plan**. SAP retired the local **ABAP Cloud Developer Trial** image on
+2026-11-17 (SRC-CLOUD-010).
 
 ## 2. Learning objectives
 
@@ -74,8 +75,8 @@ For practice, SAP offers the **BTP trial**, a **free tier plan**, and the
 ## 3. Prerequisites
 
 - [SAP-CLOUD-MODEL-001](01-abap-cloud-development-model.md).
-- A computer that can run Eclipse (Java) and, for the local trial, Docker
-  with enough memory (see section 4.6).
+- A computer that can run Eclipse (Java), and access to a compatible ABAP
+  practice system (see section 4.6).
 
 ## 4. Conceptual explanation
 
@@ -181,7 +182,7 @@ SRC-AI-001):
 | --- | --- | --- |
 | BTP trial ABAP environment | Real cloud constraints; nothing to install | Shared system, time-limited; availability requires verification (SRC-CLOUD-009) |
 | ABAP environment free tier | Private system | 90-day limit (SRC-CLOUD-008 via [SAP-CLOUD-BTP-ABAP-001](04-btp-abap-environment.md)) |
-| ABAP Cloud Developer Trial (Docker `sapse/abap-cloud-developer-trial`) | Full on-premise style system; classic and cloud development side by side | Large: 4 CPUs, 16 GB RAM (32 GB recommended), 150-170 GB disk; 3-month renewable licence; education/demo only (SRC-CLOUD-010) |
+| Authorised S/4HANA sandbox | Checks on-stack behaviour on the target edition and release | Requires access to a matching system. The former local ABAP Cloud Developer Trial is no longer downloadable (SRC-CLOUD-010). |
 
 ## 5. Internal working and architecture
 
@@ -236,12 +237,14 @@ SRC-AI-001):
 3. Optionally enable the MCP server in settings and add an `AGENTS.md`
    template to your project, as the SAP tutorial recommends (SRC-CLOUD-012).
 
-**D. ABAP Cloud Developer Trial**
+**D. Connect to a practice system**
 
-1. Install Docker with at least 16 GB RAM available to containers.
-2. Pull `sapse/abap-cloud-developer-trial` with the current tag and follow the
-   Docker Hub instructions (SID A4H, client 001 per SRC-CLOUD-010).
-3. Install the licence; renew every three months.
+1. Check [SAP's BTP ABAP trial onboarding](https://developers.sap.com/tutorials/abap-environment-trial-onboarding)
+   (SRC-CLOUD-009) and confirm region and tenant availability.
+2. Connect ADT to the provisioned ABAP environment. For on-stack exercises,
+   use an authorised sandbox matching the target product and release.
+3. Do not try to provision or renew the retired local Docker trial
+   (SRC-CLOUD-010).
 
 ## 9. Code examples
 
@@ -350,7 +353,7 @@ flowchart LR
 | Using SAP GUI for daily ABAP Cloud work | Cannot edit CDS/RAP; poorer checks | ADT |
 | Running ABAP Cleaner on whole legacy packages in one transport | Huge diffs; review impossible | Clean on change ("boy scout rule") |
 | Ignoring ATC findings with blanket exemptions | Clean Core erodes | Exemption process with approval |
-| Running the Docker trial with too little RAM | Container fails or is unusably slow | Meet the documented requirements |
+| Following old Docker trial instructions | Image or licence renewal unavailable | Use an eligible BTP trial for cloud practice, or a matching sandbox for on-stack work |
 
 ## 14. Anti-patterns
 
@@ -432,8 +435,8 @@ or *keep as classic code*.
    `ABAP_CLOUD_READINESS` and `ABAP_CLEAN_CORE_DEVELOPMENT`.
 5. **abapGit vs gCTS?** abapGit is open source and community-supported;
    gCTS is SAP's Git-enabled transport system.
-6. **How do you practise ABAP Cloud without a company system?** BTP trial,
-   free tier, or the ABAP Cloud Developer Trial Docker image.
+6. **How do you practise ABAP Cloud without a company system?** Check the
+   BTP trial or free tier eligibility and availability.
 
 ## 24. Mastery checklist
 
@@ -456,7 +459,7 @@ or *keep as classic code*.
 
 - SRC-CLOUD-011 ADT for VS Code announcement
 - SRC-CLOUD-012 ADT for VS Code tutorial
-- SRC-CLOUD-010 ABAP Cloud Developer Trial on Docker Hub
+- SRC-CLOUD-010 Discontinuation of the local ABAP Cloud Developer Trial
 - SRC-ABAP-007 ABAP Cleaner repository and documentation
 - SRC-ABAP-008 code pal for ABAP
 - SRC-CC-002 ATC and Clean Core governance

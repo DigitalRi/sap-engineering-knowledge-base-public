@@ -116,7 +116,7 @@ Most rows were **not** confirmed on the employer's own career page. A listing ca
 | IT Jobs Watch (SRC-MKT-003 to 005) | Advertised salaries and rates in UK job ads, rolling 6 months | Advertised base or day rate | Medium-high for the UK |
 | Eursap guide 2026/2027 (SRC-MKT-006 to 009) | Recruiter salary and rate guide | Base salary bands and contractor day rates (what the contractor receives) | Medium; methodology not reviewed |
 | StepStone (SRC-MKT-010) | Salary check from a German job board | Gross annual salary for the title | Medium; sample size not stated |
-| Payscale (SRC-MKT-011 to 013) | Self-reported profiles | Base salary | Low to low-medium; small or stale samples |
+| Payscale (SRC-MKT-011 to 013) | Self-reported profiles | Base salary | India source remains in scope; UAE and Swiss URLs returned HTTP 410 on 2026-12-16 and are retained for historical provenance only |
 | Postings in the sample (SRC-MKT-014 to 017) | Ranges printed by employers or boards | Advertised range, sometimes total pay | Low individually; useful as cross-checks |
 
 Rules applied:

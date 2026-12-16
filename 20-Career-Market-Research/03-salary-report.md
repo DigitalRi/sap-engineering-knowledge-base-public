@@ -106,13 +106,13 @@ Monthly Dutch figures were multiplied by 12 only for comparison; Dutch employmen
 | Architecture (recruiter) | CHF 134k to 205k | 143 to 218 L | SRC-MKT-008 | Medium-low |
 | ABAP Entwickler posting | CHF 110.4k to 138k | 118 to 147 L | JP-135 | Low |
 | Senior ABAP developer posting | CHF 138k to 168k | 147 to 179 L | JP-140 | Low |
-| SAP ABAP programmer (self-reported, 8 profiles, 2020) | average CHF 101k (25th to 75th: 93k to 132k) | 108 L (99 to 141 L) | SRC-MKT-013 | Low (stale) |
+| SAP ABAP programmer (historical self-reported sample) | Not used | Not used | SRC-MKT-013 (HTTP 410) | No comparable replacement verified |
 
 ### 2.6 United Arab Emirates
 
 | Level | Local | INR | Source | Confidence |
 | --- | --- | --- | --- | --- |
-| SAP ABAP programmer (self-reported) | average AED 72k; range AED 5k to 225k | 18 L | SRC-MKT-012 | Low - not usable |
+| SAP ABAP programmer (historical self-reported sample) | Not used | Not used | SRC-MKT-012 (HTTP 410) | No comparable replacement verified |
 
 None of the five UAE postings printed a salary, and a Gulf salary portal could not be read (it needed JavaScript). **No reliable UAE figure is given.** UAE employment packages often add housing and other allowances to base pay; check total package, not base alone. This statement is general knowledge, not sourced in this pass.
 

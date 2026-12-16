@@ -116,14 +116,14 @@
   notes: "Stored copy of unknown date via a fetch tool: trial is a non-commercial, time-limited offering for 90 days from registration; log in at least every 30 days or the account may be deleted; over 30 trial services. The copy also said the trial environment was temporarily offline; current status not verified."
 - id: SRC-CERT-013
   title: "ABAP Cloud Developer Trial image (SAP-docs/abap-platform-trial-image)"
-  url: https://github.com/SAP-docs/abap-platform-trial-image
+  url: https://github.com/SAP-docs/abap-platform-trial-image/blob/8b9944e9719edca61c98e4ee48eea93540b81e71/README.md
   publisher: SAP (GitHub)
   source_type: sap_github
   authority_rank: 10
-  accessed: "2026-12-15"
+  accessed: "2026-12-16"
   access: public
   retrieval: read_partially
-  notes: "Stored copy dated 2026-10-23: docker image sapse/abap-cloud-developer-trial (tag to be chosen), free for education and demo use, community support only; bundled ABAP licence lasts three months and a demo licence must be imported from SAP's licence site; about 23 GB compressed, over 53 GB unpacked; Linux 4 CPU, 16 GB RAM, 150 GB disk; Docker Desktop 170 GB disk and 32 GB host RAM recommended on Windows. Release and ABAP Cloud scope not stated in that copy. The Docker Hub page returned 404 to a scrape on 2026-12-15."
+  notes: "The 2026-11-17 update at the top of SAP's pinned README confirms the trial is no longer available and says the repository is planned to go private in January 2027. Original text is retained as history, not as current installation guidance. See SRC-CLOUD-010 for the discontinuation announcement."
 - id: SRC-CERT-014
   title: "Important update: changes to the free tier option for SAP BTP ABAP environment"
   url: https://blogs.sap.com/t5/technology-blogs-by-sap/important-update-changes-to-the-free-tier-option-for-sap-btp-abap/ba-p/13592731

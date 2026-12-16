@@ -99,23 +99,24 @@
   publisher: "SAP Developers"
   source_type: sap_developers
   authority_rank: 5
-  last_modified: "2025-05-27"
-  accessed: "2026-12-15"
+  last_modified: "2026-08-21"
+  accessed: "2026-12-16"
   access: public
   retrieval: read_partially
   notes: "Booster 'Prepare an Account for ABAP Trial' in the BTP trial global account. Does not state duration limits."
   used_by: [SAP-CLOUD-BTP-ABAP-001, SAP-CLOUD-TOOLING-001]
 - id: SRC-CLOUD-010
-  title: "ABAP Cloud Developer Trial (Docker Hub image sapse/abap-cloud-developer-trial)"
-  url: https://hub.docker.com/r/sapse/abap-cloud-developer-trial
-  publisher: "SAP SE (Docker Hub)"
-  source_type: vendor_doc
-  authority_rank: 16
-  accessed: "2026-12-15"
+  title: "Discontinuation of the ABAP Cloud Developer Trial"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/discontinuation-of-the-abap-cloud-developer-trial/ba-p/14517552
+  publisher: "SAP Community (SAP-authored)"
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2026-11-06"
+  accessed: "2026-12-16"
   access: public
-  retrieval: read_partially
-  notes: "SAP-published image page. Tags 2023 SP00 and 2022 SP01 listed; education/demo only; 3-month AS ABAP licence renewable via minisap; hardware 4 CPUs, 16 GB RAM (32 GB recommended), 150-170 GB disk."
-  used_by: [SAP-CLOUD-BTP-ABAP-001, SAP-CLOUD-TOOLING-001]
+  retrieval: search_snippet_only
+  notes: "The indexed SAP announcement reports withdrawal of the Docker download and the corresponding SAP ABAP Platform 2025 developer edition on SAP HANA Cloud Appliance Library template on 2026-11-17, and no further licence extensions. Direct fetch was blocked; SAP's separate repository notice confirms withdrawal (SRC-CERT-013). This is not the BTP ABAP Environment trial."
+  used_by: [SAP-CLOUD-ONPREM-001, SAP-CLOUD-BTP-ABAP-001, SAP-CLOUD-TOOLING-001, SAP-CERT-CABAPD-001, SAP-CERT-PRACTICE-001]
 - id: SRC-CLOUD-011
   title: "ABAP development tools for Visual Studio Code is now available on the VS Code marketplace!"
   url: https://community.sap.com/t5/technology-blog-posts-by-sap/abap-development-tools-for-visual-studio-code-is-now-available-on-the-vs/ba-p/14402120

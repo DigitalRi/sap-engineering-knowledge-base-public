@@ -173,7 +173,10 @@ steps 2, 8, 11, 12, 14 and 16.
    read-only backup. Branch from `main` here and open every pull request here.
 1. Read [CONTRIBUTING.md](../CONTRIBUTING.md) and
    [00-Project/CONTINUATION.md](../00-Project/CONTINUATION.md) first.
-2. Read [PROJECT-STATUS.md](../PROJECT-STATUS.md) to find the next task.
+2. Read [PROJECT-STATUS.md](../PROJECT-STATUS.md) to find the next task. Before
+   editing affected docs, check the [open `watcher` issues](https://github.com/DigitalRi/sap-engineering-knowledge-base-public/issues?q=is%3Aissue%20state%3Aopen%20label%3Awatcher).
+   Treat issues as leads, not evidence: confirm the claim with its primary
+   source and note in the PR what was resolved or remains unverified.
 3. Work on a branch; commit in logical increments; update
    `PROJECT-STATUS.md` and `CHANGELOG.md` with every meaningful change.
 4. Run `python3 scripts/validate_kb.py` and `python3 scripts/build_indexes.py`

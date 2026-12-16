@@ -119,9 +119,9 @@
   source_type: market_report
   authority_rank: 15
   accessed: "2026-12-15"
-  access: public
+  access: not_retrievable
   retrieval: read_partially
-  notes: "Average AED 72,000 per year (2025) with a range of AED 5k to 225k. Range too wide to be useful; low confidence."
+  notes: "Historical 2025 self-reported estimate, previously low confidence. Publisher URL returned HTTP 410 on 2026-12-16. Retained for provenance, not current salary evidence; no comparable replacement verified."
 - id: SRC-MKT-013
   title: "SAP ABAP Programmer salary in Switzerland"
   url: https://www.payscale.com/research/CH/Job=SAP_ABAP_Programmer/Salary
@@ -129,9 +129,9 @@
   source_type: market_report
   authority_rank: 15
   accessed: "2026-12-15"
-  access: public
+  access: not_retrievable
   retrieval: read_partially
-  notes: "Average CHF 101,130, 25th percentile CHF 93k, 75th percentile CHF 132k, based on 8 profiles; page says last updated January 2020. Stale and small; low confidence."
+  notes: "Historical self-reported estimate based on 8 profiles, last updated January 2020. Publisher URL returned HTTP 410 on 2026-12-16. Retained for provenance, not current salary evidence; no comparable replacement verified."
 - id: SRC-MKT-014
   title: "LinkedIn job listings (SAP ABAP, BTP and architect searches)"
   url: https://www.linkedin.com/jobs/

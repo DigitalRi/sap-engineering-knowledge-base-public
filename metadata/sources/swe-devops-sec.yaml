@@ -100,15 +100,15 @@
   used_by: [SAP-DEVOPS-TRANSPORT-001, SAP-DEVOPS-BTP-CAP-001, SAP-DEVOPS-CICD-001]
 - id: SRC-DEVOPS-009
   title: "SAP Cloud ALM for implementation - Release and Deployment Management (expert portal)"
-  url: https://support.sap.com/en/alm/sap-cloud-alm/implementation/sap-cloud-alm-implementation-expert-portal/release-deployment-management.html
+  url: https://support.sap.com/en/alm/sap-cloud-alm/implementation/sap-cloud-alm-implementation-expert-portal/change-deployment-management.html
   publisher: "SAP SE (SAP Support Portal)"
   source_type: sap_product_doc
   authority_rank: 2
   last_modified: "2026-11-03"
-  accessed: "2026-12-15"
+  accessed: "2026-12-16"
   access: public
   retrieval: read_in_full
-  notes: "Features app with statuses (Not Planned through Deployed); create transports in managed systems; assign CTS, cTMS or ATO transports to a feature; Transport of Copies for CTS; deployment to production only in status Ready for Production; mass deployment; cTMS landscape roles. URL path reconstructed from the page navigation; confirm before citing externally."
+  notes: "Features app with statuses (Not Planned through Deployed); create transports in managed systems; assign CTS, cTMS or ATO transports to a feature; Transport of Copies for CTS; deployment to production only in status Ready for Production; mass deployment; cTMS landscape roles. The expert portal URL was rechecked on 2026-12-16."
   used_by: [SAP-DEVOPS-TRANSPORT-001, SAP-DEVOPS-BRANCHING-001]
 - id: SRC-DEVOPS-010
   title: "Navigating the transition to SAP Cloud ALM (SAP News Center)"

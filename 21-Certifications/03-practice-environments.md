@@ -17,7 +17,7 @@ volatility: volatile
 estimated_hours: 3
 tags: [practice, btp-trial, abap-environment, abap-cloud-developer-trial, docker, learning-hub, adt, certification]
 aliases: [ABAP trial system, free ABAP system, practice system, BTP trial ABAP]
-sources: [SRC-CERT-002, SRC-CERT-007, SRC-CERT-008, SRC-CERT-009, SRC-CERT-010, SRC-CERT-011, SRC-CERT-012, SRC-CERT-013, SRC-CERT-014, SRC-CERT-015, SRC-MKT-001]
+sources: [SRC-CERT-002, SRC-CERT-007, SRC-CERT-008, SRC-CERT-009, SRC-CERT-010, SRC-CERT-011, SRC-CERT-012, SRC-CERT-013, SRC-CERT-014, SRC-CERT-015, SRC-CLOUD-010, SRC-MKT-001]
 ---
 
 # Free and low-cost practice environments for ABAP Cloud (verified December 2026)
@@ -25,14 +25,14 @@ sources: [SRC-CERT-002, SRC-CERT-007, SRC-CERT-008, SRC-CERT-009, SRC-CERT-010, 
 | Attribute | Value |
 | --- | --- |
 | Difficulty | Foundation |
-| Estimated effort | 1 to 3 hours to set up the BTP trial; most of a day for the docker trial |
+| Estimated effort | 1 to 3 hours to set up the BTP trial, when available |
 | Market relevance | Indirect - hands-on practice is what makes RAP and ABAP Cloud skills credible |
 | Future relevance | High, but each offer's terms change often |
 | Clean Core relevance | Cloud systems enforce ABAP Cloud rules, which is the point of practising there |
-| Products and releases | SAP BTP ABAP environment (trial), ABAP Cloud Developer Trial (on-premise ABAP platform image) |
-| Deployment models | BTP ABAP environment; on-premise ABAP platform (local container) |
+| Products and releases | SAP BTP ABAP environment (trial); matching S/4HANA sandbox for on-stack practice |
+| Deployment models | BTP ABAP environment; on-premise and Private Edition (authorised sandbox) |
 
-> **Release note:** Every offer below was checked on **2026-12-15**. Two pages were read as stored copies of unknown date (marked). Trial terms, regions and availability change without notice; check the linked SAP page before relying on any limit.
+> **Release note:** Every offer below was checked on **2026-12-15**. Two pages were read as stored copies of unknown date (marked). The local trial retirement was rechecked on **2026-12-16**. Trial terms, regions and availability change; check the linked SAP page before relying on any limit.
 
 ## 1. Summary
 
@@ -40,7 +40,7 @@ sources: [SRC-CERT-002, SRC-CERT-007, SRC-CERT-008, SRC-CERT-009, SRC-CERT-010, 
 | --- | --- | --- | --- | --- | --- |
 | SAP BTP trial with ABAP environment | Free | A cloud ABAP system (ABAP Cloud rules enforced) used from Eclipse ADT | 90-day trial; log in every 30 days; one ABAP service instance at a time | Tutorial read 2026-12-15 (updated 2026-08-21); trial terms from stored copy | SRC-CERT-010, SRC-CERT-011, SRC-CERT-012 |
 | SAP BTP ABAP environment free tier plan | Free tier of a paid BTP account | Own ABAP environment instance | 90-day limit since April 2024; current status not verified | Blog post read 2026-12-15 | SRC-CERT-014 |
-| ABAP Cloud Developer Trial (docker image) | Free (education and demo use) | Local on-premise ABAP platform system | 16 GB RAM, 150 to 170 GB disk; ABAP licence 3 months then import a demo licence; community support only | GitHub page, stored copy of 2026-10-23 | SRC-CERT-013 |
+| Local ABAP Cloud Developer Trial (retired) | Historical only | Existing installations only until their licence expires | No new download, matching CAL appliance creation or licence renewal since 2026-11-17 | SAP announcement and repository notice | SRC-CLOUD-010, SRC-CERT-013 |
 | SAP Learning practice systems | Subscription (Learning Hub) or 10 hours with purchased exam attempts | Preconfigured systems matching the C_ABAPD journey exercises | Paid; time-limited | Pages read 2026-12-15 | SRC-CERT-002, SRC-CERT-008, SRC-CERT-009 |
 | SAP Learning Hub, student edition | Free with a university email | Free learning resources | Students only; practice-system access not stated | Page read 2026-12-15 | SRC-CERT-007 |
 | Free SAP Learning courses | Free | Courses S4D400, S4D401, S4D430, S4D426 | No practice systems, no exam attempts | Pages read 2026-12-15 | SRC-CERT-002, SRC-CERT-008 |
@@ -68,30 +68,21 @@ sources: [SRC-CERT-002, SRC-CERT-007, SRC-CERT-008, SRC-CERT-009, SRC-CERT-010, 
 
 ## 3. SAP BTP ABAP environment free tier plan
 
-SAP announced that from **3 April 2024** the free tier plan of the SAP BTP ABAP environment is limited to **90 days**, with earlier object and ATC-run limits removed; the alternatives named were the shared trial and the ABAP platform trial (SRC-CERT-014).
+SAP announced that from **3 April 2024** the free tier plan of the SAP BTP ABAP environment is limited to **90 days**, with earlier object and ATC-run limits removed; at the time SAP named the shared trial and the then-available ABAP platform trial as alternatives (SRC-CERT-014).
 
 > **Unverified:** Whether the free tier plan still exists in December 2026, which kind of BTP account it needs, and on what terms, was not verified. Check the SAP Discovery Center service page for the ABAP environment before relying on it.
 
-## 4. ABAP Cloud Developer Trial (docker image)
+## 4. Retired local ABAP Cloud Developer Trial
 
-A full ABAP platform system in a container, published by SAP for education and demo use (SRC-CERT-013, stored copy of 2026-10-23):
+SAP withdrew the Docker download and the corresponding SAP ABAP Platform
+2025 developer edition appliance template on **2026-11-17**. Existing
+instances may run only until their developer licence expires; SAP no longer
+extends those licences (SRC-CLOUD-010, SRC-CERT-013). Do not follow the old
+Docker installation or licence renewal steps for new practice setups.
 
-| Item | Value |
-| --- | --- |
-| Image | `sapse/abap-cloud-developer-trial`, with a version tag to choose on Docker Hub (a Docker Hub account is needed to pull) |
-| Size | About 23 GB compressed, over 53 GB unpacked |
-| Linux host | 4 CPUs, 16 GB RAM, 150 GB disk |
-| Docker Desktop (macOS, Windows) | 4 CPUs, 16 GB RAM, 170 GB disk; on Windows 32 GB host RAM recommended with 24 GB given to WSL 2 |
-| Licence | Bundled ABAP licence valid three months; then import a free demo licence from SAP's licence site |
-| Support | Community only |
-
-**Good for:** classic and modern ABAP side by side in one system (the learner's real-world situation), longer-running practice without a 90-day reset, offline work, performance experiments.
-
-**Cautions:**
-
-- The Docker Hub page returned "not found" when scraped on 2026-12-15 (SRC-CERT-013 notes). The GitHub page is the reference; check the current tag before pulling.
-- The stored copy did not state the ABAP release or the extent of ABAP Cloud and RAP support. Check the release notes of the tag you pull.
-- Hardware is the real cost: a 16 GB laptop is the minimum, 32 GB is realistic on Windows.
+The BTP ABAP trial in section 2 is a separate option for ABAP Cloud and RAP.
+It does not establish that classic ABAP or S/4HANA objects are available.
+Use an authorised, edition- and release-matched sandbox for those exercises.
 
 ## 5. SAP Learning practice systems (paid)
 
@@ -104,17 +95,17 @@ A direct practice-system URL for the back-end developer exam returned HTTP 404 o
 
 ## 6. Which option to use
 
-> **Recommended practice:** Use the free BTP ABAP trial for the C_ABAPD study plan, keep all code in Git, and add the ABAP Cloud Developer Trial only if you have the hardware and want a long-lived local system. Buy practice-system time only for the final weeks before the exam, through the exam-attempts product, unless you plan several exams in a year.
+> **Recommended practice:** Start the C_ABAPD study plan in the BTP ABAP trial if you can provision it. Keep practice code in Git. Evaluate paid practice-system time only if you need the exact course setup.
 
 | Goal | Best option |
 | --- | --- |
 | Learn ABAP Cloud and RAP rules quickly | BTP ABAP trial |
 | Practise exactly the exam's course exercises | SAP Learning practice systems |
-| Compare classic and ABAP Cloud code in one system, offline | ABAP Cloud Developer Trial |
+| Compare classic and ABAP Cloud code in one system | Authorised sandbox on a matching S/4HANA release |
 | Zero cost, no hardware | BTP ABAP trial plus free SAP Learning courses |
 
 Also consider your employer: a sandbox client on an S/4HANA 2022 or later development system, where allowed by your employer's policies, lets you practise developer extensibility on real data models. Do not copy employer code or data into public repositories or trial systems.
 
 ## Sources
 
-SRC-CERT-002, SRC-CERT-007 to SRC-CERT-015; exchange rate SRC-MKT-001.
+SRC-CERT-002, SRC-CERT-007 to SRC-CERT-015, SRC-CLOUD-010; exchange rate SRC-MKT-001.
