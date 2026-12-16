@@ -168,6 +168,9 @@ steps 2, 8, 11, 12, 14 and 16.
 
 ## Part F. Working **on** this repository (authoring agents)
 
+0. Work only in `DigitalRi/sap-engineering-knowledge-base-public`. It is the
+   one working repository from 2026-12-16; an earlier repository is a
+   read-only backup. Branch from `main` here and open every pull request here.
 1. Read [CONTRIBUTING.md](CONTRIBUTING.md) and
    [00-Project/CONTINUATION.md](00-Project/CONTINUATION.md) first.
 2. Read [PROJECT-STATUS.md](PROJECT-STATUS.md) to find the next task.

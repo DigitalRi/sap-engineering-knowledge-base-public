@@ -44,7 +44,7 @@ this knowledge base and follow its rules.
 
 ```bash
 # inside the consuming SAP project
-git submodule add https://github.com/<owner>/sap-engineering-knowledge-base .sap-kb
+git submodule add https://github.com/DigitalRi/sap-engineering-knowledge-base-public .sap-kb
 git commit -m "chore: add SAP engineering knowledge base as submodule"
 # later, to update
 git submodule update --remote .sap-kb

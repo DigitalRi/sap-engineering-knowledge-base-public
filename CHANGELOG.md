@@ -13,6 +13,7 @@ project uses semantic versioning for releases (see [ROADMAP.md](ROADMAP.md)).
 
 ### Changed
 
+- Made `DigitalRi/sap-engineering-knowledge-base-public` the one working repository: agent instructions, project status and links point here, and links to runs in the earlier private repository are now plain text.
 - Edited the project brief for publication: replaced the author's personal profile with a generic target reader profile and made first-person wording neutral.
 - Removed "private repository" wording from the README, project status, security policy and roadmap.
 - Updated Start Here and the tracker to connect the new references, roadmaps and personal skills gaps; added a tracker smoke test.
