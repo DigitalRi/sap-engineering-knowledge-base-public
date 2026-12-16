@@ -115,6 +115,7 @@ Source for release rhythm, pre-upgrade and Landscape Portal: SRC-CLOUD-006.
 ### 4.2 Provisioning (conceptual flow)
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   GA[Global account<br/>entitlements] --> SA[Subaccount<br/>Cloud Foundry env enabled]
   SA --> SI[ABAP environment<br/>service instance = 1 ABAP system]
@@ -353,6 +354,7 @@ ENDIF.
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   subgraph BTP["BTP subaccount"]
     ABAP["ABAP environment system<br/>(ABAP Cloud only)"]

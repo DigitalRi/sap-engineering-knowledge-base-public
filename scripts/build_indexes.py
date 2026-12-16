@@ -88,7 +88,11 @@ def build() -> dict[str, str]:
         clean_sources.append(entry)
     registry = {"_note": GENERATED_NOTE, "source_count": len(clean_sources), "sources": clean_sources}
 
-    mmd = ["%% " + GENERATED_NOTE, "flowchart LR"]
+    mmd = [
+        "%% " + GENERATED_NOTE,
+        '%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%',
+        "flowchart LR",
+    ]
     for r in records:
         safe_title = (r["title"] or r["id"]).replace('"', "'")
         if r["prerequisites"] or any(e["from"] == r["id"] and e["type"] == "prerequisite" for e in edges):

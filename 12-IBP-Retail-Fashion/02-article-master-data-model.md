@@ -290,6 +290,7 @@ Workbench in S/4HANA for fashion and vertical business, and season completeness 
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 classDiagram
   class GenericArticle {
     MATNR
@@ -624,6 +625,7 @@ SELECT m~matnr, m~satnr, m~matkl, t~maktx
 See section 5 (class diagram and variant creation sequence). The read layer:
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph SAP[SAP released]
     P[I_Product]

@@ -70,8 +70,9 @@ This radar mixes three kinds of statement. They are marked so you can weigh them
 Quadrants: **Languages and frameworks** (what you write code in), **Platforms** (where it runs), **Tools** (what you work with), **Techniques** (how you work, including skills).
 
 ```mermaid
+%%{init: {"quadrantChart": {"chartWidth": 720, "chartHeight": 520, "pointLabelFontSize": 13}}}%%
 quadrantChart
-    title Selected entries by urgency and long-term value (expert judgment)
+    title Urgency and long-term value (expert judgment)
     x-axis Low urgency now --> High urgency now
     y-axis Low long-term value --> High long-term value
     quadrant-1 Invest now

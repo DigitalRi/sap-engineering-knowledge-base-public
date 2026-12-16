@@ -119,6 +119,7 @@ The core design rules:
 ### 4.2 Point-to-point versus publish/subscribe
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph P2P[Point-to-point]
     A1[Producer] --> Q1[(Queue)] --> C1[One consumer]
@@ -253,6 +254,7 @@ consume external events (SRC-RAP-003, SRC-INT-011). `CL_ABAP_BEHAVIOR_EVENT_HAND
 ### 5.4 End-to-end architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph S4[S/4HANA]
     BO[Business object<br/>standard or RAP] --> EEE[Enterprise Event Enablement<br/>channel + outbound binding]
@@ -481,6 +483,7 @@ module.exports = async () => {
 ### 11.1 Choosing an integration style for a change notification
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A[Something changed in S/4HANA] --> B{More than one interested system,<br/>now or likely later?}
   B -- no --> C{Receiver needs it immediately<br/>and can be called?}

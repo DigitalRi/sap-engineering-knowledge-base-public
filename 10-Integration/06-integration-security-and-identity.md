@@ -260,6 +260,7 @@ Review: security architect, 2026-12-15
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A[New interface] --> B{Must receiver enforce<br/>the end user's authorizations or audit?}
   B -- yes --> C{Caller has a user session?}

@@ -135,6 +135,7 @@ See SAP-DATA-BW-001.
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph Sources
     S4[S/4HANA Cloud / PCE]
@@ -256,6 +257,7 @@ result.write.mode("overwrite").saveAsTable("main.analytics.supplier_spend_risk")
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A[Analytics or AI need on SAP data] --> B{SAP-managed data product or intelligent app fits?}
   B -- yes --> C[Install in BDC]

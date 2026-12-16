@@ -48,6 +48,7 @@ The target path is **ABAP developer -> senior technical consultant -> ABAP Cloud
 In the job sample, architect and lead titles make up 62 of 194 postings, and their skill profile shifts from code-level skills to S/4HANA, BTP, migration, clean core, integration and security.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   A[ABAP developer] --> B[Senior technical consultant]
   B --> C[ABAP Cloud specialist]

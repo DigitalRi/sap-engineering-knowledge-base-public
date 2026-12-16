@@ -176,6 +176,7 @@ Templates for these live in
 This applies even more to third-party assistants. The loop:
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   P[Prompt with release, language version, level] --> G[Agent generates]
   G --> R1[Released-object check]
@@ -205,6 +206,7 @@ Concrete controls:
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   subgraph Repo[Project repository]
     AG[AGENTS.md canonical]
@@ -471,6 +473,7 @@ sys.exit(1 if unknown else 0)
 Choosing a workflow:
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   Q1{System access allowed for the assistant?} -->|No| R[Repository mode: abapGit files, offline checks]
   Q1 -->|Yes| Q2{J4D entitled?}

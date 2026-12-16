@@ -205,6 +205,7 @@ page for status (released, beta, alpha) before using one in production.
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   REQ["HTTP request<br/>(OData V4 / REST)"] --> PA["Protocol adapter"]
   PA --> EV["CAP event<br/>(READ/CREATE/UPDATE/DELETE/action)"]
@@ -464,6 +465,7 @@ public class CommitmentHandler implements EventHandler {
 RAP-to-CAP concept map:
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph RAP["RAP (ABAP Cloud)"]
     R1[CDS view entity / table] --> R2[Behavior definition]

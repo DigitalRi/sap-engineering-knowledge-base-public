@@ -113,6 +113,7 @@ AI assistants can summarise changes, suggest tests and flag suspicious patterns.
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     DEV[Developer change] --> CLEAN[ABAP Cleaner on save]
     CLEAN --> ATC[ATC: Clean Core, performance, security]
@@ -222,6 +223,7 @@ Example 9.1 keeps human attention on risk and correctness; formatting is absent 
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     F[Finding] --> T{Can a tool find it?}
     T -->|Yes| AUTO[Add rule to Cleaner/ATC/linter; stop discussing in reviews]

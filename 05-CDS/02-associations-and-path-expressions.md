@@ -155,6 +155,7 @@ hint (for example `MANY TO ONE`). SAP HANA can then remove a left outer to-one j
 requests no field from the target, because such a join cannot change the number of rows.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   Q[Consumer requests PurchaseOrder, NetAmount] --> V[View with path _Header.Supplier]
   V --> J{Is any target field requested?}
@@ -450,6 +451,7 @@ SELECT FROM zi_stoitemex
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 erDiagram
   GENERIC_ARTICLE ||--o{ VARIANT : "has variants (SATNR)"
   GENERIC_ARTICLE ||--o{ ARTICLE_TEXT : "texts (MAKT)"
@@ -461,6 +463,7 @@ erDiagram
 ```
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   R[ZR_SeasonEx root] -- composition 0..* --> C[ZR_SeasonArticleEx child]
   C -- to parent --> R

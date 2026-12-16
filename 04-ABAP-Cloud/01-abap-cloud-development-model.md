@@ -232,6 +232,7 @@ SAP's released-classes cheat sheet (SRC-CLOUD-017).
 The ABAP Cloud rules are enforced by three mechanisms that work together.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   SWC[Software component<br/>language version attribute] --> PKG[Structure package / packages]
   PKG --> OBJ[Repository object<br/>ABAP language version]
@@ -265,6 +266,7 @@ flowchart TB
 ### 5.1 Building blocks of an ABAP Cloud application
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   UI[Fiori elements / SAPUI5] --> SB[Service binding OData V4]
   SB --> SD[Service definition]
@@ -473,6 +475,7 @@ CALL FUNCTION 'BAPI_PO_CREATE1'.           " classic API, not released for ABAP 
 Decision flow for a new requirement:
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   R[New requirement] --> K{Key user tools enough?}
   K -->|yes| KU[Key user extensibility]

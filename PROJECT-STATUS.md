@@ -90,6 +90,10 @@ Work is staged as seven review checkpoints on the continuation branch.
 
 - [Watcher issue #2](https://github.com/DigitalRi/sap-engineering-knowledge-base-public/issues/2): repaired four official SAP links and documented retirement of the local ABAP Cloud Developer Trial. Two Payscale URLs are unavailable; their historical records remain for provenance, without current estimates. The BTP ABAP trial is a separate learning option; tenant access and code execution were not verified.
 
+## Documentation diagrams
+
+- Audited 266 embedded Mermaid diagrams and the generated dependency graph. Diagrams with HTML labels now use native SVG text, and the quadrant and Gantt charts were adjusted for label fit. See the [local browser audit](CONTRIBUTING.md#9-diagrams).
+
 ## Known gaps and risks
 
 - Historical Gitleaks false positives for one public CDS identifier are

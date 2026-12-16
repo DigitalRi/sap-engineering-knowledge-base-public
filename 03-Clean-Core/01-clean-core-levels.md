@@ -261,6 +261,7 @@ ABAP **language versions** control what the compiler permits (SRC-CC-012):
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     subgraph SAP["SAP-owned"]
       CR["Cloudification Repository<br/>released + classic API JSON"]
@@ -430,6 +431,7 @@ ENDCLASS.
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     S["Custom object"] --> T{"Modification or enhancement<br/>point/section?"}
     T -- yes --> D["Level D"]

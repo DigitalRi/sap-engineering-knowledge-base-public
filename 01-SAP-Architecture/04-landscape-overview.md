@@ -113,6 +113,7 @@ products, relevant for IBP and analytics work) and Joule for Developers (tooling
 ### 4.2 How they fit together
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
     subgraph Apps[SAP Business Suite applications]
         S4[S/4HANA editions<br/>Cloud ERP, Cloud ERP Private, on-premise]
@@ -222,6 +223,7 @@ Not applicable.
 See section 4.2. A second view for an ABAP developer's daily tools:
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     DEV[Developer] --> ADTE[ADT for Eclipse]
     DEV --> ADTV[ADT for VS Code]

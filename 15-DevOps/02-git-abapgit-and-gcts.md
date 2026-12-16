@@ -293,6 +293,7 @@ Example 9.1 tells abapGit where the serialised files go (`/src/`), how folders m
 ### 11.1 Decision tree
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A[Where does the code run?] -->|ABAP environment| B[Software components, optionally BYOG]
     A -->|S/4HANA on-prem or private cloud| C{Need Git as deployment channel?}

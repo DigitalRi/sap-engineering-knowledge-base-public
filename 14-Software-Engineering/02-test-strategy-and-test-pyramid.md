@@ -149,6 +149,7 @@ Coverage measures executed code, not correctness. Use it as a **floor for new an
 ### 4.8 Tests in the transport path
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     DEV[DEV: unit + component tests on every change] --> REL[Transport release: ATC + ABAP Unit gate]
     REL --> QAS[QAS: integration + regression + E2E sample]
@@ -169,6 +170,7 @@ For SAP Fiori and CAP, the JavaScript ecosystem provides unit and integration te
 ABAP Unit test classes are local classes with `FOR TESTING`, executed by the ABAP Unit runner in the same system. **Risk levels** (`HARMLESS`, `DANGEROUS`, `CRITICAL`) and **durations** (`SHORT`, `MEDIUM`, `LONG`) let systems refuse tests that could change persistent data or run too long. Test doubles for ABAP SQL and CDS work by redirecting statements of the code under test to temporary double tables during the test run, so tests are isolated from real data.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
     subgraph Test run
       TC[Test class] --> CUT[Code under test]
@@ -392,6 +394,7 @@ Example 9.1 is a component test of view logic: the test environment replaces the
 ### 11.1 Target pyramid versus typical SAP ice-cream cone
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
     subgraph Target
       direction TB
@@ -413,6 +416,7 @@ flowchart TB
 ### 11.2 Choosing the test level
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     R[Rule or behaviour to test] --> Q1{Pure logic in a class?}
     Q1 -->|Yes| UNIT[Unit test]

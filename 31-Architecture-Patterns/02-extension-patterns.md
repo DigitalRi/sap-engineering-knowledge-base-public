@@ -78,6 +78,7 @@ processes.
 APIs, ATC with cloud readiness checks, SAP Fiori elements, ABAP development tools.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   UI[Fiori elements app] --> SRV[OData V4 service<br/>ZUI_ARTICLE_ENRICH]
   SRV --> BO[Custom RAP BO<br/>ZR_ARTICLE_ENRICH]
@@ -133,6 +134,7 @@ advanced event mesh, Destination service, Cloud Connector, SAP Business Accelera
 API discovery.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph S4[S/4HANA]
     API[Released OData API]
@@ -195,6 +197,7 @@ BAPIs, C if it uses internal objects. A wrapper never makes a modification accep
 objects, ATC exemptions, interfaces and factories, software components.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph CLOUD[ABAP Cloud software component]
     BO[Custom RAP BO] --> IF[ZIF_PR_CREATOR<br/>released wrapper interface]
@@ -284,6 +287,7 @@ P03 wrappers.
 availability in your release), RAP, Fiori launchpad roles, released APIs, P06 toggles.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   U[Users] --> R{Routing<br/>role / toggle}
   R -->|slice 1, 2 done| N[New RAP apps<br/>Level A]
@@ -339,6 +343,7 @@ objects are available from 2022 with customizing transports (SRC-PATTERN-009).
 transport, Custom Business Configurations app (cloud), ADT generator.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   KU[Key user] --> APP[Custom Business<br/>Configurations app<br/>or generated Fiori app]
   APP --> SB[Service binding<br/>relevant for business configuration]
@@ -425,6 +430,7 @@ such a class to disable an action such as `approveWithNewRule` when the toggle i
 **Clean Core level.** A.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   CFG[(Toggle table<br/>via P05)] --> SVC[Toggle service class]
   SVC --> FC[RAP feature control]
@@ -467,6 +473,7 @@ reached.
 adaptation, Extensibility Inventory/related apps (availability varies by deployment; verify).
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   REQ[Requirement] --> F{Field / UI /<br/>simple logic?}
   F -- yes --> KU[Key-user tools]

@@ -112,6 +112,7 @@ BDC decks also list it as part of the BDC offering (SRC-DATA-002).
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   S4[S/4HANA] -->|ODP CDS / extractors| BW[BW/4HANA or BW PCE]
   BW -->|Data Product Generator| OS[(Datasphere object store)]
@@ -181,6 +182,7 @@ would sit in a transformation flow or view.
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A[BW system] --> B{Release?}
   B -- BW 7.5 --> C{Need horizon beyond 2030?}

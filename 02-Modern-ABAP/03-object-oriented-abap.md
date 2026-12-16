@@ -369,6 +369,7 @@ ENDTRY.
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 classDiagram
   class zif_pur_price_check {
     <<interface>>

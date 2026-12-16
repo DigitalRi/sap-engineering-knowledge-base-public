@@ -150,6 +150,7 @@ Two related concepts:
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   SAC[SAP Analytics Cloud / Fiori analytical app] -- InA --> AE[Analytic engine in ABAP]
   AE --> Q[Analytical projection view - transient]
@@ -346,6 +347,7 @@ define hierarchy ZH_MerchCatEx
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 erDiagram
   PURCHASING_CUBE }o--|| SUPPLIER_DIM : "_Supplier"
   PURCHASING_CUBE }o--|| PLANT_DIM : "_Plant"

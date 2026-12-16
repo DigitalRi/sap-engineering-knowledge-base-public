@@ -100,6 +100,7 @@ Use these steps in every scenario. They are referenced as **INV-1** to **INV-7**
 ## 5. Master decision tree
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     R["New requirement"] --> S{"INV-1: Standard or<br/>configuration fits?"}
     S -- yes --> STD["Use standard<br/>(no extension)"]
@@ -138,6 +139,7 @@ Outcome summary:
 **Investigate:** INV-3 across all object types (CDS view, RAP BO interface, class, BAdI, OData/SOAP service), INV-4, INV-6, INV-7. Search by business term, not by table name: released views rarely share table names.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A["No released API found"] --> B{"Released API in a newer<br/>release or FPS?"}
     B -- yes --> B1["Plan upgrade or interim wrapper<br/>with retirement trigger = upgrade"]
@@ -167,6 +169,7 @@ flowchart TD
 **Investigate:** Is the field in another released view of the same business object (for example a different `I_` view or a text view)? Is the released view **C0** (extend) released so you can add fields? Is it a custom field that key user tools can add?
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A["Released API lacks field"] --> B{"Field is your own<br/>custom field?"}
     B -- yes --> B1["Key user Custom Fields app:<br/>enable for the API/view (A)"]
@@ -194,6 +197,7 @@ flowchart TD
 **Investigate:** released BAdIs for the business object (ADT, Business Accelerator Hub, key user *Custom Logic* app); RAP BO extensibility (C0-released behavior definitions); classic BAdIs, customer exits, BTEs and their status in SAP Note 3578329 (SRC-CC-018).
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A["Change standard behaviour"] --> B{"Released BAdI in<br/>Custom Logic app?"}
     B -- yes --> B1["Key user custom logic (A)"]
@@ -221,6 +225,7 @@ flowchart TD
 **Investigate:** INV-3 by business term; INV-5 for successor views (the *Usage of APIs* error message and quick fixes point to successors, SRC-CC-002, SRC-CC-020); check if the data is configuration (C3-released tables can be read by configuration tools, SRC-CC-013).
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A["Needs unreleased table T"] --> B{"Released successor view<br/>(ATC message / quick fix)?"}
     B -- yes --> B1["Use successor view (A)<br/>apply quick fix in classic code"]
@@ -245,6 +250,7 @@ flowchart TD
 **Investigate:** what the enhancement does (read, validate, change data, change flow); whether a BAdI, user exit or released extension point exists at or near that spot; whether the logic is still needed (usage statistics, business owner).
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A["Implicit enhancement found (D)"] --> U{"Still used / needed?"}
     U -- no --> DEL["Delete (best outcome)"]
@@ -266,6 +272,7 @@ flowchart TD
 **Investigate:** INV-4 (is it a classic API?), INV-5 (successor named in the "no API" error), INV-3 for a functional successor in a different object type (RAP BO interface, class, CDS view).
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A["Needs SAP function module F"] --> B{"F classified?"}
     B -- "Classic API" --> B1["Wrapper over F (B)<br/>or direct use in classic code (B)"]
@@ -284,6 +291,7 @@ flowchart TD
 **Investigate:** list tables and fields; map each to released views (use quick fixes, SRC-CC-020); decide the target UI (Fiori elements vs classic ALV); check whether a standard Fiori app or analytical query already covers the need.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A["Report reads tables (C)"] --> S{"Standard app or<br/>analytical query fits?"}
     S -- yes --> S1["Retire report"]
@@ -305,6 +313,7 @@ Example (retail, illustrative): a "generic article open purchase quantity" repor
 **Investigate:** direction, protocol (file, RFC, IDoc, SOAP, proxy), volume and latency, partner capabilities, what SAP objects the receiving or sending code touches, whether a released communication scenario exists (C2-released OData/SOAP services, SRC-CC-013) or a released business event.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A["Legacy interface"] --> B{"Released remote API<br/>(C2) or event fits?"}
     B -- yes --> B1["Released API / event via<br/>Integration Suite or direct (A)"]
@@ -329,6 +338,7 @@ flowchart TD
 **Investigate:** measure first (SQL trace, ABAP profiler) using the released option; identify whether the cost is in the view stack, missing filters, unnecessary associations, or the access pattern (row-by-row calls).
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A["Released option too slow"] --> M{"Measured, with filters<br/>pushed down?"}
     M -- no --> M1["Optimize: filters, projections,<br/>set-based access, buffering"]
@@ -356,6 +366,7 @@ flowchart TD
 **Investigate:** which part is missing (data not passed, wrong timing, no ability to change a value); whether a different released extension point, a RAP determination or validation on a C0-extendable BO, or an event covers it; whether the requirement can be reshaped.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A["Released BAdI insufficient"] --> B{"Missing data only?"}
     B -- yes --> B1["Read missing data via released<br/>API inside the BAdI (A)"]
@@ -373,6 +384,7 @@ flowchart TD
 **Investigate:** why no higher level works (link the scenario tree used), business impact of not building, cost of the cleaner option, expiry trigger.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A["Exception requested"] --> B{"Higher-level option<br/>documented and rejected?"}
     B -- no --> B1["Return to scenario tree"]
@@ -403,6 +415,7 @@ flowchart TD
 ### 6.12 Custom fields
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A["New field on SAP object"] --> B{"Supported in Custom<br/>Fields app?"}
     B -- yes --> B1["Key user custom field (A),<br/>enable for UIs, APIs, reports"]
@@ -420,6 +433,7 @@ flowchart TD
 ### 6.13 Forms and output
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A["Form change"] --> B{"Standard output management<br/>form template can be copied?"}
     B -- yes --> B1["Copy and adapt template with<br/>key user form apps (A)"]
@@ -438,6 +452,7 @@ flowchart TD
 The learner profile includes CDC-based extraction and SAP IBP integration; this tree is the clean core view of those designs.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A["Extract S/4HANA data"] --> B{"Released extraction-enabled<br/>CDS view exists?"}
     B -- yes --> B1["Use it via ODP / CDC (A)"]
@@ -460,6 +475,7 @@ flowchart TD
 ### 6.15 UI changes
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A["UI change"] --> B{"Fiori app: hide, move,<br/>rename, add custom field?"}
     B -- yes --> B1["Key user UI adaptation (A)"]

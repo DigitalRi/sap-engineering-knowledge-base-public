@@ -87,6 +87,7 @@ SAC connects **live** to S/4HANA queries (SRC-DATA-009); data stays in S/4HANA.
 ### 4.1 Architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   T[(S/4HANA tables)] --> B[Basic / interface views I_*]
   B --> C[Analytical cube and dimension views]
@@ -196,6 +197,7 @@ offloading to Datasphere/BDC when history or other sources are involved.
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A[Reporting requirement] --> B{Only S/4HANA data and operational?}
   B -- no --> C[Datasphere / BDC or BW]

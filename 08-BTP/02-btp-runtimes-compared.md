@@ -173,6 +173,7 @@ community FAQ published by SAP gives 31 December 2028 as the end date
 ### 5.1 Where a typical CAP + UI5 application runs on Cloud Foundry
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   U[Browser] --> WZ["SAP Build Work Zone<br/>(managed app router)"]
   WZ --> H5["HTML5 Application<br/>Repository (UI content)"]
@@ -186,6 +187,7 @@ flowchart LR
 ### 5.2 The same application on Kyma
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   U[Browser] --> GW["API Gateway / APIRule<br/>(Kyma module)"]
   GW --> AR["App router Deployment<br/>(or Work Zone)"]
@@ -199,6 +201,7 @@ flowchart LR
 ### 5.3 The same business need on the ABAP environment
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   U[Browser] --> FLP["Fiori launchpad<br/>of the ABAP system"]
   FLP --> RAP["RAP BO + OData V4<br/>service binding"]
@@ -350,6 +353,7 @@ cds add helm                # generates a Helm chart for the CAP app
 Decision flow (expert judgment, summarising section 19):
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A[New side-by-side app] --> B{Team skills?}
   B -->|ABAP only| C{Needs non-ABAP libraries<br/>or languages?}

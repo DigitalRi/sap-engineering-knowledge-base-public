@@ -158,6 +158,7 @@ new clean core checks reach governance there first (SRC-CC-002).
 ### 4.5 How a feature travels
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     A[ABAP environment<br/>quarterly: 2611, 2702, 2705] --> B[Public Edition<br/>Feb and Aug: 2702, 2708]
     B --> C[S/4HANA and Private Edition<br/>every 2 years: 2027]

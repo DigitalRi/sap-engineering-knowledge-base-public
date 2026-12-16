@@ -240,9 +240,23 @@ The blank template is `32-Reference-Templates/00-learning-module-template.md`.
 
 ## 9. Diagrams
 
-Use Mermaid (`flowchart`, `sequenceDiagram`, `classDiagram`,
-`stateDiagram-v2`). Keep node labels short. Diagrams render on GitHub and in
-the documentation site.
+Use Mermaid and keep labels short. For diagrams that use HTML labels by
+default (flowcharts, class, state and ER diagrams), put
+`%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%` on
+the first line inside the fence. Set both flags for compatibility across
+Mermaid versions and diagram types. Native SVG text avoids
+clipping inside HTML label boxes. Check that every chart label fits its
+canvas, including titles and points near the edges.
+
+For diagram changes, use this optional local browser audit from the repo root
+(Node.js 22 recommended); it checks text geometry at desktop and phone widths
+in light and dark themes. The browser run itself needs no network access.
+
+```sh
+npm install --prefix /tmp/sap-mermaid-audit mermaid@11.12.0 playwright-core@1.56.1
+/tmp/sap-mermaid-audit/node_modules/.bin/playwright-core install --only-shell chromium
+NODE_PATH=/tmp/sap-mermaid-audit/node_modules node scripts/check_mermaid.cjs
+```
 
 ## 10. Commits, branches and reviews
 

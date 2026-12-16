@@ -167,6 +167,7 @@ exception register with a retirement trigger "released API available", re-checke
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   R[Retail requirement] --> C1{Standard configuration?}
   C1 -->|Yes| CFG[Configure]
@@ -184,6 +185,7 @@ flowchart TD
 ### 5.1 Layering for a typical retail extension package
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph AC[ABAP Cloud packages]
     BADI[BAdI implementations]

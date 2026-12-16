@@ -268,6 +268,7 @@ ENDCLASS.
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   ABAPSQL[ABAP SQL / CDS] -->|cannot express| TF[AMDP function / CDS table function]
   ABAPSQL -->|cannot express, procedural, several outputs| PR[AMDP procedure]

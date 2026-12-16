@@ -79,6 +79,7 @@ computed reads, read-only OData V4 services, SAP Fiori elements list reports or 
 apps.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph WRITE[Command side]
     UIW[Object page] --> BO[RAP BO<br/>ZR_REPL_PROPOSAL]
@@ -173,6 +174,7 @@ top. Consumers build analytics and models on data products instead of on raw tab
 Open Resource Discovery, BDC foundation services.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   S4[S/4HANA<br/>CDS-based extraction<br/>managed by SAP] --> FS[BDC foundation services]
   FS --> DP[SAP-managed data products<br/>read-only]
@@ -234,6 +236,7 @@ CDC, Cloud Connector or Data Provisioning Agent depending on connection, SAP Bus
 Cloud (P14) as an alternative.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   Q[Data set needed in target] --> V{Large volume<br/>or heavy joins?}
   V -- no --> F{Live data<br/>required?}
@@ -326,6 +329,7 @@ ENDCLASS.
 ```
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph SCHED[Scheduled / mass]
     KU[Key user] --> APJ[Application Jobs app]

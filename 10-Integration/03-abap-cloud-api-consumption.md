@@ -232,6 +232,7 @@ administrator decision, limited by what the scenario allows. Details and the tra
   that administrators see them without debugging.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph Dev[Development system - transported]
     OS[Outbound service ZOS_SUPPLIER_REST]
@@ -646,6 +647,7 @@ ENDMETHOD.
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A[Need to call a remote system from ABAP Cloud] --> B{Protocol?}
   B -- REST/JSON --> C[Outbound HTTP service + scenario<br/>HTTP client + JSON]

@@ -129,6 +129,7 @@ first in planning and merchandising user experience, not in the core data model.
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph Today[2026]
     A1[S/4HANA Retail private cloud] --> B1[CI-DS / Cloud Integration / RTI / SDI]

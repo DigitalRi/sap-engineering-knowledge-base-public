@@ -115,6 +115,7 @@ On-premise, the Git cut for gCTS or abapGit follows the same idea (see [SAP-DEVO
 ### 4.4 Layering
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
     UI[UI package: RAP service binding, projections] --> API
     API[API package: interfaces, DTOs, exceptions] --> CORE
@@ -266,6 +267,7 @@ Example 9.1 separates contract (API), rule (core) and data access (data). The co
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     subgraph ZRETAIL_ASSORTMENT
       API[API: zif_assort_listing_check]

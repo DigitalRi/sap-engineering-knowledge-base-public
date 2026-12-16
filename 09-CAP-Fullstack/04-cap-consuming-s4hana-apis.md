@@ -317,6 +317,7 @@ module.exports = async () => {
 See section 5. Pattern choice:
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A[Need S/4HANA data in CAP] --> B{Read-only, on demand?}
   B -->|Yes| C{Shown together with local data?}

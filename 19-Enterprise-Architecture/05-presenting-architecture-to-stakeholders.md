@@ -96,6 +96,7 @@ and stakeholder management is one of the techniques named in SAP's EA Methodolog
 ### 4.2 Views per audience
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   C[Context view<br/>systems and actors<br/>executives, business owners] --> K[Component view<br/>building blocks, Clean Core level<br/>design authority, architects]
   K --> S[Sequence and data views<br/>calls, events, tables<br/>developers, integration team]

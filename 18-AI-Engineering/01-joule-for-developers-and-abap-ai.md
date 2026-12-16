@@ -281,6 +281,7 @@ enabling J4D in a company landscape.
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   Dev[Developer] --> IDE[ADT Eclipse or VS Code]
   IDE --> Joule[Joule chat and skills]

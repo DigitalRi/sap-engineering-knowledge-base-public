@@ -299,6 +299,7 @@ CALL FUNCTION 'BAL_DB_SAVE'
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     E["Error reported"] --> D{"Short dump exists?"}
     D -- yes --> R["Read: error, termination point,<br/>call stack, variables"]

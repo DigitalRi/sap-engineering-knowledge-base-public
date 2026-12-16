@@ -362,6 +362,7 @@ SELECT FROM zi_pur_open_item( p_keydate = @( cl_abap_context_info=>get_system_da
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   A[ABAP SQL statement] --> B[ABAP SQL interface<br/>client handling, buffering, CDS access control]
   B --> C[Native SQL for SAP HANA]

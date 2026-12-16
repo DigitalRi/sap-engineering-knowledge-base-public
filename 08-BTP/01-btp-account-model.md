@@ -116,6 +116,7 @@ After this module you can:
 ### 4.1 The hierarchy
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   GA["Global account<br/>(contract, entitlements, quotas)"]
   D1["Directory: Procurement"]
@@ -424,6 +425,7 @@ resource "btp_subaccount_entitlement" "hana" {
 Recommended reference layout for an S/4HANA extension team (expert judgment):
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph GA[Global account - consumption-based]
     subgraph SH[Directory: Shared]

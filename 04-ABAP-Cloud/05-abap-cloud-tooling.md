@@ -326,6 +326,7 @@ ENDCLASS.
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   DEV[Developer] --> E[ADT Eclipse]
   DEV --> V[ADT VS Code]

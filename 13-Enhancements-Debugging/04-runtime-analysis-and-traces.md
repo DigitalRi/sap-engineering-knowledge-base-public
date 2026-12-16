@@ -97,6 +97,7 @@ For performance, the SQL trace shows durations. For functional debugging it show
 ## 7. Comparison diagram
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     Q{"What do you need?"} --> V["Values at one point,<br/>interactive"] --> DBG["Debugger<br/>(SAP-ENH-DEBUGGER-001)"]
     Q --> M["Values over many runs,<br/>no stop"] --> LP["Dynamic logpoint<br/>(on-premise)"]

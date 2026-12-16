@@ -143,6 +143,7 @@ documents.
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   Q[Consumer: SELECT Supplier, NetAmount FROM ZC_ WHERE Plant = '1000'] --> M[SAP HANA: merge view stack]
   M --> P1[Prune unused to-one joins]
@@ -343,6 +344,7 @@ define view entity buffer on ZI_SeasonVHEx
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   S[Slow CDS-based request] --> T[Trace: DB time dominant?]
   T -- no --> A[ABAP or UI issue]

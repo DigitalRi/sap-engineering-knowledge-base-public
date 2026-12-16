@@ -427,6 +427,7 @@ define root view entity ZC_PRA_Request
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   BO[Base BO ZR_PRA_Request] --> P1[Projection ZC_PRA_Request + MDE]
   BO --> P2[Projection ZA_PRA_Request API]

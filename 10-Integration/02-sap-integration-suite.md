@@ -181,6 +181,7 @@ See [ABAP and MCP](../18-AI-Engineering/02-abap-mcp-and-agentic-development.md) 
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph Cloud[Integration Suite tenant - cloud]
     DES[Design and monitoring UI]
@@ -307,6 +308,7 @@ Analytics:    Report per partner, per operation, error rate
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A[Integration requirement] --> B{API exposure to many consumers?}
   B -- yes --> C[API Management in front of backend]

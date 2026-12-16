@@ -98,6 +98,7 @@ Keep it short: context diagram (systems and users), building blocks (software co
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     CODE[ABAP source + ABAP Doc] --> ADT[ADT element info]
     ADR[ADRs in Git] --> REVIEW[Reviewed with code changes]
@@ -211,6 +212,7 @@ ABAP Doc in 9.1 documents units, ranges and error conditions - information the s
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 stateDiagram-v2
     [*] --> Proposed
     Proposed --> Accepted

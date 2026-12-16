@@ -92,6 +92,7 @@ Tools help: ABAP Cleaner automates many mechanical clean-ups (SRC-ABAP-007), ADT
 ### 4.3 The strangler pattern
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     CALLERS[Existing callers] --> FM[Legacy function module]
     FM -->|step 2: delegates| NEW[New class API]
@@ -198,6 +199,7 @@ Existing callers continue to call the function module; its body now delegates to
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A[Pick target] --> B[Golden master + characterization tests]
     B --> C[Introduce seam]

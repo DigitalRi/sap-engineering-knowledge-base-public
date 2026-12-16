@@ -259,6 +259,7 @@ SRC-RETAIL-009).
 ### 5.1 Time-series landscape with SAP Cloud Integration
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph S4[S/4HANA Retail]
     EX[/IBP/ extractors/]
@@ -302,6 +303,7 @@ sequenceDiagram
 ### 5.3 Harmonized two-channel landscape
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   S4[S/4HANA] -->|RTI: master data, orders, stock| IBP[IBP harmonized planning area]
   S4 -->|Cloud Integration or CI-DS: time-series key figures| IBP
@@ -518,6 +520,7 @@ ENDCLASS.
 See section 5 (time-series landscape, RTI sequence, harmonized landscape). Decision tree:
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   Q1{Which data?} -->|Orders, stock, master data for OBP or SAPIBP2| RTI[RTI]
   Q1 -->|Time-series key figures| Q2{New or existing landscape?}

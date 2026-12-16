@@ -142,6 +142,7 @@ tools offer guided editors for this (see
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   ANN["CDS annotations<br/>(app/*.cds or DDLX)"] --> META["OData V4 $metadata<br/>+ annotations"]
   META --> FE["Fiori elements runtime<br/>(sap.fe templates)"]

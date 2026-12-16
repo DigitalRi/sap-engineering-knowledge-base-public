@@ -178,6 +178,7 @@ over five years (judgment).
 ## 5. Internal working: how NFRs flow through a project
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   BR[Business drivers] --> NFR[NFR catalogue<br/>measurable, owned]
   NFR --> ADR[ADRs<br/>options evaluated against NFRs]
@@ -259,6 +260,7 @@ architecture decision almost by themselves, which is their purpose.
 Composite availability of a side-by-side chain (conceptual):
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   U[User] --> APP[Side-by-side app]
   APP --> DB[(App database)]

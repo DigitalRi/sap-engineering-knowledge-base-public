@@ -702,6 +702,7 @@ side effects
 ### 11.1 Choosing the right behavior
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   Q1{Does the rule change data?}
   Q1 -- no --> Q2{Does it reject data?}

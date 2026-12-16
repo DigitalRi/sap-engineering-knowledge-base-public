@@ -132,6 +132,7 @@ also be used directly, for example by CAP applications.
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   S4[S/4HANA] -->|replication flow CDS_EXTRACTION| L1[Local tables<br/>space INBOUND]
   ECC[ECC] -->|ODP_SAPI| L1
@@ -235,6 +236,7 @@ HAVING t."RecordCount" <> COUNT(*)
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A[Analytics need] --> B{Only S/4HANA data, operational?}
   B -- yes --> C[Embedded analytics<br/>SAP-DATA-EMBEDDED-001]

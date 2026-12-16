@@ -156,6 +156,7 @@ the Cloudification Repository (SRC-RETAIL-024).
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   subgraph MD[Master data]
     ART[Article master<br/>generic, variant, structured]

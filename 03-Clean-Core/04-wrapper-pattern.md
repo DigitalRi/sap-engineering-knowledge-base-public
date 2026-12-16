@@ -171,6 +171,7 @@ A wrapper is a deliberate, temporary dependency. Govern it like debt:
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 classDiagram
     class ZIF_PR_CREATE_WRAP {
       <<interface, released C1 cloud>>
@@ -475,6 +476,7 @@ ENDCLASS.
 Wrapper lifecycle:
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 stateDiagram-v2
     [*] --> Requested: gap found
     Requested --> Rejected: released API exists

@@ -173,6 +173,7 @@ Rules for `EXTEND VIEW ENTITY` from the keyword documentation (SRC-CDS-001):
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   T[(Tables: EKKO, EKPO, MARA ...)] --> B[Basic interface views I_]
   B --> CP[Composite interface views I_ / cubes]
@@ -327,6 +328,7 @@ SELECT FROM zi_purorditemwrapex
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   Need[Need data from EKPO] --> API{EKPO released?}
   API -- no --> Succ[Successor: I_PurchaseOrderItemAPI01]

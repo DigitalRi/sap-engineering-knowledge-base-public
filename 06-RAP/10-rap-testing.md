@@ -185,6 +185,7 @@ SRC-RAP-002).
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   T[Test method] -->|CREATE OBJECT FOR TESTING| H[Handler lhc_request]
   H -->|READ/MODIFY IN LOCAL MODE| TX[Transactional buffer double]
@@ -383,6 +384,7 @@ Full version: [`zbp_r_pra_request.testclasses.abap`](../30-Code-Examples/rap/zbp
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   subgraph Fast[Fast, many]
     U1[Validation handler tests]

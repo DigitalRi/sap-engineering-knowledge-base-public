@@ -364,6 +364,7 @@ Full file: [`zcl_pra_event_handler.abap`](../30-Code-Examples/rap/zcl_pra_event_
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   BO[PRA BO save_modified] -- RAISE ENTITY EVENT --> RT((RAP event runtime))
   RT --> LH[Local handler ZCL_PRA_EVENT_HANDLER]

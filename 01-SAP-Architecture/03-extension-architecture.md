@@ -190,6 +190,7 @@ features by release is tracked in the
 ### 4.6 Decision path (on-stack)
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     R[Requirement] --> K{Key-user tool covers it?}
     K -- Yes --> KA[Key-user extensibility - Level A]
@@ -239,6 +240,7 @@ flowchart TD
 ### 5.2 Architecture views
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     subgraph S4[S/4HANA system]
         STD[SAP standard code and data]
@@ -500,6 +502,7 @@ ENDCLASS.
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"quadrantChart": {"chartWidth": 720, "chartHeight": 520, "pointLabelFontSize": 13}}}%%
 quadrantChart
     title Extension options: coupling vs upgrade safety
     x-axis Low upgrade safety --> High upgrade safety

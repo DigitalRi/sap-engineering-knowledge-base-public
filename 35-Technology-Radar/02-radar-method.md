@@ -96,6 +96,7 @@ Statements about job market demand need a market data source. Without one, write
 ## 7. Review process
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A[Quarterly trigger: new Public Edition or ABAP environment release, SAP event, or 3 months passed] --> B[Read SAP release posts and the SAP ABAP roadmap]
     B --> C[Update release compatibility matrix first]

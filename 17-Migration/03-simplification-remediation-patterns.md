@@ -224,6 +224,7 @@ The 2025 FPS02 Simplification List contains a retail chapter and a fashion item.
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     C["Custom SELECT on MARD"] --> DBI["ABAP database interface"]
     DBI -->|redirect| PV["CDS proxy view<br/>(stock from MATDOC + extract)"]
@@ -430,6 +431,7 @@ SELECT racct, SUM( hsl ) AS balance FROM acdoca
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     F["Finding on simplified object"] --> U{"Object used?"}
     U -- no --> DEL["Delete (deletion transport)"]

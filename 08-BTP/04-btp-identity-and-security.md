@@ -101,6 +101,7 @@ declaratively with `@requires` and `@restrict` (SRC-CAP-005).
 ### 4.2 XSUAA model
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   XS["xs-security.json<br/>(scopes, attributes,<br/>role templates)"] --> RT["Role templates<br/>(deployed with the app)"]
   RT --> R["Roles<br/>(instances of templates,<br/>attribute values)"]

@@ -107,6 +107,7 @@ use in your release.
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   ABAP[ABAP SQL / view entity] --> TF[CDS table function]
   TF --> M[AMDP method BY DATABASE FUNCTION]
@@ -271,6 +272,7 @@ ENDCLASS.
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   N[Need] --> V{Expressible in view entity?}
   V -- yes --> VE[Use view entity]

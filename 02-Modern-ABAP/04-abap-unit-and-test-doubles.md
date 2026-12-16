@@ -464,6 +464,7 @@ ENDCLASS.
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   CUT[Code under test] -->|interface call| D1[Local double / CL_ABAP_TESTDOUBLE]
   CUT -->|ABAP SQL on table| D2[CL_OSQL_TEST_ENVIRONMENT]
