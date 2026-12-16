@@ -1,0 +1,311 @@
+- id: SRC-REL-P4-001
+  title: ABAP CDS - Feature Tables (cross-product ABAP Keyword Documentation)
+  url: https://help.sap.com/docs/ABAP_Cloud/abap-cloud-docs_abap-keyword-documentation_abap-for-cloud-development/abencds_language_elements.html
+  publisher: SAP Help Portal (ABAP Keyword Documentation)
+  source_type: abap_keyword_doc
+  retrieval: search_snippet_only
+  access: public
+  accessed: '2026-12-16'
+  notes: Indexed tables expose complete exact product rows for DEFINE TYPE, ENUM, scalar functions, WRITABLE
+    view entities and static external entities. The direct page returned no readable HTML in this pass.
+  authority_rank: 1
+- id: SRC-REL-P4-002
+  title: RAP BDL - Feature Tables (cross-product ABAP Keyword Documentation)
+  url: https://help.sap.com/docs/abap-cloud/abap-keyword/abenrap_feature_table.html
+  publisher: SAP Help Portal (ABAP Keyword Documentation)
+  source_type: abap_keyword_doc
+  retrieval: search_snippet_only
+  access: public
+  accessed: '2026-12-16'
+  notes: Indexed table exposes exact with collaborative draft, event for side effects, executed on global
+    and platform releases. Direct open had no readable text.
+  authority_rank: 1
+- id: SRC-REL-P4-003
+  title: SAP Business AI Platform, ABAP environment Roadmap Information
+  url: https://help.sap.com/docs/abap-cross-product/roadmap-info/sap-btp-abap-environment-roadmap-information?locale=en-US&source=redirect
+  publisher: SAP Help Portal
+  source_type: sap_help
+  retrieval: search_snippet_only
+  access: public
+  accessed: '2026-12-16'
+  notes: Current SAP roadmap lists Level C impact analysis for 2702. Plans, not released feature evidence.
+  authority_rank: 1
+- id: SRC-REL-P4-004
+  title: ABAP Platform Roadmap Information - UI Services
+  url: https://help.sap.com/docs/abap-cross-product/roadmap-info/ui-services
+  publisher: SAP Help Portal
+  source_type: sap_help
+  retrieval: search_snippet_only
+  access: public
+  accessed: '2026-12-16'
+  notes: RAP Global Side Effects is planned for both SAP S/4HANA and SAP S/4HANA Cloud Private Edition
+    2027. Not delivery evidence.
+  authority_rank: 1
+- id: SRC-REL-P4-005
+  title: What's New in SAP S/4HANA Cloud Public Edition 2608.3 (HFC6) - Overview of Changes in Extensibility
+    Objects
+  url: https://help.sap.com/doc/ce01d82756b947a1a043a5d5a3204226/2608.06/en-US/WN_CE2608.3_EN.pdf#page=14
+  publisher: SAP Help Portal
+  source_type: sap_help
+  retrieval: read_partially
+  access: public
+  accessed: '2026-12-16'
+  notes: SAP product release PDF explicitly names standard BO events enabled for local consumption. Does
+    not assert every event is released.
+  authority_rank: 1
+- id: SRC-REL-P4-006
+  title: Create a RAP Business Event in SAP BTP ABAP Environment
+  url: https://developers.sap.com/tutorials/abap-environment-create-rap-business-events
+  publisher: SAP Developers
+  source_type: sap_developers
+  retrieval: read_partially
+  access: public
+  accessed: '2026-12-16'
+  notes: SAP tutorial specifically demonstrates declaration and local handling of a RAP event in the BTP
+    ABAP environment; no minimum named in prerequisites.
+  authority_rank: 1
+- id: SRC-REL-P4-007
+  title: Custom Logic - Extend and Integrate Your SAP S/4HANA Cloud Public Edition (2602)
+  url: https://help.sap.com/docs/SAP_S4HANA_CLOUD/0f69f8fb28ac4bf48d2b57b9637e81fa/3aa57e5b9a9f46218ef8cc38d703c8f4.html?q=Maintain+Communication+Systems&version=2602.500
+  publisher: SAP Help Portal
+  source_type: sap_help
+  retrieval: search_snippet_only
+  access: public
+  accessed: '2026-12-16'
+  notes: Versioned public product guide explicitly documents behavior extensions of BOs released by SAP
+    using the Custom Logic app. Direct extract unavailable.
+  authority_rank: 1
+- id: SRC-REL-P4-008
+  title: 'What''s New in SAP S/4HANA Cloud Public Edition 2602 - New App: Custom Business Objects (New
+    Version)'
+  url: https://help.sap.com/doc/ce01d82756b947a1a043a5d5a3204226/2602.00/en-US/WN_CE2602_EN.pdf#page=74
+  publisher: SAP Help Portal
+  source_type: sap_help
+  retrieval: read_partially
+  access: public
+  accessed: '2026-12-16'
+  notes: New Version app generates RAP-based applications. Companion SAP Help Custom Business Objects
+    (New Version) names generated CDS, OData and Fiori elements UI.
+  authority_rank: 1
+- id: SRC-REL-P4-009
+  title: Custom Business Objects (New Version) - SAP S/4HANA Cloud Public Edition (2602)
+  url: https://help.sap.com/docs/PRODUCT_ID/0f69f8fb28ac4bf48d2b57b9637e81fa/96a293310bbe4472b3cfccff2c7ad644.html?locale=en-US&state=PRODUCTION&version=2602.500
+  publisher: SAP Help Portal
+  source_type: sap_help
+  retrieval: search_snippet_only
+  access: public
+  accessed: '2026-12-16'
+  notes: Explicitly identifies generated Fiori Elements UI and the required business catalog.
+  authority_rank: 1
+- id: SRC-REL-P4-010
+  title: What's New - ABAP RESTful Application Programming Model
+  url: https://help.sap.com/docs/abap-cloud/abap-rap/what-s-new
+  publisher: SAP Help Portal
+  source_type: sap_help
+  retrieval: search_snippet_only
+  access: public
+  accessed: '2026-12-16'
+  notes: Additional corroboration for event-driven side effects, global side effects and CDS writable
+    views. Direct open had no readable text.
+  authority_rank: 1
+- id: SRC-REL-P4-011
+  title: 'SAP S/4HANA Cloud Public Edition: What''s New in ABAP Cloud - RAP (Japanese)'
+  url: https://help.sap.com/docs/SAP_S4HANA_CLOUD/a098626518824cfe80907fd6f51b069b/ddbdbaafcbc54e26b23ca566698240ab.html?locale=ja-JP
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: 'Public Edition Technical Details table: APPL-RAP-0009 and APPL-RAP-0008 generally available
+    with 2602; outbound TLS 1.3 for HTTP, WebSocket RFC and SMTP shown as generally available with 2502.
+    Localized indexed content; direct English open did not surface the page body.'
+- id: SRC-REL-P4-012
+  title: 'S/4HANA Cloud Public Edition 2608: Background Processing Framework'
+  url: https://help.sap.com/docs/SAP_S4HANA_CLOUD/6aa39f1ac05441e5a23f484f31e477e7/0ad13bd0fafb46f08d3f5174d5fd01f9.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Public Edition developer-extensibility guide documents transactional control with RAP; first
+    Public Edition release not established.
+- id: SRC-REL-P4-013
+  title: 'ABAP Development: Background Processing Framework'
+  url: https://help.sap.com/docs/ABAP_PLATFORM_NEW/8132142fd1a144a59303663a03a7c2d4/e1fbe70d8dd54a2db2df3a208b2cb68e.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Documentation identifies ABAP environment 2308 as the first bgPF release and describes RAP transactional
+    control.
+- id: SRC-REL-P4-014
+  title: Maintaining SAP Systems
+  url: https://learning.sap.com/courses/technical-implementation-and-operation-ii-of-sap-s-4hana-and-sap-business-suite/maintaining-sap-systems-1
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: SAP Learning identifies ERP 6.0 EHP8 as based on SAP NetWeaver AS 7.50.
+- id: SRC-REL-P4-015
+  title: 'SAP NetWeaver 7.50: Adding Business Object Semantics to Data Model'
+  url: https://help.sap.com/docs/SAP_NETWEAVER_750/cc0c305d2fab47bd808adcad3ca7ee9d/38126a6ef7cc4a02b8ffc812b5c11b38.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Documents automatic generation of a BOPF business object from an annotated CDS root in the SAP
+    NetWeaver 7.5 guide. This does not establish the installed support package/components of any ECC system.
+- id: SRC-REL-P4-016
+  title: 'SAP NetWeaver 7.50: ABAP Programming Model for SAP Fiori Prerequisites'
+  url: https://help.sap.com/docs/SAP_NETWEAVER_750/cc0c305d2fab47bd808adcad3ca7ee9d/c2c06a64950844f89024fd16eac6f179.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: NetWeaver 7.5 SP01 or higher for the guide; SAP Gateway configured if activating and testing
+    resulting OData. Archived guide.
+- id: SRC-REL-P4-017
+  title: RAP Analytical Tables
+  url: https://help.sap.com/docs/abap-cloud/abap-rap/using-aggregate-data-in-sap-fiori-apps
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Defines the read-only RAP analytical table with the OData V4 list report and distinguishes it
+    from other analytical UIs; not a release source.
+- id: SRC-REL-P4-018
+  title: Configuring the ABAP Back-End for ABAP Development Tools for Eclipse and ABAP Development Tools
+    for Visual Studio Code
+  url: https://help.sap.com/doc/2e65ad9a26c84878b1413009f8ac07c3/202510.002/en-US/config_guide_system_backend_abap_development_tools.pdf#page=3
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: Pages 3–4 say the setup guide applies to both clients and list NetWeaver 7.5 SP00+. Individual
+    editor and backend features still vary.
+- id: SRC-REL-P4-019
+  title: 'ABAP Development Tools for Visual Studio Code: Supported Object Types'
+  url: https://help.sap.com/docs/abap-cloud/abap-development-tools-for-visual-studio-code/supported-object-types
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Official VS Code reference identifies backend/object specific restrictions; using the client
+    does not imply every object or operation is supported.
+- id: SRC-REL-P4-020
+  title: 'ABAP development tools MCP server: Major update available!'
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/abap-development-tools-mcp-server-major-update-available/bc-p/14510165
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: SAP-authored announcement says the bundled IDE MCP server uses the ADT compatibility layer down
+    to NetWeaver 7.31 SP04 and points out incompatible versions. Transport, tool, entitlement and authorization
+    are separate conditions.
+- id: SRC-REL-P4-021
+  title: 'ABAP Development Tools User Guide: Model Context Protocol Tools'
+  url: https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/model-context-protocol-tools?locale=en-US
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Documents tool categories and SAP Joule for Developers ABAP AI support/license requirements;
+    no target entitlement inferred.
+- id: SRC-REL-P4-022
+  title: 'ABAP Keyword Documentation: character literal'
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords/character-literal?locale=en-US&state=PRODUCTION&version=latest
+  publisher: SAP Help Portal (ABAP Keyword Documentation)
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Cross-product glossary still distinguishes untyped general ABAP character literals from typed
+    ABAP SQL and CDS literals. Glossary alone does not prove absence on one release.
+- id: SRC-REL-P4-023
+  title: 'The E in Event-Driven Architecture: Introducing SAP''s New Event Add-On for ERP'
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/the-e-in-event-driven-architecture-introducing-sap-s-new-event-add-on-for/bc-p/14161018
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: SAP-authored availability material identifies ECC and S/4HANA as sources for SAP Integration
+    Suite, advanced event mesh when the ERP add-on is installed; exact support package/entitlements remain
+    to verify.
+- id: SRC-REL-P4-024
+  title: 'ABAP Platform 2023 FPS02: Other HTTP Client''s Access'
+  url: https://help.sap.com/docs/ABAP_PLATFORM_2020/e815bb97839a4d83be6c4fca48ee5777/f77b5ae9483c40a6ab439d15e0c2eabe.html?locale=en-US&state=PRODUCTION&version=202310.002
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: 2023 FPS02 document lists OAuth 2.0 with PKCE for HTTP-client SSO; the documentation version
+    is not claimed as earliest delivery.
+- id: SRC-REL-P4-025
+  title: 'What''s New Viewer - ABAP Platform 2023: ICF HTTP Connections to an External Server'
+  url: https://help.sap.com/docs/ABAP_PLATFORM/738e09d24ccb4fc59a4243a83572426c/7ed63c23567143bfbd65d5c26d398270.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: ABAP Platform 2023 entry documents per-destination TLS 1.3 activation for outbound type-G SM59
+    HTTP connections only.
+- id: SRC-REL-P4-026
+  title: 'Public Edition 2602: Enabling Public OAuth Clients (PKCE) for Inbound Communication Scenarios
+    (Dutch)'
+  url: https://help.sap.com/docs/SAP_S4HANA_CLOUD/0f69f8fb28ac4bf48d2b57b9637e81fa/d62e16c461de4e09aaa5f50147a7eabb.html?locale=nl-NL&version=2602.500
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Public 2602 guide documents business-user public OAuth clients for supported inbound OAuth scenarios,
+    not every OAuth flow or service.
+- id: SRC-REL-P4-027
+  title: SAP BTP ABAP Environment - Release 2411
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/sap-btp-abap-environment-release-2411/ba-p/13940790
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Release announcement confirms TLS 1.3 for outbound HTTP, WebSocket RFC and SMTP, not PKCE.
+- id: SRC-REL-P4-028
+  title: 'SAP Business AI Platform, ABAP environment: Secure Communication for Inbound Integration'
+  url: https://help.sap.com/docs/btp/sap-business-technology-platform/secure-communication-for-inbound-integration?version=Cloud
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Documents inbound authentication availability conditioned on the selected communication scenario;
+    general OAuth alone is insufficient evidence for a specific PKCE grant.

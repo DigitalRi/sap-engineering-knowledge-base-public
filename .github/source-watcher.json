@@ -1,0 +1,82 @@
+{
+  "_note": "Pages the weekly source watcher fingerprints. Keep this list short: one request per page per week. Add a page only if the knowledge base already cites it, and only if its text is in the HTML: help.sap.com/docs pages need JavaScript and cannot be fingerprinted, so they go under manual_review instead.",
+  "pages": [],
+  "github_repos": [
+    {
+      "name": "Cloudification Repository (released APIs and successors)",
+      "repo": "SAP/abap-atc-cr-cv-s4hc",
+      "path": "src",
+      "source_id": "SRC-CC-003"
+    },
+    {
+      "name": "ABAP cheat sheets: ABAP release news",
+      "repo": "SAP-samples/abap-cheat-sheets",
+      "path": "33_ABAP_Release_News.md",
+      "source_id": "SRC-ABAP-010"
+    },
+    {
+      "name": "ABAP cheat sheets: ABAP for Cloud Development",
+      "repo": "SAP-samples/abap-cheat-sheets",
+      "path": "19_ABAP_for_Cloud_Development.md",
+      "source_id": "SRC-CLOUD-003"
+    },
+    {
+      "name": "SAP BTP docs: ABAP environment concept page",
+      "repo": "SAP-docs/btp-cloud-platform",
+      "path": "docs/10-concepts/abap-environment-11d6265.md",
+      "source_id": "SRC-BTP-011"
+    },
+    {
+      "name": "RAP100 sample (reference RAP app)",
+      "repo": "SAP-samples/abap-platform-rap100",
+      "path": "",
+      "source_id": "SRC-RAP-018"
+    }
+  ],
+  "source_max_age_days": 365,
+  "link_check_slices": 4,
+  "request_delay_seconds": 1.5,
+  "manual_review": [
+    {
+      "name": "RAP What's New",
+      "url": "https://help.sap.com/docs/abap-cloud/abap-rap/what-s-new",
+      "source_id": "SRC-REL-P4-010"
+    },
+    {
+      "name": "ABAP environment roadmap",
+      "url": "https://help.sap.com/docs/abap-cross-product/roadmap-info/sap-btp-abap-environment-roadmap-information",
+      "source_id": "SRC-UPD-002"
+    },
+    {
+      "name": "ABAP Platform roadmap: implementation",
+      "url": "https://help.sap.com/docs/abap-cross-product/roadmap-info/implementation",
+      "source_id": "SRC-REL-003"
+    },
+    {
+      "name": "ABAP Platform roadmap overview",
+      "url": "https://help.sap.com/docs/abap-cross-product/roadmap-info",
+      "source_id": "SRC-REL-004"
+    },
+    {
+      "name": "S/4HANA Cloud Public Edition What's New: RAP",
+      "url": "https://help.sap.com/docs/SAP_S4HANA_CLOUD/a098626518824cfe80907fd6f51b069b/ddbdbaafcbc54e26b23ca566698240ab.html",
+      "source_id": "SRC-REL-008"
+    },
+    {
+      "name": "ADT for VS Code What's New",
+      "url": "https://help.sap.com/docs/abap-cloud/abap-development-tools-for-visual-studio-code/what-s-new?locale=en-US&state=PRODUCTION&version=sap_cross_product_abap",
+      "source_id": "SRC-UPD-003"
+    },
+    {
+      "name": "ABAP keyword documentation: release news",
+      "url": "https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/ABENNEWS-81.html",
+      "source_id": "SRC-CDS-002"
+    }
+  ],
+  "manual_review_months": [
+    3,
+    6,
+    9,
+    12
+  ]
+}

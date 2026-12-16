@@ -1,0 +1,290 @@
+- id: SRC-TRBL-001
+  title: "ABAP log and trace transactions"
+  url: https://help.sap.com/docs/SUPPORT_CONTENT/basis/3354611259.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Classic ABAP dump analysis and performance trace."
+- id: SRC-TRBL-002
+  title: "Using the System Trace to Record Authorization Checks (STAUTHTRACE)"
+  url: https://help.sap.com/docs/SAP_NETWEAVER_731_BW_ABAP/c6e6d078ab99452db94ed7b3b7bbcccf/927ac87d293a47d8a17368c9f45661f4.html?version=7.31.25
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Classic authorization trace; use target documentation for availability."
+- id: SRC-TRBL-003
+  title: "Troubleshooting ABAP Environment IAM"
+  url: https://help.sap.com/docs/btp/sap-business-technology-platform/abap-iam-troubleshooting
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Display Authorization Trace app and ADT debugging for supported ABAP Environment scenarios."
+- id: SRC-TRBL-004
+  title: "Monitoring ABAP Error Messages"
+  url: https://help.sap.com/docs/ABAP_PLATFORM_NEW/3364beced9d145a5ad185c89a1e04658/48bb9ef6ea730783e10000000a42189d.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Classic background jobs and update requests using SM37 and SM13."
+- id: SRC-TRBL-005
+  title: "Access Control for ABAP Data Models"
+  url: https://help.sap.com/docs/abap-cloud/abap-data-models/cds-authorization-concept
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "CDS DCL read restrictions and lack of automatic inheritance."
+- id: SRC-TRBL-006
+  title: "Monitoring Delta Queues"
+  url: https://help.sap.com/docs/ABAP_PLATFORM_NEW/f1afe2b5ff9d4b5d82d2c58051ffefc5/7b5bce89037f4897a69b02ecda028517.html?locale=en-US
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Operational Delta Queue monitor and subscriber/request views."
+- id: SRC-TRBL-007
+  title: "Loading and Replicating Data from ABAP CDS Views"
+  url: https://help.sap.com/docs/SAP_LANDSCAPE_TRANSFORMATION_REPLICATION_SERVER_FOR_SAP_S4HANA/6c1517d53535498181a2c12d31d1b54a/369eff37c3144f5b894d84d8dc7ff645.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "CDC trigger and mapping model illustrated for a specific replication scenario."
+- id: SRC-TRBL-008
+  title: "RAP Validations"
+  url: https://help.sap.com/docs/abap-cloud/abap-rap/validations
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Failed instances and reporting validation errors."
+- id: SRC-TRBL-009
+  title: "RAP Draft Runtime"
+  url: https://help.sap.com/docs/abap-cloud/abap-rap/draft-runtime
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Draft state, lock lifetime and total ETag handling."
+- id: SRC-TRBL-010
+  title: "RAP Instance Feature Control"
+  url: https://help.sap.com/docs/abap-cloud/abap-rap/instance-feature-control
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Dynamic operation and field availability."
+- id: SRC-TRBL-011
+  title: "ABAP Keyword Documentation: RAP ETag"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords/rap-etag
+  publisher: SAP Help Portal
+  source_type: abap_keyword_doc
+  authority_rank: 2
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Entity ETag and total ETag have different scopes."
+- id: SRC-TRBL-012
+  title: "Tools for Setting Up Launchpad Content"
+  url: https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/91b21005dded4984bcccf4a69ae1300c/08683e5409b74ced8705b2856c96c63b.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Catalogs, target mappings and release-specific administration tools."
+- id: SRC-TRBL-013
+  title: "Fiori Launchpad Support Tools"
+  url: https://help.sap.com/docs/SAP_NETWEAVER_AS_ABAP_751_IP/a7b390faab1140c087b8926571e942b7/af641fa4a8ba41379ca8c33f27ef35e9.html?version=7.51.13
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Intent analysis and content checks in the documented classic stack."
+- id: SRC-TRBL-014
+  title: "SAPUI5 Diagnostics"
+  url: https://help.sap.com/docs/SAPUI5/538009aec85e4e99b31f4d2de2443abe/6ec18e80b0ce47f290bc2645b0cc86e6.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Runtime diagnostics and collecting evidence for a Fiori elements application."
+- id: SRC-TRBL-015
+  title: "Spaces and Pages in S/4HANA Cloud Public Edition"
+  url: https://help.sap.com/docs/SAP_S4HANA_CLOUD/4fc8d03390c342da8a60f8ee387bca1a/f78a65b96121447e8b276c6dec94d637.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "A launchpad page does not show every app a role is entitled to use."
+- id: SRC-TRBL-016
+  title: "Enable and Provide Application Logs"
+  url: https://help.sap.com/docs/BTP/65de2977205c403bbc107264b8eccf4b/f22d5100b3a243af88e3edf5311754fc.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Cloud Foundry application logs, org and space context."
+- id: SRC-TRBL-017
+  title: "MTA Deployment Troubleshooting"
+  url: https://help.sap.com/docs/btp/sap-business-technology-platform/mta-troubleshooting
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Cloud Foundry MTA deployment operation logs identify the failing module or resource."
+- id: SRC-TRBL-018
+  title: "Cloud Connector Monitoring, Logging, and Troubleshooting"
+  url: https://help.sap.com/docs/connectivity/sap-btp-connectivity-cf/cloud-connector-troubleshooting
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Tunnel health and connector trace types."
+- id: SRC-TRBL-019
+  title: "Building Roles and Role Collections for Applications"
+  url: https://help.sap.com/docs/btp/sap-business-technology-platform/building-roles-and-role-collections-for-applications
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Role templates, scopes and subaccount role collection assignment."
+- id: SRC-TRBL-020
+  title: "Checking Out the Message Processing Log"
+  url: https://help.sap.com/docs/cloud-integration/sap-cloud-integration/checking-out-message-processing-log
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Cloud Integration monitor and per-message processing status."
+- id: SRC-TRBL-021
+  title: "Define Idempotent Process Call"
+  url: https://help.sap.com/docs/cloud-integration/sap-cloud-integration/define-idempotent-process-call
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Step-level duplicate detection is distinct from downstream business idempotency."
+- id: SRC-TRBL-022
+  title: "Troubleshooting in PEO-ERP Integration"
+  url: https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/9c4986bda35f4840ae438960ffbef64d/a3efc4219e234f38a98ce23064bdbdf9.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "SAP documents an example of inbound IDoc status 51, WE02 and BD87."
+- id: SRC-TRBL-023
+  title: "Publish and Consume Events"
+  url: https://help.sap.com/docs/integration-suite/isuite-event-mesh/publish-and-consume-events
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Event Mesh acknowledgment and redelivery depend on delivery mode."
+- id: SRC-TRBL-024
+  title: "HTTP Receiver Adapter"
+  url: https://help.sap.com/docs/integration-suite/sap-integration-suite/http-receiver-adapter?locale=en
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Distinguishes receiver status responses from timeout or handshake errors."
+- id: SRC-TRBL-025
+  title: "Configure Access Control (HTTP) for SAP Cloud Connector"
+  url: https://github.com/SAP-docs/btp-connectivity/blob/main/docs/1-connectivity-documentation/configure-access-control-http-e7d4927.md
+  publisher: SAP (GitHub)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: "Exact virtual host/port, path scope and host availability check semantics."
+- id: SRC-TRBL-026
+  title: "SAP Gateway Cross-Site Request Forgery Protection"
+  url: https://help.sap.com/docs/SAP_NETWEAVER_AS_ABAP_FOR_SOH_740/68bf513362174d54b58cddec28794093/b35c22518bc72214e10000000a44176d.html?version=7.40.18
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Gateway session-bound token validation for a modifying request."
+- id: SRC-TRBL-027
+  title: "Analyzing Intents for SAP Fiori Launchpad"
+  url: https://help.sap.com/docs/ABAP_PLATFORM_BW4HANA/a7b390faab1140c087b8926571e942b7/518e6949d2f44d51ad80f80ef03bc6ce.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: "Intent assignment and target mapping analysis in the documented ABAP stack."
+- id: SRC-TRBL-028
+  title: "SAP Sample: Test, Trace, and Debug Multitenancy"
+  url: https://github.com/SAP-samples/partner-reference-application/blob/main/Tutorials/26-Test-Trace-Debug-Multi-Tenancy.md
+  publisher: SAP (GitHub)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: "SAP example of obtaining recent Cloud Foundry application logs."
+- id: SRC-TRBL-029
+  title: SAP Gateway Error Log
+  url: https://help.sap.com/docs/SUPPORT_CONTENT/abapconn/3354079375.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: Classic Gateway frontend and backend OData error logs.

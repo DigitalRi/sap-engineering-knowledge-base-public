@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "frontmatter.schema.json",
+  "title": "Knowledge document front matter",
+  "type": "object",
+  "required": ["id", "title", "domain", "type", "verification_status", "last_verified", "review_frequency", "tags"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^SAP-[A-Z0-9]+(-[A-Z0-9]+)*-[0-9]{3}$"},
+    "title": {"type": "string", "minLength": 3},
+    "domain": {"type": "string", "pattern": "^[A-Z0-9-]+$"},
+    "type": {"enum": ["module", "reference", "catalogue", "matrix", "project", "case-study", "template", "plan", "index", "guide", "question-bank", "assessment", "report"]},
+    "difficulty": {"enum": ["foundation", "intermediate", "advanced", "expert", "mixed"]},
+    "priority": {"enum": ["P0", "P1", "P2", "P3", "P4", "P5", "Legacy", "Avoid", "n/a"]},
+    "prerequisites": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "related_topics": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "deployment_models": {"type": "array", "uniqueItems": true, "items": {"enum": ["ECC", "S4HANA_ON_PREMISE", "S4HANA_PRIVATE_CLOUD", "S4HANA_PUBLIC_CLOUD", "BTP_ABAP_ENVIRONMENT", "BTP_CLOUD_FOUNDRY", "BTP_KYMA", "NOT_APPLICABLE"]}},
+    "minimum_release": {"type": "string"},
+    "clean_core_status": {"enum": ["level_a", "level_b", "level_c", "level_d", "context_dependent", "not_applicable"]},
+    "verification_status": {"enum": ["documentation_verified", "partially_verified", "requires_verification", "illustrative", "expert_judgment"]},
+    "last_verified": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "review_frequency": {"enum": ["monthly", "quarterly", "semiannual", "annual"]},
+    "volatility": {"enum": ["stable", "moderate", "volatile"]},
+    "estimated_hours": {"type": "number", "minimum": 0},
+    "tags": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "aliases": {"type": "array", "items": {"type": "string"}},
+    "sources": {"type": "array", "items": {"type": "string", "pattern": "^SRC-[A-Z0-9-]+$"}, "uniqueItems": true}
+  }
+}

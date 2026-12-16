@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "version",
+    "last_updated",
+    "scoring",
+    "skills"
+  ],
+  "properties": {
+    "scoring": {
+      "type": "object",
+      "required": [
+        "criteria",
+        "formula"
+      ],
+      "properties": {
+        "criteria": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "key",
+              "label",
+              "weight",
+              "direction"
+            ],
+            "properties": {
+              "weight": {
+                "type": "number"
+              },
+              "direction": {
+                "enum": [
+                  "higher_is_better",
+                  "lower_is_better"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "domain",
+          "scores",
+          "weighted_score",
+          "priority",
+          "evidence_basis"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^SKILL-[A-Z0-9-]+$"
+          },
+          "scores": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            }
+          },
+          "weighted_score": {
+            "type": "number"
+          },
+          "priority": {
+            "enum": [
+              "P0",
+              "P1",
+              "P2",
+              "P3",
+              "P4",
+              "P5",
+              "Legacy",
+              "Avoid"
+            ]
+          },
+          "evidence_basis": {
+            "enum": [
+              "evidence",
+              "judgment",
+              "mixed"
+            ]
+          },
+          "track_priority": {
+            "type": "object",
+            "additionalProperties": {
+              "enum": [
+                "P0",
+                "P1",
+                "P2",
+                "P3",
+                "P4",
+                "P5",
+                "Legacy",
+                "Avoid"
+              ]
+            }
+          },
+          "related_topics": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

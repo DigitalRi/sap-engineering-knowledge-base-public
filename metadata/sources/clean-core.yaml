@@ -1,0 +1,60 @@
+# Source registry fragment: Clean Core and ABAP Cloud.
+# Schema: metadata/schemas/source.schema.json. Merged into metadata/source-registry.json.
+- id: SRC-CC-001
+  title: "ABAP Extensibility Guide - Clean Core for SAP S/4HANA Cloud (August 2025 update)"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/abap-extensibility-guide-clean-core-for-sap-s-4hana-cloud-august-2025/ba-p/14175399
+  publisher: SAP Community (SAP-authored)
+  author: Olga Dolinskaja (SAP)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2025-08-12"
+  last_modified: "2026-09-14"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: Defines Clean Core Levels A-D, explains the move from the 3-tier model, links the updated ABAP extensibility guide. Author replies in comments clarify classification (released=A, classic API=B, not classified=C, no API=D; wrappers; ABAP_CLEAN_CORE_DEVELOPMENT variant).
+- id: SRC-CC-002
+  title: "ABAP test cockpit (ATC) recommendations for governance of clean core ABAP development"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/abap-test-cockpit-atc-recommendations-for-governance-of-clean-core-abap/ba-p/14186130
+  publisher: SAP Community (SAP-authored)
+  author: Olga Dolinskaja (SAP)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2025-08-26"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: Central ATC on BTP recommended; new Clean Core ATC category (Usage of APIs, Allowed Enhancement Technologies); ABAP_CLEAN_CORE_DEVELOPMENT variant for BTP ABAP env and S/4HANA 2025 FPS01+; SAP Notes 3565942 (2023), 3627152 (updates), 3630552 (partner classic APIs), 3752345 and 3762392 (quick fixes); ABAP_CLEAN_CORE_READINESS variant for ECC and S/4HANA < 2023 via ATC on BTP; exemptions and baselines.
+- id: SRC-CC-003
+  title: "SAP Cloudification Repository (abap-atc-cr-cv-s4hc)"
+  url: https://github.com/SAP/abap-atc-cr-cv-s4hc
+  publisher: SAP (GitHub)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: cited_by_other_source
+  notes: Machine-readable lists of released APIs and classic API classifications (objectClassifications_SAP.json) consumed by the ATC "Usage of APIs" check.
+- id: SRC-CC-004
+  title: "ABAP Extensibility Guide (SAP document)"
+  url: https://www.sap.com/documents/2022/10/52e0cd9b-497e-0010-bca6-c68f7e60039b.html
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 2
+  published: "2022-10"
+  last_modified: "2025-08"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: cited_by_other_source
+  notes: Primary technical guideline for ABAP extensibility and Clean Core levels; chapter 5.1.2 maps ATC findings to levels; chapter 5.1.3 covers exemptions. PDF not retrieved in this session; content cited via SRC-CC-001 and SRC-CC-002.
+- id: SRC-CC-005
+  title: "Clean core extensibility (SAP white paper)"
+  url: https://www.sap.com/documents/2024/09/20aece06-d87e-0010-bca6-c68f7e60039b.html
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 2
+  published: "2024-09"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: cited_by_other_source
+  notes: White paper introducing the clean core level concept. A 2026 edition exists on d.dam.sap.com but automated retrieval was disallowed by robots.txt.

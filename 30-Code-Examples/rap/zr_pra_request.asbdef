@@ -1,0 +1,141 @@
+/* -----------------------------------------------------------------------------
+ * ZR_PRA_REQUEST - behavior definition (base BO, managed, draft-enabled)
+ * -----------------------------------------------------------------------------
+ * SAP product            : SAP S/4HANA (on-premise, Private Cloud) or SAP BTP ABAP environment
+ * Target release         : S/4HANA 2023 or higher (side effects, events, determine actions);
+ *                          BTP ABAP environment current release
+ * ABAP language version  : ABAP for Cloud Development
+ * Deployment model       : S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, BTP_ABAP_ENVIRONMENT
+ * Required objects       : ZR_PRA_Request, ZR_PRA_Item, tables ZPRA_REQ, ZPRA_ITEM,
+ *                          draft tables ZPRA_REQ_D, ZPRA_ITEM_D, abstract entities
+ *                          ZD_PRA_Decision, ZD_PRA_ApprovedEvt, behavior pool ZBP_R_PRA_REQUEST
+ * Required released APIs : none in the BDEF itself
+ * Clean Core             : Level A
+ * Known limitations      : Syntax assembled from the ABAP BDL cheat sheet (SAP-samples) and
+ *                          the ABAP Keyword Documentation. The position of
+ *                          "with additional save with full data" (header versus entity level)
+ *                          differs between releases - let ADT's quick fixes guide you.
+ * Verification           : Illustrative or pseudocode - not activated in any SAP system.
+ * Used by                : 06-RAP/02, 03, 04, 07 and 09 modules
+ * ---------------------------------------------------------------------------*/
+managed with additional save with full data implementation in class zbp_r_pra_request unique;
+strict ( 2 );
+with draft;
+
+define behavior for ZR_PRA_Request alias Request
+persistent table zpra_req
+draft table zpra_req_d
+etag master LocalLastChangedAt
+lock master
+total etag LastChangedAt
+authorization master ( global, instance )
+{
+  create ( authorization : global );
+  update ( features : instance );
+  delete ( features : instance );
+  association _Item { create ( features : instance ); with draft; }
+
+  // managed internal early numbering: the framework assigns a UUID on create
+  field ( numbering : managed, readonly ) RequestUUID;
+  field ( readonly ) RequestID, OverallStatus, TotalAmount, Approver, Requester,
+                     LocalCreatedBy, LocalCreatedAt, LocalLastChangedBy,
+                     LocalLastChangedAt, LastChangedAt;
+  field ( mandatory ) Description, CompanyCode, CurrencyCode;
+  field ( features : instance ) ApprovalComment;
+
+  // determinations
+  determination setInitialValues on modify { create; }
+  determination setRequestId on save { create; }
+
+  // validations
+  validation validateCompanyCode on save { create; field CompanyCode; }
+  validation validateHasItems on save { create; }
+
+  // actions
+  action ( features : instance ) submit result [1] $self;
+  action ( features : instance ) approve parameter ZD_PRA_Decision result [1] $self;
+  action ( features : instance ) reject  parameter ZD_PRA_Decision result [1] $self;
+  factory action copyRequest [1];
+  internal action recalcTotal;
+
+  // draft actions
+  draft action Resume;
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft determine action Prepare
+  {
+    validation validateCompanyCode;
+    validation validateHasItems;
+    validation Item~validateQuantity;
+  }
+
+  // business events (raised in save_modified of the additional save)
+  event Approved parameter ZD_PRA_ApprovedEvt;
+  event Rejected;
+
+  side effects
+  {
+    field CurrencyCode affects field TotalAmount;
+    action submit affects field OverallStatus, permissions ( action approve, action reject );
+  }
+
+  mapping for zpra_req
+  {
+    RequestUUID        = request_uuid;
+    RequestID          = request_id;
+    Description        = description;
+    CompanyCode        = company_code;
+    Requester          = requester;
+    TotalAmount        = total_amount;
+    CurrencyCode       = currency_code;
+    OverallStatus      = overall_status;
+    Approver           = approver;
+    ApprovalComment    = approval_comment;
+    LocalCreatedBy     = local_created_by;
+    LocalCreatedAt     = local_created_at;
+    LocalLastChangedBy = local_last_changed_by;
+    LocalLastChangedAt = local_last_changed_at;
+    LastChangedAt      = last_changed_at;
+  }
+}
+
+define behavior for ZR_PRA_Item alias Item
+persistent table zpra_item
+draft table zpra_item_d
+etag master LocalLastChangedAt
+lock dependent by _Request
+authorization dependent by _Request
+{
+  update;
+  delete;
+  association _Request { with draft; }
+
+  field ( numbering : managed, readonly ) ItemUUID;
+  field ( readonly ) RequestUUID, ItemNo, LocalLastChangedAt;
+  field ( mandatory ) Product, Quantity, OrderUnit;
+
+  determination setItemNo on modify { create; }
+  determination triggerTotal on modify { create; field Quantity, NetPrice, CurrencyCode; }
+
+  validation validateQuantity on save { create; field Quantity; }
+
+  side effects
+  {
+    field Quantity affects field _Request.TotalAmount;
+    field NetPrice affects field _Request.TotalAmount;
+  }
+
+  mapping for zpra_item
+  {
+    ItemUUID           = item_uuid;
+    RequestUUID        = request_uuid;
+    ItemNo             = item_no;
+    Product            = product;
+    Quantity           = quantity;
+    OrderUnit          = order_unit;
+    NetPrice           = net_price;
+    CurrencyCode       = currency_code;
+    LocalLastChangedAt = local_last_changed_at;
+  }
+}

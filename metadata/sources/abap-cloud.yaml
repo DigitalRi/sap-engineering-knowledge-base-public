@@ -1,0 +1,333 @@
+# Source registry fragment: ABAP Cloud (04-ABAP-Cloud) and Modern ABAP (02-Modern-ABAP).
+# Schema: metadata/schemas/source.schema.json. Merged into metadata/source-registry.json.
+# Prefixes: SRC-CLOUD-NNN (ABAP Cloud), SRC-ABAP-NNN (Modern ABAP).
+
+# ---------------------------------------------------------------- ABAP Cloud
+- id: SRC-CLOUD-001
+  title: "ABAP Keyword Documentation - glossary entry 'release contract' (ABAP Cloud)"
+  url: https://help.sap.com/docs/abap-cloud/abap-keyword/release-contract
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Lists the current release contracts C0 (extend), C1 (use system-internally), C2 (use as remote API), C3 (manage configuration content), C4 (use in ABAP-Managed Database Procedures). Classification is done in ADT or special transactions. Page is JavaScript-rendered; read with a rendering scraper."
+  used_by: [SAP-CLOUD-MODEL-001, SAP-CLOUD-RELEASED-APIS-001]
+- id: SRC-CLOUD-002
+  title: "ABAP Cloud FAQ (SAP Community topic page)"
+  url: https://pages.community.sap.com/topics/abap/abap-cloud-faq
+  publisher: "SAP Community (SAP-authored topic page)"
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Product/release availability (BTP ABAP env all releases; Public Edition since 2208; Private/on-premise since 2022), language versions, no extra licence cost for ABAP Cloud in S/4HANA, wrappers and SAP Influence when no released API exists. Uses older 3-tier terminology; Clean Core levels supersede it."
+  used_by: [SAP-CLOUD-MODEL-001, SAP-CLOUD-RELEASED-APIS-001, SAP-CLOUD-ONPREM-001, SAP-CLOUD-BTP-ABAP-001, SAP-CLOUD-TOOLING-001]
+- id: SRC-CLOUD-003
+  title: "ABAP cheat sheet: ABAP for Cloud Development (SAP-samples/abap-cheat-sheets)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/19_ABAP_for_Cloud_Development.md
+  publisher: "SAP (GitHub SAP-samples)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Defines ABAP Cloud vs classic ABAP, restricted language version, released objects tree in ADT, API State tab, examples of invalid statements (MOVE, DESCRIBE TABLE, WRITE, USING CLIENT, sy-datum usage), ABAP_CLOUD_READINESS ATC variant, ways to find released APIs. Calls the BTP service 'SAP Business AI Platform, ABAP environment'."
+  used_by: [SAP-ABAP-SYNTAX-001, SAP-ABAP-SQL-001, SAP-CLOUD-MODEL-001, SAP-CLOUD-RELEASED-APIS-001, SAP-CLOUD-BTP-ABAP-001, SAP-CLOUD-TOOLING-001]
+- id: SRC-CLOUD-004
+  title: "Cloudification Repository files objectReleaseInfo_PCELatest.json and objectClassifications_SAP.json, and README"
+  url: https://raw.githubusercontent.com/SAP/abap-atc-cr-cv-s4hc/main/src/objectReleaseInfo_PCELatest.json
+  publisher: "SAP (GitHub)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Downloaded and queried on the access date (45,148 entries; states released, deprecated, notToBeReleased, notToBeReleasedStable; successors). Used to confirm release state of every SAP object named in these modules, for example EKKO -> I_PURCHASEORDERAPI01, EKPO -> I_PURCHASEORDERITEMAPI01, MARA -> I_PRODUCT et al., BAdI MM_PUR_S4_PO_MODIFY_ITEM released, ME_PROCESS_PO_CUST notToBeReleased, BAPI_PO_CREATE1 classicAPI. README names SAP Cloud ERP / SAP Cloud ERP Private as product names. Complements SRC-CC-003 (repository-level entry)."
+  used_by: [SAP-ABAP-SQL-001, SAP-ABAP-OO-001, SAP-ABAP-UNIT-001, SAP-CLOUD-MODEL-001, SAP-CLOUD-RELEASED-APIS-001, SAP-CLOUD-ONPREM-001, SAP-CLOUD-BTP-ABAP-001]
+- id: SRC-CLOUD-005
+  title: "Using developer extensibility in parallel to classic extensibility (S/4HANA on-premise)"
+  url: https://blogs.sap.com/2023/02/09/using-developer-extensibility-in-parallel-to-classic-extensibility-s-4hana-on-premise/
+  publisher: "SAP Community"
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2023-02-09"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Language version per object; separate software component created with report RSMAINTAIN_SWCOMPONENTS (RSCTS_CVERS on 7.56 and lower) with language version ABAP for Cloud; structure package; authorization object S_ABPLNGVS. Author's SAP affiliation not re-checked; treat as SAP Community post."
+  used_by: [SAP-CLOUD-ONPREM-001]
+- id: SRC-CLOUD-006
+  title: "SAP BTP ABAP Environment FAQ (SAP Community topic page)"
+  url: https://pages.community.sap.com/topics/btp-abap-environment/faq
+  publisher: "SAP Community (SAP-authored topic page)"
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Trial (shared) vs free tier (private instance); sizing by ABAP Compute Units and HANA Compute Units; minimum size; hibernation; quarterly releases; part of SAP Build since Q3/2024; Landscape Portal; Joule for Developers via AI Units."
+  used_by: [SAP-CLOUD-BTP-ABAP-001]
+- id: SRC-CLOUD-007
+  title: "What is SAP BTP ABAP environment? (SAP product page)"
+  url: https://www.sap.com/products/technology-platform/abap.html
+  publisher: "SAP SE"
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Marketing product page. Capabilities, purchase via Pay-As-You-Go or BTP Enterprise Agreement, plans on Discovery Center. No prices are copied into this knowledge base."
+  used_by: [SAP-CLOUD-BTP-ABAP-001]
+- id: SRC-CLOUD-008
+  title: "Important update: changes to the free tier option for SAP BTP ABAP Environment"
+  url: https://blogs.sap.com/t5/technology-blogs-by-sap/important-update-changes-to-the-free-tier-option-for-sap-btp-abap/ba-p/13592731
+  publisher: "SAP Community (SAP-authored)"
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2024"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "90-day limit for free tier systems from 3 April 2024; object and ATC-run caps lifted; shared trial and ABAP Platform trial suggested as alternatives."
+  used_by: [SAP-CLOUD-BTP-ABAP-001]
+- id: SRC-CLOUD-009
+  title: "Create an SAP BTP ABAP environment trial user (tutorial: abap-environment-trial-onboarding)"
+  url: https://developers.sap.com/tutorials/abap-environment-trial-onboarding.html
+  publisher: "SAP Developers"
+  source_type: sap_developers
+  authority_rank: 5
+  last_modified: "2025-05-27"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Booster 'Prepare an Account for ABAP Trial' in the BTP trial global account. Does not state duration limits."
+  used_by: [SAP-CLOUD-BTP-ABAP-001, SAP-CLOUD-TOOLING-001]
+- id: SRC-CLOUD-010
+  title: "ABAP Cloud Developer Trial (Docker Hub image sapse/abap-cloud-developer-trial)"
+  url: https://hub.docker.com/r/sapse/abap-cloud-developer-trial
+  publisher: "SAP SE (Docker Hub)"
+  source_type: vendor_doc
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "SAP-published image page. Tags 2023 SP00 and 2022 SP01 listed; education/demo only; 3-month AS ABAP licence renewable via minisap; hardware 4 CPUs, 16 GB RAM (32 GB recommended), 150-170 GB disk."
+  used_by: [SAP-CLOUD-BTP-ABAP-001, SAP-CLOUD-TOOLING-001]
+- id: SRC-CLOUD-011
+  title: "ABAP development tools for Visual Studio Code is now available on the VS Code marketplace!"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/abap-development-tools-for-visual-studio-code-is-now-available-on-the-vs/ba-p/14402120
+  publisher: "SAP Community (SAP-authored)"
+  author: "Thomas Alexander Ritter (SAP)"
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2026-06-01"
+  last_modified: "2026-10-05"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "First version on the VS Code marketplace; works against systems that support ADT for Eclipse; built-in ADT MCP server disabled by default; focus on RAP UI service development; planned: RFC password logon, more object types (DDIC tables, function modules, programs), ATC MCP tools."
+  used_by: [SAP-CLOUD-TOOLING-001]
+- id: SRC-CLOUD-012
+  title: "Get started with ABAP development tools for VS Code (tutorial abap-environment-adt-vscode)"
+  url: https://developers.sap.com/tutorials/abap-environment-adt-vscode.html
+  publisher: "SAP Developers"
+  source_type: sap_developers
+  authority_rank: 5
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Prerequisites BTP ABAP env, S/4HANA Cloud ABAP env or S/4HANA 2025+; HTTP connection for cloud, RFC (SAP Logon) for on-premise/private; 'ABAP New Destination' command; ADT MCP server."
+  used_by: [SAP-CLOUD-TOOLING-001]
+- id: SRC-CLOUD-013
+  title: "Choosing the System Landscape Type (SAP Learning, Administrating SAP S/4HANA Cloud Public Edition)"
+  url: https://learning.sap.com/courses/administrating-sap-s-4hana-cloud-public-edition/choosing-the-system-landscape-type_b60e440b-5e23-400e-9b73-0840ae21a977
+  publisher: "SAP Learning"
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "2-system landscape (Quality, Production) vs 3-system landscape (Development, Test, Production; since 2208) with development tenant (developer extensibility), customizing tenant and optional parallel customizing tenant."
+  used_by: [SAP-CLOUD-ONPREM-001]
+- id: SRC-CLOUD-014
+  title: "Extensibility in the development system of a 3-system landscape"
+  url: https://blogs.sap.com/2022/12/07/extensibility-in-the-development-system-of-a-3-system-landscape/
+  publisher: "SAP Community (SAP-authored)"
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2022-12-07"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Development tenant for developer extensibility (role SAP_BR_DEVELOPER), customizing tenant for key user extensibility; development objects are client-independent."
+  used_by: [SAP-CLOUD-ONPREM-001]
+- id: SRC-CLOUD-015
+  title: "SAP Business AI Platform, ABAP environment (SAP Developers topic page)"
+  url: https://developers.sap.com/topics/technology-platform-sap-business-technology-platform-sap-business-ai-platform-abap-environment/
+  publisher: "SAP Developers"
+  source_type: sap_developers
+  authority_rank: 5
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Evidence that SAP now labels the service 'SAP Business AI Platform, ABAP environment' on developer pages; lists about 60 tutorials (RFC, CDS, RAP, BAdIs, custom business configuration, integration with Public Edition)."
+  used_by: [SAP-CLOUD-BTP-ABAP-001]
+- id: SRC-CLOUD-016
+  title: "C0 developer extensibility for CDS data models"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/c0-developer-extensibility-for-cds-data-models/ba-p/13546971
+  publisher: "SAP Community (SAP-authored)"
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "C0 for CDS view entities, projection views, abstract and custom entities; extensibility annotations required before C0 release; data sources must be C0 or C1."
+  used_by: [SAP-CLOUD-RELEASED-APIS-001]
+- id: SRC-CLOUD-017
+  title: "ABAP cheat sheet: Released ABAP Classes (SAP-samples/abap-cheat-sheets)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/22_Released_ABAP_Classes.md
+  publisher: "SAP (GitHub SAP-samples)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Catalogue of released classes for common tasks (XCO, CL_ABAP_CONTEXT_INFO, CL_BALI_*, CL_APJ_*, CL_BGMC_PROCESS_FACTORY, CL_WEB_HTTP_CLIENT_MANAGER, CL_SYSTEM_UUID, CL_NUMBERRANGE_RUNTIME, CL_ABAP_PARALLEL)."
+  used_by: [SAP-ABAP-SYNTAX-001, SAP-CLOUD-MODEL-001, SAP-CLOUD-RELEASED-APIS-001, SAP-CLOUD-BTP-ABAP-001]
+- id: SRC-CLOUD-018
+  title: "From SAP BTP to SAP BAIP: why SAP renamed the platform and what changed"
+  url: https://www.united-vars.com/en/beyond/from-sap-btp-to-sap-baip-why-sap-renamed-the-platform-and-what-changed
+  publisher: "United VARs"
+  source_type: independent_publication
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Partner article stating the SAP Business AI Platform brand was announced at Sapphire 2026, combining BTP, Business Data Cloud and Business AI; no forced migration. Used only as context; product naming must be verified on SAP pages."
+  used_by: [SAP-CLOUD-BTP-ABAP-001]
+
+# ---------------------------------------------------------------- Modern ABAP
+- id: SRC-ABAP-001
+  title: "ABAP cheat sheet: Constructor Expressions (SAP-samples/abap-cheat-sheets)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/05_Constructor_Expressions.md
+  publisher: "SAP (GitHub SAP-samples)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "VALUE, NEW, CONV, EXACT, REF, CAST, CORRESPONDING (BASE, MAPPING, EXCEPT, DEFAULT, lookup tables), COND, SWITCH, FILTER, REDUCE, FOR, LET, FINAL."
+  used_by: [SAP-ABAP-SYNTAX-001]
+- id: SRC-ABAP-002
+  title: "ABAP cheat sheet: ABAP SQL (SAP-samples/abap-cheat-sheets)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/03_ABAP_SQL.md
+  publisher: "SAP (GitHub SAP-samples)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Host variables and host expressions, FIELDS, inline targets, UP TO/OFFSET, PACKAGE SIZE, joins, set operators, CTEs (WITH +name), CASE, window expressions (OVER, PARTITION BY, ORDER BY, frames), internal tables as data source."
+  used_by: [SAP-ABAP-SQL-001]
+- id: SRC-ABAP-003
+  title: "ABAP cheat sheet: ABAP Unit Tests (SAP-samples/abap-cheat-sheets)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/14_ABAP_Unit_Tests.md
+  publisher: "SAP (GitHub SAP-samples)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "FOR TESTING, RISK LEVEL, DURATION, fixtures, test seams, CL_ABAP_TESTDOUBLE, CL_OSQL_TEST_ENVIRONMENT, CL_CDS_TEST_ENVIRONMENT, CL_BOTD_TXBUFDBL_BO_TEST_ENV, CL_BOTD_MOCKEMLAPI_BO_TEST_ENV, CL_FUNCTION_TEST_ENVIRONMENT, coverage in ADT."
+  used_by: [SAP-ABAP-OO-001, SAP-ABAP-UNIT-001, SAP-ABAP-CLEAN-001]
+- id: SRC-ABAP-004
+  title: "ABAP cheat sheet: ABAP Examples Using Object-Oriented Design Patterns (SAP-samples/abap-cheat-sheets)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/34_OO_Design_Patterns.md
+  publisher: "SAP (GitHub SAP-samples)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Test double injection techniques (backdoor, constructor, parameter, setter, inheritance) and GoF patterns in ABAP (factory method, abstract factory, strategy, decorator, adapter, facade and more)."
+  used_by: [SAP-ABAP-OO-001, SAP-ABAP-UNIT-001]
+- id: SRC-ABAP-005
+  title: "ABAP cheat sheet: Exceptions and Runtime Errors (SAP-samples/abap-cheat-sheets)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/27_Exceptions.md
+  publisher: "SAP (GitHub SAP-samples)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Exception categories (CX_STATIC_CHECK, CX_DYNAMIC_CHECK, CX_NO_CHECK), messages as exception texts (IF_T100_MESSAGE, IF_T100_DYN_MSG), RAISE EXCEPTION/THROW variants, CLEANUP, RETRY, RESUME."
+  used_by: [SAP-ABAP-OO-001, SAP-ABAP-CLEAN-001]
+- id: SRC-ABAP-006
+  title: "Clean ABAP style guide (SAP/styleguides)"
+  url: https://github.com/SAP/styleguides/blob/main/clean-abap/CleanABAP.md
+  publisher: "SAP (GitHub)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Rule chapters (names, language, constants, variables, tables, strings, booleans, conditions, ifs, classes, methods, error handling, comments, formatting, testing); refactoring advice (boy scout rule, clean islands); automatic checks (code pal, ATC, abaplint)."
+  used_by: [SAP-ABAP-OO-001, SAP-ABAP-CLEAN-001]
+- id: SRC-ABAP-007
+  title: "ABAP cleaner (SAP/abap-cleaner) README"
+  url: https://github.com/SAP/abap-cleaner
+  publisher: "SAP (GitHub)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "100+ cleanup rules; default and essential profiles; Ctrl+4 / Ctrl+Shift+4 in ADT for Eclipse; VS Code extension; Eclipse update site https://sap.github.io/abap-cleaner/updatesite."
+  used_by: [SAP-ABAP-CLEAN-001, SAP-CLOUD-TOOLING-001]
+- id: SRC-ABAP-008
+  title: "code pal for ABAP (SAP/code-pal-for-abap) README"
+  url: https://github.com/SAP/code-pal-for-abap
+  publisher: "SAP (GitHub)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Legacy version for SAP_BASIS 7.40 SP8+ (local checks); a separate Cloud Edition repository exists for remote ATC with ABAP Cloud."
+  used_by: [SAP-ABAP-CLEAN-001, SAP-CLOUD-TOOLING-001]
+- id: SRC-ABAP-009
+  title: "ABAP cheat sheet: ABAP Performance Notes (SAP-samples/abap-cheat-sheets)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/32_Performance_Notes.md
+  publisher: "SAP (GitHub SAP-samples)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Reduce result set and data volume, fewer database round trips, CDS usage, buffering, indexes, secondary table keys, overuse of table expressions."
+  used_by: [SAP-ABAP-SYNTAX-001, SAP-ABAP-SQL-001]
+- id: SRC-ABAP-010
+  title: "ABAP cheat sheet: ABAP Release News (SAP-samples/abap-cheat-sheets)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/33_ABAP_Release_News.md
+  publisher: "SAP (GitHub SAP-samples)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Extract of the ABAP Keyword Documentation release news. Used to date features - constructor expressions, inline declarations, table expressions (7.40); LET, table comprehensions, meshes (7.40 SP05); FILTER, iteration expressions (7.40 SP08); host expressions, test seams (7.50); CTEs, enumerated types (7.51); internal tables as data sources (7.52); window expressions, utclong (7.54)."
+  used_by: [SAP-ABAP-SYNTAX-001, SAP-ABAP-SQL-001, SAP-ABAP-UNIT-001]
+- id: SRC-ABAP-011
+  title: "ABAP Keyword Documentation (ABAP Cloud edition on SAP Help Portal)"
+  url: https://help.sap.com/docs/abap-cloud/abap-keyword
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: cited_by_other_source
+  notes: "Primary language reference. Pages are JavaScript-rendered and the legacy abapdocu_latest URLs returned 'page not found' to automated retrieval on the access date; statements here are cross-checked through the SAP-samples cheat sheets that link to it."
+  used_by: [SAP-ABAP-SYNTAX-001, SAP-ABAP-SQL-001, SAP-ABAP-OO-001, SAP-ABAP-UNIT-001]

@@ -1,0 +1,66 @@
+- id: SRC-CODE-003-CLASSRUN-001
+  title: ADT Class Execution in SAP BTP ABAP environment
+  url: https://help.sap.com/docs/sap-btp-abap-environment/abap-environment/adt-class-execution
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Documents the class-run interface. No exact target activation or release floor is claimed.
+  used_by: [SAP-CODE-ABAP-KATAS-001]
+- id: SRC-CODE-003-TABLES-002
+  title: 'ABAP cheat sheet: Internal Tables'
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/01_Internal_Tables.md
+  publisher: SAP (GitHub SAP-samples)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: Internal table types and key-based access. SAP samples are syntax references, not results of this repo's exercises.
+  used_by: [SAP-CODE-ABAP-KATAS-001]
+- id: SRC-CODE-003-ITERATION-003
+  title: 'ABAP Keyword Documentation: FOR, Table Iterations'
+  url: https://help.sap.com/docs/abap-cloud/abap-keyword/for-table-iterations
+  publisher: SAP SE
+  source_type: abap_keyword_doc
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Describes iterating internal tables with FOR. Use the exact target documentation and local ADT syntax check before activation.
+  used_by: [SAP-CODE-ABAP-KATAS-001]
+- id: SRC-CODE-004-STRINGS-001
+  title: 'ABAP cheat sheet: String Processing'
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/07_String_Processing.md
+  publisher: SAP (GitHub SAP-samples)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: ABAP string functions and syntax examples cover default blank condensing and uppercase conversion.
+  used_by: [SAP-CODE-ABAP-BOUNDARIES-001]
+- id: SRC-CODE-004-OPTIONAL-002
+  title: 'ABAP Keyword Documentation: rel_exp - IS SUPPLIED'
+  url: https://help.sap.com/docs/abap-cloud/abap-keyword/rel-exp-is-supplied
+  publisher: SAP SE
+  source_type: abap_keyword_doc
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Predicate for optional formal parameters. Not runtime evidence for the example.
+  used_by: [SAP-CODE-ABAP-BOUNDARIES-001]
+- id: SRC-CODE-004-KEYS-003
+  title: 'ABAP Keyword Documentation: TYPES, key'
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords/types-key
+  publisher: SAP SE
+  source_type: abap_keyword_doc
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Internal table key declarations and read-only primary key fields of sorted and hashed tables.
+  used_by: [SAP-CODE-ABAP-BOUNDARIES-001]

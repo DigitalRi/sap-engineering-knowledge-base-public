@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "last_reviewed",
+    "rings",
+    "entries"
+  ],
+  "properties": {
+    "rings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "quadrant",
+          "ring",
+          "rationale",
+          "basis"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^RADAR-[A-Z0-9-]+$"
+          },
+          "ring": {
+            "enum": [
+              "Adopt",
+              "Implement selectively",
+              "Learn",
+              "Evaluate",
+              "Monitor",
+              "Maintain",
+              "Retire where appropriate"
+            ]
+          },
+          "basis": {
+            "enum": [
+              "sap_official",
+              "independent_analysis",
+              "forecast",
+              "mixed"
+            ]
+          },
+          "outlook": {
+            "type": "object",
+            "properties": {
+              "12_months": {
+                "type": "string"
+              },
+              "3_years": {
+                "type": "string"
+              },
+              "5_years": {
+                "type": "string"
+              },
+              "10_years": {
+                "type": "string"
+              }
+            }
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

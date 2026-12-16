@@ -1,0 +1,49 @@
+{
+  "name": "supplier-commitments",
+  "version": "1.0.0",
+  "description": "Illustrative CAP example for the SAP Engineering Knowledge Base (not executed). See db/schema.cds header for metadata.",
+  "private": true,
+  "dependencies": {
+    "@sap/cds": "^10",
+    "@sap-cloud-sdk/http-client": "^4",
+    "@sap-cloud-sdk/resilience": "^4",
+    "express": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^3",
+    "@cap-js/hana": "^3",
+    "@sap/cds-dk": "^10",
+    "jest": "^29"
+  },
+  "scripts": {
+    "watch": "cds watch",
+    "test": "jest"
+  },
+  "cds": {
+    "requires": {
+      "API_BUSINESS_PARTNER": {
+        "kind": "odata-v2",
+        "model": "srv/external/API_BUSINESS_PARTNER",
+        "[production]": {
+          "credentials": {
+            "destination": "S4HANA",
+            "path": "/sap/opu/odata/sap/API_BUSINESS_PARTNER"
+          }
+        }
+      },
+      "[development]": {
+        "auth": {
+          "kind": "mocked",
+          "users": {
+            "anna": { "password": "dev", "roles": ["Buyer"] },
+            "sam": { "password": "dev", "roles": ["Supplier"], "attr": { "supplierId": "17300001" } }
+          }
+        }
+      },
+      "[production]": {
+        "db": "hana",
+        "auth": "xsuaa"
+      }
+    }
+  }
+}

@@ -1,0 +1,169 @@
+# Source registry fragment: Replacement catalogue (26-Replacement-Catalogue).
+# Schema: metadata/schemas/source.schema.json. Merged into metadata/source-registry.json.
+# Prefix: SRC-REPL-NNN.
+
+- id: SRC-REPL-001
+  title: "Cloudification Repository file objectReleaseInfoLatest.json (SAP Cloud ERP, public edition)"
+  url: https://raw.githubusercontent.com/SAP/abap-atc-cr-cv-s4hc/main/src/objectReleaseInfoLatest.json
+  publisher: "SAP (GitHub)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Downloaded and queried programmatically on the access date: 37,030 entries (released 35,841, deprecated 526, notToBeReleased 663) with successorClassification, successors and successorConceptName. Used for every successor object named in the replacement catalogue for the public cloud; compared with objectReleaseInfo_PCELatest.json and objectClassifications_SAP.json (SRC-CLOUD-004). File commit date not retrieved."
+  used_by: [SAP-REPL-CATALOGUE-001, SAP-REPL-SUCCESSORS-001]
+- id: SRC-REPL-002
+  title: "ABAP Keyword Documentation - Obsolete Language Elements (overview)"
+  url: https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-US/ABENABAP_OBSOLETE.html
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Obsolete elements exist only for compatibility, are mostly forbidden in classes, and replacements exist for all of them; in ABAP for Cloud Development most are not allowed and the few that are allowed are marked as deprecated. Index of the obsolete topic pages."
+  used_by: [SAP-REPL-CATALOGUE-001, SAP-REPL-SUCCESSORS-001]
+- id: SRC-REPL-003
+  title: "ABAP Keyword Documentation - Subroutines (obsolete modularization)"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/subroutines
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Subroutines should no longer be created; reasons include the weak parameter interface and program group issues. PERFORM ON COMMIT/ROLLBACK and GENERATE SUBROUTINE POOL are named exceptions where a subroutine should only wrap a method call."
+  used_by: [SAP-REPL-CATALOGUE-001, SAP-REPL-SUCCESSORS-001]
+- id: SRC-REPL-004
+  title: "ABAP Keyword Documentation - Internal Tables (obsolete declarations: OCCURS, header lines)"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/internal-tables-abenitab_declare_obsolete
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Lists TYPES/DATA ... OCCURS, TABLE LINE and declarations with header lines as obsolete."
+  used_by: [SAP-REPL-CATALOGUE-001, SAP-REPL-SUCCESSORS-001]
+- id: SRC-REPL-005
+  title: "ABAP Keyword Documentation - Function Modules (obsolete constructs)"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/function-modules-abenfunction_modules_obsolete
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Obsolete function module constructs: TABLES parameters, obsolete typing, global parameters."
+  used_by: [SAP-REPL-CATALOGUE-001, SAP-REPL-SUCCESSORS-001]
+- id: SRC-REPL-006
+  title: "ABAP Keyword Documentation - FUNCTION, table_parameters"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/function-table-parameters
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "TABLES parameters are obsolete and should be replaced by CHANGING; exception noted for RFC without basXML where TABLES can be faster."
+  used_by: [SAP-REPL-CATALOGUE-001, SAP-REPL-SUCCESSORS-001]
+- id: SRC-REPL-007
+  title: "ABAP Keyword Documentation - Interface Work Areas (TABLES, TABLES *, DATA COMMON PART, NODES)"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/interface-work-areas
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "TABLES * and DATA COMMON PART are completely obsolete; TABLES work areas remain usable for special purposes such as dynpro fields; NODES is not needed without logical databases."
+  used_by: [SAP-REPL-CATALOGUE-001, SAP-REPL-SUCCESSORS-001]
+- id: SRC-REPL-008
+  title: "ABAP Keyword Documentation - Obsolete Internal Table Processing"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/obsolete-internal-table-processing
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Short forms of table statements, obsolete key specifications, SEARCH itab, WRITE TO itab, REFRESH, PROVIDE short form and related constructs."
+  used_by: [SAP-REPL-CATALOGUE-001, SAP-REPL-SUCCESSORS-001]
+- id: SRC-REPL-009
+  title: "ABAP Keyword Documentation - Obsolete Calls"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/obsolete-calls
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Obsolete call forms including CALL DIALOG, CALL CUSTOMER-FUNCTION, short form of CALL FUNCTION EXCEPTIONS, obsolete CALL METHOD form and external PERFORM."
+  used_by: [SAP-REPL-CATALOGUE-001, SAP-REPL-SUCCESSORS-001]
+- id: SRC-REPL-010
+  title: "ABAP Keyword Documentation - Obsolete User Dialogs"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/obsolete-user-dialogs
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Only specific dynpro and list statements are obsolete; classic dynpros, selection screens and lists themselves are not. Names SAPUI5 and Web Dynpro as preferred UI technologies where possible."
+  used_by: [SAP-REPL-CATALOGUE-001, SAP-REPL-SUCCESSORS-001]
+- id: SRC-REPL-011
+  title: "ABAP Keyword Documentation - Obsolete Processing of External Data"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/obsolete-processing-of-external-data
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Index of obsolete database access, data cluster variants, contexts and logical databases. The sub-page on obsolete database access was not read."
+  used_by: [SAP-REPL-CATALOGUE-001, SAP-REPL-SUCCESSORS-001]
+- id: SRC-REPL-012
+  title: "ABAP Keyword Documentation - Obsolete Modularization"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/obsolete-modularization
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Index page covering subroutines, obsolete function module constructs, obsolete event blocks and data caching."
+  used_by: [SAP-REPL-CATALOGUE-001, SAP-REPL-SUCCESSORS-001]
+- id: SRC-REPL-013
+  title: "Using Forms in SAP S/4HANA (SAP Learning, Getting started with SAP Forms service by Adobe)"
+  url: https://learning.sap.com/learning-journey/getting-started-with-sap-forms-service-by-adobe/using-forms-in-sap-s-4hana_d6303f15-f634-4b91-8ed4-2c0324293c15
+  publisher: "SAP SE (SAP Learning)"
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Lists SAPscript, Smart Forms, SAP Interactive Forms by Adobe and SAP Forms service by Adobe; states that in SAP S/4HANA Cloud public and private editions only SAP Forms service by Adobe is available, configured through output management, and that all solutions remain supported in a general sense. Read via a summarising fetch."
+  used_by: [SAP-REPL-CATALOGUE-001, SAP-REPL-SUCCESSORS-001]
+- id: SRC-REPL-014
+  title: "ABAP Keyword Documentation - Obsolete Declarations"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/obsolete-declarations
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Index of obsolete declaration forms including obsolete field symbol typing and internal table declarations."
+  used_by: [SAP-REPL-CATALOGUE-001, SAP-REPL-SUCCESSORS-001]
+- id: SRC-REPL-015
+  title: "ABAP Keyword Documentation - Obsolete Processing of Internal Data"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/obsolete-processing-of-internal-data
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Index of obsolete assignments, calculation statements and string/byte processing forms. Sub-pages on obsolete calculation and string processing were not read."
+  used_by: [SAP-REPL-CATALOGUE-001, SAP-REPL-SUCCESSORS-001]

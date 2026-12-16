@@ -1,0 +1,13 @@
+# Gitleaks configuration: the default rules plus one narrow allowlist.
+# I_PurchaseOrderItemAPI01 is a documented SAP CDS view name, not a credential:
+# https://help.sap.com/docs/SAP_S4HANA_CLOUD/c0c54048d35849128be8e872df5bea6d/33192c1211354eed9e40fac66e55fcc1.html
+# An allowlist by value (not by commit fingerprint) keeps working in copies of
+# this repository with different history.
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Documented SAP CDS view names that look like generic API keys"
+regexTarget = "secret"
+regexes = ['''^I_PurchaseOrderItemAPI01[.,;]?$''']

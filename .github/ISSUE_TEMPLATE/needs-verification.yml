@@ -1,0 +1,15 @@
+name: Needs verification
+description: A claim or code example that should be checked in a real system or source
+labels: [needs-verification]
+body:
+  - type: input
+    id: doc
+    attributes: {label: Document ID or code example}
+    validations: {required: true}
+  - type: textarea
+    id: claim
+    attributes: {label: Claim to verify}
+    validations: {required: true}
+  - type: input
+    id: system
+    attributes: {label: System or release needed, description: "e.g. BTP ABAP environment, S/4HANA 2023 FPS02"}

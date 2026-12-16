@@ -1,0 +1,146 @@
+# Source registry fragment: certification research (21-Certifications).
+# Continues SRC-CERT numbering from metadata/sources/certifications.yaml (SRC-CERT-001).
+# Schema: metadata/schemas/source.schema.json. Merged into metadata/source-registry.json.
+- id: SRC-CERT-002
+  title: "Acquiring Core ABAP Skills (learning journey)"
+  url: https://learning.sap.com/learning-journeys/acquiring-core-abap-skills
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Recommended journey for the ABAP Cloud back-end developer certification. Courses S4D400 Learning Basic ABAP Programming (17 hr+), S4D401 Deepening Your ABAP Programming Knowledge (23 hr+), S4D430 Building Data Models with the ABAP Dictionary and ABAP CDS (20 hr+), S4D426 Practicing Clean Core Extensibility for SAP S/4HANA Cloud (7 hr+), each followed by a hands-on practice system on SAP BTP ABAP environment that needs registration (subscription). Journey states a focus on Joule for developers. Ends with exam 'SAP Certified - Backend Developer - ABAP Cloud (Beta Version)', marked new format, intermediate level."
+- id: SRC-CERT-003
+  title: "Stay Certified for Backend Developer - ABAP Cloud (Beta Version)"
+  url: https://learning.sap.com/learning-journeys/stay-certified-for-backend-developer-abap-cloud-beta-version
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Stay-certified assessment A_ABAPD_2610: 30 minutes, scenario-based, unlimited attempts; passing extends the certificate by 12 months. Requires an SAP Learning Hub subscription."
+- id: SRC-CERT-004
+  title: "SAP Certified - Solution Architect - SAP Business AI Platform"
+  url: https://learning.sap.com/certifications/sap-certified-solution-architect-sap-business-ai-platform
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Scenario-based assessment, 2 hours, pass score 60 percent; recommended journey 'Becoming an SAP Business AI Platform Solution Architect'. Exam code not shown in the scraped content; third-party snippets suggest it succeeds P_BTPA (not verified)."
+- id: SRC-CERT-005
+  title: "Certification practical exam (help center FAQ)"
+  url: https://learning.sap.com/helpcenter/certification-support/certification-practical-exam
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "SAP is moving certifications to performance-based, open-book practical exams: system-based (tasks in a live system, English) or scenario-based (AI avatar role play or recorded video reviewed within about 10 business days). Practical formats started November 2025 for several certifications and roll out further from January 2026."
+- id: SRC-CERT-006
+  title: "SAP Certified - SAP Generative AI Developer"
+  url: https://learning.sap.com/certifications/sap-certified-associate-sap-generative-ai-developer
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "System-based assessment, 3 hours, pass score 76 percent. Validates solving business problems with the generative AI hub (prompt engineering, template management, orchestration in SAP AI Launchpad). Learning journey: Solving Business Problems using SAP's Generative AI Hub. Exam code not shown."
+- id: SRC-CERT-007
+  title: "Learning Hub subscriptions for you"
+  url: https://learning.sap.com/learninghub-subscriptions
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Editions: customer (paid), partner (via PartnerEdge) and student (free with a university-linked email). Lists 'Basic ABAP Programming' as a subscription practice system. No prices on this page."
+- id: SRC-CERT-008
+  title: "SAP Learning Hub: online training and certification (product and pricing page)"
+  url: https://www.sap.com/training-certification/learning-hub.html
+  publisher: SAP
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Price shown on the global/USA page: USD 1,452.00 per user per year, contract 12 to 36 months, auto-renewal. Includes live sessions, practice systems, four SAP Certification exam attempts per year and stay-certified assessments. Free SAP Learning site has no exam attempts. A banner offered a complimentary Joule Studio certification voucher until 31 December 2026. Prices may differ by country; India price not shown."
+- id: SRC-CERT-009
+  title: "SAP Certification exam attempts (product and pricing page)"
+  url: https://www.sap.com/training-certification/sap-certification.html
+  publisher: SAP
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Read through a fetch tool that returned a stored copy of unknown date: USD 276.00 for two exam attempts with 10 hours of certification-relevant practice systems, 12-month contract, manual renewal. Re-verify on the live page before relying on the price."
+- id: SRC-CERT-010
+  title: "Create an SAP BTP ABAP Environment Trial User"
+  url: https://developers.sap.com/tutorials/abap-environment-trial-onboarding.html
+  publisher: SAP Developers
+  author: SAP (tutorial team)
+  source_type: sap_developers
+  authority_rank: 5
+  last_modified: "2026-08-21"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Trial ABAP environment is created from the booster 'Prepare an Account for ABAP Trial' in an SAP BTP trial account; only one service instance at a time; requires ABAP Development Tools for Eclipse. Points to the SAP Discovery Center for regions."
+- id: SRC-CERT-011
+  title: "Get an Account on SAP BTP Trial"
+  url: https://developers.sap.com/tutorials/hcp-create-trial-account.html
+  publisher: SAP Developers
+  source_type: sap_developers
+  authority_rank: 5
+  last_modified: "2026-08-21"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Steps to register at sap.com, start the SAP BTP trial, and use the trial cockpit (one subaccount and space)."
+- id: SRC-CERT-012
+  title: "Start your free trial of SAP Business Technology Platform"
+  url: https://www.sap.com/products/technology-platform/trial.html
+  publisher: SAP
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Stored copy of unknown date via a fetch tool: trial is a non-commercial, time-limited offering for 90 days from registration; log in at least every 30 days or the account may be deleted; over 30 trial services. The copy also said the trial environment was temporarily offline; current status not verified."
+- id: SRC-CERT-013
+  title: "ABAP Cloud Developer Trial image (SAP-docs/abap-platform-trial-image)"
+  url: https://github.com/SAP-docs/abap-platform-trial-image
+  publisher: SAP (GitHub)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Stored copy dated 2026-10-23: docker image sapse/abap-cloud-developer-trial (tag to be chosen), free for education and demo use, community support only; bundled ABAP licence lasts three months and a demo licence must be imported from SAP's licence site; about 23 GB compressed, over 53 GB unpacked; Linux 4 CPU, 16 GB RAM, 150 GB disk; Docker Desktop 170 GB disk and 32 GB host RAM recommended on Windows. Release and ABAP Cloud scope not stated in that copy. The Docker Hub page returned 404 to a scrape on 2026-12-15."
+- id: SRC-CERT-014
+  title: "Important update: changes to the free tier option for SAP BTP ABAP environment"
+  url: https://blogs.sap.com/t5/technology-blogs-by-sap/important-update-changes-to-the-free-tier-option-for-sap-btp-abap/ba-p/13592731
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "From 3 April 2024 the free tier plan of SAP BTP ABAP environment is limited to 90 days (earlier object and ATC-run limits removed); alternatives named are the shared trial and the ABAP platform trial. Whether this still applies in December 2026 was not verified."
+- id: SRC-CERT-015
+  title: "Backend developer ABAP Cloud practice system page (not found)"
+  url: https://learning.sap.com/practice-systems/backend-developer-abap-cloud
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: not_retrievable
+  retrieval: read_partially
+  notes: "Returned HTTP 404 on 2026-12-15. Practice systems are reached from inside the learning journey (SRC-CERT-002) instead."

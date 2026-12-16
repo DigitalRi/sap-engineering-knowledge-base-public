@@ -1,0 +1,43 @@
+name: Weekly source watcher
+
+# Free, no AI: fingerprints a few cited SAP pages and repositories, checks a
+# slice of source links, flags old sources and stale documents, and opens or
+# updates issues labelled "watcher". It never edits content.
+# Replaces the former monthly freshness workflow.
+
+on:
+  schedule:
+    - cron: "30 3 * * 1" # Mondays 03:30 UTC (09:00 IST)
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/source_watcher.py
+      - .github/source-watcher.json
+      - .github/workflows/source-watcher.yml
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: source-watcher
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - run: pip install -r scripts/requirements.txt
+      - name: Dry run on pull requests (no issues touched)
+        if: github.event_name == 'pull_request'
+        run: python3 scripts/source_watcher.py --dry-run --skip-links
+      - name: Watch sources and open or update issues
+        if: github.event_name != 'pull_request'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/source_watcher.py

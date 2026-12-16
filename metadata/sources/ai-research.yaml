@@ -1,0 +1,307 @@
+# Source registry fragment: AI engineering and prompt library (18-AI-Engineering, 29-Prompt-Library).
+# Continues SRC-AI-001..003 in ai.yaml. Schema: metadata/schemas/source.schema.json.
+- id: SRC-AI-004
+  title: "ABAP Development Tools for Visual Studio Code: Model Context Protocol Tools"
+  url: https://help.sap.com/docs/abap-cloud/abap-development-tools-for-visual-studio-code/mcp-tools
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Toolset table of the ADT MCP server (destinations, object creation, activation, explain, search, check, transport incl. unified diff, ABAP Unit, generators, business service, ATC incl. AI fixes and exemption requests, file read/edit, AFF spec, troubleshooting feeds, documentation RAG, custom actions, outline) with token-consumption column."
+- id: SRC-AI-005
+  title: "AI in ABAP Cloud: Agent Configuration"
+  url: https://help.sap.com/docs/abap-ai/generative-ai-in-abap-cloud/agent-configuration
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "SAP recommends agents.md or MCP-host-specific custom agent files to give agents system context; page provides a template (template body not captured by retrieval)."
+- id: SRC-AI-006
+  title: "ABAP Development Tools for Eclipse: Capabilities of SAP Joule for Developers, ABAP AI capabilities"
+  url: https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/joule-for-developers-abap-ai-capabilities-f14ebffef77b41bfb0746c33dcb70e84
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Joule chat, documentation chat, explain, Custom Code Migration AI Assistant, predictive code completion, ABAP Unit test generation, CDS test generation, OData UI service from scratch, RAP business logic prediction."
+- id: SRC-AI-007
+  title: "Generative AI hub: SAP-ABAP-1"
+  url: https://help.sap.com/docs/sap-ai-core/generative-ai/sap-abap-1
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "SAP-built model fine-tuned on S/4HANA ABAP and CDS code; optimized for code explanation; code generation experimental and not recommended for productive use; accessed only via orchestration service of generative AI hub (extended plan); 128k token context."
+- id: SRC-AI-008
+  title: "ABAP Platform Roadmap Information: AI"
+  url: https://help.sap.com/docs/abap-cross-product/roadmap-info/genai
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Planned items with releases (2702, 2708, 2027, Q4/2026, Q1/2027) including ABAP Custom Code Migration Agent, Clean Core Adaptation Agent, Application Modernization Agent, MCP tools for where-used and source code search, CDS annotation generation, RAP model-driven Joule integration. Roadmap statements are plans, not commitments."
+- id: SRC-AI-009
+  title: "Agentic Joule for developer: It's all about YOUR CHOICE"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/agentic-joule-for-developer-it-s-all-about-your-choice/ba-p/14407719
+  publisher: SAP Community (SAP-authored)
+  author: Simona Marincei (SAP)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2026-05-30"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "ABAP MCP server GA Q2 2026; choice of IDE (Eclipse/VS Code), assistant and orchestrator; availability for Public Edition, BTP ABAP environment, Private Edition 2021+, on-premise 2021+ for qualifying RISE customers; three custom code migration agents with timeline; consumption-based model; free promotion ending 30 September 2026."
+- id: SRC-AI-010
+  title: "S/4HANA Custom Code Migration Agent - Accelerating ECC to SAP S/4HANA"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/s-4hana-custom-code-migration-agent-accelerating-ecc-to-sap-s-4hana/ba-p/14418929
+  publisher: SAP Community (SAP-authored)
+  author: Olga Dolinskaja (SAP)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2026-06-15"
+  last_modified: "2026-11-11"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Agent loop on ATC S/4HANA readiness results using the ADT MCP server in Eclipse (ADT 3.60, localhost port 2234 default, bearer token); prerequisites S/4HANA >= 2023 target, SAP Notes 3743859, 3721223, 3757335; custom instructions via SAP Notes 3751537 (GitHub Copilot) and 3751829 (Amazon Q); deterministic quick fixes first, AI fixes with confidence score, low-confidence fixes as comments; single transport; limitations in SAP Note 3759994."
+- id: SRC-AI-011
+  title: "SAP Joule for Developers, ABAP AI capabilities including agentic capabilities is now available!"
+  url: https://community.sap.com/t5/artificial-intelligence-blogs-posts/sap-joule-for-developers-abap-ai-capabilities-including-agentic/ba-p/14417633
+  publisher: SAP Community (SAP-authored)
+  author: Swathy S (SAP)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2026-06-12"
+  last_modified: "2026-11-19"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Offered as a service across BTP ABAP environment (SAP Business AI Platform, ABAP environment), Public Edition and Private Edition 2021+; AI Unit purchase and activation through SAP for Me; release-independent side-by-side access. Only summary-level content retrieved."
+- id: SRC-AI-012
+  title: "ABAP development tools for Visual Studio Code is now available on the VS Code marketplace!"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/abap-development-tools-for-visual-studio-code-is-now-available-on-the-vs/ba-p/14402120
+  publisher: SAP Community (SAP-authored)
+  author: Thomas Alexander Ritter (SAP)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2026-06-01"
+  last_modified: "2026-10-05"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "First version of ADT for VS Code on the marketplace; works against systems supporting ADT for Eclipse; integrated MCP server; RAP UI service development; more object types planned."
+- id: SRC-AI-013
+  title: "Enable the ADT MCP Server in ABAP Development Tools for VS Code (tutorial)"
+  url: https://developers.sap.com/tutorials/abap-dev-adt-mcp-server-tools.md
+  publisher: SAP Developers
+  source_type: sap_developers
+  authority_rank: 5
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Setting adt.mcpServer.enabled; default port 2236; tools visible to GitHub Copilot in Agent mode; tutorial labels the MCP server experimental and not for productive use (conflicts with GA messaging elsewhere; tool names differ from SAP Help toolset table)."
+- id: SRC-AI-014
+  title: "Using MCP Servers for AI-Assisted SAP Fiori and SAPUI5 Development"
+  url: https://learning.sap.com/courses/fiori-development/using-mcp-servers-for-ai-assisted-sap-fiori-and-sapui5-development
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "SAP Fiori MCP server and UI5 MCP server (@ui5/mcp-server) tools such as get_guidelines, create_ui5_app, get_api_reference, run_ui5_linter, get_project_info, get_version_info, run_manifest_validation."
+- id: SRC-AI-015
+  title: "cap-js/mcp-server: MCP server for AI-assisted development of CAP applications"
+  url: https://github.com/cap-js/mcp-server
+  publisher: SAP (GitHub, cap-js organisation)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Package @cap-js/mcp-server, Apache-2.0; tools search_model and search_docs; configuration examples for Claude Code, Codex, VS Code; recommends AGENTS.md rules to search model and docs before changing CDS."
+- id: SRC-AI-016
+  title: "@sap-ux/fiori-mcp-server README (SAP open-ux-tools)"
+  url: https://cdn.jsdelivr.net/npm/@sap-ux/fiori-mcp-server@1.11.0/README.md
+  publisher: SAP (npm package from SAP/open-ux-tools)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Tools search_docs, list_fiori_apps, list_sap_systems, download_odata_service_metadata, generate_fiori_app_odata, generate_fiori_app_cap, list/get/execute_functionality; telemetry on by default with opt-out; warning against NODE_TLS_REJECT_UNAUTHORIZED=0."
+- id: SRC-AI-017
+  title: "Extend with AI (SAP Developer Center)"
+  url: https://developers.sap.com/ai/
+  publisher: SAP Developers
+  source_type: sap_developers
+  authority_rank: 5
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "SAP Business AI Platform framing; Joule Studio with Intent-Based Development, Joule Studio CLI (jl init claude/opencode), SAP AI Core, AI Launchpad, generative AI hub, SAP AI Agent Hub, HANA Cloud vector engine RAG cookbook, SAP RPT-1, Joule Studio classic edition GA December 2025."
+- id: SRC-AI-018
+  title: "Joule: Data Protection and Privacy"
+  url: https://help.sap.com/docs/joule/serviceguide/data-protection-and-privacy
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Users advised not to submit GDPR Article 9 data; data stored within Joule, anonymized before use for improvement; customer is data controller; retention and deletion. Describes Joule generally, not specifically Joule for Developers."
+- id: SRC-AI-019
+  title: "Model Context Protocol Specification (latest, schema 2026-07-28)"
+  url: https://modelcontextprotocol.io/specification/latest
+  publisher: Model Context Protocol project
+  source_type: standard_body
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Hosts, clients, servers; JSON-RPC 2.0; resources, prompts, tools; elicitation; extensions (tasks, skills over MCP, MCP apps); security principles (consent, data privacy, tool safety, tool annotations untrusted)."
+- id: SRC-AI-020
+  title: "Model Context Protocol: Security Best Practices"
+  url: https://modelcontextprotocol.io/specification/latest/basic/security_best_practices
+  publisher: Model Context Protocol project
+  source_type: standard_body
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Confused deputy, token passthrough, SSRF, state handle hijacking, local MCP server compromise (consent before running commands, stdio or token-protected HTTP), scope minimization."
+- id: SRC-AI-021
+  title: "Claude Code documentation: Skills"
+  url: https://code.claude.com/docs/en/skills
+  publisher: Anthropic
+  source_type: vendor_doc
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: ".claude/skills/<name>/SKILL.md and ~/.claude/skills; frontmatter (name, description, argument-hint, disable-model-invocation, allowed-tools, context: fork, ...); .claude/commands merged into skills; $ARGUMENTS placeholders."
+- id: SRC-AI-022
+  title: "Claude Code documentation: How Claude remembers your project (CLAUDE.md, AGENTS.md, rules)"
+  url: https://code.claude.com/docs/en/memory
+  publisher: Anthropic
+  source_type: vendor_doc
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "CLAUDE.md locations and @path imports; AGENTS.md read when no CLAUDE.md exists (v2.1.277+); .claude/rules path-scoped rules; external imports approval dialog."
+- id: SRC-AI-023
+  title: "GitHub Docs: Adding repository custom instructions for GitHub Copilot"
+  url: https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions
+  publisher: GitHub
+  source_type: vendor_doc
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: ".github/copilot-instructions.md; .github/instructions/*.instructions.md with applyTo globs; AGENTS.md nearest-file precedence; CLAUDE.md or GEMINI.md alternative."
+- id: SRC-AI-024
+  title: "VS Code documentation: Prompt files"
+  url: https://code.visualstudio.com/docs/copilot/customization/prompt-files
+  publisher: Microsoft
+  source_type: vendor_doc
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: ".github/prompts/*.prompt.md; frontmatter description, name, argument-hint, agent, model, tools; ${input:name} variables; invoked with /name."
+- id: SRC-AI-025
+  title: "Gemini CLI documentation: MCP servers"
+  url: https://geminicli.com/docs/tools/mcp-server/
+  publisher: Google (Gemini CLI project)
+  source_type: vendor_doc
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "settings.json mcpServers keys command, args, url, httpUrl, headers, env, timeout, trust (bypasses confirmations), includeTools, excludeTools."
+- id: SRC-AI-026
+  title: "AGENTS.md open format"
+  url: https://agents.md/
+  publisher: Agentic AI Foundation (Linux Foundation)
+  source_type: open_source
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "README for agents; supported by Codex, Jules, Cursor, Gemini CLI, GitHub Copilot coding agent, VS Code, Windsurf and others; nearest file wins; explicit chat prompt overrides."
+- id: SRC-AI-027
+  title: "OWASP Top 10 for LLM Applications 2025: LLM01 Prompt Injection"
+  url: https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+  publisher: OWASP GenAI Security Project
+  source_type: standard_body
+  authority_rank: 15
+  published: "2025"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Direct vs indirect prompt injection; mitigations (constrain behaviour, validate output, filter, least privilege, human approval, segregate external content, adversarial testing); no fool-proof prevention."
+- id: SRC-AI-028
+  title: "How to Connect Claude Code to ABAP with Zero-Config MCP"
+  url: https://community.sap.com/t5/artificial-intelligence-blogs-posts/how-to-connect-claude-code-to-abap-with-zero-config-mcp/ba-p/14426854
+  publisher: SAP Community (member)
+  source_type: sap_community_member
+  authority_rank: 14
+  published: "2026-07-05"
+  last_modified: "2026-11-15"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Community walkthrough using the open-source ABAP Remote Filesystem VS Code extension's built-in MCP server (localhost:4847) with Claude Code; not an SAP product. Linked from SAP-authored SRC-AI-001."
+- id: SRC-AI-029
+  title: "ABAP Remote Filesystem (vscode_abap_remote_fs): MCP server documentation"
+  url: https://marcellourbani.github.io/vscode_abap_remote_fs/mcp-server/
+  publisher: Open-source project (marcellourbani/vscode_abap_remote_fs)
+  source_type: open_source
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Streamable HTTP at localhost:4847/mcp; ~40 tools incl. SQL query and transport management; optional bearer API key; exposeEditTool switch for read-only; edits sync to SAP immediately."
+- id: SRC-AI-030
+  title: "mario-andreschak/mcp-abap-adt README"
+  url: https://github.com/mario-andreschak/mcp-abap-adt
+  publisher: Open-source project (individual maintainer)
+  source_type: open_source
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Read-only MCP server over ADT REST (16 tools incl. GetTableContents); credentials from environment variables or .env; no license stated in README as retrieved."
+- id: SRC-AI-031
+  title: "fr0ster/mcp-abap-adt README"
+  url: https://github.com/fr0ster/mcp-abap-adt
+  publisher: Open-source project (individual maintainer)
+  source_type: open_source
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Read and write (CRUD, activation, transports, unit tests, debugger) MCP server over ADT; data tools off by default citing SAP API policy; mixed licences (Apache-2.0 libs, AGPL-3.0-only servers) with history of licence changes; no warranty."
+- id: SRC-AI-032
+  title: "Give Your SAP ABAP Editor a Google AI Agent: Antigravity + SAP ADT in Eclipse"
+  url: https://community.sap.com/t5/technology-blog-posts-by-members/give-your-sap-abap-editor-a-google-ai-agent-antigravity-sap-adt-in-eclipse/ba-p/14532123
+  publisher: SAP Community (member)
+  source_type: sap_community_member
+  authority_rank: 14
+  published: "2026-12-08"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Community step-by-step connecting Google Antigravity and Gemini models to ADT for Eclipse; requires Gemini Enterprise licence and Google Cloud set-up. Only summary retrieved."

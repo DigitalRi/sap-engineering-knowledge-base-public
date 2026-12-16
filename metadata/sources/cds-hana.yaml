@@ -1,0 +1,337 @@
+# Source registry fragment: Core Data Services (CDS) and HANA performance.
+# Schema: metadata/schemas/source.schema.json. Merged into metadata/source-registry.json.
+- id: SRC-CDS-001
+  title: "ABAP Keyword Documentation (latest) - ABAP CDS chapters"
+  url: https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/index.htm
+  publisher: SAP SE
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Pages read on the latest (8.16) keyword documentation: CDS entities overview; CDS view entity syntax and view entity annotations;
+    entity annotations; EXTEND VIEW ENTITY; CDS table entities; CDS DDIC-based views (obsolete); DEFINE ROLE, access rules,
+    conditional rules. Used for view entity syntax, extension restrictions, the obsolete status of DDIC-based views and DCL syntax.
+    Page names are recorded in the modules that cite them; deep links change between releases.
+- id: SRC-CDS-002
+  title: "ABAP Keyword Documentation - News for ABAP Release 8.1x (release mapping and CDS news for 8.16)"
+  url: https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/ABENNEWS-81.html
+  publisher: SAP SE
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    ABAP 8.16 = kernel 916 = ABAP Platform / S/4HANA / S/4HANA Cloud Private Edition 2025; 8.1x based on 7.58. CDS news for 8.16:
+    table entities, external entities, writable view entities, CDS aspects, delegated and propagated buffers, $session.client
+    for conversion functions in ABAP for Cloud Development, analytical scalar functions, DCL session variables and enumerated constants.
+- id: SRC-CDS-003
+  title: "ABAP Keyword Documentation - CDS View Entity, cardinality"
+  url: https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/ABENCDS_CARDINALITY_V2.html
+  publisher: SAP SE
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Cardinality in words (OF {EXACT ONE|MANY|ONE} TO {EXACT ONE|MANY|ONE}) is recommended over numeric [min..max]; default many-to-one;
+    cardinality is descriptive and used by the HANA optimizer to prune joins; wrong cardinality gives undefined results; to-child source
+    cardinality must be EXACT ONE; TO EXACT ONE with filter is rewritten to a TO ONE join unless the path attribute is set.
+- id: SRC-CDS-004
+  title: "ABAP Keyword Documentation - CDS view entity buffering"
+  url: https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/ABENCDS_V2_VIEW_BUFFERING.html
+  publisher: SAP SE
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    @AbapCatalog.entityBuffer.definitionAllowed plus DEFINE VIEW ENTITY BUFFER ON; one buffer type per layer; restrictions (data sources,
+    keys up to 900 bytes, no parameters, no session variables except client, no data aging, no extensions); buffering only via ABAP SQL.
+- id: SRC-CDS-005
+  title: "ABAP Keyword Documentation - PFCG conditions in CDS access control"
+  url: https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/ABENCDS_F1_COND_PFCG.html
+  publisher: SAP SE
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    ASPECT pfcg_auth syntax, ?= operator, empty element list, OR across authorizations / AND across fields, update task behaviour,
+    BYPASS WHEN, PFCG_MAPPING.
+- id: SRC-CDS-006
+  title: "ABAP Keyword Documentation - CDS analytical projection views and provider contracts"
+  url: https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/ABENCDS_DEFINE_VIEW_AS_ANALYTICAL.html
+  publisher: SAP SE
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    DEFINE TRANSIENT VIEW ENTITY ... PROVIDER CONTRACT ANALYTICAL_QUERY AS PROJECTION ON a cube or dimension; no SQL view;
+    restricted measures, formulas, axis annotations. Provider contract page ABENCDS_PV_PROVIDER_CONTRACT read alongside.
+- id: SRC-CDS-007
+  title: "A new generation of CDS views: how to migrate your CDS views to CDS view entities"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/a-new-generation-of-cds-views-how-to-migrate-your-cds-views-to-cds-view-entities/ba-p/13508320
+  publisher: SAP Community (SAP-authored)
+  author: Andrea Schlotter (SAP)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2021"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    DDIC-based views stay supported, get no new features, migration is voluntary; tools RUTDDLS_MIGRATION_CANDIDATES and RUTDDLSV2MIGRATION
+    (7.56/2021), ADT wizard (2023 / cloud 2302); migration blockers and rules; reverse migration only through a support ticket.
+    Published date taken from the blog page; the post was updated later.
+- id: SRC-CDS-008
+  title: "Analytics Annotations (ABAP Platform, CDS annotation reference)"
+  url: https://help.sap.com/docs/ABAP_PLATFORM_NEW/cc0c305d2fab47bd808adcad3ca7ee9d/c2dd92fb83784c4a87e16e66abeeacbd.html
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Version 202510. Analytics.dataCategory, dataExtraction.enabled, delta.byElement (name, maxDelayInSeconds default 1800,
+    detectDeletedRecords, ignoreDeletionAfterDays), delta.changeDataCapture.automatic and mapping (role #MAIN / #LEFT_OUTER_TO_ONE_JOIN,
+    table, viewElement, tableElement, filter), dataExtraction.filter, writeBack.className (IF_RODPS_ODP_WRITEBACK).
+- id: SRC-CDS-009
+  title: "CDS based data extraction - Part II: Delta handling"
+  url: https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/cds-based-data-extraction-part-ii-delta-handling/ba-p/13425761
+  publisher: SAP Community (SAP-authored)
+  author: Simon Kranig (SAP)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2019"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Generic timestamp delta with safety interval; deletion detection limits; CDC since S/4HANA Cloud 1905 and S/4HANA 1909 FPS01 using
+    database triggers and logging tables; mapping rules (all key fields exposed, left-outer-to-one joins only, equal-length element lists),
+    filter example on VBPA, automatic CDC on projection views. Uses the spelling detectDeletions, which differs from the help page.
+- id: SRC-CDS-010
+  title: "Under the hood of ABAP CDC in SAP Datasphere replication flows"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/under-the-hood-of-abap-cdc-in-sap-datasphere-replication-flows/ba-p/14411878
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2026-06"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Replication flow CDC bypasses ODQ; triggers write /1DH/ML* and /1DH/SL* logging tables; jobs /1DH/OBSERVE_LOGTAB and
+    /1DH/PUSH_CDS_DELTA fill the resilient data buffer /1DH/RDB*; monitoring with DHCDCMON, DHRDBMON and SM37; SAP Note 2890171.
+    Publication month taken from the page; exact day not recorded.
+- id: SRC-CDS-011
+  title: "Deep Dive 1 - ABAP CDS view based data extraction (SAP TechEd 2022 DA281 exercises)"
+  url: https://github.com/SAP-samples/teched2022-DA281/blob/main/exercises/dd1/README.md
+  publisher: SAP (SAP-samples GitHub, archived)
+  source_type: sap_github
+  authority_rank: 9
+  published: "2022"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: >-
+    Confirms CDC since S/4HANA Cloud 1905 / S/4HANA 1909 FPS01 and shows the annotation syntax for automatic CDC and for a mapping with
+    #MAIN and #LEFT_OUTER_TO_ONE_JOIN roles on EPM demo tables. Read from the search excerpt only.
+- id: SRC-CDS-012
+  title: "Virtual Data Model and CDS Views in SAP S/4HANA (VDM layers, naming conventions, stability contracts)"
+  url: https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/ee6ff9b281d8448f96b4fe6c89f2bdc8/8573b810511948c8a99c0672abc159aa.html
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    S/4HANA 2025 documentation. Prefixes I_, C_, R_, P_, A_, X_, E_, F_, D_; suffixes Query, Cube, Text, TP, VH; field naming with
+    representation terms; stability contracts C0 (extend), C1 (system-internal use), C2 (remote API); deprecation with successor views.
+- id: SRC-CDS-013
+  title: "ABAP cheat sheet: CDS view entities (15_CDS_View_Entities.md)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/15_CDS_View_Entities.md
+  publisher: SAP (SAP-samples GitHub)
+  source_type: sap_github
+  authority_rank: 9
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Syntax examples for view entities, associations, path expressions, table entities (8.16), CDS test double framework
+    (cl_cds_test_environment), mention of stability contract C4 for AMDP use.
+- id: SRC-CDS-014
+  title: "ABAP cheat sheet: ABAP Unit tests (14_ABAP_Unit_Tests.md)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/14_ABAP_Unit_Tests.md
+  publisher: SAP (SAP-samples GitHub)
+  source_type: sap_github
+  authority_rank: 9
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: CDS test double framework and ABAP SQL test double framework (cl_osql_test_environment) usage patterns.
+- id: SRC-CDS-015
+  title: "CDS analytical projection views - the new analytical query model"
+  url: https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/cds-analytical-projection-views-the-new-analytical-query-model/ba-p/13522701
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Analytical projection views (BTP ABAP environment 2111 onward) replace @Analytics.query views for ABAP Cloud; restricted measures,
+    formulas, currency conversion with $session.client, exposure through InA to SAP Analytics Cloud.
+- id: SRC-CDS-016
+  title: "Identifying Data Import Options (SAP IBP, SAP Learning)"
+  url: https://learning.sap.com/courses/mastering-the-core-functions-in-sap-ibp/identifying-data-import-options_babff004-46c0-40df-9cd7-996fc1e81dc1
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 6
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    IBP import options: Web UI and SFTP files, SAP Cloud Integration for data services (CI-DS), SAP Cloud Integration, Excel add-in,
+    real-time integration for order-based planning, OData. No detail on CDS or ODP sources.
+- id: SRC-CDS-017
+  title: "Loading and replicating data from ABAP CDS views in SAP S/4HANA (SAP Data Intelligence ABAP integration guide)"
+  url: https://help.sap.com/docs/data-intelligence-cloud/sap-data-intelligence-abap-integration-guide/loading-and-replicating-data-from-abap-cds-views-in-sap-s-4hana
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: Confirms that CDS-view-based replication uses the Analytics annotations; read from the search excerpt only.
+- id: SRC-CDS-018
+  title: "SAP Note 2890171 - SAP Data Intelligence / Datasphere ABAP integration prerequisites"
+  url: https://me.sap.com/notes/2890171
+  publisher: SAP SE
+  source_type: sap_note
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: restricted
+  retrieval: cited_by_other_source
+  notes: Cited by SRC-CDS-010 as the central note for ABAP source prerequisites. Content not read; title paraphrased.
+- id: SRC-CDS-019
+  title: "SAP Note 3201681 - report RUT_WHERE_USE_SQLVIEW (usages of CDS-managed DDIC views)"
+  url: https://me.sap.com/notes/3201681
+  publisher: SAP SE
+  source_type: sap_note
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: restricted
+  retrieval: cited_by_other_source
+  notes: Cited by SRC-CDS-007. Content not read; title paraphrased.
+- id: SRC-CDS-020
+  title: "ABAP cheat sheet: AMDP (12_AMDP.md)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/12_AMDP.md
+  publisher: SAP (SAP-samples GitHub)
+  source_type: sap_github
+  authority_rank: 9
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    AMDP procedures and functions, CDS table functions and scalar functions, IF_AMDP_MARKER_HDB, restrictions in ABAP for Cloud Development
+    (read-only, client-safe, released data sources only), recommendation to prefer ABAP SQL where it is enough.
+- id: SRC-HANA-001
+  title: "Performance analysis in SAP S/4HANA Cloud and ABAP Cloud on SAP BTP - an overview"
+  url: https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/performance-analysis-in-s-4hana-cloud-and-abap-cloud-on-sap-btp-an-overview/ba-p/14531844
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2026"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Technical Monitoring Cockpit (System Workload, captured statistics records, sampled work process data), ABAP Profiler, SQL Trace Analysis
+    with the SAP HANA SQL Analyzer, sap-statistics, time split into ABAP, network and HANA execution; worked examples including a calculated
+    field in a CDS join condition that blocked filter pushdown.
+- id: SRC-HANA-002
+  title: "Analyzing SQL statements (ABAP Development Tools user guide)"
+  url: https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/analyzing-sql-statements
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: SQL trace creation from ADT and display in the Technical Monitoring Cockpit. Read from the search excerpt only. The page table of contents also lists the SQL Trace tool with the ABAP Profiler and working with SQL Monitor.
+- id: SRC-HANA-003
+  title: "ABAP SQL Monitor: implementation guide and best practices"
+  url: https://www.sap.com/documents/2013/10/92b57ae6-527c-0010-82c7-eda71af511fa.html
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 5
+  published: "2013-10"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: Transaction SQLM for production SQL profiling and its use with SWLT. Old document; read from the search excerpt only.
+- id: SRC-HANA-004
+  title: "SQL trace ST05 enhancements to the SAP HANA plan visualizer"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/sql-trace-st05-enhancements-to-the-sap-hana-plan-visualizer/ba-p/13394781
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2019"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: Plan visualizer access from ST05 records. Read from the search excerpt only.
+- id: SRC-HANA-005
+  title: "SQL Analyzer for SAP HANA (Visual Studio Code extension, npm @sap/hana-performance-tools)"
+  url: https://www.npmjs.com/package/@sap/hana-performance-tools
+  publisher: SAP SE
+  source_type: vendor_doc
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: Successor tooling for analysing HANA execution plans (.plv files) outside HANA Studio. Read from the search excerpt only.
+- id: SRC-HANA-006
+  title: "Tools for performance analysis (ABAP Data Models guide, ABAP Cloud documentation)"
+  url: https://help.sap.com/docs/abap-cloud/abap-data-models/tools-for-performance-analysis
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Lists ABAP Profiler, SQL Trace (shown in the Technical Monitoring Cockpit), ABAP Cross Trace for RAP and ABAP SQL Monitor with
+    SQL Monitor markers, and points to the SAP HANA Performance Guide for Developers and the HANA Troubleshooting and Performance
+    Analysis Guide. It does not state per deployment model which tool is available.
+- id: SRC-HANA-007
+  title: "The HANA PlanVisualizer (PlanViz) - quick and easy"
+  url: https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/the-hana-planvisualizer-planviz-quick-and-easy/ba-p/13418299
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: How to create a useful PlanViz plan, including from an ST05 trace of a CDS view. Read from the search excerpt only.
+- id: SRC-HANA-008
+  title: "How to analyze query performance for ABAP CDS views"
+  url: https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/how-to-analyze-query-performance-for-abap-cds-views/ba-p/13440945
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: Approach to CDS query performance analysis with SQL trace and PlanViz. Read from the search excerpt only.

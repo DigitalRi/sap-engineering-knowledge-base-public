@@ -1,0 +1,477 @@
+# Source registry fragment: Software engineering (14-Software-Engineering),
+# DevOps (15-DevOps) and Security (16-Security).
+# Schema: metadata/schemas/source.schema.json. Merged into metadata/source-registry.json.
+# Prefixes: SRC-SWE-NNN, SRC-DEVOPS-NNN, SRC-SEC-NNN.
+# Existing sources reused by these documents (not duplicated here): SRC-ABAP-003,
+# SRC-ABAP-004, SRC-ABAP-006, SRC-ABAP-007, SRC-ABAP-008, SRC-CDS-005, SRC-CDS-014,
+# SRC-CC-002, SRC-CC-008, SRC-CC-015, SRC-REL-010, SRC-CLOUD-015, SRC-ARCH-010.
+
+# ---------------------------------------------------------------- DevOps
+- id: SRC-DEVOPS-001
+  title: "gCTS is still here (SAP Community blog, SAP author)"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/gcts-is-still-here/bc-p/13864142
+  publisher: "SAP Community (SAP-authored blog)"
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2024-09-12"
+  last_modified: "2025-11-05"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Confirms gCTS is maintained and lists SAP S/4HANA 2023 features: commit tags, graphical dependency editor between repositories, scheduled background activities (clone, pull, switch branch), change of repository owner, synchronisation of user permissions from GitHub or GitLab. References SAP Note 2821718 (central note for gCTS). Comment thread mentions GitHub Actions use with Piper gCTS steps."
+  used_by: [SAP-DEVOPS-GIT-001, SAP-DEVOPS-TRANSPORT-001, SAP-DEVOPS-BRANCHING-001]
+- id: SRC-DEVOPS-002
+  title: "gCTS in SAP S/4HANA 2025 (SAP Community blog, SAP author)"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/gcts-in-sap-s-4hana-2025/ba-p/14239699
+  publisher: "SAP Community (SAP-authored blog)"
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2025-10-09"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "S/4HANA 2025 gCTS changes: newer Java runtime required (OpenJDK 17 or SapMachine 21 LTS or higher); credentials become client-specific; an extra commit adds a gCTS properties file on first push; Merge Branch and Deploy can be scheduled as background jobs; dependencies are considered on pull, clone and switch branch; SE09 request category 'Local Change Requests' is renamed 'No Target System' when gCTS is used."
+  used_by: [SAP-DEVOPS-GIT-001, SAP-DEVOPS-TRANSPORT-001]
+- id: SRC-DEVOPS-003
+  title: "Project Piper jenkins-library README (archive notice)"
+  url: https://github.com/SAP/jenkins-library
+  publisher: "SAP SE (GitHub)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "States that the repository will be archived on December 31, 2026; limited maintenance (critical fixes only) until then; read-only from January 1, 2027; no further updates, bug fixes or pull requests after December 31, 2026; SAP internal teams unaffected; external users are asked to contact their SAP representative about alternatives."
+  used_by: [SAP-DEVOPS-CICD-001, SAP-DEVOPS-BTP-CAP-001]
+- id: SRC-DEVOPS-004
+  title: "SAP-archive/project-piper-action README (deprecation notice)"
+  url: https://github.com/SAP-archive/project-piper-action
+  publisher: "SAP SE (GitHub, archived repository)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "The public Piper GitHub Action repository moved to the SAP-archive organisation with a deprecation notice: no longer maintained; the action continues on an SAP-internal GitHub instance only."
+  used_by: [SAP-DEVOPS-CICD-001]
+- id: SRC-DEVOPS-005
+  title: "Project Piper documentation - ABAP environment pipeline, introduction"
+  url: https://www.project-piper.io/pipelines/abapEnvironment/introduction/
+  publisher: "SAP SE (project Piper documentation on GitHub Pages)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Scenarios continuous testing and building ABAP add-ons. Stages Init, Initial Checks, Prepare System (abapEnvironmentCreateSystem), Clone Repositories (abapEnvironmentPullGitRepo), Test (abapEnvironmentRunATCCheck, abapEnvironmentRunAUnitTest), Build (add-on assembly steps), Integration Tests, Confirm, Publish, Post. Affected by the archive of the underlying library (SRC-DEVOPS-003)."
+  used_by: [SAP-DEVOPS-CICD-001]
+- id: SRC-DEVOPS-006
+  title: "Project Piper documentation - gCTS scenario (deploy, ABAP quality checks, rollback)"
+  url: https://www.project-piper.io/scenarios/gCTS_Scenario/
+  publisher: "SAP SE (project Piper documentation on GitHub Pages)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Pipeline steps gctsDeploy, gctsExecuteABAPQualityChecks (ABAP Unit and ATC, results as checkstyle XML) and gctsRollback. Prerequisites: at least two SAP S/4HANA 2020 or later systems, repository role Development on DEV and Provided on downstream systems, ATC enabled, gCTS user credentials."
+  used_by: [SAP-DEVOPS-CICD-001, SAP-DEVOPS-GIT-001]
+- id: SRC-DEVOPS-007
+  title: "What Is SAP Continuous Integration and Delivery? (SAP Help Portal)"
+  url: https://help.sap.com/docs/continuous-integration-and-delivery/sap-continuous-integration-and-delivery/what-is-sap-continuous-integration-and-delivery
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Service runs in the Cloud Foundry environment and offers predefined pipelines for Cloud Foundry environment (SAP Fiori and CAP), SAP Fiori for the ABAP platform, SAP Integration Suite artifacts, Kyma runtime, and gCTS for ABAP development. Page did not list an ABAP environment pipeline."
+  used_by: [SAP-DEVOPS-CICD-001, SAP-DEVOPS-BTP-CAP-001]
+- id: SRC-DEVOPS-008
+  title: "What Is SAP Cloud Transport Management? (SAP Help Portal)"
+  url: https://help.sap.com/docs/cloud-transport-management/sap-cloud-transport-management/what-is-sap-cloud-transport-management
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Transports development artifacts and application-specific content (for example MTA archives, Cloud Integration content) between subaccounts; transport nodes and routes; audit trail; separation of duties between developers and operators; transports across global accounts in Cloud Foundry, within the same global account for the ABAP environment; integrates with CI/CD tools; available in Cloud Foundry and Kyma environments."
+  used_by: [SAP-DEVOPS-TRANSPORT-001, SAP-DEVOPS-BTP-CAP-001, SAP-DEVOPS-CICD-001]
+- id: SRC-DEVOPS-009
+  title: "SAP Cloud ALM for implementation - Release and Deployment Management (expert portal)"
+  url: https://support.sap.com/en/alm/sap-cloud-alm/implementation/sap-cloud-alm-implementation-expert-portal/release-deployment-management.html
+  publisher: "SAP SE (SAP Support Portal)"
+  source_type: sap_product_doc
+  authority_rank: 2
+  last_modified: "2026-11-03"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Features app with statuses (Not Planned through Deployed); create transports in managed systems; assign CTS, cTMS or ATO transports to a feature; Transport of Copies for CTS; deployment to production only in status Ready for Production; mass deployment; cTMS landscape roles. URL path reconstructed from the page navigation; confirm before citing externally."
+  used_by: [SAP-DEVOPS-TRANSPORT-001, SAP-DEVOPS-BRANCHING-001]
+- id: SRC-DEVOPS-010
+  title: "Navigating the transition to SAP Cloud ALM (SAP News Center)"
+  url: https://news.sap.com/2026/06/navigating-transition-to-sap-cloud-alm/
+  publisher: "SAP SE (SAP News Center)"
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2026-06-18"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "SAP Solution Manager mainstream maintenance ends December 31, 2027; SAP recommends completing the move to SAP Cloud ALM before then; refers to SAP Notes 52505 and 3255311 for maintenance details. Extended maintenance dates were not stated in the article."
+  used_by: [SAP-DEVOPS-TRANSPORT-001]
+- id: SRC-DEVOPS-011
+  title: "Connect your own Git repository (Bring Your Own Git) to the ABAP environment (SAP Developers tutorial)"
+  url: https://developers.sap.com/tutorials/abap-environment-gcts-byog.html
+  publisher: "SAP SE (SAP Developers)"
+  source_type: sap_developers
+  authority_rank: 5
+  last_modified: "2026-08-21"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Software components managed with the Manage Software Components app; own Git repository must be reachable from the public internet; code must not be changed directly in the remote repository and then imported; releasing a transport request pushes to the remote; target systems clone with role Target; deleting a software component unlinks it irreversibly; a generated JSON file in the repository must not be edited."
+  used_by: [SAP-DEVOPS-GIT-001, SAP-DEVOPS-BRANCHING-001, SAP-SWE-DESIGN-001]
+- id: SRC-DEVOPS-012
+  title: "Install the abapGit plug-in for ABAP Development Tools (SAP Developers tutorial)"
+  url: https://developers.sap.com/tutorials/abap-install-abapgit-plugin.html
+  publisher: "SAP SE (SAP Developers)"
+  source_type: sap_developers
+  authority_rank: 5
+  last_modified: "2023-10-30"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "abapGit ADT plug-in installed from an Eclipse update site; used to move objects between Git repositories and the ABAP environment or S/4HANA Cloud (for example from on-premise to cloud)."
+  used_by: [SAP-DEVOPS-GIT-001]
+- id: SRC-DEVOPS-013
+  title: "SAP DevOps and CI/CD for ABAP - gCTS, project Piper and the 2026 reality (independent article)"
+  url: https://change-orchestration.com/en/articles/sap-devops-cicd-abap-gcts-project-piper-2026
+  publisher: "Change Orchestration Institute"
+  source_type: independent_publication
+  authority_rank: 15
+  published: "2026-05-04"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Practitioner view of four adoption patterns (gCTS plus Piper, abapGit plus GitHub Actions and abaplint, hybrid Cloud ALM plus cTMS, classic CTS plus ChaRM). Contains survey figures and product claims not verified against SAP sources; used only for clearly labelled market observations."
+  used_by: [SAP-DEVOPS-CICD-001, SAP-DEVOPS-GIT-001]
+- id: SRC-DEVOPS-014
+  title: "SAP Note 2821718 - Central Note for Git-enabled Change and Transport System (gCTS)"
+  url: https://me.sap.com/notes/2821718
+  publisher: "SAP SE (SAP for Me)"
+  source_type: sap_note
+  authority_rank: 11
+  accessed: "2026-12-15"
+  access: restricted
+  retrieval: cited_by_other_source
+  notes: "Not read. Title and purpose taken from SRC-DEVOPS-001."
+  used_by: [SAP-DEVOPS-GIT-001]
+- id: SRC-DEVOPS-015
+  title: "SAP Note 3255311 - SAP Solution Manager maintenance (as referenced by SAP News)"
+  url: https://me.sap.com/notes/3255311
+  publisher: "SAP SE (SAP for Me)"
+  source_type: sap_note
+  authority_rank: 11
+  accessed: "2026-12-15"
+  access: restricted
+  retrieval: cited_by_other_source
+  notes: "Not read. Referenced together with SAP Note 52505 by SRC-DEVOPS-010 for Solution Manager maintenance details; exact title not verified."
+  used_by: [SAP-DEVOPS-TRANSPORT-001]
+- id: SRC-DEVOPS-016
+  title: "Deploy to Cloud Foundry (CAP documentation, capire)"
+  url: https://cap.cloud.sap/docs/guides/deploy/to-cf
+  publisher: "SAP SE (CAP documentation, source on GitHub cap-js/docs)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Read from the GitHub source of the CAP documentation. Prerequisites cds-dk, Cloud MTA Build Tool (mbt), Cloud Foundry CLI with MTA plug-in; cds add hana, xsuaa, mta; cds up runs mbt build and cf deploy; MTA extension descriptors via --overlay; freezing dependencies with package-lock.json."
+  used_by: [SAP-DEVOPS-BTP-CAP-001]
+- id: SRC-DEVOPS-017
+  title: "Deploy using CI/CD pipelines (CAP documentation, capire)"
+  url: https://cap.cloud.sap/docs/guides/deploy/cicd
+  publisher: "SAP SE (CAP documentation, source on GitHub cap-js/docs)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "cds add github-actions generates workflows (staging deployment on main, production on GitHub release) with Cloud Foundry or Kyma variables and secrets; SAP Continuous Integration and Delivery has a ready-to-use CAP pipeline; still references project Piper (archive status per SRC-DEVOPS-003)."
+  used_by: [SAP-DEVOPS-BTP-CAP-001, SAP-DEVOPS-CICD-001]
+
+# ---------------------------------------------------------------- Security
+- id: SRC-SEC-001
+  title: "ABAP Keyword Documentation - ABAP Security Notes"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Overview of security risks in ABAP; security checks of the extended program check come with the separately licensed code vulnerability analysis add-on in customer systems. Read in the Standard ABAP edition (classic_2025 version) on help.sap.com; the URL is the edition entry page because the deep link was not recorded."
+  used_by: [SAP-SEC-CODING-001, SAP-SEC-CVA-001]
+- id: SRC-SEC-002
+  title: "ABAP Keyword Documentation - Security Risks Caused by Input from Outside"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Sources of untrusted input (UI, parameter interfaces, persistent data) and categories: SQL injection, dynamic calls, directory traversal, system command injection, cross-site scripting, ABAP command injection. Back doors call for two-person code inspection. Read in the classic_2025 version under the ABAP - Security Notes topic; URL is the edition entry page (deep link not recorded)."
+  used_by: [SAP-SEC-CODING-001, SAP-SWE-REVIEW-001]
+- id: SRC-SEC-003
+  title: "ABAP Keyword Documentation - SQL Injections Using Dynamic Tokens"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Risks of dynamic table names, column lists, WHERE clauses and fully dynamic statements; use operands (host variables) instead of concatenated literals; CL_ABAP_DYN_PRG=>CHECK_TABLE_NAME_STR and QUOTE; exceptions CX_ABAP_NOT_A_TABLE, CX_ABAP_NOT_IN_PACKAGE, CX_SY_DYNAMIC_OSQL_SYNTAX. Read in the classic_2025 version under the ABAP - Security Notes topic; URL is the edition entry page (deep link not recorded)."
+  used_by: [SAP-SEC-CODING-001]
+- id: SRC-SEC-004
+  title: "ABAP Keyword Documentation - Dynamic Calls (security)"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Dynamic SUBMIT, CALL TRANSACTION, CALL METHOD, CREATE OBJECT, CALL FUNCTION, PERFORM; only reliable defence is an include list via CL_ABAP_DYN_PRG=>CHECK_WHITELIST_STR or CHECK_WHITELIST_TAB (exception CX_ABAP_NOT_IN_WHITELIST); CALL TRANSACTION ... WITH AUTHORITY-CHECK example. Read in the classic_2025 version under the ABAP - Security Notes topic; URL is the edition entry page (deep link not recorded)."
+  used_by: [SAP-SEC-CODING-001]
+- id: SRC-SEC-005
+  title: "ABAP Keyword Documentation - Directory Traversal"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Risks with OPEN DATASET and DELETE DATASET; validate with function module FILE_VALIDATE_NAME against logical file names and paths maintained in transaction FILE; use FILE_GET_NAME; combine with authorization checks. Read in the classic_2025 version under the ABAP - Security Notes topic; URL is the edition entry page (deep link not recorded)."
+  used_by: [SAP-SEC-CODING-001]
+- id: SRC-SEC-006
+  title: "ABAP Keyword Documentation - System Command Injections"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Use only the SXPG framework with logical command names (SXPG_CALL_SYSTEM and related function modules); avoid OPEN DATASET ... FILTER and CALL 'SYSTEM' (can be disabled with profile parameter rdisp/call_system). Read in the classic_2025 version under the ABAP - Security Notes topic; URL is the edition entry page (deep link not recorded)."
+  used_by: [SAP-SEC-CODING-001]
+- id: SRC-SEC-007
+  title: "ABAP Keyword Documentation - Cross Site Scripting"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "UI frameworks such as SAPUI5 and Web Dynpro handle encoding; ABAP is responsible when it generates HTML itself (for example ICF handlers); use built-in function escape; older CL_HTTP_UTILITY escape methods are obsolete; BSP forceEncode option. Read in the classic_2025 version under the ABAP - Security Notes topic; URL is the edition entry page (deep link not recorded)."
+  used_by: [SAP-SEC-CODING-001]
+- id: SRC-SEC-008
+  title: "ABAP Keyword Documentation - escape, built-in string function"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "escape( val = ... format = ... ) with CL_ABAP_FORMAT constants such as E_HTML_TEXT, E_HTML_ATTR, E_HTML_JS, E_URL, E_JSON_STRING, E_XSS_ML, E_XSS_JS, E_XSS_URL, E_XSS_CSS; CL_ABAP_DYN_PRG wrapper methods exist but the built-in function is recommended. Read in the classic_2025 version under the ABAP - Security Notes topic; URL is the edition entry page (deep link not recorded)."
+  used_by: [SAP-SEC-CODING-001]
+- id: SRC-SEC-009
+  title: "ABAP Keyword Documentation - ABAP Command Injections"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "GENERATE SUBROUTINE POOL and INSERT REPORT with external input; prefer other dynamic techniques; templates with fixed placeholders; profile parameter abap/dyn_abap_log logs generation to table DYNABAPHDR (report RDYNABAP_SHOW). Read in the classic_2025 version under the ABAP - Security Notes topic; URL is the edition entry page (deep link not recorded)."
+  used_by: [SAP-SEC-CODING-001]
+- id: SRC-SEC-010
+  title: "ABAP Keyword Documentation - Insufficient Authorization Checks"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Implicit checks exist for CALL TRANSACTION WITH AUTHORITY-CHECK, LEAVE TO TRANSACTION, SUBMIT with authorization group and the file interface; ABAP SQL performs no authorization check; example with S_DEVELOP. Read in the classic_2025 version under the ABAP - Security Notes topic; URL is the edition entry page (deep link not recorded)."
+  used_by: [SAP-SEC-AUTH-001, SAP-SEC-CODING-001]
+- id: SRC-SEC-011
+  title: "ABAP Keyword Documentation - Further Security Risks"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Insufficient authorization checks, user-dependent and system-dependent program flow, cross-client database access, obscured source code. Read in the classic_2025 version under the ABAP - Security Notes topic; URL is the edition entry page (deep link not recorded)."
+  used_by: [SAP-SEC-CODING-001, SAP-SWE-REVIEW-001]
+- id: SRC-SEC-012
+  title: "ABAP Keyword Documentation - AUTHORITY-CHECK OBJECT"
+  url: https://help.sap.com/docs/abap-cloud/abap-keyword/authority-check-object
+  publisher: "SAP SE (SAP Help Portal)"
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Syntax with up to 10 ID ... FIELD or DUMMY pairs; sy-subrc 0, 4, 12, 24, 40; always 0 in the update task; check indicator; transaction SU53; CL_AUTH_OBJECTS_TO_SQL; risks of FOR USER; RAP addition AUTHORITY-CHECK DISABLE in EML context."
+  used_by: [SAP-SEC-AUTH-001]
+- id: SRC-SEC-013
+  title: "ABAP cheat sheet: Dynamic Programming (SAP-samples/abap-cheat-sheets)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/06_Dynamic_Programming.md
+  publisher: "SAP SE (SAP-samples on GitHub)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Section on security-relevant dynamic programming: CL_ABAP_DYN_PRG methods CHECK_ALLOWLIST (allowlist_str or allowlist_htab, exception CX_ABAP_NOT_IN_ALLOWLIST), CHECK_COLUMN_NAME, CHECK_TABLE_NAME_STR, QUOTE; recommends the escape built-in function. Release in which CHECK_ALLOWLIST appeared not stated."
+  used_by: [SAP-SEC-CODING-001]
+- id: SRC-SEC-014
+  title: "Create an authorization model and app in the ABAP environment (SAP Developers tutorial)"
+  url: https://developers.sap.com/tutorials/abap-environment-authorization.html
+  publisher: "SAP SE (SAP Developers)"
+  source_type: sap_developers
+  authority_rank: 5
+  last_modified: "2026-08-21"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Authorization field, authorization object, CDS access control with pfcg_auth aspect, AUTHORITY-CHECK in behaviour implementation, default authorization values on the service binding, IAM app, restriction field and restriction type, business catalog; business roles in follow-up tutorial abap-environment-access-mgmt."
+  used_by: [SAP-SEC-AUTH-001]
+- id: SRC-SEC-015
+  title: "SAP Code Vulnerability Analyzer (SAP Community topic page)"
+  url: https://pages.community.sap.com/topics/abap-testing-analysis/code-vulnerability-analyzer
+  publisher: "SAP Community (SAP-authored topic page)"
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  last_modified: "2024-05-02"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "CVA is part of ATC in the ABAP environment (priced through the environment, no separate CVA licence); on-premise CVA needs a licence; on-premise and private cloud code can be checked via remote ATC on the ABAP environment; dedicated CVA check variant in cloud systems."
+  used_by: [SAP-SEC-CVA-001, SAP-SEC-CODING-001]
+- id: SRC-SEC-016
+  title: "SAP Code Vulnerability Analyzer (CVA) - FAQs (SAP Community blog)"
+  url: https://community.sap.com/t5/application-development-and-automation-blog-posts/sap-code-vulnerability-analyzer-cva-faqs/ba-p/13486106
+  publisher: "SAP Community (SAP-authored blog)"
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2020-12-08"
+  last_modified: "2026-11-02"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "CVA built on ATC with data-flow analysis; around 70 checks; available since 2014; scans programs, function groups, classes, BSPs, Smart Forms and Adobe Forms; customers scan own and partner code, not SAP code; on-premise licensing is per user. First half (strategy, scope, licensing) read."
+  used_by: [SAP-SEC-CVA-001]
+- id: SRC-SEC-017
+  title: "ABAP cheat sheet: Authorization Checks (SAP-samples/abap-cheat-sheets)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/25_Authorization_Checks.md
+  publisher: "SAP SE (SAP-samples on GitHub)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "ABAP SQL performs no authorization checks; explicit AUTHORITY-CHECK (object name must be a literal in ABAP for Cloud Development) and implicit CDS access control; @AccessControl.authorizationCheck values; step list for authorization field, object, IAM app, business catalog and business role in the ABAP environment; RAP authorization handler excerpt with if_abap_behv=>auth-allowed and auth-unauthorized."
+  used_by: [SAP-SEC-AUTH-001]
+- id: SRC-SEC-018
+  title: "ABAP cheat sheet: Released ABAP Classes (SAP-samples/abap-cheat-sheets)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/22_Released_ABAP_Classes.md
+  publisher: "SAP SE (SAP-samples on GitHub)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Application log classes CL_BALI_LOG, CL_BALI_HEADER_SETTER, CL_BALI_FREE_TEXT_SETTER, CL_BALI_EXCEPTION_SETTER, CL_BALI_LOG_DB (authorization object S_APPL_LOG); HTTP client via CL_WEB_HTTP_CLIENT_MANAGER and CL_HTTP_DESTINATION_PROVIDER, where destinations can be based on a communication arrangement or a plain URL (URL variant only for public services or tests)."
+  used_by: [SAP-SEC-SECRETS-001, SAP-SWE-DESIGN-001]
+- id: SRC-SEC-019
+  title: "Overview of security concepts and architecture (CAP documentation, capire)"
+  url: https://cap.cloud.sap/docs/guides/security/overview
+  publisher: "SAP SE (CAP documentation, source on GitHub cap-js/docs)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Security platform services: SAP Cloud Identity Services - Identity Authentication, SAP Authorization and Trust Management service, SAP BTP Connectivity, SAP Malware Scanning service, SAP Credential Store. Do not copy bindings to local files; use cds bind; repositories must not contain secrets or personal data; rotate credentials."
+  used_by: [SAP-SEC-BTP-001, SAP-SEC-SECRETS-001]
+- id: SRC-SEC-020
+  title: "Authentication (CAP documentation, capire)"
+  url: https://cap.cloud.sap/docs/guides/security/authentication
+  publisher: "SAP SE (CAP documentation, source on GitHub cap-js/docs)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Identity Authentication service (IAS) is the first choice for new applications (OpenID Connect); XSUAA (OAuth 2.0) supports existing applications; hybrid mode for migration; mTLS and client certificates are mandatory with IAS; mock users for local tests."
+  used_by: [SAP-SEC-BTP-001]
+
+# ---------------------------------------------------------------- Software engineering
+- id: SRC-SWE-001
+  title: "Architecture decision record (ADR) - templates and guidance (joelparkerhenderson/architecture-decision-record)"
+  url: https://github.com/joelparkerhenderson/architecture-decision-record
+  publisher: "Joel Parker Henderson and contributors (GitHub)"
+  source_type: open_source
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "ADR definition (decision with its context and consequences), file naming conventions, lifecycle and teamwork questions, template collection including the Michael Nygard template, links to arc42 and C4. Community resource, not SAP-specific."
+  used_by: [SAP-SWE-DOCS-001]
+- id: SRC-SWE-002
+  title: "Documenting Architecture Decisions (Michael Nygard)"
+  url: https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions
+  publisher: "Cognitect blog"
+  source_type: independent_publication
+  authority_rank: 15
+  published: "2011-11-15"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: cited_by_other_source
+  notes: "Not read (host not reachable from this session). Cited by SRC-SWE-001 as the origin of the simple, popular ADR template (title, status, context, decision, consequences)."
+  used_by: [SAP-SWE-DOCS-001]
+- id: SRC-SWE-003
+  title: "abaplint - linter for ABAP (GitHub README)"
+  url: https://github.com/abaplint/abaplint
+  publisher: "abaplint open-source project (GitHub)"
+  source_type: open_source
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Linter for ABAP that works on code serialised by abapGit; npm packages @abaplint/cli and @abaplint/core; rule documentation at rules.abaplint.org; CI setup guide; VS Code extension; recommends pinning a version because semantic versioning is not followed."
+  used_by: [SAP-SWE-REVIEW-001, SAP-DEVOPS-CICD-001]
+- id: SRC-SWE-004
+  title: "abapGit - Git client for ABAP (GitHub README)"
+  url: https://github.com/abapGit/abapGit
+  publisher: "abapGit open-source project (GitHub)"
+  source_type: open_source
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Git client for ABAP working with GitHub, GitLab, Bitbucket, Azure DevOps and others; ABAP version 702 SP 8 or higher; standalone build zabapgit_standalone.prog.abap; documentation at docs.abapgit.org; MIT licence badge."
+  used_by: [SAP-DEVOPS-GIT-001, SAP-SWE-REFACTOR-001]

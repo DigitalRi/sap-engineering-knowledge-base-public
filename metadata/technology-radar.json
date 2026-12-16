@@ -1,0 +1,917 @@
+{
+  "last_reviewed": "2026-12-15",
+  "rings": [
+    "Adopt",
+    "Implement selectively",
+    "Learn",
+    "Evaluate",
+    "Monitor",
+    "Maintain",
+    "Retire where appropriate"
+  ],
+  "notes": "Outlook texts are forecasts unless they restate a dated SAP announcement. Human-readable version: 35-Technology-Radar/01-technology-radar.md (SAP-RADAR-OVERVIEW-001). Method: SAP-RADAR-METHOD-001.",
+  "entries": [
+    {
+      "id": "RADAR-ABAP-CLOUD",
+      "name": "ABAP Cloud development model",
+      "quadrant": "Languages and frameworks",
+      "ring": "Adopt",
+      "rationale": "SAP recommends ABAP Cloud for all new extensions on every ABAP-based product; it is mandatory in Public Edition and the ABAP environment and available on-premise from S/4HANA 2022.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Default for new custom code in S/4HANA 2023+ projects and all cloud work.",
+        "3_years": "Most new S/4HANA extension work is expected to be ABAP Cloud; classic code is mainly legacy.",
+        "5_years": "Classic-only skills cover a shrinking maintenance market.",
+        "10_years": "ABAP Cloud, or its successor, is the normal meaning of 'ABAP development'."
+      },
+      "sources": [
+        "SRC-REL-001",
+        "SRC-REL-002",
+        "SRC-CC-001"
+      ]
+    },
+    {
+      "id": "RADAR-RAP",
+      "name": "ABAP RESTful Application Programming Model (RAP)",
+      "quadrant": "Languages and frameworks",
+      "ring": "Adopt",
+      "rationale": "RAP is the transactional programming model of ABAP Cloud; every release adds RAP features (draft, side effects, events, change operations) and SAP's own new apps use it.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Essential for any new transactional app or API in ABAP.",
+        "3_years": "Core interview topic for S/4HANA developer roles.",
+        "5_years": "Expected to be as basic as ABAP Objects is today.",
+        "10_years": "Stable core of the ABAP stack unless SAP replaces the stack."
+      },
+      "sources": [
+        "SRC-REL-001",
+        "SRC-REL-005",
+        "SRC-REL-006"
+      ]
+    },
+    {
+      "id": "RADAR-CDS-VIEW-ENTITIES",
+      "name": "CDS view entities",
+      "quadrant": "Languages and frameworks",
+      "ring": "Adopt",
+      "rationale": "Replacement for DDIC-based CDS views; the only CDS view type allowed in ABAP Cloud; ADT ships a migration tool.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Use for all new data models.",
+        "3_years": "DDIC-based views mostly migrated in active systems.",
+        "5_years": "Baseline skill.",
+        "10_years": "Baseline skill."
+      },
+      "sources": [
+        "SRC-REL-002",
+        "SRC-REL-009"
+      ]
+    },
+    {
+      "id": "RADAR-CDS-TABLE-ENTITIES",
+      "name": "CDS table entities",
+      "quadrant": "Languages and frameworks",
+      "ring": "Implement selectively",
+      "rationale": "Tables defined as CDS repository objects, new in ABAP Platform 2025 and the cloud; indexes and extensibility are still being added per the SAP ABAP roadmap.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Use in 2025 or cloud greenfield objects where tooling is complete; keep DDIC tables elsewhere.",
+        "3_years": "Expected to be the normal way to define new persistence once extensibility ships (planned S/4HANA 2027).",
+        "5_years": "Likely default for new tables.",
+        "10_years": "Forecast: DDIC tables remain for SAP standard and legacy."
+      },
+      "sources": [
+        "SRC-REL-001",
+        "SRC-REL-003",
+        "SRC-REL-006"
+      ]
+    },
+    {
+      "id": "RADAR-CDS-DDIC-VIEWS",
+      "name": "CDS DDIC-based views",
+      "quadrant": "Languages and frameworks",
+      "ring": "Retire where appropriate",
+      "rationale": "Obsolete view type, not allowed in ABAP Cloud; SAP provides a migration path to view entities.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Migrate when touching a view or when a consumer needs ABAP Cloud.",
+        "3_years": "Few left in maintained code.",
+        "5_years": "Mostly gone outside frozen legacy.",
+        "10_years": "Historical."
+      },
+      "sources": [
+        "SRC-REL-002"
+      ]
+    },
+    {
+      "id": "RADAR-ABAP-SQL-AMDP",
+      "name": "Modern ABAP SQL and AMDP",
+      "quadrant": "Languages and frameworks",
+      "ring": "Implement selectively",
+      "rationale": "Modern ABAP SQL is standard; AMDP is restricted in ABAP Cloud and the roadmap plans cloud-ready schema access, so use it for proven performance needs only.",
+      "basis": "mixed",
+      "outlook": {
+        "12_months": "Push-down via CDS first; AMDP only with measured need.",
+        "3_years": "AMDP options in ABAP Cloud expected to grow (planned items on the roadmap).",
+        "5_years": "Performance skill remains valuable.",
+        "10_years": "Forecast: database push-down stays a differentiator."
+      },
+      "sources": [
+        "SRC-REL-003",
+        "SRC-REL-001"
+      ]
+    },
+    {
+      "id": "RADAR-CLASSIC-ABAP",
+      "name": "Classic ABAP (Standard ABAP language version)",
+      "quadrant": "Languages and frameworks",
+      "ring": "Maintain",
+      "rationale": "Huge installed base in ECC and S/4HANA on-premise; still needed for remediation and for Level B-C code, but SAP's recommendation for new work is ABAP Cloud.",
+      "basis": "mixed",
+      "outlook": {
+        "12_months": "High maintenance and migration demand (ECC to S/4HANA).",
+        "3_years": "Demand stays high through the 2027-2030 ECC deadlines, then declines.",
+        "5_years": "Mainly remediation and legacy support.",
+        "10_years": "Forecast: niche, like COBOL maintenance today."
+      },
+      "sources": [
+        "SRC-CC-001",
+        "SRC-ARCH-002"
+      ]
+    },
+    {
+      "id": "RADAR-BOPF",
+      "name": "BOPF (Business Object Processing Framework)",
+      "quadrant": "Languages and frameworks",
+      "ring": "Retire where appropriate",
+      "rationale": "Superseded by RAP; SAP ships a BOPF-to-RAP migration tool and BOPF is not available in ABAP Cloud.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "No new BOPF objects.",
+        "3_years": "Migrate when objects need change.",
+        "5_years": "Legacy only.",
+        "10_years": "Historical."
+      },
+      "sources": [
+        "SRC-REL-002"
+      ]
+    },
+    {
+      "id": "RADAR-SEGW",
+      "name": "SAP Gateway Service Builder (SEGW) OData V2",
+      "quadrant": "Tools",
+      "ring": "Maintain",
+      "rationale": "Still runs many existing Fiori apps on-premise; not part of ABAP Cloud, where RAP business services replace it.",
+      "basis": "mixed",
+      "outlook": {
+        "12_months": "Maintain existing services; build new ones with RAP.",
+        "3_years": "Replaced when apps are rebuilt.",
+        "5_years": "Legacy.",
+        "10_years": "Historical."
+      },
+      "sources": [
+        "SRC-REL-002"
+      ]
+    },
+    {
+      "id": "RADAR-WEB-DYNPRO-DYNPRO",
+      "name": "Web Dynpro ABAP and classic dynpro (SAP GUI) development",
+      "quadrant": "Languages and frameworks",
+      "ring": "Maintain",
+      "rationale": "Not available in ABAP Cloud or Public Edition; needed only to keep existing transactions running.",
+      "basis": "mixed",
+      "outlook": {
+        "12_months": "Maintain only.",
+        "3_years": "Shrinking.",
+        "5_years": "Legacy.",
+        "10_years": "Historical."
+      },
+      "sources": [
+        "SRC-ARCH-006",
+        "SRC-CC-001"
+      ]
+    },
+    {
+      "id": "RADAR-FIORI-ELEMENTS",
+      "name": "SAP Fiori elements on RAP OData V4",
+      "quadrant": "Languages and frameworks",
+      "ring": "Adopt",
+      "rationale": "Default UI for RAP business objects; SAP keeps adding floorplan features (tree views, analytical table).",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Default UI for transactional apps.",
+        "3_years": "Default.",
+        "5_years": "Default.",
+        "10_years": "Forecast: UI may be partly replaced by conversational and agent interfaces, but metadata-driven UI remains."
+      },
+      "sources": [
+        "SRC-REL-001",
+        "SRC-REL-005"
+      ]
+    },
+    {
+      "id": "RADAR-SAPUI5-FREESTYLE",
+      "name": "Freestyle SAPUI5",
+      "quadrant": "Languages and frameworks",
+      "ring": "Implement selectively",
+      "rationale": "Needed when Fiori elements cannot meet a requirement; costs more to build and maintain.",
+      "basis": "independent_analysis",
+      "outlook": {
+        "12_months": "Use for special UX only.",
+        "3_years": "Same.",
+        "5_years": "Same.",
+        "10_years": "Uncertain."
+      },
+      "sources": []
+    },
+    {
+      "id": "RADAR-CAP",
+      "name": "SAP Cloud Application Programming Model (CAP)",
+      "quadrant": "Languages and frameworks",
+      "ring": "Learn",
+      "rationale": "SAP's model for side-by-side apps in Node.js or Java on the platform; useful for ABAP developers who build extensions outside the core.",
+      "basis": "mixed",
+      "outlook": {
+        "12_months": "Learn the basics; build one sample app.",
+        "3_years": "Useful second skill for architects designing side-by-side extensions.",
+        "5_years": "Expected to stay SAP's main non-ABAP app model.",
+        "10_years": "Forecast: uncertain."
+      },
+      "sources": [
+        "SRC-CC-001"
+      ]
+    },
+    {
+      "id": "RADAR-JS-TS",
+      "name": "JavaScript and TypeScript",
+      "quadrant": "Languages and frameworks",
+      "ring": "Learn",
+      "rationale": "Needed for CAP Node.js, UI5 and most tooling; the most transferable language for an ABAP developer.",
+      "basis": "independent_analysis",
+      "outlook": {
+        "12_months": "Learn to read and write basic code.",
+        "3_years": "Working skill.",
+        "5_years": "Working skill.",
+        "10_years": "Transferable beyond SAP."
+      },
+      "sources": []
+    },
+    {
+      "id": "RADAR-PYTHON",
+      "name": "Python",
+      "quadrant": "Languages and frameworks",
+      "ring": "Learn",
+      "rationale": "Lingua franca of data and AI work and handy for scripting around SAP (APIs, metadata, test data); not used inside the ABAP stack.",
+      "basis": "independent_analysis",
+      "outlook": {
+        "12_months": "Scripting level.",
+        "3_years": "Useful for AI and data integration work.",
+        "5_years": "Useful.",
+        "10_years": "Transferable beyond SAP."
+      },
+      "sources": []
+    },
+    {
+      "id": "RADAR-BGPF",
+      "name": "Background processing framework (bgPF)",
+      "quadrant": "Languages and frameworks",
+      "ring": "Adopt",
+      "rationale": "Released way to run asynchronous work from RAP and ABAP Cloud since ABAP Platform 2023.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Use instead of classic background RFC or job tricks in ABAP Cloud.",
+        "3_years": "Standard.",
+        "5_years": "Standard.",
+        "10_years": "Standard."
+      },
+      "sources": [
+        "SRC-REL-002"
+      ]
+    },
+    {
+      "id": "RADAR-RAP-EVENTS",
+      "name": "RAP business events and event-driven integration",
+      "quadrant": "Techniques",
+      "ring": "Implement selectively",
+      "rationale": "RAP business events with local and remote consumption decouple extensions from the core; useful where loose coupling pays off, overhead otherwise.",
+      "basis": "mixed",
+      "outlook": {
+        "12_months": "Use for integration and side-by-side triggers.",
+        "3_years": "More SAP standard events expected.",
+        "5_years": "Common integration style.",
+        "10_years": "Forecast: event-driven and agent-driven integration dominate."
+      },
+      "sources": [
+        "SRC-REL-002",
+        "SRC-REL-001"
+      ]
+    },
+    {
+      "id": "RADAR-ABAP-UNIT",
+      "name": "ABAP Unit with test doubles (CDS, SQL, AMDP)",
+      "quadrant": "Techniques",
+      "ring": "Adopt",
+      "rationale": "Test double frameworks for CDS, ABAP SQL and, from 2025, AMDP make RAP and CDS logic testable; tests also protect AI-generated changes.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Make tests part of every RAP object.",
+        "3_years": "Expected in code reviews.",
+        "5_years": "Required to use AI agents safely.",
+        "10_years": "Standard."
+      },
+      "sources": [
+        "SRC-REL-001"
+      ]
+    },
+    {
+      "id": "RADAR-CLEAN-CORE-LEVELS",
+      "name": "Clean core extensibility Levels A to D",
+      "quadrant": "Techniques",
+      "ring": "Adopt",
+      "rationale": "SAP's August 2025 guide grades all extensions into Levels A-D; it is the shared language for clean core governance.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Classify all new and existing extensions.",
+        "3_years": "Used in RISE contracts and reviews.",
+        "5_years": "Standard architecture vocabulary.",
+        "10_years": "Forecast: the levels may be renamed; the principle stays."
+      },
+      "sources": [
+        "SRC-CC-001"
+      ]
+    },
+    {
+      "id": "RADAR-ATC-CLEAN-CORE",
+      "name": "ATC clean core checks and central ATC",
+      "quadrant": "Tools",
+      "ring": "Adopt",
+      "rationale": "Clean core ATC checks and variants measure Level A-D compliance; SAP recommends a central ATC system on the platform.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Run in every S/4HANA 2023+ system; readiness checks for ECC.",
+        "3_years": "Enforced in transport release.",
+        "5_years": "Standard.",
+        "10_years": "Standard."
+      },
+      "sources": [
+        "SRC-CC-002"
+      ]
+    },
+    {
+      "id": "RADAR-CLOUDIFICATION-REPO",
+      "name": "Cloudification Repository and released API catalogue",
+      "quadrant": "Tools",
+      "ring": "Adopt",
+      "rationale": "Lists released and classic APIs and successors; the ATC and migration apps use it.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Look up every SAP object before use.",
+        "3_years": "Standard.",
+        "5_years": "Standard.",
+        "10_years": "Standard."
+      },
+      "sources": [
+        "SRC-CC-003"
+      ]
+    },
+    {
+      "id": "RADAR-CUSTOM-WRAPPERS",
+      "name": "Custom wrappers for unreleased SAP objects",
+      "quadrant": "Techniques",
+      "ring": "Implement selectively",
+      "rationale": "Bridge from ABAP Cloud to classic functionality where no released API exists; adds technical debt to track.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Use with a register and a retirement plan.",
+        "3_years": "Fewer needed as SAP releases more APIs.",
+        "5_years": "Rare.",
+        "10_years": "Rare."
+      },
+      "sources": [
+        "SRC-CC-001"
+      ]
+    },
+    {
+      "id": "RADAR-CLASSIC-ENHANCEMENTS",
+      "name": "Classic BAdIs, user exits and customer exits",
+      "quadrant": "Techniques",
+      "ring": "Maintain",
+      "rationale": "Classic enhancement points remain in the core and are graded B or C depending on their classification; new work should prefer released BAdIs.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Keep existing ones; use released BAdIs for new work.",
+        "3_years": "Gradually replaced.",
+        "5_years": "Legacy.",
+        "10_years": "Historical."
+      },
+      "sources": [
+        "SRC-CC-001"
+      ]
+    },
+    {
+      "id": "RADAR-MODIFICATIONS",
+      "name": "Modifications and implicit enhancements",
+      "quadrant": "Techniques",
+      "ring": "Retire where appropriate",
+      "rationale": "Level D in SAP's model; they block upgrades and cost money at every release.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Inventory and plan retirement.",
+        "3_years": "Removed in clean core programmes.",
+        "5_years": "Rare.",
+        "10_years": "Historical."
+      },
+      "sources": [
+        "SRC-CC-001"
+      ]
+    },
+    {
+      "id": "RADAR-CHANGELOG-SAP-OBJECTS",
+      "name": "Changelog for SAP objects (Level C governance)",
+      "quadrant": "Techniques",
+      "ring": "Learn",
+      "rationale": "SAP's approach to manage Level C code by tracking changes to the SAP objects it uses; tool availability still to be verified per release.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Understand the concept.",
+        "3_years": "Expected in tooling.",
+        "5_years": "Standard governance.",
+        "10_years": "Uncertain."
+      },
+      "sources": [
+        "SRC-CC-001"
+      ]
+    },
+    {
+      "id": "RADAR-ADT-ECLIPSE",
+      "name": "ABAP development tools for Eclipse",
+      "quadrant": "Tools",
+      "ring": "Adopt",
+      "rationale": "Main IDE for ABAP Cloud and the only one with full object coverage; also hosts the ADT MCP server.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Main IDE.",
+        "3_years": "Main IDE alongside VS Code.",
+        "5_years": "Shared with VS Code.",
+        "10_years": "Forecast: may be overtaken by VS Code or agent-first tools."
+      },
+      "sources": [
+        "SRC-REL-006",
+        "SRC-REL-007"
+      ]
+    },
+    {
+      "id": "RADAR-ADT-VSCODE",
+      "name": "ABAP development tools for VS Code",
+      "quadrant": "Tools",
+      "ring": "Learn",
+      "rationale": "First version June 2026; focuses on ABAP Cloud and RAP UI services; object coverage grows each release.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Try it for RAP work; keep Eclipse for full coverage.",
+        "3_years": "Likely to reach parity for ABAP Cloud work.",
+        "5_years": "Possible main IDE.",
+        "10_years": "Uncertain."
+      },
+      "sources": [
+        "SRC-REL-007",
+        "SRC-REL-006"
+      ]
+    },
+    {
+      "id": "RADAR-ADT-MCP",
+      "name": "ADT MCP server (agent access to ABAP tools)",
+      "quadrant": "Tools",
+      "ring": "Evaluate",
+      "rationale": "Lets AI agents in Eclipse and VS Code use ADT functions; disabled by default; ABAP environment 2611 lists it.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Pilot in a sandbox with clear rules on what agents may change.",
+        "3_years": "Expected to become a normal part of developer work.",
+        "5_years": "Agent-driven development common.",
+        "10_years": "Forecast: core interface for coding agents."
+      },
+      "sources": [
+        "SRC-REL-006",
+        "SRC-REL-007",
+        "SRC-AI-001"
+      ]
+    },
+    {
+      "id": "RADAR-JOULE-DEV",
+      "name": "Joule for Developers, ABAP AI capabilities",
+      "quadrant": "Tools",
+      "ring": "Evaluate",
+      "rationale": "Generally available since June 2026 with agentic features and AI Units; availability on-premise depends on release and RISE conditions.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Evaluate on real tasks; measure quality and cost.",
+        "3_years": "Expected to be standard in SAP-run landscapes.",
+        "5_years": "Expected to handle much routine code.",
+        "10_years": "Forecast: development work shifts towards review and design."
+      },
+      "sources": [
+        "SRC-AI-001",
+        "SRC-AI-002",
+        "SRC-AI-003"
+      ]
+    },
+    {
+      "id": "RADAR-THIRD-PARTY-AGENTS",
+      "name": "General-purpose coding agents with SAP context (MCP)",
+      "quadrant": "Tools",
+      "ring": "Learn",
+      "rationale": "SAP supports third-party LLMs and agents via the ABAP MCP server; general agents are strong at code but weak at SAP specifics without good context.",
+      "basis": "independent_analysis",
+      "outlook": {
+        "12_months": "Learn prompting, context files and review discipline.",
+        "3_years": "Normal tool for developers.",
+        "5_years": "Normal.",
+        "10_years": "Forecast: agents do most typing; humans own design, review and accountability."
+      },
+      "sources": [
+        "SRC-AI-001"
+      ]
+    },
+    {
+      "id": "RADAR-ABAP-AI-SDK",
+      "name": "ABAP AI SDK (ISLM)",
+      "quadrant": "Languages and frameworks",
+      "ring": "Evaluate",
+      "rationale": "API for calling LLMs from ABAP; available in the cloud and on 2025, earlier releases via correction instructions.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Prototype one AI feature with clear value.",
+        "3_years": "Common in custom apps.",
+        "5_years": "Common.",
+        "10_years": "Uncertain."
+      },
+      "sources": [
+        "SRC-AI-002",
+        "SRC-REL-006"
+      ]
+    },
+    {
+      "id": "RADAR-AGENTIC-CODE-MIGRATION",
+      "name": "Agentic custom code migration",
+      "quadrant": "Techniques",
+      "ring": "Evaluate",
+      "rationale": "SAP offers agentic support for custom code migration and plans an ABAP application modernization agent; results need human review.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Pilot on a subset of findings.",
+        "3_years": "Likely standard part of migration projects.",
+        "5_years": "Mature.",
+        "10_years": "Forecast: migration effort shifts from rework to validation."
+      },
+      "sources": [
+        "SRC-AI-002",
+        "SRC-AI-003"
+      ]
+    },
+    {
+      "id": "RADAR-AI-UNITS",
+      "name": "AI Units commercial model",
+      "quadrant": "Techniques",
+      "ring": "Monitor",
+      "rationale": "Agentic tools consume AI Units; cost per task is not yet well known in the market.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Track consumption in pilots.",
+        "3_years": "Pricing likely to change.",
+        "5_years": "Uncertain.",
+        "10_years": "Uncertain."
+      },
+      "sources": [
+        "SRC-AI-002"
+      ]
+    },
+    {
+      "id": "RADAR-JOULE-STUDIO",
+      "name": "Joule Studio and Joule agents",
+      "quadrant": "Platforms",
+      "ring": "Monitor",
+      "rationale": "SAP's tool to build custom Joule skills and agents; the Sapphire 2026 guide planned GA for Q3 2026 (current status not verified); ABAP developers' role is to expose clean APIs.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Watch; expose RAP services that agents can use.",
+        "3_years": "Agents call business APIs at scale.",
+        "5_years": "Common.",
+        "10_years": "Forecast: agents are a primary consumer of APIs."
+      },
+      "sources": [
+        "SRC-ARCH-009"
+      ]
+    },
+    {
+      "id": "RADAR-GENAI-HUB",
+      "name": "Generative AI hub on SAP AI Core",
+      "quadrant": "Platforms",
+      "ring": "Learn",
+      "rationale": "Central access to LLMs on the SAP platform, used by the ABAP AI SDK and side-by-side AI apps.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Learn the concepts.",
+        "3_years": "Standard backend for custom AI.",
+        "5_years": "Standard.",
+        "10_years": "Uncertain."
+      },
+      "sources": [
+        "SRC-AI-002"
+      ]
+    },
+    {
+      "id": "RADAR-S4-PRIVATE",
+      "name": "S/4HANA Cloud Private Edition (RISE)",
+      "quadrant": "Platforms",
+      "ring": "Adopt",
+      "rationale": "Main target for ECC customers who need brownfield conversion and custom code; SAP's maintenance commitment for S/4HANA runs to 2040.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Main destination of ECC moves.",
+        "3_years": "Peak migration demand before 2030.",
+        "5_years": "Most large customers on it.",
+        "10_years": "Forecast: uncertain what follows 2040."
+      },
+      "sources": [
+        "SRC-ARCH-002",
+        "SRC-ARCH-007"
+      ]
+    },
+    {
+      "id": "RADAR-S4-PUBLIC",
+      "name": "S/4HANA Cloud Public Edition (GROW)",
+      "quadrant": "Platforms",
+      "ring": "Implement selectively",
+      "rationale": "Standardised SaaS ERP for new customers and two-tier subsidiaries; only ABAP Cloud and key-user extensibility.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Choose for fit-to-standard scenarios.",
+        "3_years": "Growing share of new deals.",
+        "5_years": "Expected to grow.",
+        "10_years": "Forecast: uncertain share versus Private Edition."
+      },
+      "sources": [
+        "SRC-ARCH-006",
+        "SRC-ARCH-007"
+      ]
+    },
+    {
+      "id": "RADAR-S4-ONPREM",
+      "name": "S/4HANA on-premise (customer-managed)",
+      "quadrant": "Platforms",
+      "ring": "Maintain",
+      "rationale": "Still supported with releases 2023, 2025 and 2027 planned; SAP's focus and many innovations go to cloud editions first.",
+      "basis": "mixed",
+      "outlook": {
+        "12_months": "Supported; upgrade to 2025.",
+        "3_years": "Fewer new innovations, more cloud-first features.",
+        "5_years": "Smaller share.",
+        "10_years": "Forecast: uncertain."
+      },
+      "sources": [
+        "SRC-ARCH-003",
+        "SRC-REL-003"
+      ]
+    },
+    {
+      "id": "RADAR-ECC",
+      "name": "SAP ECC 6.0",
+      "quadrant": "Platforms",
+      "ring": "Retire where appropriate",
+      "rationale": "Mainstream maintenance ends 31 Dec 2027, optional extended maintenance to 2030, transition option 2031-2033 with conditions; third-party support exists.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Plan the move; run clean core readiness.",
+        "3_years": "Heavy migration work until 2030.",
+        "5_years": "Small remaining base on third-party support.",
+        "10_years": "Historical."
+      },
+      "sources": [
+        "SRC-ARCH-001",
+        "SRC-ARCH-002",
+        "SRC-RADAR-001",
+        "SRC-RADAR-002"
+      ]
+    },
+    {
+      "id": "RADAR-BAIP-ABAP-ENV",
+      "name": "SAP Business AI Platform, ABAP environment (formerly BTP ABAP environment)",
+      "quadrant": "Platforms",
+      "ring": "Implement selectively",
+      "rationale": "Cloud ABAP runtime for side-by-side apps and central ATC; quarterly releases bring features first; renamed in 2026 with no licence change.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Use for central ATC and side-by-side ABAP apps.",
+        "3_years": "Common in landscapes.",
+        "5_years": "Common.",
+        "10_years": "Uncertain."
+      },
+      "sources": [
+        "SRC-ARCH-010",
+        "SRC-REL-006",
+        "SRC-RADAR-003"
+      ]
+    },
+    {
+      "id": "RADAR-INTEGRATION-SUITE",
+      "name": "SAP Integration Suite",
+      "quadrant": "Platforms",
+      "ring": "Adopt",
+      "rationale": "SAP's integration platform and successor to PI/PO; Sapphire 2026 announced MCP API exposure and a PI/PO migration agent.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Use for new integrations.",
+        "3_years": "Standard.",
+        "5_years": "Standard.",
+        "10_years": "Forecast: integration and agent orchestration merge."
+      },
+      "sources": [
+        "SRC-ARCH-012",
+        "SRC-ARCH-009"
+      ]
+    },
+    {
+      "id": "RADAR-PIPO",
+      "name": "SAP Process Orchestration (PI/PO)",
+      "quadrant": "Platforms",
+      "ring": "Retire where appropriate",
+      "rationale": "NetWeaver 7.5 based; mainstream maintenance ends 2027 and extended maintenance 2030; SAP's path is Integration Suite.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Plan migration.",
+        "3_years": "Migrated.",
+        "5_years": "Historical.",
+        "10_years": "Historical."
+      },
+      "sources": [
+        "SRC-ARCH-012",
+        "SRC-ARCH-002"
+      ]
+    },
+    {
+      "id": "RADAR-BDC",
+      "name": "SAP Business Data Cloud (with Datasphere)",
+      "quadrant": "Platforms",
+      "ring": "Learn",
+      "rationale": "SAP's data platform since 2025 with data products and Databricks partnership; affects how ABAP data reaches analytics and AI.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Learn the data product idea; map CDS extraction to it.",
+        "3_years": "Expected to replace many classic extraction set-ups.",
+        "5_years": "Common.",
+        "10_years": "Uncertain."
+      },
+      "sources": [
+        "SRC-ARCH-008",
+        "SRC-ARCH-009"
+      ]
+    },
+    {
+      "id": "RADAR-CDS-EXTRACTION",
+      "name": "CDS-based data extraction (ODP and CDC)",
+      "quadrant": "Techniques",
+      "ring": "Maintain",
+      "rationale": "Widely used for BW, Datasphere and planning integration; the SAP target picture moves towards data products, so keep but do not expand bespoke pipelines without a plan.",
+      "basis": "independent_analysis",
+      "outlook": {
+        "12_months": "Keep running; design new ones with data products in mind.",
+        "3_years": "Partly replaced by data products.",
+        "5_years": "Smaller.",
+        "10_years": "Uncertain."
+      },
+      "sources": [
+        "SRC-ARCH-008"
+      ]
+    },
+    {
+      "id": "RADAR-SAP-BUILD",
+      "name": "SAP Build (low-code and process automation)",
+      "quadrant": "Platforms",
+      "ring": "Implement selectively",
+      "rationale": "Low-code apps and workflows; RAP integrates with SAP Build Process Automation since 2023; suitable for simple workflows near the core.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Use for workflows and simple apps.",
+        "3_years": "Grows with AI-assisted building.",
+        "5_years": "Uncertain.",
+        "10_years": "Uncertain."
+      },
+      "sources": [
+        "SRC-REL-002"
+      ]
+    },
+    {
+      "id": "RADAR-KYMA",
+      "name": "SAP BTP Kyma runtime",
+      "quadrant": "Platforms",
+      "ring": "Monitor",
+      "rationale": "Kubernetes runtime for cloud-native extensions; useful in specific cases; most ABAP-centric teams will not need it.",
+      "basis": "independent_analysis",
+      "outlook": {
+        "12_months": "Watch.",
+        "3_years": "Niche.",
+        "5_years": "Niche.",
+        "10_years": "Uncertain."
+      },
+      "sources": []
+    },
+    {
+      "id": "RADAR-ABAPGIT",
+      "name": "abapGit",
+      "quadrant": "Tools",
+      "ring": "Implement selectively",
+      "rationale": "Open-source Git client widely used for sharing and backing up ABAP code; community-supported on-premise.",
+      "basis": "independent_analysis",
+      "outlook": {
+        "12_months": "Use for open-source and learning code.",
+        "3_years": "Stays useful.",
+        "5_years": "Uncertain.",
+        "10_years": "Uncertain."
+      },
+      "sources": []
+    },
+    {
+      "id": "RADAR-GCTS",
+      "name": "git-enabled CTS (gCTS)",
+      "quadrant": "Tools",
+      "ring": "Monitor",
+      "rationale": "SAP's Git-based transport option since S/4HANA 1909; adoption in projects appears limited; check SAP's current direction before investing.",
+      "basis": "mixed",
+      "outlook": {
+        "12_months": "Watch.",
+        "3_years": "Uncertain.",
+        "5_years": "Uncertain.",
+        "10_years": "Uncertain."
+      },
+      "sources": [
+        "SRC-REL-010"
+      ]
+    },
+    {
+      "id": "RADAR-CLOUD-ALM",
+      "name": "SAP Cloud ALM",
+      "quadrant": "Tools",
+      "ring": "Learn",
+      "rationale": "SAP's ALM tool for cloud and RISE customers and the expected successor to SAP Solution Manager; dates for Solution Manager were not re-checked here.",
+      "basis": "mixed",
+      "outlook": {
+        "12_months": "Learn basics for project work.",
+        "3_years": "Standard ALM in RISE.",
+        "5_years": "Standard.",
+        "10_years": "Uncertain."
+      },
+      "sources": []
+    },
+    {
+      "id": "RADAR-TYPED-LITERALS-BOOL",
+      "name": "New ABAP language features: typed literals and boolean type",
+      "quadrant": "Languages and frameworks",
+      "ring": "Monitor",
+      "rationale": "On the SAP ABAP roadmap for 2702 cloud releases and S/4HANA 2027; not yet usable on-premise.",
+      "basis": "sap_official",
+      "outlook": {
+        "12_months": "Watch release notes.",
+        "3_years": "Usable after S/4HANA 2027.",
+        "5_years": "Normal syntax.",
+        "10_years": "Normal syntax."
+      },
+      "sources": [
+        "SRC-REL-003"
+      ]
+    },
+    {
+      "id": "RADAR-FUNCTIONAL-DOMAIN",
+      "name": "Functional process knowledge (for example purchasing, retail, supply chain)",
+      "quadrant": "Techniques",
+      "ring": "Adopt",
+      "rationale": "Clean core and AI move value from writing code to knowing which process and which released API solves the business problem.",
+      "basis": "independent_analysis",
+      "outlook": {
+        "12_months": "Deepen one or two process areas.",
+        "3_years": "Key differentiator.",
+        "5_years": "More valuable as AI writes routine code.",
+        "10_years": "Forecast: most durable skill."
+      },
+      "sources": []
+    },
+    {
+      "id": "RADAR-ENTERPRISE-ARCH",
+      "name": "Enterprise and clean core architecture practice",
+      "quadrant": "Techniques",
+      "ring": "Learn",
+      "rationale": "Customers need people who can decide extension placement, governance and landscape design across S/4HANA and the platform.",
+      "basis": "independent_analysis",
+      "outlook": {
+        "12_months": "Learn Levels A-D, extension placement and governance.",
+        "3_years": "Strong demand during migration waves.",
+        "5_years": "High value.",
+        "10_years": "Forecast: durable career path."
+      },
+      "sources": [
+        "SRC-CC-001",
+        "SRC-CC-002"
+      ]
+    }
+  ]
+}

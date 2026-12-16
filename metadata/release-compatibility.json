@@ -1,0 +1,1392 @@
+{
+  "last_reviewed": "2026-12-16",
+  "notes": "Availability values: available, partial, not_available (includes planned but not delivered), not_applicable, unverified. Human-readable version: 36-Release-Compatibility/01-release-compatibility-matrix.md (SAP-REL-MATRIX-001). Phase 4 cell reviews record product-specific documentary evidence for formerly unverified cells; no SAP runtime testing.",
+  "columns": [
+    {
+      "key": "s4_2023_op",
+      "label": "S/4HANA 2023 on-premise / Private Edition"
+    },
+    {
+      "key": "s4_2025_op",
+      "label": "S/4HANA 2025 on-premise / Private Edition"
+    },
+    {
+      "key": "s4_public",
+      "label": "S/4HANA Cloud Public Edition (current)"
+    },
+    {
+      "key": "btp_abap",
+      "label": "SAP BTP ABAP environment (now SAP Business AI Platform, ABAP environment)"
+    },
+    {
+      "key": "ecc",
+      "label": "SAP ECC 6.0 EhP8"
+    }
+  ],
+  "features": [
+    {
+      "id": "REL-ABAP-CLOUD-LANG-VERSION",
+      "category": "Development model",
+      "feature": "ABAP language version 'ABAP for Cloud Development' (ABAP Cloud)",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "documentation_verified",
+      "sources": [
+        "SRC-REL-002",
+        "SRC-REL-004",
+        "SRC-CC-001"
+      ],
+      "notes": "On-premise / Private Edition from S/4HANA 2022. ECC 6.0 (NetWeaver 7.50) has Standard ABAP only."
+    },
+    {
+      "id": "REL-DEV-EXTENSIBILITY-ONSTACK",
+      "category": "Extensibility",
+      "feature": "On-stack developer extensibility with released APIs and extension points",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "not_applicable",
+        "ecc": "not_available"
+      },
+      "verification": "documentation_verified",
+      "sources": [
+        "SRC-REL-002",
+        "SRC-CC-001"
+      ],
+      "notes": "The ABAP environment has no S/4HANA core to extend on-stack; it is the side-by-side runtime."
+    },
+    {
+      "id": "REL-KEY-USER-EXTENSIBILITY",
+      "category": "Extensibility",
+      "feature": "Key-user (in-app) extensibility: custom fields, custom logic, custom business objects",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "not_applicable",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-001",
+        "SRC-REL-002"
+      ],
+      "notes": "Scope of individual key-user apps differs by edition and release."
+    },
+    {
+      "id": "REL-KEY-USER-BEHAVIOR-EXT",
+      "category": "Extensibility",
+      "feature": "Key-user behavior extensions for SAP-provided RAP BOs and generated Fiori app for custom BOs",
+      "availability": {
+        "s4_2023_op": "not_available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "not_applicable",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-001",
+        "SRC-REL-P4-007",
+        "SRC-REL-P4-008",
+        "SRC-REL-P4-009"
+      ],
+      "notes": "Public 2602 documents both behaviors for eligible business objects. See per-cell scope.",
+      "phase4_cell_review": {
+        "s4_public": {
+          "status": "available",
+          "reason": "Both parts are documented for Public Edition 2602: Custom Logic implements behavior extensions for eligible SAP-released BOs, and new RAP-based Custom Business Objects app generates a Fiori elements UI. Rename 'one-click' to 'generated'; authorization and BO scope still apply.",
+          "sources": [
+            "SRC-REL-P4-007",
+            "SRC-REL-P4-008",
+            "SRC-REL-P4-009"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-SIDE-BY-SIDE-RELEASED-APIS",
+      "category": "Extensibility",
+      "feature": "Side-by-side extension consuming released remote APIs (OData, SOAP) of the system",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "partial"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-CC-001",
+        "SRC-REL-002"
+      ],
+      "notes": "ECC offers remote BAPIs/RFC and Gateway OData but no 'released API' contract or clean core levels."
+    },
+    {
+      "id": "REL-CLASSIC-ABAP-CUSTOM-CODE",
+      "category": "Extensibility",
+      "feature": "Classic custom development in Standard ABAP (reports, function modules, SE80/SE38)",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "not_available",
+        "btp_abap": "not_available",
+        "ecc": "available"
+      },
+      "verification": "documentation_verified",
+      "sources": [
+        "SRC-CC-001",
+        "SRC-ARCH-006"
+      ],
+      "notes": "Graded as Levels B-D in S/4HANA on-premise and Private Edition."
+    },
+    {
+      "id": "REL-MODIFICATIONS",
+      "category": "Extensibility",
+      "feature": "Modifications of SAP objects and implicit enhancements (Level D)",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "not_available",
+        "btp_abap": "not_available",
+        "ecc": "available"
+      },
+      "verification": "documentation_verified",
+      "sources": [
+        "SRC-CC-001"
+      ],
+      "notes": "Technically possible on-premise and Private Edition; not clean core."
+    },
+    {
+      "id": "REL-CUSTOM-WRAPPER-C1",
+      "category": "Extensibility",
+      "feature": "Custom wrappers in Standard ABAP released (C1) for own ABAP Cloud code",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "not_available",
+        "btp_abap": "not_available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-CC-001"
+      ],
+      "notes": "Former tier 2 pattern; still recommended in dedicated packages."
+    },
+    {
+      "id": "REL-CLEAN-CORE-ATC-CHECKS",
+      "category": "Governance",
+      "feature": "ATC 'Clean Core' check category (Usage of APIs, Allowed Enhancement Technologies)",
+      "availability": {
+        "s4_2023_op": "partial",
+        "s4_2025_op": "available",
+        "s4_public": "not_applicable",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "documentation_verified",
+      "sources": [
+        "SRC-CC-002"
+      ],
+      "notes": "S/4HANA 2023 via SAP Note 3565942 (referenced in SRC-CC-002). Public Edition enforces ABAP Cloud by compiler, so the classic-code checks do not apply."
+    },
+    {
+      "id": "REL-ATC-VARIANT-CLEAN-CORE-DEV",
+      "category": "Governance",
+      "feature": "Predefined ATC check variant ABAP_CLEAN_CORE_DEVELOPMENT",
+      "availability": {
+        "s4_2023_op": "not_available",
+        "s4_2025_op": "partial",
+        "s4_public": "not_applicable",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "documentation_verified",
+      "sources": [
+        "SRC-CC-002"
+      ],
+      "notes": "Available in the ABAP environment and in S/4HANA 2025 FPS01 and higher (partial: not in 2025 FPS00). 2023: build own variant from ABAP_CLOUD_DEVELOPMENT_DEFAULT plus clean core checks."
+    },
+    {
+      "id": "REL-REMOTE-ATC-FROM-BTP",
+      "category": "Governance",
+      "feature": "Checked system for central ATC on SAP Business AI Platform (formerly BTP) ABAP environment",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "not_applicable",
+        "btp_abap": "available",
+        "ecc": "partial"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-CC-002"
+      ],
+      "notes": "ECC and S/4HANA below 2023 via ABAP_CLEAN_CORE_READINESS variant (readiness, not development governance). BTP column: it is the central check system."
+    },
+    {
+      "id": "REL-CLOUDIFICATION-REPO",
+      "category": "Governance",
+      "feature": "Cloudification Repository classifications (released and classic APIs) used by ATC",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_applicable"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-CC-003",
+        "SRC-REL-002"
+      ],
+      "notes": "Data is release independent on GitHub; consumption depends on ATC check availability."
+    },
+    {
+      "id": "REL-CHANGELOG-SAP-OBJECTS",
+      "category": "Governance",
+      "feature": "Changelog for SAP objects approach for Level C upgrade checks",
+      "availability": {
+        "s4_2023_op": "partial",
+        "s4_2025_op": "unverified",
+        "s4_public": "not_applicable",
+        "btp_abap": "not_available",
+        "ecc": "not_applicable"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-CC-001",
+        "SRC-CC-006",
+        "SRC-CC-021",
+        "SRC-REL-006",
+        "SRC-REL-P4-003"
+      ],
+      "notes": "Local 2023-to-2025 setup has restrictions. Outgoing 2025 checks remain unverified; BTP capability is planned.",
+      "phase4_cell_review": {
+        "s4_2023_op": {
+          "status": "partial",
+          "reason": "SAP documents local 2023 OP/Private setup for the 2023→2025 upgrade path after applying the relevant SAP Note and loading the Simplification Database changelog. Only covered object/deletion scopes, not general incompatibility or a base install guarantee.",
+          "sources": [
+            "SRC-CC-006",
+            "SRC-CC-021"
+          ]
+        },
+        "s4_2025_op": {
+          "status": "unverified",
+          "reason": "SAP 2025 is a documented target when checking 2023→2025, not evidence of a validated outgoing upgrade or FPS-to-FPS path from 2025. SAP-authored setup announcement says 2025 FPS/future scope will follow. Look for a versioned changelog for the originating and target release before upgrading status.",
+          "sources": [
+            "SRC-CC-006"
+          ]
+        },
+        "btp_abap": {
+          "status": "not_available",
+          "reason": "SAP Central ATC on BTP lacks this changelog capability in the setup announcement; SAP roadmap currently plans comparable Level C impact analysis for BTP 2702. Generic central Usage of APIs is not changelog support.",
+          "sources": [
+            "SRC-CC-006",
+            "SRC-REL-006",
+            "SRC-REL-P4-003"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-CDS-DDIC-BASED-VIEWS",
+      "category": "CDS",
+      "feature": "CDS DDIC-based views (DEFINE VIEW with SQL view), obsolete",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "not_available",
+        "btp_abap": "not_available",
+        "ecc": "available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-002"
+      ],
+      "notes": "Still supported in classic ABAP; migration tool to view entities in ADT since 2023. Not allowed in ABAP Cloud."
+    },
+    {
+      "id": "REL-CDS-VIEW-ENTITIES",
+      "category": "CDS",
+      "feature": "CDS view entities (DEFINE VIEW ENTITY)",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-002",
+        "SRC-REL-009"
+      ],
+      "notes": "Not available on NetWeaver 7.50 (ECC EhP8); requires a later ABAP release."
+    },
+    {
+      "id": "REL-CDS-TABLE-ENTITIES",
+      "category": "CDS",
+      "feature": "CDS table entities (database tables as CDS repository objects)",
+      "availability": {
+        "s4_2023_op": "not_available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "documentation_verified",
+      "sources": [
+        "SRC-REL-001",
+        "SRC-REL-006",
+        "SRC-REL-008"
+      ],
+      "notes": "New in ABAP Platform 2025. Public Edition 2608 lists table entities as draft persistence (snippet only)."
+    },
+    {
+      "id": "REL-CDS-TABLE-ENTITY-INDEXES",
+      "category": "CDS",
+      "feature": "CDS entity indexes for table entities (DEFINE INDEX), extended table entity scope",
+      "availability": {
+        "s4_2023_op": "not_available",
+        "s4_2025_op": "not_available",
+        "s4_public": "not_available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "documentation_verified",
+      "sources": [
+        "SRC-REL-003",
+        "SRC-REL-006"
+      ],
+      "notes": "ABAP environment 2611; planned Public Edition 2702 and S/4HANA 2027."
+    },
+    {
+      "id": "REL-CDS-TABLE-ENTITY-EXTENSIBILITY",
+      "category": "CDS",
+      "feature": "Extensibility of CDS table entities (C0 release, table entity extensions)",
+      "availability": {
+        "s4_2023_op": "not_available",
+        "s4_2025_op": "not_available",
+        "s4_public": "not_available",
+        "btp_abap": "not_available",
+        "ecc": "not_available"
+      },
+      "verification": "documentation_verified",
+      "sources": [
+        "SRC-REL-003"
+      ],
+      "notes": "Planned: ABAP environment 2705, Public Edition 2708, S/4HANA 2027."
+    },
+    {
+      "id": "REL-CDS-SIMPLE-ENUM-TYPES",
+      "category": "CDS",
+      "feature": "CDS simple types and CDS enumerated types",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-002",
+        "SRC-REL-009",
+        "SRC-REL-P4-001"
+      ],
+      "notes": "Cloud: simple types from 2302; enumerated types from 2308. Both are covered by the combined row.",
+      "phase4_cell_review": {
+        "s4_public": {
+          "status": "available",
+          "reason": "SAP release table lists Public Edition 2302 for CDS DEFINE TYPE and 2308 for DEFINE TYPE ... ENUM. Both supported from 2308 for this combined row.",
+          "sources": [
+            "SRC-REL-009",
+            "SRC-REL-P4-001"
+          ]
+        },
+        "btp_abap": {
+          "status": "available",
+          "reason": "SAP release table lists BTP ABAP environment 2302 for CDS DEFINE TYPE and 2308 for DEFINE TYPE ... ENUM. Both supported from 2308 for this combined row.",
+          "sources": [
+            "SRC-REL-009",
+            "SRC-REL-P4-001"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-CDS-SCALAR-FUNCTIONS",
+      "category": "CDS",
+      "feature": "CDS scalar functions",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-002",
+        "SRC-REL-009",
+        "SRC-REL-P4-001"
+      ],
+      "notes": "Cloud language feature from 2308. Check implementation and engine scope before use.",
+      "phase4_cell_review": {
+        "s4_public": {
+          "status": "available",
+          "reason": "SAP release table lists Public Edition 2308 for DEFINE SCALAR FUNCTION with parameters and returns. This identifies the language feature, not all engines or function implementation privileges.",
+          "sources": [
+            "SRC-REL-009",
+            "SRC-REL-P4-001"
+          ]
+        },
+        "btp_abap": {
+          "status": "available",
+          "reason": "SAP release table lists BTP ABAP environment 2308 for DEFINE SCALAR FUNCTION with parameters and returns. This identifies the language feature, not all engines or function implementation privileges.",
+          "sources": [
+            "SRC-REL-009",
+            "SRC-REL-P4-001"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-CDS-UPDATABLE-VIEW-ENTITIES",
+      "category": "CDS",
+      "feature": "CDS updatable view entities wrapping tables",
+      "availability": {
+        "s4_2023_op": "not_available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-001",
+        "SRC-REL-002",
+        "SRC-REL-P4-001",
+        "SRC-REL-P4-010"
+      ],
+      "notes": "WRITABLE: ABAP Platform 8.16 and cloud 2502. Not ordinary CDS view-entity write support.",
+      "phase4_cell_review": {
+        "s4_2023_op": {
+          "status": "not_available",
+          "reason": "SAP feature table first lists WRITABLE on ABAP platform 8.16; SAP identifies that platform with both S/4HANA 2025 and Private Edition 2025. 2023's 7.58 support for regular view entities is not evidence for writable ones.",
+          "sources": [
+            "SRC-REL-001",
+            "SRC-REL-002",
+            "SRC-REL-P4-001"
+          ]
+        },
+        "s4_public": {
+          "status": "available",
+          "reason": "SAP release table lists Public Edition 2502 for the WRITABLE addition on CDS view entities; not a way to bypass RAP-owned write semantics.",
+          "sources": [
+            "SRC-REL-P4-001",
+            "SRC-REL-P4-010"
+          ]
+        },
+        "btp_abap": {
+          "status": "available",
+          "reason": "SAP release table lists BTP ABAP environment 2502 for the WRITABLE addition on CDS view entities; not a way to bypass RAP-owned write semantics.",
+          "sources": [
+            "SRC-REL-P4-001",
+            "SRC-REL-P4-010"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-CDS-STATIC-EXTERNAL-ENTITIES",
+      "category": "CDS",
+      "feature": "Static CDS external entities (consumption of external data)",
+      "availability": {
+        "s4_2023_op": "not_available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-001",
+        "SRC-REL-005",
+        "SRC-REL-002",
+        "SRC-REL-P4-001"
+      ],
+      "notes": "Static PROVIDED BY differs from dynamic entities and the later XCO generator.",
+      "phase4_cell_review": {
+        "s4_2023_op": {
+          "status": "not_available",
+          "reason": "Static form PROVIDED BY first listed on ABAP Platform 8.16, corroborated for S/4HANA 2025 and Private Edition 2025. S/4HANA 2023 is ABAP Platform 7.58.",
+          "sources": [
+            "SRC-REL-001",
+            "SRC-REL-002",
+            "SRC-REL-P4-001"
+          ]
+        },
+        "s4_public": {
+          "status": "available",
+          "reason": "Static PROVIDED BY is listed from Public Edition 2508. Base external-entity syntax and dynamic PROVIDED AT RUNTIME have earlier 2408 support; federation and remote communication still depend on the target.",
+          "sources": [
+            "SRC-REL-P4-001"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-CDS-ACCESS-CONTROL",
+      "category": "CDS",
+      "feature": "CDS access control (DCL) for row-level authorization",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-002"
+      ],
+      "notes": "DCL exists on 7.50 for DDIC-based views; features differ by release."
+    },
+    {
+      "id": "REL-CDS-CELL-AUTHORIZATIONS",
+      "category": "CDS",
+      "feature": "CDS cell-based (element-level) authorizations",
+      "availability": {
+        "s4_2023_op": "not_available",
+        "s4_2025_op": "not_available",
+        "s4_public": "not_available",
+        "btp_abap": "not_available",
+        "ecc": "not_available"
+      },
+      "verification": "documentation_verified",
+      "sources": [
+        "SRC-REL-003"
+      ],
+      "notes": "Planned: ABAP environment 2702, Public Edition 2702, S/4HANA 2027."
+    },
+    {
+      "id": "REL-CDS-ANALYTICAL-MODEL",
+      "category": "CDS",
+      "feature": "Analytical CDS models (cubes, dimensions, queries) in ABAP Cloud",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-002"
+      ],
+      "notes": "ECC has classic BW-oriented extraction and analytic views only on later NetWeaver releases."
+    },
+    {
+      "id": "REL-RAP-MANAGED",
+      "category": "RAP",
+      "feature": "RAP managed business objects",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-002"
+      ],
+      "notes": "RAP needs ABAP Platform 1909 or later; not on ECC."
+    },
+    {
+      "id": "REL-RAP-DRAFT",
+      "category": "RAP",
+      "feature": "RAP draft handling",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-002"
+      ]
+    },
+    {
+      "id": "REL-RAP-COLLABORATIVE-DRAFT",
+      "category": "RAP",
+      "feature": "RAP collaborative draft (several users on one draft)",
+      "availability": {
+        "s4_2023_op": "not_available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-001",
+        "SRC-RAP-005",
+        "SRC-REL-P4-002"
+      ],
+      "notes": "Cloud baseline 2508; cross-BO and tenant-specific setup are separate.",
+      "phase4_cell_review": {
+        "s4_public": {
+          "status": "available",
+          "reason": "SAP RAP BDL feature table lists Public Edition 2508 for with collaborative draft; this is the base feature, not all cross-BO refinements or catalog assignments.",
+          "sources": [
+            "SRC-RAP-005",
+            "SRC-REL-P4-002"
+          ]
+        },
+        "btp_abap": {
+          "status": "available",
+          "reason": "SAP RAP BDL feature table lists BTP ABAP environment 2508 for with collaborative draft; this is the base feature, not all cross-BO refinements or catalog assignments.",
+          "sources": [
+            "SRC-RAP-005",
+            "SRC-REL-P4-002"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-RAP-BUSINESS-EVENTS",
+      "category": "RAP",
+      "feature": "RAP business events with local consumption",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-002",
+        "SRC-REL-P4-005",
+        "SRC-REL-P4-006"
+      ],
+      "notes": "Local handlers are documented; support is per event. Remote emission and subscriptions are a separate check.",
+      "phase4_cell_review": {
+        "s4_public": {
+          "status": "available",
+          "reason": "SAP Public Edition 2608.3 release notes explicitly identify SAP RAP BO events enabled for local consumption. Evidence is release-specific for selected events; does not imply all BO events or arbitrary remote publishing.",
+          "sources": [
+            "SRC-REL-P4-005"
+          ]
+        },
+        "btp_abap": {
+          "status": "available",
+          "reason": "SAP Developers tutorial explicitly uses a local handler for a RAP event in a BTP ABAP environment; source does not assert a minimum release and is not independently executed.",
+          "sources": [
+            "SRC-REL-P4-006"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-RAP-SIDE-EFFECTS",
+      "category": "RAP",
+      "feature": "RAP side effects in the behavior definition",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-002",
+        "SRC-REL-005"
+      ],
+      "notes": "Introduced on-premise with 2023."
+    },
+    {
+      "id": "REL-RAP-EVENT-DRIVEN-SIDE-EFFECTS",
+      "category": "RAP",
+      "feature": "Event-driven RAP side effects (asynchronous UI refresh)",
+      "availability": {
+        "s4_2023_op": "not_available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-001",
+        "SRC-REL-P4-002"
+      ],
+      "notes": "Cloud 2502 syntax; test compatible client, service binding and notifications.",
+      "phase4_cell_review": {
+        "s4_public": {
+          "status": "available",
+          "reason": "SAP RAP BDL feature table lists Public Edition 2502 for the event for side effects syntax. Compatible UI, binding and notification setup still need checking.",
+          "sources": [
+            "SRC-REL-P4-002"
+          ]
+        },
+        "btp_abap": {
+          "status": "available",
+          "reason": "SAP RAP BDL feature table lists BTP ABAP environment 2502 for the event for side effects syntax. Compatible UI, binding and notification setup still need checking.",
+          "sources": [
+            "SRC-REL-P4-002"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-RAP-GLOBAL-SIDE-EFFECTS",
+      "category": "RAP",
+      "feature": "RAP global side effects (no source properties)",
+      "availability": {
+        "s4_2023_op": "not_available",
+        "s4_2025_op": "not_available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-005",
+        "SRC-REL-001",
+        "SRC-REL-002",
+        "SRC-REL-P4-002",
+        "SRC-REL-P4-004",
+        "SRC-REL-P4-010"
+      ],
+      "notes": "BTP 2511 and Public 2602; S/4HANA and Private 2027 planned, not delivered for the compared releases.",
+      "phase4_cell_review": {
+        "s4_2023_op": {
+          "status": "not_available",
+          "reason": "Exact global refresh syntax is listed at on-premise ABAP 8.24, and SAP roadmap explicitly places the same capability in S/4HANA and Private Edition 2027. Earlier regular and event-driven side effects do not establish global refresh availability.",
+          "sources": [
+            "SRC-REL-001",
+            "SRC-REL-002",
+            "SRC-REL-P4-002",
+            "SRC-REL-P4-004"
+          ]
+        },
+        "s4_2025_op": {
+          "status": "not_available",
+          "reason": "Exact global refresh syntax is listed at on-premise ABAP 8.24, and SAP roadmap explicitly places the same capability in S/4HANA and Private Edition 2027. Earlier regular and event-driven side effects do not establish global refresh availability.",
+          "sources": [
+            "SRC-REL-001",
+            "SRC-REL-002",
+            "SRC-REL-P4-002",
+            "SRC-REL-P4-004"
+          ]
+        },
+        "s4_public": {
+          "status": "available",
+          "reason": "SAP RAP BDL exact product row lists Public Edition 2602 for executed on global, corroborated by RAP What's New. Distinguish from event-driven refresh and verify supported UI/binding.",
+          "sources": [
+            "SRC-REL-P4-002",
+            "SRC-REL-P4-010"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-RAP-CROSS-BO-TREE",
+      "category": "RAP",
+      "feature": "RAP cross-BO transactional scenarios and tree views",
+      "availability": {
+        "s4_2023_op": "not_available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-001",
+        "SRC-REL-P4-010",
+        "SRC-REL-P4-002"
+      ],
+      "notes": "Cloud treeview and transactional cross-BO capabilities have distinct baselines. See cell evidence.",
+      "phase4_cell_review": {
+        "s4_public": {
+          "status": "available",
+          "reason": "SAP's RAP What's New identifies cross-BO transactional enablement in Public Edition 2508; the RAP BDL table documents editable treeview instance hierarchy as of Public 2502. These are modeled RAP capabilities, not automatic support for each delivered BO.",
+          "sources": [
+            "SRC-REL-001",
+            "SRC-REL-P4-010",
+            "SRC-REL-P4-002"
+          ]
+        },
+        "btp_abap": {
+          "status": "available",
+          "reason": "SAP's RAP What's New identifies transactional cross-BO enablement in ABAP environment 2508; the RAP BDL feature table gives editable treeview instance hierarchy as of ABAP environment 2502. The two capabilities have different baselines.",
+          "sources": [
+            "SRC-REL-001",
+            "SRC-REL-P4-010",
+            "SRC-REL-P4-002"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-RAP-CHANGE-OPERATIONS",
+      "category": "RAP",
+      "feature": "RAP change operations for data records (READ ENTITY ... WITH CHANGES)",
+      "availability": {
+        "s4_2023_op": "not_available",
+        "s4_2025_op": "not_available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-003",
+        "SRC-REL-005",
+        "SRC-REL-008",
+        "SRC-REL-P4-011"
+      ],
+      "notes": "BTP 2511, Public 2602. In-transaction change operations are not CDC/audit history.",
+      "phase4_cell_review": {
+        "s4_public": {
+          "status": "available",
+          "reason": "Public Edition release note APPL-RAP-0009 marks READ ENTITY ... WITH CHANGES GA in 2602. It returns change operations inside the current RAP transaction; this is not CDC or an audit history.",
+          "sources": [
+            "SRC-REL-005",
+            "SRC-REL-008",
+            "SRC-REL-P4-011"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-BGPF",
+      "category": "RAP",
+      "feature": "Background processing framework (bgPF) callable from RAP",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-002",
+        "SRC-REL-P4-012",
+        "SRC-REL-P4-013",
+        "SRC-REL-P4-010"
+      ],
+      "notes": "Public 2608 developer documentation; BTP initial feature 2308. Check monitoring scope separately.",
+      "phase4_cell_review": {
+        "s4_public": {
+          "status": "available",
+          "reason": "The 2608 Public Edition developer-extensibility guide explicitly documents bgPF under RAP transactional control. Exact first Public Edition release and any AIF/monitoring entitlement are not established.",
+          "sources": [
+            "SRC-REL-002",
+            "SRC-REL-P4-012"
+          ]
+        },
+        "btp_abap": {
+          "status": "available",
+          "reason": "SAP Help dates bgPF to BTP ABAP environment 2308 and documents RAP transactional control; the RAP release history identifies 2308 as initial shipment, not a claim of final-feature parity with later releases.",
+          "sources": [
+            "SRC-REL-002",
+            "SRC-REL-P4-013",
+            "SRC-REL-P4-010"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-BOPF-CDS-BASED",
+      "category": "Legacy frameworks",
+      "feature": "CDS-based BOPF business objects (legacy; migrate to RAP)",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "not_available",
+        "btp_abap": "not_available",
+        "ecc": "partial"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-002",
+        "SRC-REL-P4-014",
+        "SRC-REL-P4-015",
+        "SRC-REL-P4-016"
+      ],
+      "notes": "ECC capability depends on NetWeaver support packages and configuration; does not imply a migration wizard.",
+      "phase4_cell_review": {
+        "ecc": {
+          "status": "partial",
+          "reason": "ECC 6.0 EHP8 is based on NetWeaver 7.50. The NetWeaver guide explicitly documents generation of a CDS-based BOPF object and specifies 7.5 SP01+ for the guide, with Gateway setup if exposing OData. Check the exact support package, installed components, and object; this does not imply RAP or an ECC BOPF-to-RAP migration wizard.",
+          "sources": [
+            "SRC-REL-002",
+            "SRC-REL-P4-014",
+            "SRC-REL-P4-015",
+            "SRC-REL-P4-016"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-SEGW-ODATA-V2",
+      "category": "Legacy frameworks",
+      "feature": "SAP Gateway Service Builder (SEGW) OData V2 services",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "not_available",
+        "btp_abap": "not_available",
+        "ecc": "available"
+      },
+      "verification": "partially_verified",
+      "sources": [],
+      "notes": "Classic technique; ABAP Cloud uses RAP business services."
+    },
+    {
+      "id": "REL-RAP-ODATA-V4-FIORI-ELEMENTS",
+      "category": "UI",
+      "feature": "OData V4 services from RAP for SAP Fiori elements",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-002"
+      ]
+    },
+    {
+      "id": "REL-FIORI-ANALYTICAL-TABLE",
+      "category": "UI",
+      "feature": "Fiori analytical table on RAP (read-only)",
+      "availability": {
+        "s4_2023_op": "not_available",
+        "s4_2025_op": "not_available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-005",
+        "SRC-REL-P4-004",
+        "SRC-REL-P4-017",
+        "SRC-REL-P4-010",
+        "SRC-REL-008",
+        "SRC-REL-P4-011"
+      ],
+      "notes": "Read-only RAP/OData V4 capability. Public 2602; BTP 2511; OP/Private 2027 planned.",
+      "phase4_cell_review": {
+        "s4_2023_op": {
+          "status": "not_available",
+          "reason": "SAP's roadmap lists this specific read-only RAP/OData V4 analytical-table capability for an intended S/4HANA and Private Edition 2027 release, not 2023. This does not rule out generic UI5 tables or separate analytical services.",
+          "sources": [
+            "SRC-REL-005",
+            "SRC-REL-P4-004",
+            "SRC-REL-P4-017"
+          ]
+        },
+        "s4_2025_op": {
+          "status": "not_available",
+          "reason": "SAP's roadmap lists the RAP/OData V4 read-only analytical table for planned S/4HANA and Private Edition 2027. No earlier 2025 FPS delivery of this specific capability is evidenced in SAP's product RAP release history; the 2027 plan is not a commitment.",
+          "sources": [
+            "SRC-REL-005",
+            "SRC-REL-P4-004",
+            "SRC-REL-P4-017",
+            "SRC-REL-P4-010"
+          ]
+        },
+        "s4_public": {
+          "status": "available",
+          "reason": "Public Edition release note APPL-RAP-0008 records the read-only RAP analytical table as GA in 2602; SAP Help describes an OData V4 list-report use case. Do not infer editable support or equivalence to generic analytical tables.",
+          "sources": [
+            "SRC-REL-005",
+            "SRC-REL-008",
+            "SRC-REL-P4-011",
+            "SRC-REL-P4-017"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-ADT-ECLIPSE",
+      "category": "Tools",
+      "feature": "ABAP development tools for Eclipse",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-001",
+        "SRC-REL-002"
+      ],
+      "notes": "ECC: older ADT features only; ABAP Cloud tooling not applicable."
+    },
+    {
+      "id": "REL-ADT-VSCODE",
+      "category": "Tools",
+      "feature": "ABAP development tools for VS Code",
+      "availability": {
+        "s4_2023_op": "partial",
+        "s4_2025_op": "partial",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "partial"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-007",
+        "SRC-REL-006",
+        "SRC-REL-P4-018",
+        "SRC-REL-P4-014",
+        "SRC-REL-P4-019"
+      ],
+      "notes": "Backend-family compatibility does not imply feature parity; see per-tool client/backend requirements.",
+      "phase4_cell_review": {
+        "ecc": {
+          "status": "partial",
+          "reason": "SAP's joint ADT backend configuration guide covers NetWeaver 7.5 SP00+, the family underlying ECC EHP8. Basic IDE compatibility is supported; confirm authentication, installed extension, configured services and required object types. Do not infer parity with Eclipse or introduce RAP into ECC.",
+          "sources": [
+            "SRC-REL-007",
+            "SRC-REL-P4-018",
+            "SRC-REL-P4-014",
+            "SRC-REL-P4-019"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-ADT-MCP-SERVER",
+      "category": "Tools",
+      "feature": "ADT MCP server (agent access to ABAP tools) in Eclipse and VS Code",
+      "availability": {
+        "s4_2023_op": "partial",
+        "s4_2025_op": "partial",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "partial"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-006",
+        "SRC-REL-007",
+        "SRC-AI-001",
+        "SRC-REL-P4-014",
+        "SRC-REL-P4-020",
+        "SRC-REL-P4-021"
+      ],
+      "notes": "Client-bundled server; tool compatibility, authentication and licensing differ from backend connectivity.",
+      "phase4_cell_review": {
+        "ecc": {
+          "status": "partial",
+          "reason": "The SAP-authored MCP update documents an ADT server compatibility floor of NetWeaver 7.31 SP04, covering the NetWeaver 7.50 family used by ECC EHP8. This is compatibility of the client-bundled MCP path only, not a promise of individual tool/backend endpoints, role access, supported agent setup or SAP Joule entitlement.",
+          "sources": [
+            "SRC-REL-006",
+            "SRC-REL-007",
+            "SRC-AI-001",
+            "SRC-REL-P4-014",
+            "SRC-REL-P4-020",
+            "SRC-REL-P4-021"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-JOULE-FOR-DEVELOPERS-ABAP-AI",
+      "category": "AI",
+      "feature": "Joule for Developers, ABAP AI capabilities (incl. agentic tools, AI Units)",
+      "availability": {
+        "s4_2023_op": "partial",
+        "s4_2025_op": "partial",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "documentation_verified",
+      "sources": [
+        "SRC-AI-001",
+        "SRC-AI-002"
+      ],
+      "notes": "Private Edition 2021-2025 available; on-premise 2021-2025 subject to special RISE with SAP contract conditions."
+    },
+    {
+      "id": "REL-ABAP-AI-SDK",
+      "category": "AI",
+      "feature": "ABAP AI SDK (powered by ISLM) for custom AI features",
+      "availability": {
+        "s4_2023_op": "partial",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "documentation_verified",
+      "sources": [
+        "SRC-AI-002",
+        "SRC-REL-001"
+      ],
+      "notes": "Private Edition 2025 and on-premise; earlier releases (2021+) via transport-based correction instructions (SAP Note 3513374 as referenced)."
+    },
+    {
+      "id": "REL-CUSTOM-CODE-MIGRATION-APP",
+      "category": "Tools",
+      "feature": "Custom Code Migration app with Cloudification Repository data",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "not_applicable",
+        "btp_abap": "partial",
+        "ecc": "not_applicable"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-002",
+        "SRC-AI-002"
+      ],
+      "notes": "ABAP environment 2608 variant for Private Edition (RISE) customers only."
+    },
+    {
+      "id": "REL-ABAPGIT",
+      "category": "Tools",
+      "feature": "abapGit (open-source Git client for ABAP)",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "not_available",
+        "btp_abap": "available",
+        "ecc": "available"
+      },
+      "verification": "requires_verification",
+      "sources": [],
+      "notes": "Community tool on-premise (not SAP-supported); in the ABAP environment via ADT plug-in. Public Edition not supported to our knowledge."
+    },
+    {
+      "id": "REL-GCTS",
+      "category": "Tools",
+      "feature": "git-enabled Change and Transport System (gCTS)",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "not_available",
+        "btp_abap": "partial",
+        "ecc": "not_available"
+      },
+      "verification": "requires_verification",
+      "sources": [
+        "SRC-REL-010"
+      ],
+      "notes": "Introduced with S/4HANA 1909. ABAP environment uses Git-based software component management rather than gCTS as such."
+    },
+    {
+      "id": "REL-HANA-ONLY",
+      "category": "Platform",
+      "feature": "Runs only on SAP HANA database",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "documentation_verified",
+      "sources": [
+        "SRC-REL-001",
+        "SRC-REL-002",
+        "SRC-ARCH-002"
+      ],
+      "notes": "ECC supports third-party databases until end of 2030 under SAP maintenance."
+    },
+    {
+      "id": "REL-SAP-GUI-DEVELOPMENT",
+      "category": "Tools",
+      "feature": "SAP GUI based development (SE80, SE38, SE11, SE19)",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "not_available",
+        "btp_abap": "not_available",
+        "ecc": "available"
+      },
+      "verification": "documentation_verified",
+      "sources": [
+        "SRC-ARCH-006",
+        "SRC-CC-001"
+      ]
+    },
+    {
+      "id": "REL-TYPED-LITERALS",
+      "category": "ABAP language",
+      "feature": "Typed literals (e.g. string`...`, d`...`)",
+      "availability": {
+        "s4_2023_op": "not_available",
+        "s4_2025_op": "not_available",
+        "s4_public": "not_available",
+        "btp_abap": "unverified",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-003",
+        "SRC-REL-006",
+        "SRC-REL-P4-022"
+      ],
+      "notes": "General ABAP only; SQL/CDS typed literals do not prove shipment in BTP 2611.",
+      "phase4_cell_review": {
+        "btp_abap": {
+          "status": "unverified",
+          "reason": "The implementation roadmap names ABAP environment 2611 as planned for typed literals in general ABAP. The 2611 release announcement did not corroborate shipment and the current glossary still distinguishes general ABAP from SQL/CDS literals. Seek a versioned shipped keyword change note or syntax-test the exact tenant; never substitute existing SQL/CDS typed literals for this row.",
+          "sources": [
+            "SRC-REL-003",
+            "SRC-REL-006",
+            "SRC-REL-P4-022"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-BOOLEAN-TYPE-B",
+      "category": "ABAP language",
+      "feature": "Native ABAP boolean data type B",
+      "availability": {
+        "s4_2023_op": "not_available",
+        "s4_2025_op": "not_available",
+        "s4_public": "not_available",
+        "btp_abap": "not_available",
+        "ecc": "not_available"
+      },
+      "verification": "documentation_verified",
+      "sources": [
+        "SRC-REL-003"
+      ],
+      "notes": "Planned ABAP environment and Public Edition 2702, S/4HANA 2027."
+    },
+    {
+      "id": "REL-EVENT-MESH-INTEGRATION",
+      "category": "Integration",
+      "feature": "Business event enablement with SAP event broker (Event Mesh / Integration Suite)",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "partial"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-001",
+        "SRC-REL-002",
+        "SRC-REL-P4-023"
+      ],
+      "notes": "ECC is via the applicable event add-on and supported broker; not native S/4 event enablement.",
+      "phase4_cell_review": {
+        "ecc": {
+          "status": "partial",
+          "reason": "SAP documents separately installed Event Add-On for ERP publishing ECC events to SAP Integration Suite, advanced event mesh. Confirm compatible installed add-on/support package, broker plan and supported triggers. This is not native S/4HANA Enterprise Event Enablement or proof that all Event Mesh variants are interchangeable.",
+          "sources": [
+            "SRC-REL-001",
+            "SRC-REL-002",
+            "SRC-REL-P4-023"
+          ]
+        }
+      }
+    },
+    {
+      "id": "REL-COMM-ARRANGEMENTS",
+      "category": "Integration",
+      "feature": "Communication scenarios and arrangements for ABAP Cloud outbound and inbound",
+      "availability": {
+        "s4_2023_op": "available",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "available",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-001"
+      ],
+      "notes": "2025 adds communication targets within arrangements."
+    },
+    {
+      "id": "REL-OAUTH-PKCE-TLS13",
+      "category": "Security",
+      "feature": "OAuth authorization code with PKCE and TLS 1.3 support in AS ABAP",
+      "availability": {
+        "s4_2023_op": "partial",
+        "s4_2025_op": "available",
+        "s4_public": "available",
+        "btp_abap": "partial",
+        "ecc": "not_available"
+      },
+      "verification": "partially_verified",
+      "sources": [
+        "SRC-REL-001",
+        "SRC-REL-P4-024",
+        "SRC-REL-P4-025",
+        "SRC-REL-P4-010",
+        "SRC-REL-008",
+        "SRC-REL-P4-011",
+        "SRC-REL-P4-026",
+        "SRC-REL-P4-027",
+        "SRC-REL-P4-028"
+      ],
+      "notes": "Compound row. PKCE roles and TLS protocol/transport scope differ; see individual cells.",
+      "phase4_cell_review": {
+        "s4_2023_op": {
+          "status": "partial",
+          "reason": "SAP documents PKCE in 2023 FPS02 HTTP-client SSO and 2023 outbound type-G SM59 HTTP TLS 1.3 activation. These narrower use cases do not establish every PKCE role or TLS transport, kernel level or patch. The 2025 broader outbound protocol release is separate.",
+          "sources": [
+            "SRC-REL-001",
+            "SRC-REL-P4-024",
+            "SRC-REL-P4-025",
+            "SRC-REL-P4-010"
+          ]
+        },
+        "s4_public": {
+          "status": "available",
+          "reason": "Public Edition 2602 documentation explicitly shows public OAuth-client PKCE for supported inbound communication scenarios; 2502 What's New records TLS 1.3 for outbound HTTP, WebSocket RFC and SMTP. These are separately scoped capabilities, not a universal end-to-end configuration or earliest PKCE baseline.",
+          "sources": [
+            "SRC-REL-001",
+            "SRC-REL-008",
+            "SRC-REL-P4-011",
+            "SRC-REL-P4-026"
+          ]
+        },
+        "btp_abap": {
+          "status": "partial",
+          "reason": "SAP's ABAP environment 2411 announcement confirms TLS 1.3 for outbound HTTP, WebSocket RFC and SMTP. BTP ABAP's inbound guide confirms OAuth by communication scenario, but not the grant-specific PKCE scope and delivery boundary; do not substitute generic BTP Destination or Cloud Foundry documentation.",
+          "sources": [
+            "SRC-REL-001",
+            "SRC-REL-P4-027",
+            "SRC-REL-P4-028"
+          ]
+        }
+      }
+    }
+  ]
+}

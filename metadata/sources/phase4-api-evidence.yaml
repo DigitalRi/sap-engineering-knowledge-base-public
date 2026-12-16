@@ -1,0 +1,217 @@
+- id: SRC-API-P4-001
+  title: Public Edition latest
+  url: https://github.com/SAP/abap-atc-cr-cv-s4hc/blob/b59b7b986098db4d7fb385f90ad4a0fca18dfe7d/src/objectReleaseInfoLatest.json
+  publisher: SAP (Cloudification Repository)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: Downloaded the pinned data and parsed the rows for the identifiers in the Phase 4 audit; publication
+    date is the Git commit date, not backend or entitlement proof.
+- id: SRC-API-P4-002
+  title: Private/on-premise 2023 FPS03
+  url: https://github.com/SAP/abap-atc-cr-cv-s4hc/blob/b59b7b986098db4d7fb385f90ad4a0fca18dfe7d/src/objectReleaseInfo_PCE2023_3.json
+  publisher: SAP (Cloudification Repository)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: Downloaded the pinned data and parsed the rows for the identifiers in the Phase 4 audit; publication
+    date is the Git commit date, not backend or entitlement proof.
+- id: SRC-API-P4-003
+  title: Private/on-premise 2025 FPS02
+  url: https://github.com/SAP/abap-atc-cr-cv-s4hc/blob/b59b7b986098db4d7fb385f90ad4a0fca18dfe7d/src/objectReleaseInfo_PCE2025_2.json
+  publisher: SAP (Cloudification Repository)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: Downloaded the pinned data and parsed the rows for the identifiers in the Phase 4 audit; publication
+    date is the Git commit date, not backend or entitlement proof.
+- id: SRC-API-P4-004
+  title: ABAP environment latest
+  url: https://github.com/SAP/abap-atc-cr-cv-s4hc/blob/b59b7b986098db4d7fb385f90ad4a0fca18dfe7d/src/objectReleaseInfo_BTPLatest.json
+  publisher: SAP (Cloudification Repository)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: Downloaded the pinned data and parsed the rows for the identifiers in the Phase 4 audit; publication
+    date is the Git commit date, not backend or entitlement proof.
+- id: SRC-API-P4-005
+  title: Classic API classification
+  url: https://github.com/SAP/abap-atc-cr-cv-s4hc/blob/b59b7b986098db4d7fb385f90ad4a0fca18dfe7d/src/objectClassifications_SAP.json
+  publisher: SAP (Cloudification Repository)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: Downloaded the pinned data and parsed the rows for the identifiers in the Phase 4 audit; publication
+    date is the Git commit date, not backend or entitlement proof.
+- id: SRC-API-P4-006
+  title: 'Modern ABAP: macros'
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/ABENMACROS_GUIDL.html
+  publisher: SAP Help Portal
+  source_type: abap_keyword_doc
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+- id: SRC-API-P4-007
+  title: Obsolete ABAP language elements
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/abap-obsolete-language-elements
+  publisher: SAP Help Portal
+  source_type: abap_keyword_doc
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+- id: SRC-API-P4-008
+  title: ABAP EXPORT data cluster
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/ABAPEXPORT_DATA_CLUSTER.html
+  publisher: SAP Help Portal
+  source_type: abap_keyword_doc
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+- id: SRC-API-P4-009
+  title: Generating OData Service With Auto-Exposure
+  url: https://help.sap.com/docs/ABAP_PLATFORM_NEW/cc0c305d2fab47bd808adcad3ca7ee9d/30c8170900b6433e9d21a6a94373a148.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+- id: SRC-API-P4-010
+  title: Generating a Business Configuration Maintenance Object
+  url: https://help.sap.com/docs/SAP_S4HANA_CLOUD/6aa39f1ac05441e5a23f484f31e477e7/047e01c3bcdd4303a60b61364bd5b31d.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+- id: SRC-API-P4-011
+  title: Currency Conversion
+  url: https://help.sap.com/docs/btp/sap-business-technology-platform/currency-conversion?locale=en-US
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+- id: SRC-API-P4-012
+  title: ABAP environment XCO Time Library
+  url: https://help.sap.com/docs/sap-btp-abap-environment/abap-environment/time-library?locale=en-US
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+- id: SRC-API-P4-013
+  title: How Does Output Control Work?
+  url: https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/8308e6d301d54584a33cd04a9861bc52/05e1f995c35e4716b99ce6d8a04d1473.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+- id: SRC-API-P4-014
+  title: Business Transaction Events
+  url: https://help.sap.com/docs/SAP_ERP/7d1c8b8d3cdb420498de0e83a4d8c0aa/9601c5536a51204be10000000a174cb4.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+- id: SRC-API-P4-015
+  title: Append Structures
+  url: https://help.sap.com/docs/ABAP_PLATFORM_NEW/c238d694b825421f940829321ffa326a/8a6ce9cf5b6e4c3d94adba3dfa1e298a.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+- id: SRC-API-P4-016
+  title: BAdIs for Purchasing
+  url: https://help.sap.com/docs/SUPPORT_CONTENT/spmm/3362167798.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+- id: SRC-API-P4-017
+  title: S/4HANA 1909 Simplification List
+  url: https://help.sap.com/doc/ea2ced59a5d24f6989a7c7ee86cddb5b/1909.002/en-US/SIMPL_OP1909_LATEST.pdf#page=83
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+- id: SRC-API-P4-018
+  title: Authorization Objects S_TCODE and P_TCODE
+  url: https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/c6c3ffd90792427a9fee1a19df5b0925/d1cf702a575146e6b5eefc44c5962d00.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+- id: SRC-API-P4-019
+  title: ABAP FIND pattern and regular expressions
+  url: https://help.sap.com/docs/ABAP_Cloud/abap-cloud-docs_abap-keyword-documentation_abap-for-cloud-development/ABAPFIND_PATTERN.html
+  publisher: SAP Help Portal
+  source_type: abap_keyword_doc
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+- id: SRC-API-P4-020
+  title: Flexible Workflow in Sourcing and Procurement
+  url: https://help.sap.com/docs/SAP_S4HANA_CLOUD/0e602d466b99490187fcbb30d1dc897c/10e7e36908184328aab7d5007d9ecb13.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+- id: SRC-API-P4-021
+  title: S/4HANA 2023 Purchase Order Item CDS view
+  url: https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/ee6ff9b281d8448f96b4fe6c89f2bdc8/33192c1211354eed9e40fac66e55fcc1.html?locale=en-US&state=PRODUCTION&version=2023.latest
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+- id: SRC-API-P4-022
+  title: S/4HANA and Private Edition Purchase Order OData V4 2025 change
+  url: https://help.sap.com/docs/PRODUCTS/f5d3e1005efd4e86acf9a65abf428082/909fcc49003842c8bfff73417e00448c.html?locale=en-US&version=2025.000
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+- id: SRC-API-P4-023
+  title: SAP ABAP syntax overview
+  url: https://help.sap.com/docs/SUPPORT_CONTENT/abapfaq/3353526147.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only

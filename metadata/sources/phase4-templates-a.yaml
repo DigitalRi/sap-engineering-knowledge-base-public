@@ -1,0 +1,11 @@
+- id: SRC-P4-TMPL-001
+  title: Get Support Application
+  url: https://support.sap.com/content/s4m/help/support/cases/create.html
+  publisher: SAP Support
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: Public SAP for Me guidance on case descriptions, environment, reproduction, business impact, contacts and attachments.
+  used_by: [SAP-TMPL-SAP-INCIDENT-001]

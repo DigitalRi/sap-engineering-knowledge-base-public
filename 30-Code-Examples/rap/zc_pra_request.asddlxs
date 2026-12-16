@@ -1,0 +1,79 @@
+/* -----------------------------------------------------------------------------
+ * ZC_PRA_REQUEST - metadata extension with UI annotations (Fiori elements)
+ * -----------------------------------------------------------------------------
+ * SAP product            : SAP S/4HANA (on-premise, Private Cloud) or SAP BTP ABAP environment
+ * Target release         : S/4HANA 2023 or higher; BTP ABAP environment
+ * ABAP language version  : ABAP for Cloud Development
+ * Deployment model       : S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, BTP_ABAP_ENVIRONMENT
+ * Required objects       : ZC_PRA_Request (with @Metadata.allowExtensions: true)
+ * Required released APIs : none
+ * Clean Core             : Level A
+ * Known limitations      : The item metadata extension (ZC_PRA_ITEM) is not shown.
+ *                          Annotation names follow common SAP usage; check them against
+ *                          the UI annotation reference of your release.
+ * Verification           : Illustrative or pseudocode - not activated in any SAP system.
+ * Used by                : 06-RAP/08-odata-v4-and-fiori-elements.md
+ * ---------------------------------------------------------------------------*/
+@Metadata.layer: #CUSTOMER
+@UI: {
+  headerInfo: {
+    typeName: 'Requisition',
+    typeNamePlural: 'Requisitions',
+    title: { type: #STANDARD, value: 'RequestID' },
+    description: { type: #STANDARD, value: 'Description' }
+  },
+  presentationVariant: [ { sortOrder: [ { by: 'RequestID', direction: #DESC } ] } ]
+}
+annotate entity ZC_PRA_Request with
+{
+  @UI.facet: [
+    { id: 'General', purpose: #STANDARD, type: #IDENTIFICATION_REFERENCE,
+      label: 'General Information', position: 10 },
+    { id: 'Items',   purpose: #STANDARD, type: #LINEITEM_REFERENCE,
+      label: 'Items', position: 20, targetElement: '_Item' } ]
+
+  @UI.hidden: true
+  RequestUUID;
+
+  @UI: { lineItem:       [ { position: 10, importance: #HIGH } ],
+         identification: [ { position: 10 } ],
+         selectionField: [ { position: 10 } ] }
+  RequestID;
+
+  @UI: { lineItem:       [ { position: 20 } ],
+         identification: [ { position: 20 } ] }
+  Description;
+
+  @UI: { lineItem:       [ { position: 30 } ],
+         identification: [ { position: 30 } ],
+         selectionField: [ { position: 20 } ] }
+  CompanyCode;
+
+  @UI: { lineItem:       [ { position: 40 } ],
+         identification: [ { position: 40 } ] }
+  TotalAmount;
+
+  @UI: { lineItem:       [ { position: 50, importance: #HIGH },
+                           { type: #FOR_ACTION, dataAction: 'submit',  label: 'Submit' },
+                           { type: #FOR_ACTION, dataAction: 'approve', label: 'Approve' },
+                           { type: #FOR_ACTION, dataAction: 'reject',  label: 'Reject' } ],
+         identification: [ { position: 50 },
+                           { type: #FOR_ACTION, dataAction: 'submit',  label: 'Submit' },
+                           { type: #FOR_ACTION, dataAction: 'approve', label: 'Approve' },
+                           { type: #FOR_ACTION, dataAction: 'reject',  label: 'Reject' },
+                           { type: #FOR_ACTION, dataAction: 'copyRequest', label: 'Copy' } ],
+         selectionField: [ { position: 30 } ] }
+  OverallStatus;
+
+  @UI: { identification: [ { position: 60 } ] }
+  Approver;
+
+  @UI: { identification: [ { position: 70 } ] }
+  ApprovalComment;
+
+  @UI.hidden: true
+  LocalLastChangedAt;
+
+  @UI.hidden: true
+  LastChangedAt;
+}

@@ -1,0 +1,558 @@
+{
+  "version": "0.1.0",
+  "last_updated": "2026-12-16",
+  "scoring": {
+    "criteria": [
+      {
+        "key": "market_demand",
+        "label": "Current market demand",
+        "weight": 0.14,
+        "direction": "higher_is_better"
+      },
+      {
+        "key": "future_relevance",
+        "label": "Expected future relevance",
+        "weight": 0.12,
+        "direction": "higher_is_better"
+      },
+      {
+        "key": "salary_potential",
+        "label": "Salary potential",
+        "weight": 0.09,
+        "direction": "higher_is_better"
+      },
+      {
+        "key": "experience_relevance",
+        "label": "Relevance to existing experience",
+        "weight": 0.07,
+        "direction": "higher_is_better"
+      },
+      {
+        "key": "sap_strategic_alignment",
+        "label": "SAP strategic alignment",
+        "weight": 0.11,
+        "direction": "higher_is_better"
+      },
+      {
+        "key": "clean_core_relevance",
+        "label": "Clean Core relevance",
+        "weight": 0.1,
+        "direction": "higher_is_better"
+      },
+      {
+        "key": "transferability",
+        "label": "Transferability across projects",
+        "weight": 0.07,
+        "direction": "higher_is_better"
+      },
+      {
+        "key": "learning_effort",
+        "label": "Learning effort (10 = least effort)",
+        "weight": 0.06,
+        "direction": "higher_is_better"
+      },
+      {
+        "key": "practical_accessibility",
+        "label": "Practical accessibility (10 = easy to practise without an employer system)",
+        "weight": 0.05,
+        "direction": "higher_is_better"
+      },
+      {
+        "key": "career_advancement",
+        "label": "Career advancement potential",
+        "weight": 0.1,
+        "direction": "higher_is_better"
+      },
+      {
+        "key": "automation_exposure",
+        "label": "Exposure to automation (10 = least exposed)",
+        "weight": 0.04,
+        "direction": "higher_is_better"
+      },
+      {
+        "key": "ai_benefit",
+        "label": "Potential to benefit from AI",
+        "weight": 0.05,
+        "direction": "higher_is_better"
+      }
+    ],
+    "formula": "weighted_score = sum(score_i * weight_i) over the 12 criteria; scores 1-10, weights sum to 1.0. Inverse criteria (learning effort, automation exposure) are scored so that 10 is always favourable. Bands: >=8.0 P0, 7.0-7.9 P1, 6.0-6.9 P2, 5.0-5.9 P3, 4.0-4.9 P4, <4.0 P5; Legacy and Avoid are assigned by judgment and override the band. Phase 3 seed values are editorial judgment for an experienced ABAP developer, not job-market measurements; demand, salary and automation-exposure stay neutral (5) until evidence is added. Personal competency 0-5 is recorded separately."
+  },
+  "skills": [
+    {
+      "id": "SKILL-LANDSCAPE",
+      "name": "SAP landscapes and release boundaries",
+      "domain": "ARCH",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 9,
+        "salary_potential": 5,
+        "experience_relevance": 9,
+        "sap_strategic_alignment": 9,
+        "clean_core_relevance": 8,
+        "transferability": 8,
+        "learning_effort": 9,
+        "practical_accessibility": 9,
+        "career_advancement": 7,
+        "automation_exposure": 5,
+        "ai_benefit": 9
+      },
+      "weighted_score": 7.55,
+      "priority": "P1",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-ARCH-DEPLOYMENT-001"
+      ]
+    },
+    {
+      "id": "SKILL-ABAP",
+      "name": "Modern ABAP and SQL",
+      "domain": "ABAP",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 9,
+        "salary_potential": 5,
+        "experience_relevance": 10,
+        "sap_strategic_alignment": 9,
+        "clean_core_relevance": 8,
+        "transferability": 10,
+        "learning_effort": 7,
+        "practical_accessibility": 8,
+        "career_advancement": 8,
+        "automation_exposure": 5,
+        "ai_benefit": 9
+      },
+      "weighted_score": 7.69,
+      "priority": "P1",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-ABAP-SYNTAX-001"
+      ]
+    },
+    {
+      "id": "SKILL-CLEAN-CORE",
+      "name": "Clean Core decisions and ATC",
+      "domain": "CC",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 10,
+        "salary_potential": 5,
+        "experience_relevance": 10,
+        "sap_strategic_alignment": 10,
+        "clean_core_relevance": 10,
+        "transferability": 9,
+        "learning_effort": 8,
+        "practical_accessibility": 8,
+        "career_advancement": 8,
+        "automation_exposure": 5,
+        "ai_benefit": 9
+      },
+      "weighted_score": 8.11,
+      "priority": "P0",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-CC-LEVELS-001"
+      ]
+    },
+    {
+      "id": "SKILL-ABAP-CLOUD",
+      "name": "ABAP Cloud and released APIs",
+      "domain": "CLOUD",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 10,
+        "salary_potential": 5,
+        "experience_relevance": 10,
+        "sap_strategic_alignment": 10,
+        "clean_core_relevance": 10,
+        "transferability": 9,
+        "learning_effort": 7,
+        "practical_accessibility": 7,
+        "career_advancement": 8,
+        "automation_exposure": 5,
+        "ai_benefit": 9
+      },
+      "weighted_score": 8.0,
+      "priority": "P0",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-CLOUD-RELEASED-APIS-001"
+      ]
+    },
+    {
+      "id": "SKILL-CDS",
+      "name": "CDS modeling and access",
+      "domain": "CDS",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 9,
+        "salary_potential": 5,
+        "experience_relevance": 10,
+        "sap_strategic_alignment": 9,
+        "clean_core_relevance": 9,
+        "transferability": 9,
+        "learning_effort": 7,
+        "practical_accessibility": 7,
+        "career_advancement": 8,
+        "automation_exposure": 5,
+        "ai_benefit": 8
+      },
+      "weighted_score": 7.62,
+      "priority": "P1",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-CDS-VIEW-ENTITIES-001"
+      ]
+    },
+    {
+      "id": "SKILL-RAP",
+      "name": "RAP and service lifecycle",
+      "domain": "RAP",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 10,
+        "salary_potential": 5,
+        "experience_relevance": 10,
+        "sap_strategic_alignment": 10,
+        "clean_core_relevance": 9,
+        "transferability": 8,
+        "learning_effort": 5,
+        "practical_accessibility": 6,
+        "career_advancement": 8,
+        "automation_exposure": 5,
+        "ai_benefit": 8
+      },
+      "weighted_score": 7.61,
+      "priority": "P1",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-RAP-MANAGED-001"
+      ]
+    },
+    {
+      "id": "SKILL-HANA",
+      "name": "HANA and ABAP performance",
+      "domain": "HANA",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 9,
+        "salary_potential": 5,
+        "experience_relevance": 9,
+        "sap_strategic_alignment": 8,
+        "clean_core_relevance": 8,
+        "transferability": 9,
+        "learning_effort": 6,
+        "practical_accessibility": 6,
+        "career_advancement": 8,
+        "automation_exposure": 5,
+        "ai_benefit": 7
+      },
+      "weighted_score": 7.18,
+      "priority": "P1",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-HANA-SQL-ANALYSIS-001"
+      ]
+    },
+    {
+      "id": "SKILL-BTP",
+      "name": "BTP platform operations",
+      "domain": "BTP",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 9,
+        "salary_potential": 5,
+        "experience_relevance": 8,
+        "sap_strategic_alignment": 10,
+        "clean_core_relevance": 8,
+        "transferability": 8,
+        "learning_effort": 6,
+        "practical_accessibility": 7,
+        "career_advancement": 8,
+        "automation_exposure": 5,
+        "ai_benefit": 7
+      },
+      "weighted_score": 7.31,
+      "priority": "P1",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-BTP-RUNTIMES-001"
+      ]
+    },
+    {
+      "id": "SKILL-CAP",
+      "name": "CAP and Fiori app delivery",
+      "domain": "CAP",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 9,
+        "salary_potential": 5,
+        "experience_relevance": 7,
+        "sap_strategic_alignment": 9,
+        "clean_core_relevance": 8,
+        "transferability": 8,
+        "learning_effort": 7,
+        "practical_accessibility": 9,
+        "career_advancement": 8,
+        "automation_exposure": 5,
+        "ai_benefit": 8
+      },
+      "weighted_score": 7.34,
+      "priority": "P1",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-CAP-OVERVIEW-001"
+      ]
+    },
+    {
+      "id": "SKILL-INTEGRATION",
+      "name": "Integration and recovery",
+      "domain": "INT",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 9,
+        "salary_potential": 5,
+        "experience_relevance": 9,
+        "sap_strategic_alignment": 9,
+        "clean_core_relevance": 9,
+        "transferability": 9,
+        "learning_effort": 6,
+        "practical_accessibility": 8,
+        "career_advancement": 8,
+        "automation_exposure": 5,
+        "ai_benefit": 8
+      },
+      "weighted_score": 7.54,
+      "priority": "P1",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-INT-OVERVIEW-001"
+      ]
+    },
+    {
+      "id": "SKILL-DATA",
+      "name": "Data and analytics",
+      "domain": "DATA",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 9,
+        "salary_potential": 5,
+        "experience_relevance": 7,
+        "sap_strategic_alignment": 9,
+        "clean_core_relevance": 7,
+        "transferability": 8,
+        "learning_effort": 6,
+        "practical_accessibility": 7,
+        "career_advancement": 8,
+        "automation_exposure": 5,
+        "ai_benefit": 7
+      },
+      "weighted_score": 7.03,
+      "priority": "P1",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-DATA-BDC-001"
+      ]
+    },
+    {
+      "id": "SKILL-INDUSTRY",
+      "name": "IBP, Retail and Fashion",
+      "domain": "RETAIL",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 8,
+        "salary_potential": 5,
+        "experience_relevance": 8,
+        "sap_strategic_alignment": 7,
+        "clean_core_relevance": 7,
+        "transferability": 6,
+        "learning_effort": 5,
+        "practical_accessibility": 5,
+        "career_advancement": 8,
+        "automation_exposure": 5,
+        "ai_benefit": 7
+      },
+      "weighted_score": 6.46,
+      "priority": "P2",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-RETAIL-ARTICLE-001"
+      ]
+    },
+    {
+      "id": "SKILL-ENHANCEMENTS",
+      "name": "Enhancements and debugging",
+      "domain": "ENH",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 7,
+        "salary_potential": 5,
+        "experience_relevance": 10,
+        "sap_strategic_alignment": 7,
+        "clean_core_relevance": 9,
+        "transferability": 8,
+        "learning_effort": 6,
+        "practical_accessibility": 7,
+        "career_advancement": 8,
+        "automation_exposure": 5,
+        "ai_benefit": 7
+      },
+      "weighted_score": 6.98,
+      "priority": "P2",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-ENH-CATALOGUE-001"
+      ]
+    },
+    {
+      "id": "SKILL-ENGINEERING",
+      "name": "Testing and software design",
+      "domain": "SWE",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 10,
+        "salary_potential": 5,
+        "experience_relevance": 10,
+        "sap_strategic_alignment": 9,
+        "clean_core_relevance": 9,
+        "transferability": 10,
+        "learning_effort": 8,
+        "practical_accessibility": 10,
+        "career_advancement": 9,
+        "automation_exposure": 5,
+        "ai_benefit": 9
+      },
+      "weighted_score": 8.17,
+      "priority": "P0",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-SWE-TEST-001"
+      ]
+    },
+    {
+      "id": "SKILL-DEVOPS",
+      "name": "Transports and release engineering",
+      "domain": "DEVOPS",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 9,
+        "salary_potential": 5,
+        "experience_relevance": 9,
+        "sap_strategic_alignment": 9,
+        "clean_core_relevance": 9,
+        "transferability": 9,
+        "learning_effort": 6,
+        "practical_accessibility": 7,
+        "career_advancement": 8,
+        "automation_exposure": 5,
+        "ai_benefit": 7
+      },
+      "weighted_score": 7.44,
+      "priority": "P1",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-DEVOPS-TRANSPORT-001"
+      ]
+    },
+    {
+      "id": "SKILL-SECURITY",
+      "name": "Authorization and secure design",
+      "domain": "SEC",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 10,
+        "salary_potential": 5,
+        "experience_relevance": 10,
+        "sap_strategic_alignment": 9,
+        "clean_core_relevance": 10,
+        "transferability": 10,
+        "learning_effort": 6,
+        "practical_accessibility": 8,
+        "career_advancement": 9,
+        "automation_exposure": 5,
+        "ai_benefit": 7
+      },
+      "weighted_score": 7.95,
+      "priority": "P1",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-SEC-AUTH-001"
+      ]
+    },
+    {
+      "id": "SKILL-MIGRATION",
+      "name": "Legacy migration and modernization",
+      "domain": "MIG",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 9,
+        "salary_potential": 5,
+        "experience_relevance": 10,
+        "sap_strategic_alignment": 9,
+        "clean_core_relevance": 10,
+        "transferability": 8,
+        "learning_effort": 5,
+        "practical_accessibility": 7,
+        "career_advancement": 8,
+        "automation_exposure": 5,
+        "ai_benefit": 8
+      },
+      "weighted_score": 7.53,
+      "priority": "P1",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-MIG-CUSTOM-CODE-001"
+      ]
+    },
+    {
+      "id": "SKILL-AI",
+      "name": "Evidence-based AI engineering",
+      "domain": "AI",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 9,
+        "salary_potential": 5,
+        "experience_relevance": 8,
+        "sap_strategic_alignment": 8,
+        "clean_core_relevance": 8,
+        "transferability": 8,
+        "learning_effort": 7,
+        "practical_accessibility": 9,
+        "career_advancement": 7,
+        "automation_exposure": 5,
+        "ai_benefit": 10
+      },
+      "weighted_score": 7.3,
+      "priority": "P1",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-AI-MCP-001"
+      ]
+    },
+    {
+      "id": "SKILL-ARCHITECTURE",
+      "name": "Solution and enterprise architecture",
+      "domain": "EA",
+      "scores": {
+        "market_demand": 5,
+        "future_relevance": 10,
+        "salary_potential": 5,
+        "experience_relevance": 8,
+        "sap_strategic_alignment": 9,
+        "clean_core_relevance": 9,
+        "transferability": 10,
+        "learning_effort": 5,
+        "practical_accessibility": 8,
+        "career_advancement": 9,
+        "automation_exposure": 5,
+        "ai_benefit": 8
+      },
+      "weighted_score": 7.7,
+      "priority": "P1",
+      "evidence_basis": "judgment",
+      "related_topics": [
+        "SAP-EA-ROLE-001"
+      ]
+    }
+  ]
+}

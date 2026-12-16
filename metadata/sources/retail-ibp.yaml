@@ -1,0 +1,373 @@
+# Source registry fragment: SAP IBP, S/4HANA Retail, Fashion and supply chain (folder 12-IBP-Retail-Fashion).
+# Schema: metadata/schemas/source.schema.json. Merged into metadata/source-registry.json.
+# All entries accessed 2026-12-15. Retrieval values are honest: read_in_full means the page text was read.
+- id: SRC-RETAIL-001
+  title: "SAP IBP Help - Data Integration Scenarios (version 2611)"
+  url: https://help.sap.com/docs/SAP_INTEGRATED_BUSINESS_PLANNING/da797ae2bf6246d58abd417f24915d55/0d507124752549d1aee1eb36388a3934.html
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Two use cases compared: periodic transfer for tactical planning (all IBP applications except IBP for response; master data,
+    time series, key figures; SAP Cloud Integration or manual file upload; prepackaged content as template) and automatic transfer
+    for operational planning (IBP for response; master data, inventory, orders; ECC or S/4HANA on-premise; CIF with bgRFC).
+    Scenario table lists SAP Cloud Integration plus the S/4HANA or ERP supply chain integration add-on (time-series only),
+    CI-DS (APO and any system), CSV via Data Integration Jobs app, Cloud Connector for RTI (order-based only), OpenAPI via SDI
+    (order-based only), OData services, cXML and Cloud Integration for SAP Business Network Planning Collaboration.
+- id: SRC-RETAIL-002
+  title: "SAP IBP Help - Integration with SAP S/4HANA Cloud Private Edition or SAP S/4HANA or SAP ERP (SAP Cloud Integration, 2611)"
+  url: https://help.sap.com/docs/SAP_INTEGRATED_BUSINESS_PLANNING/da797ae2bf6246d58abd417f24915d55/1eee047de9db490cab837ab90cd22285.html
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Integration flows use the S/4HANA (or ERP) supply chain integration add-on for SAP IBP. Package "SAP IBP - Integration with
+    SAP S/4HANA Cloud Private Edition or SAP S/4HANA or SAP ERP" covers sales order history inbound and demand forecast outbound as
+    planned independent requirements for I_SAPIBP2-based planning areas. Package "SAP IBP Add-On - Reusable Integration flows"
+    has a generic read process for master and transactional data. Links SAP Note 3655387 (not read).
+- id: SRC-RETAIL-003
+  title: "SAP IBP Help - Real-Time Integration with SAP ECC or SAP S/4HANA (2611)"
+  url: https://help.sap.com/docs/SAP_INTEGRATED_BUSINESS_PLANNING/68fa1e86fe6f41d98421d1ce13a08a9f/a4ed76f3d902423f89cb5899b56cb5a0.html
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    RTI uses Core Interface (CIF) functions to capture changes and integrate master and transactional data asynchronously,
+    without batch jobs. Needs SAP Connectivity service and Cloud Connector (BTP, separate licence). Configuration data via the
+    Real-Time Integration (Calendar, UoM, Currency) application job. Outbound publication periodic or real time. Setup for
+    planning areas based on SAP7F and I_SAPIBP2.
+- id: SRC-RETAIL-004
+  title: "SAP IBP Help - Extracting Key Figure Data with OData Output (/IBP/PLANNING_DATA_API_SRV)"
+  url: https://help.sap.com/docs/SAP_INTEGRATED_BUSINESS_PLANNING/da797ae2bf6246d58abd417f24915d55/89e5e24af44b48c89d58d9f99e03e216.html
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    /IBP/PLANNING_DATA_API_SRV extracts key figures, time profile, version and scenario data. $select mandatory; conversion
+    attributes must be filtered; about 50,000 records per request as a guide, paging with $top and $skip; key figure delta load
+    with KeyFigureDeltaDefinition entity and function imports executeKeyFigureDeltaLoad, getStatusKeyFigureDeltaLoad,
+    confirmKeyFigureDeltaLoad, cancelKeyfigureDeltaLoad; delta query valid 20 minutes; _isNull properties for NULL handling.
+- id: SRC-RETAIL-005
+  title: "Application Help, SAP S/4HANA Supply Chain Integration Add-On for SAP IBP - Master Data for Time-Series-Based Planning Areas (2.0 SP04)"
+  url: https://help.sap.com/docs/SAP_S_4HANA_SUPPLYCHAIN_INTEGRATION_ADDON_FOR_SAP_INTEGRATED_BUSINESS_PLANNING/ce74cb613bb44bc1925126c84b191ad9/cc62ed8324b149f2ab1c6316a6e6a037.html
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Extractors /IBP/LOCATION_ATTR, /IBP/PRODUCT_ATTR, /IBP/PRODUCT_TEXT, /IBP/LOCATIONPRODUCT_ATTR, /IBP/PRODUCT_UOM_ATTR,
+    /IBP/RESOURCE_*, /IBP/SOURCEPRODUCTION_ATTR, /IBP/PRODUCTIONSOURCEITEM_ATTR, /IBP/PRODUCTIONRESOURCE_ATTR,
+    /IBP/SOURCELOCATION_ATTR (info record as transportation lane), UoM, currency, exchange rate. Initial transfer and BTE-based
+    change transfer per type. Transactions /IBP/ECC_INT_LOC, /IBP/ECC_INT_MAT, /IBP/ECC_INT_TLANE, /IBP/ECC_INT_WC,
+    /IBP/ECC_INT_PDS. IMG activity for parallel processing. Integration model defines scope.
+- id: SRC-RETAIL-006
+  title: "Application Help, SAP S/4HANA Supply Chain Integration Add-On for SAP IBP - Transactional Data for Time-Series-Based Planning Areas"
+  url: https://help.sap.com/docs/SAP_S_4HANA_SUPPLYCHAIN_INTEGRATION_ADDON_FOR_SAP_INTEGRATED_BUSINESS_PLANNING/ce74cb613bb44bc1925126c84b191ad9/0e10ce88ca80471788e1f0c40186724c.html
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Key figure extractors /IBP/ORDER_KF, /IBP/OPEN_ORDERS_REV_KF, /IBP/STOCK_KF, /IBP/ACTUALS_QTY_CI_KF, /IBP/FORECAST_QTY_CI_KF,
+    total demand, /IBP/EXCHANGE_RATES_KF, lead time extractors; aggregation controlled by KEYFIGUREDATE, TIMEPROFILEID,
+    TIMEPROFILELEVEL; time profile upload with /IBP/ETSTP. Transactions /IBP/ECC_INT_TRANS (initial), IBP/ECC_REC_TRANS
+    (reconcile), /IBP/ECC_DEL_ALL (delete staging). BAdIs /IBP/ECC_MODEL_CHECK and /IBP/ECC_TRANS_DELTA. BTE-based change capture.
+- id: SRC-RETAIL-007
+  title: "Administrator's Guide, SAP S/4HANA Supply Chain Integration Add-On for SAP IBP - Extensions for Time-Series-Based Integration"
+  url: https://help.sap.com/docs/SAP_S_4HANA_SUPPLYCHAIN_INTEGRATION_ADDON_FOR_SAP_INTEGRATED_BUSINESS_PLANNING/0aaced2f025644a69246bd7fe0979562/7c42e7bcd3e643588fdcf202db02e39e.html
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Extractor extension through RSA6 append to the extraction structure (application components SCM-IBP-INT-ECC-TS-IO and
+    SCM-IBP-INT-ECC-TS), unhide fields, reload in CI-DS datastore. Private selection fields through customizing includes
+    CI_IBP_ETS_..._PRI in /IBP/S_ETS_*_ALL structures, used by BAdI /IBP/BADI_ES_ETS_SELECTION.
+- id: SRC-RETAIL-008
+  title: "Enhancing SAP IBP Integration: Evolution and Innovation (SAP Community, SAP author)"
+  url: https://community.sap.com/t5/supply-chain-management-blog-posts-by-sap/enhancing-sap-ibp-integration-evolution-and-innovation/ba-p/14042395
+  publisher: SAP Community
+  author: Michael Mack (SAP, Product and Topic Expert)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2025-03-12"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    No plan to sunset CI-DS; CI-DS infrastructure moves from SAP NEO to SAP BTP Kyma behind the scenes. New option announced for
+    H2 2025 for ERP and S/4HANA on-premise and private cloud - SAP real-time integration for master, order and stock data plus
+    Cloud Integration (Integration Suite) for key figure data. Cloud Integration packages already exist for S/4HANA Public Cloud,
+    Ariba, Everstream and SAC.
+- id: SRC-RETAIL-009
+  title: "Harmonization of Integration Tools and Processes (SAP Learning, Discovering SAP IBP Harmonized Planning Area)"
+  url: https://learning.sap.com/courses/discovering-sap-ibp-harmonized-planning-area/harmonization-of-integration-tools-and-processes
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Harmonized planning area SAPIBP2; RTI (bgRFC, queues, BAdIs, Cloud Connector) for master data, orders and stock; SAP Cloud
+    Integration positioned for new customers; CI-DS supported for existing customers (needs an agent); ETL for time series;
+    no current plans for RTI for time series; main integration scenarios shown from release 2508.
+- id: SRC-RETAIL-010
+  title: "Real-Time Integration (SAP Learning, Mastering SAP IBP for Response and Supply - Order-Based Planning)"
+  url: https://learning.sap.com/courses/mastering-sap-ibp-for-response-and-supply-order-based-planning/real-time-integration
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Integration model generated in ERP or S/4HANA; CIF; bgRFC outbound queues; BAdIs on both sides; Real-Time Integration Profiles
+    app with master data type and key figure mappings; global parameter RTI_ENABLE_REAL_TIME_OUTBOUND; Message Monitoring app;
+    recommendation to disable real-time outbound during OBP job chains; RTI "primary integration method for order-based planning
+    going forward"; prerequisite notes collected in SAP Note 3106619 (not read).
+- id: SRC-RETAIL-011
+  title: "Setting up Flexible Data Model for OBP (SAP Learning)"
+  url: https://learning.sap.com/courses/mastering-sap-ibp-for-response-and-supply-order-based-planning/setting-up-flexible-data-model-for-obp
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Sample planning area SAP7F; OBP static master data model; simple, compound, reference and virtual master data types; default
+    integration profile CONF_MD_SAP; tight coupling of planning objects; external key figures based on RTI orders, not editable;
+    SAP Note 3110007 on UoM conversion limits (not read).
+- id: SRC-RETAIL-012
+  title: "Using Configuration to Model a Business (SAP Learning, Discovering the Main Configuration for SAP IBP)"
+  url: https://learning.sap.com/courses/discovering-the-main-configuration-for-sap-ibp/using-configuration-to-model-a-business_d15c4572-9b17-4a65-9e09-dab288b2882b
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Planning model vs planning area; entities planning area, planning level, version, key figure, key figure calculation,
+    operator; simple, reference, compound and external master data types; attribute as key figure; time profile, level and
+    attribute; planning operators such as the supply planning operator.
+- id: SRC-RETAIL-013
+  title: "Describing Model Components - Master Data Types and Key Figures (SAP Learning, Mastering SAP IBP for Demand)"
+  url: https://learning.sap.com/courses/mastering-sap-ibp-for-demand/describing-model-components-master-data-types-and-key-figures-1
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Simple MDTs with one key (PRDID, LOCID, CUSTID), compound MDT location product (LOCID, PRDID); load order simple, compound,
+    reference; key figures as time series with base planning level; stored and calculated key figures.
+- id: SRC-RETAIL-014
+  title: "Extracting SAP IBP data in SAP Signavio Process Intelligence via OData service (SAP Community, SAP author)"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/extracting-sap-integrated-business-planning-ibp-data-in-sap-signavio/ba-p/13579941
+  publisher: SAP Community
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Names /IBP/MASTER_DATA_API_SRV and /IBP/PLANNING_DATA_API_SRV and communication scenario SAP_COM_0720; global configuration
+    entries for exposing master data types. Read through a fetch summary only.
+- id: SRC-RETAIL-015
+  title: "SAP IBP: discontinuation of Smart Data Integration for order-based planning (consultancy blog)"
+  url: https://www.consilio-gmbh.de/en/trendblog/sap-ibp-discontinuation-of-smart-data-integration
+  publisher: Consilio GmbH
+  source_type: independent_publication
+  authority_rank: 15
+  published: "2025-08-20"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    States SAP announced with IBP 2505 that SDI will no longer be supported for order-based planning from 2027-12-31; RTI as
+    replacement; migration paths via RTI and the harmonized planning area. Consultant source; SAP announcement itself not read.
+- id: SRC-RETAIL-016
+  title: "Creating a Generic Article (SAP Learning, Configuring Master Data in SAP S/4HANA Cloud Private Edition, Retail)"
+  url: https://learning.sap.com/courses/configuring-master-data-in-sap-s-4hana-cloud-private-edition-retail/creating-a-generic-article-1-1
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Article category 01 generic; variant-creating characteristics in configuration class of class type 300; class type 026
+    merchandise category / characteristics profile; recommended at most three variant-creating characteristics (system allows
+    five); variant numbering suffix and user exit EXIT_SAPLMGNK_003; pricing profile 0/1/2; tables INOB, IBIN, IBINOWN, IBST, IBIB,
+    KLAH, KSSK, AUSP, MARA-SATNR; application variants for purchasing and sales.
+- id: SRC-RETAIL-017
+  title: "Creating Products for Retail (3I1) (SAP Learning, Exploring SAP S/4HANA Cloud Public Edition Retail)"
+  url: https://learning.sap.com/courses/exploring-sap-s-4hana-cloud-public-edition-retail/creating-products-for-retail-3i1-
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Article categories 00 single, 01 generic, 10 sales set, 11 prepack, 12 display; Manage Product Master Data (F1602); MM41/MM42/MM43
+    for experts; discontinuation WRF_DIS_SEL, WSE8, WRF_DIS_MON; terminology mapping material/product to article, plant to site,
+    material group to merchandise category; SOAP APIs for product master replication.
+- id: SRC-RETAIL-018
+  title: "SAP KBA 3761515 - Which API enables full integration for creating retail articles"
+  url: https://userapps.support.sap.com/sap/support/knowledge/en/3761515
+  publisher: SAP SE
+  source_type: sap_note
+  authority_rank: 11
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Public KBA for SAP S/4HANA Cloud Public Edition. Retail articles can only be created with the Product SOAP API; OData Product
+    API not applicable for retail article replication; refers to scope item 3I1 test scripts and communication arrangement
+    SAP_COM_0009. Read through a fetch summary.
+- id: SRC-RETAIL-019
+  title: "Explaining Segmentation (SAP Learning, Exploring Fashion Functions in SAP S/4HANA for Fashion and Vertical Business)"
+  url: https://learning.sap.com/learning-journeys/explore-fashion-functions-and-business-processes-in-sap-s-4hana-for-fashion-and-vertical-business/explaining-segmentation_fc861c54-b5aa-4b8c-b08a-e90d23d7325b
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Segmentation (business function LO_SEGMENTATION) not limited to fashion; characteristics in CT04, segmentation structure in
+    SGT_SETUP; scope 1 (requirement and stock segments) vs scope 2 (requirement segments only); strategies 1:1, N:1, 1:N, N:M, pool;
+    coverage per ATP, MRP, supply assignment, stock transfer, PIR consumption; default segment values (example KVGR1); maintained in
+    MM41/MM42 Basic Data 2 and Logistics DC 2; cannot change once in use.
+- id: SRC-RETAIL-020
+  title: "Understanding SAP S/4HANA for Fashion and Vertical Business (SAP Learning)"
+  url: https://learning.sap.com/courses/outlining-sap-s-4hana-for-fashion-and-vertical-business-and-implementing-best-practices/understanding-sap-s-4hana-for-fashion-and-vertical-business
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    History AFS (1996) to FMS (2014) to S/4HANA for fashion and vertical business (2017); built on SAP Retail architecture, mill to
+    till; current offering named SAP Cloud ERP Private for fashion and vertical business; capabilities include generic materials and
+    variants, structured materials, seasonal planning, aATP, backorder processing, supply assignment (ARun), supply protection.
+- id: SRC-RETAIL-021
+  title: "Comparing with SAP Fashion Management Solution (FMS) (SAP Learning)"
+  url: https://learning.sap.com/courses/outlining-sap-s-4hana-for-fashion-and-vertical-business-and-implementing-best-practices/comparing-with-sap-fashion-management-solution-fms-1
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Supply assignment and backorder processing in one aATP framework; supply protection without segmentation; segmentation extended
+    to EWM, QM, PP/DS and KMAT; aATP segmentation strategy support narrower (source inconsistent); season, collection, theme and
+    Season Workbench in both; VAS; flexible purchase contracts, PO consolidation, Manage Purchase Orders Fashion app.
+- id: SRC-RETAIL-022
+  title: "Performing Merchandise Allocation (5FL) (SAP Learning, Exploring SAP S/4HANA Cloud Public Edition Retail)"
+  url: https://learning.sap.com/courses/exploring-sap-s-4hana-cloud-public-edition-retail/performing-merchandise-allocation-5fl
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Allocation table types and item categories (stock reduction, return, third-party, return via STO); allocation rules and
+    strategies; site groups; follow-on POs and STOs; no BAdIs mentioned.
+- id: SRC-RETAIL-023
+  title: "Retail Public Cloud ERP and AI Shopping Assistant Headline SAP Innovations at NRF 2025 (SAP News)"
+  url: https://news.sap.com/2025/01/sap-nrf-2025-retail-public-cloud-erp-ai-shopping-assistant/
+  publisher: SAP SE
+  source_type: sap_event
+  authority_rank: 13
+  published: "2025-01-09"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    SAP S/4HANA Cloud Public Edition, retail, fashion, and vertical business solution generally available (announcement
+    2025-01-09); loyalty management planned H2 2025; AI shopping assistant planned H1 2025.
+- id: SRC-RETAIL-024
+  title: "SAP Cloudification Repository - objectReleaseInfo_PCELatest.json (released APIs for SAP Cloud ERP Private and on-premise)"
+  url: https://github.com/SAP/abap-atc-cr-cv-s4hc
+  publisher: SAP SE
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Downloaded and queried with Python on 2026-12-15. Released objects used in this folder include I_PRODUCT, I_PRODUCTRETAIL,
+    I_PRODUCTPLANTBASIC, I_PRODUCTTP_2 (BDEF), I_SITE, I_STRUCDARTICLEEXPLSNRLVTAPPL, I_CLFN* classification views,
+    I_PURCHASEORDERTP_2, I_PURCHASEREQUISITIONTP, I_MATERIALSTOCK_2, I_MATERIALDOCUMENTTP, I_SUPPLYDEMANDITEMTP, I_PLANNEDORDER,
+    BAdIs MM_PUR_S4_PO_*, MM_PUR_S4_PR_*, ATP_BOP_*, ATP_PAL_*, RFM_ALLOCATION_STRATEGY, RFM_POS_OUT_FLD_MAP_MOD,
+    RFM_POSO_CHECK_EAN_RELEVANCE, data elements FSH_COLLECTION, FSH_THEME, FSH_SAISJ, FSH_SAISO, ARTICLECATEGORY. Classic
+    BAPI_MATERIAL_MAINTAINDATA_RT is notToBeReleased with successor I_PRODUCTTP_2; MARA and MARC notToBeReleased with I_Product*
+    successors.
+- id: SRC-RETAIL-025
+  title: "SAP Customer Activity Repository applications bundle (SAP product page)"
+  url: https://www.sap.com/products/crm/customer-activity-repository.html
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 13
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Marketing page. Components named multichannel sales repository (POS audit), replenishment planning, assortment planning,
+    allocation management, promotion management and omnichannel pricing; on-premise or cloud. No roadmap statement.
+- id: SRC-RETAIL-026
+  title: "Retail, fashion and vertical business in SAP Cloud ERP 2602 (SAP Community, SAP author)"
+  url: https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/retail-fashion-and-vertical-business-in-sap-cloud-erp-2602/ba-p/14326516
+  publisher: SAP Community
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: Confirms that SAP publishes per-release retail, fashion and vertical business highlights for SAP Cloud ERP 2602; content not read.
+- id: SRC-RETAIL-027
+  title: "Retail, Fashion, and Vertical Business with SAP S/4HANA Cloud Public Edition 2508 (SAP asset)"
+  url: https://www.sap.com/assetdetail/2025/08/665ea7aa-197f-0010-bca6-c68f7e60039b.html
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 13
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: Release asset title only; confirms retail, fashion and vertical business scope in the public edition 2508 release.
+- id: SRC-RETAIL-028
+  title: "SAP S/4HANA for fashion and vertical business (SAP product page)"
+  url: https://www.sap.com/products/scm/s4hana-fashion.html
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 13
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: Product page title only, used to confirm the product name.

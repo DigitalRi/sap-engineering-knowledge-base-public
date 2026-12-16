@@ -1,0 +1,23 @@
+# Build output
+site/
+.site-src/
+dist/
+*.zip
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Node
+node_modules/
+# Editors and OS
+.DS_Store
+.idea/
+*.swp
+# Personal progress files (keep the template, ignore filled copies)
+metadata/learning-progress.json
+*-private.*
+# Secrets: never commit
+.env
+*.pem
+*.key
+*credentials*

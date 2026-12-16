@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "learner",
+    "hours_per_week",
+    "topics"
+  ],
+  "properties": {
+    "hours_per_week": {
+      "enum": [
+        5,
+        10,
+        15
+      ]
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "topic_id",
+          "status",
+          "competency_level"
+        ],
+        "properties": {
+          "status": {
+            "enum": [
+              "not_started",
+              "in_progress",
+              "completed",
+              "revising"
+            ]
+          },
+          "competency_level": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 5
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "hours_spent": {
+            "type": "number"
+          },
+          "next_review": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

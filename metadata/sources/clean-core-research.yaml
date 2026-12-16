@@ -1,0 +1,223 @@
+# Source registry fragment: Clean Core research (03-Clean-Core, phase 6).
+# Continues SRC-CC numbering from metadata/sources/clean-core.yaml (SRC-CC-001..005).
+# Schema: metadata/schemas/source.schema.json. Merged into metadata/source-registry.json.
+- id: SRC-CC-006
+  title: "Changelog for SAP objects - Verify clean core level C compliance of your custom extensions"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/changelog-for-sap-objects-verify-clean-core-level-c-compliance-of-your/ba-p/14509473
+  publisher: SAP Community (SAP-authored)
+  author: Olga Dolinskaja (SAP)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2026-10-23"
+  last_modified: "2026-12-05"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: Changelog for SAP objects delivered through the Simplification Database and consumed by the ATC check Usage of APIs. Current scope deletions of classes, interfaces, function modules and CDS views (and sub-objects) for S/4HANA 2023 to 2025 upgrades; author reply says BAdIs are also supported. Setup via SAP Notes 3693326 (download) and 3758771 (ATC support), upload with SYCM_API_CLASSIFICATION_MANAGR; not yet available in ATC on SAP BTP at time of writing.
+- id: SRC-CC-007
+  title: "New Clean Core Extensibility KPIs arrive on the RISE with SAP Dashboard"
+  url: https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/new-clean-core-extensibility-kpis-arrive-on-the-rise-with-sap-dashboard/ba-p/14257352
+  publisher: SAP Community (SAP-authored)
+  author: SAP Product and Topic Expert (ERP blog posts by SAP)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2025-10-31"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: RISE with SAP Methodology dashboard in SAP Cloud ALM shows Technical Debt Score and Clean Core Share (A-D distribution) from manually imported ATC results (checks Allowed SAP enhancement technologies, Usage of APIs, Critical statements; 100 MB file limit). SAP reply in comments references SAP Note 3761018 and states Level A objects come from EarlyWatch Alert with online collectors.
+- id: SRC-CC-008
+  title: "Usage of ABAP Test Cockpit (ATC) in the cloud for on-premise developments"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/usage-of-abap-test-cockpit-atc-in-the-cloud-for-on-premise-developments/ba-p/13576887
+  publisher: SAP Community (SAP-authored)
+  author: Olga Dolinskaja (SAP)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2023-11-12"
+  last_modified: "2026-07-29"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: Setup of central ATC on SAP BTP ABAP environment for on-premise and private cloud systems (CIAS guided setup, developer scenario, Approve ATC Exemptions app, baseline, scheduling, ChaRM integration, landscape and sizing recommendations). Since BTP ABAP 2508 the Custom Code Migration app is split into Analyze Custom Code and Custom Code Migration.
+- id: SRC-CC-009
+  title: "Why Clean Core matters - Get some insights into our brand new Extensibility Whitepaper"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/why-clean-core-matters-get-some-insights-into-our-brand-new-extensibility/ba-p/14163750
+  publisher: SAP Community (SAP-authored)
+  author: bjoern_panter (SAP)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2025-08-11"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: Official level names (A Extend with SAP Build, B Leverage Classic APIs, C Access Internal Objects, D Not Recommended Extensions), five clean core dimensions, BTP-first recommendation, six-step path to clean core from the white paper. Uses the product names SAP Cloud ERP and SAP Cloud ERP Private.
+- id: SRC-CC-010
+  title: "ERP clean core strategy (SAP product page)"
+  url: https://www.sap.com/products/erp/rise/methodology/clean-core.html
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: Product marketing page listing five clean core principles (processes, extensibility, data, integrations, operations); links the white paper "Clean core extensibility for SAP Cloud ERP Private" and the RISE with SAP Methodology dashboard in SAP Cloud ALM.
+- id: SRC-CC-011
+  title: "Exploring Clean Core Fundamentals (SAP Learning lesson)"
+  url: https://learning.sap.com/courses/solution-transformation-consultant-sap-cloud-alm-delta/exploring-clean-core-fundamentals
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: Defines the five clean core dimensions (processes, extensions, data, integrations, operations).
+- id: SRC-CC-012
+  title: "Exploring the ABAP Cloud development model (SAP Learning, Practicing Clean Core Extensibility for SAP S/4HANA Cloud)"
+  url: https://learning.sap.com/courses/practicing-clean-core-extensibility-for-sap-s-4hana-cloud/exploring-the-abap-cloud-development-model_cd64db9d-409e-4f09-8ffa-3597a3cf3960
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: ABAP language versions Standard ABAP, ABAP for Cloud Development, ABAP for Key Users; ABAP Cloud is the only option in BTP ABAP environment and public cloud and coexists with classic ABAP in private cloud and on-premise; ADT required for ABAP Cloud.
+- id: SRC-CC-013
+  title: "ABAP Keyword Documentation - Release Contracts"
+  url: https://help.sap.com/doc/abapdocu_816_index_htm/8.16/en-US/ABENABAP_RELEASE_CONTRACTS.html
+  publisher: SAP SE (ABAP Keyword Documentation)
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: Names the release contracts Extend (C0), Use System-Internally (C1), Use as Remote API (C2), Manage Configuration Content (C3), Use in ABAP-Managed Database Procedures (C4). Full page blocked for automated retrieval (robots); content taken from the search engine excerpt.
+- id: SRC-CC-014
+  title: "ABAP Cloud FAQ (SAP Community topic page)"
+  url: https://pages.community.sap.com/topics/abap/abap-cloud-faq
+  publisher: SAP Community (SAP-maintained topic page)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: Still written in 3-tier vocabulary. States ABAP Cloud is available on S/4HANA on-premise since 2022 and not downported; unreleased SAP objects can be wrapped in custom objects and released for cloud development; key user BAdI implementations use ABAP for Key Users; simple field extensions should use key user tools.
+- id: SRC-CC-015
+  title: "SAP Cloud ALM for clean core adoption"
+  url: https://support.sap.com/en/alm/sap-cloud-alm/sap-cloud-alm-clean-core-adoption1.html
+  publisher: SAP SE (SAP Support Portal)
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: Maps SAP Cloud ALM capabilities to the clean core dimensions (business processes, extensibility, data, integration, operations), including SAP Readiness Check, extension deployment and monitoring.
+- id: SRC-CC-016
+  title: "SAP Note 3565942 - clean core ATC checks for SAP S/4HANA 2023 (title not seen)"
+  url: https://me.sap.com/notes/3565942
+  publisher: SAP SE (SAP Support Portal)
+  source_type: sap_note
+  authority_rank: 11
+  accessed: "2026-12-15"
+  access: restricted
+  retrieval: cited_by_other_source
+  notes: Referenced in SRC-CC-002 as the note that brings the new Clean Core ATC checks to S/4HANA 2023 private cloud and on-premise systems.
+- id: SRC-CC-017
+  title: "SAP Note 3627152 - Note Analyzer files for ATC checks related to clean core"
+  url: https://me.sap.com/notes/3627152
+  publisher: SAP SE (SAP Support Portal)
+  source_type: sap_note
+  authority_rank: 11
+  accessed: "2026-12-15"
+  access: restricted
+  retrieval: cited_by_other_source
+  notes: Referenced in SRC-CC-002 and SRC-CC-006 for updates and bug fixes of the clean core checks, with Note Analyzer files for central and checked systems. Title paraphrased from how SAP and users refer to it.
+- id: SRC-CC-018
+  title: "SAP Note 3578329 - Frameworks, technologies and development patterns in the context of clean core extensibility"
+  url: https://me.sap.com/notes/3578329
+  publisher: SAP SE (SAP Support Portal)
+  source_type: sap_note
+  authority_rank: 11
+  accessed: "2026-12-15"
+  access: restricted
+  retrieval: cited_by_other_source
+  notes: Referenced by SAP authors in SRC-CC-001 and SRC-CC-002 comments as the overview of which classic technologies and frameworks map to which clean core level (for example ALV component Level B, IDocs Level B, SAP Query Level C). Title translated from the German title shown in a comment.
+- id: SRC-CC-019
+  title: "SAP Note 3630552 - Classic API support in ATC check Usage of APIs for partners"
+  url: https://me.sap.com/notes/3630552
+  publisher: SAP SE (SAP Support Portal)
+  source_type: sap_note
+  authority_rank: 11
+  accessed: "2026-12-15"
+  access: restricted
+  retrieval: cited_by_other_source
+  notes: Referenced in SRC-CC-002; adds the partnerAPIDataSources parameter so partner classic API files can be considered.
+- id: SRC-CC-020
+  title: "SAP Note 3752345 - Quick fixes for Usage of APIs ATC check for clean core"
+  url: https://me.sap.com/notes/3752345
+  publisher: SAP SE (SAP Support Portal)
+  source_type: sap_note
+  authority_rank: 11
+  accessed: "2026-12-15"
+  access: restricted
+  retrieval: cited_by_other_source
+  notes: Referenced in SRC-CC-002 together with prerequisite SAP Note 3762392; quick fixes replace SELECT on SAP tables with the successor CDS view when all fields can be mapped.
+- id: SRC-CC-021
+  title: "SAP Note 3758771 - Changelog support in Usage of API ATC check"
+  url: https://me.sap.com/notes/3758771
+  publisher: SAP SE (SAP Support Portal)
+  source_type: sap_note
+  authority_rank: 11
+  accessed: "2026-12-15"
+  access: restricted
+  retrieval: cited_by_other_source
+  notes: Referenced in SRC-CC-006; enables upload and evaluation of the changelog for SAP objects. Changelog content itself is downloaded with the Simplification Database (SAP Note 3693326).
+- id: SRC-CC-022
+  title: "SAP Note 3589866 - SD user exits (for example SAPMV45A) in the context of clean core (title not seen)"
+  url: https://me.sap.com/notes/3589866
+  publisher: SAP SE (SAP Support Portal)
+  source_type: sap_note
+  authority_rank: 11
+  accessed: "2026-12-15"
+  access: restricted
+  retrieval: cited_by_other_source
+  notes: Referenced by an SAP author in SRC-CC-001 comments as the basis for treating SD user-exit includes such as those of SAPMV45A as acceptable; SAP Note 3679781 (also referenced there) lets such technical modifications be excluded from the clean core ATC check.
+- id: SRC-CC-023
+  title: "SAP Note 3593439 - Exclude key user extensibility objects from clean core ATC checks (title not seen)"
+  url: https://me.sap.com/notes/3593439
+  publisher: SAP SE (SAP Support Portal)
+  source_type: sap_note
+  authority_rank: 11
+  accessed: "2026-12-15"
+  access: restricted
+  retrieval: cited_by_other_source
+  notes: Referenced by an SAP author in SRC-CC-002 comments to stop generated key user objects producing Usage of APIs findings; requires SAP Note 3605376.
+- id: SRC-CC-024
+  title: "Implement a Wrapper for the Create Purchase Requisition (BAPI_PR_CREATE) function module (SAP Developers tutorial)"
+  url: https://developers.sap.com/tutorials/abap-s4hanacloud-purchasereq-create-wrapper.html
+  publisher: SAP Developers
+  source_type: sap_developers
+  authority_rank: 5
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: Wrapper design with interface, wrapper class and factory class; interface and factory released with contract C1 (Use System-Internally) and option Use in Cloud Development, wrapper class not released; BAPI classified as classic so no ATC exemption needed; TESTRUN parameter for validation mode. Code listings not visible in the retrieved text.
+- id: SRC-CC-025
+  title: "Replace the wrapper with a released API (SAP Developers tutorial, purchase requisition scenario)"
+  url: https://developers.sap.com/tutorials/abap-s4hanacloud-purchasereq-replace-wrapper.html
+  publisher: SAP Developers
+  source_type: sap_developers
+  authority_rank: 5
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: Replaces the BAPI_PR_CREATE wrapper with the released RAP BO interface I_PurchaseRequisitionTp using EML (MODIFY ENTITIES, late numbering with CONVERT KEY); authorizations of the released API maintained via SU22/SU24/PFCG.
+- id: SRC-CC-026
+  title: "tier2-rfc-proxy (SAP-samples GitHub repository, archived)"
+  url: https://github.com/SAP-samples/tier2-rfc-proxy
+  publisher: SAP (GitHub SAP-samples)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: Generator report for wrappers of non-released RFC-enabled SAP function modules (interface, wrapper class, factory; interface and factory C1-released), based on the ACO_PROXY API; requires S/4HANA 2022 on-premise with developer extensibility; repository archived and read-only; README says an ADT-based generator was planned.

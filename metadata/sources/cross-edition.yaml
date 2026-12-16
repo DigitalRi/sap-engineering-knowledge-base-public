@@ -1,0 +1,155 @@
+- id: SRC-EDITION-001
+  title: Finding Released APIs and Deprecated Objects
+  url: https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/finding-released-apis-and-deprecated-objects
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: search_snippet_only
+  notes: ADT filters distinguish C1 visibility from C3 configuration content and C4
+    AMDP use.
+- id: SRC-EDITION-002
+  title: Released APIs in SAP S/4HANA Cloud Public Edition
+  url: https://help.sap.com/docs/ABAP_Cloud/bbcee501b99848bdadecd4e290db3ae4/c479660d07374c15a1a5fe83fdbb1337.html?version=s4hana_cloud
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: search_snippet_only
+  notes: SAP documents internal reuse under C1 for released development objects, including
+    key-user use where the visibility allows it.
+- id: SRC-EDITION-003
+  title: 'ABAP Platform 2022: Developer Extensibility'
+  url: https://help.sap.com/docs/ABAP_PLATFORM/738e09d24ccb4fc59a4243a83572426c/301c2885d7eb4a18ae2015604601ac82.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: search_snippet_only
+  notes: SAP marks the developer extensibility item valid as of ABAP Platform 2022;
+    this is not a release guarantee for any specific object.
+- id: SRC-EDITION-004
+  title: Developer Extensibility in SAP S/4HANA Cloud Public Edition
+  url: https://help.sap.com/docs/SAP_S4HANA_CLOUD/6aa39f1ac05441e5a23f484f31e477e7/657285a09f7148d894c27bb8e17827cf.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: search_snippet_only
+  notes: Describes SAP S/4HANA Cloud Public Edition developer extensibility and the
+    constraints of the programming model. Check availability in the exact tenant and
+    release.
+- id: SRC-EDITION-005
+  title: Extending Existing SAP Solutions Using SAP BTP
+  url: https://help.sap.com/docs/btp/btp-developers-guide/extending-existing-sap-solutions-using-sap-btp
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: search_snippet_only
+  notes: Describes BTP as an extension platform rather than ERP persistence. Check
+    region, runtime and entitlements separately.
+- id: SRC-EDITION-006
+  title: Principal Propagation
+  url: https://help.sap.com/docs/CP_CONNECTIVITY/cca91383641e40ffbe03bdc78f00f681/e2cbb48def4342048362039cc157b12e.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: search_snippet_only
+  notes: SAP Connectivity documentation on propagating user identity; reachability
+    does not prove mapped identity or authorization.
+- id: SRC-EDITION-007
+  title: Data Integration Scenarios for SAP Integrated Business Planning
+  url: https://help.sap.com/docs/SAP_INTEGRATED_BUSINESS_PLANNING/feae3cea3cc549aaa9d9de7d363a83e6/40fc8154fcd0e530e10000000a44538d.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: search_snippet_only
+  notes: SAP distinguishes multiple IBP data integration scenarios. Use scenario-
+    and edition-specific setup documentation before selecting a route.
+- id: SRC-EDITION-008
+  title: 'ABAP Keyword Documentation: Release Contract'
+  url: https://help.sap.com/docs/ABAP_Cloud/abap-cloud-docs_abap-keyword-documentation_abap-for-cloud-development/release-contract?locale=en-US&state=PRODUCTION&version=latest
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: search_snippet_only
+  notes: Defines the purpose of C0 to C4, including configuration content (C3) and
+    AMDP (C4).
+- id: SRC-EDITION-009
+  title: 'SAP history: the SAP R/3 era'
+  url: https://www.sap.com/about/company/history/1991-2000.html
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: read_partially
+  notes: SAP’s historical timeline records the release of SAP R/3 in 1992; it is not
+    evidence of present installed base or support.
+- id: SRC-EDITION-010
+  title: 'SAP ERP: introduction to enhancement packages'
+  url: https://help.sap.com/docs/SAP_ERP_SPV/9382b200994a47c8904a8ab9528fb277/8e77d6575fc1a856e10000000a44147b.html
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: search_snippet_only
+  notes: SAP distinguishes an upgrade from SAP R/3 4.6C to SAP ERP 6.0 from later
+    enhancement package delivery.
+- id: SRC-EDITION-011
+  title: Transition Paths to SAP S/4HANA Cloud Private Edition
+  url: https://help.sap.com/docs/SAP_S4HANA_CLOUD_PRIVATE/b89b8b9026e1456bb2a1df7c0d59c937/adcc648d808345fba3e5801815025e48.html
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: search_snippet_only
+  notes: SAP describes new implementation and the upgrade-to-ERP-6.0-then-conversion
+    route for earlier systems; confirm exact source/target eligibility.
+- id: SRC-EDITION-012
+  title: Conversion to SAP S/4HANA with SUM
+  url: https://help.sap.com/docs/SLTOOLSET/e239e55723bc4d8ca923bba137df205b/7ef3c766f02f45c7b218fed5b2b38157.html
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: search_snippet_only
+  notes: SAP SL Toolset documentation for conversion using SUM; use the instructions
+    for target product, stack, platform and date.
+- id: SRC-EDITION-013
+  title: SAP maintenance strategy
+  url: https://support.sap.com/en/offerings-programs/strategy.html
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: search_snippet_only
+  notes: Published maintenance strategy. Coverage varies by product/version; it is
+    not a statement that an R/3 system is supported.
+- id: SRC-EDITION-014
+  title: Unicode aspects of conversion using SUM
+  url: https://help.sap.com/docs/SLTOOLSET/e239e55723bc4d8ca923bba137df205b/09733a34c7a14ae7b975c896fcc94da4.html
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: search_snippet_only
+  notes: SUM guide distinguishes Unicode prerequisites. Verify operating system, target
+    release and supported tool path before planning a combined move.

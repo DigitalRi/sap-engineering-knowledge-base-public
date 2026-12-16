@@ -1,0 +1,174 @@
+# Source registry fragment: career and market research (20-Career-Market-Research).
+# Schema: metadata/schemas/source.schema.json. Merged into metadata/source-registry.json.
+- id: SRC-MKT-001
+  title: "Euro foreign exchange reference rates (daily XML feed)"
+  url: https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml
+  publisher: European Central Bank
+  source_type: standard_body
+  authority_rank: 15
+  published: "2026-12-14"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Reference date 2026-12-14. EUR 1 = USD 1.0754, GBP 0.83538, CHF 0.9306, INR 99.1450, SGD 1.3968, MYR 4.4887, THB 36.628, JPY 174.07. INR cross rates in the salary report are derived as 99.145 divided by the currency rate. Reference rates are for information only, not transaction rates."
+- id: SRC-MKT-002
+  title: "UAE dirham peg to the US dollar (news explainer)"
+  url: https://www.thenationalnews.com/lifestyle/2024/11/22/uae-dirham-dollar-peg/
+  publisher: The National
+  source_type: independent_publication
+  authority_rank: 15
+  published: "2024-11-22"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: "Snippet states the dirham has been officially pegged at 3.6725 per US dollar since 1997. Used only to convert AED to INR via the ECB USD rate. Not read in full."
+- id: SRC-MKT-003
+  title: "ABAP jobs, permanent, UK: salary and demand trend"
+  url: https://www.itjobswatch.co.uk/jobs/uk/abap.do
+  publisher: IT Jobs Watch
+  source_type: market_report
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Six months to 18 Nov 2026: median advertised permanent salary GBP 60,000 (down 14.29 percent year on year), 90th percentile GBP 94,500; 76 permanent ads (55 and 45 in the same periods of 2025 and 2024). Based on advertised salaries in UK job ads, not paid salaries."
+- id: SRC-MKT-004
+  title: "ABAP contracts, UK: daily rate trend"
+  url: https://www.itjobswatch.co.uk/contracts/uk/abap.do
+  publisher: IT Jobs Watch
+  source_type: market_report
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Six months to 8 Dec 2026: median advertised daily rate GBP 550 (GBP 595 in 2025, GBP 534 in 2024), 10th percentile GBP 451, 90th percentile GBP 694; 154 contract ads (144 and 157 in prior periods)."
+- id: SRC-MKT-005
+  title: "SAP Developer jobs, permanent, UK: salary and co-occurring skills"
+  url: https://www.itjobswatch.co.uk/jobs/uk/sap%20developer.do
+  publisher: IT Jobs Watch
+  source_type: market_report
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Six months to 2 Dec 2026: median GBP 55,000 (GBP 73,750 a year earlier), 10th percentile GBP 51,625, 90th percentile GBP 75,000; 51 ads (21 and 11 in prior periods). Co-occurring skills: ABAP 33.3 percent, Java 21.6, Node.js 19.6, Fiori 19.6, S/4HANA 19.6, SAPUI5 19.6, REST 17.6. Small ad counts."
+- id: SRC-MKT-006
+  title: "SAP Salary and Rate Guide 2026/2027: Netherlands"
+  url: https://eursap.eu/sap-salary-and-rate-guide/netherlands
+  publisher: Eursap (SAP recruitment agency)
+  source_type: market_report
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Recruiter guide; methodology only in a downloadable PDF that was not read. Technology, Development and Integration (BTP, CPI, ABAP Cloud, Basis, Fiori) EUR 55k-130k, midpoint EUR 92.5k, contract EUR 675-960 per day. Architecture and Programme Leadership EUR 88k-150k, midpoint EUR 119k, EUR 935-1,100 per day. Day rates are what the contractor receives."
+- id: SRC-MKT-007
+  title: "SAP Salary and Rate Guide 2026/2027: Germany"
+  url: https://eursap.eu/sap-salary-and-rate-guide/germany
+  publisher: Eursap (SAP recruitment agency)
+  source_type: market_report
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Technology, Development and Integration EUR 50k-151.5k, midpoint EUR 100.75k, EUR 700-1,050 per day. Architecture EUR 80k-175k, midpoint EUR 127.5k, EUR 970-1,200 per day. SAP Business AI EUR 55k-169k. Recruiter-sourced, method not reviewed."
+- id: SRC-MKT-008
+  title: "SAP Salary and Rate Guide 2026/2027: Switzerland"
+  url: https://eursap.eu/sap-salary-and-rate-guide/switzerland
+  publisher: Eursap (SAP recruitment agency)
+  source_type: market_report
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Technology, Development and Integration EUR 90k-190.5k (CHF 84k-177k as shown on the page), midpoint CHF 131k, EUR 800-1,445 per day (CHF 745-1,345). Architecture CHF 134k-205k, CHF 1,035-1,535 per day."
+- id: SRC-MKT-009
+  title: "SAP Salary and Rate Guide 2026/2027: United Kingdom"
+  url: https://eursap.eu/sap-salary-and-rate-guide/united-kingdom
+  publisher: Eursap (SAP recruitment agency)
+  source_type: market_report
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Technology, Development and Integration GBP 34k-104k, midpoint GBP 69k, GBP 340-740 per day. Architecture GBP 54k-121k, midpoint GBP 87k, GBP 470-845 per day."
+- id: SRC-MKT-010
+  title: "Gehalt SAP ABAP Entwickler/in (salary check)"
+  url: https://www.stepstone.de/gehalt/SAP-ABAP-Entwickler-in.html
+  publisher: StepStone Deutschland
+  source_type: market_report
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Germany 2026: median gross annual salary EUR 56,900, typical range EUR 48,800-67,700; entry level around EUR 39,600; experienced up to around EUR 80,000. Sample size and method not stated on the page."
+- id: SRC-MKT-011
+  title: "SAP ABAP Programmer salary in India"
+  url: https://www.payscale.com/research/IN/Job=SAP_ABAP_Programmer/Salary
+  publisher: Payscale
+  source_type: market_report
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Self-reported profiles. Average base salary INR 723,086 (page dated 2025); 10th to 90th percentile about INR 354k to INR 2.0m. Title covers all experience levels."
+- id: SRC-MKT-012
+  title: "SAP ABAP Programmer salary in United Arab Emirates"
+  url: https://payscale.com/research/AE/Job=SAP_ABAP_Programmer/Salary
+  publisher: Payscale
+  source_type: market_report
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Average AED 72,000 per year (2025) with a range of AED 5k to 225k. Range too wide to be useful; low confidence."
+- id: SRC-MKT-013
+  title: "SAP ABAP Programmer salary in Switzerland"
+  url: https://www.payscale.com/research/CH/Job=SAP_ABAP_Programmer/Salary
+  publisher: Payscale
+  source_type: market_report
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Average CHF 101,130, 25th percentile CHF 93k, 75th percentile CHF 132k, based on 8 profiles; page says last updated January 2020. Stale and small; low confidence."
+- id: SRC-MKT-014
+  title: "LinkedIn job listings (SAP ABAP, BTP and architect searches)"
+  url: https://www.linkedin.com/jobs/
+  publisher: LinkedIn
+  source_type: job_posting
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "70 postings in the sample came from LinkedIn listings returned by a job-search aggregation tool (posted within 60 to 90 days). Individual posting URLs are in 20-Career-Market-Research/data/job-postings-sample.csv. Not individually confirmed as still open."
+- id: SRC-MKT-015
+  title: "Indeed job listings (country sites: in, de, uk, nl, ch, ae, sg, com)"
+  url: https://www.indeed.com/
+  publisher: Indeed
+  source_type: job_posting
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "65 postings in the sample came from Indeed country sites via the aggregation tool. Some entries carried only a snippet, not the full description. URLs in the CSV."
+- id: SRC-MKT-016
+  title: "Glassdoor job listings"
+  url: https://www.glassdoor.com/
+  publisher: Glassdoor
+  source_type: job_posting
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "10 postings in the sample. URLs in the CSV."
+- id: SRC-MKT-017
+  title: "Employer career sites and applicant tracking boards (Workday, Workable, SmartRecruiters, Lever, join.com and others)"
+  url: https://jobs.workable.com/
+  publisher: Various employers
+  source_type: job_posting
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "49 postings in the sample came from employer career sites and applicant tracking systems; the URL here is one representative board. Every posting URL is in the CSV source_url column."

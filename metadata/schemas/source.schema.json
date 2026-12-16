@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "source.schema.json",
+  "title": "Research source entry",
+  "type": "object",
+  "required": ["id", "title", "url", "publisher", "source_type", "authority_rank", "accessed"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^SRC-[A-Z0-9]+(-[A-Z0-9]+)*-[0-9]{3}$"},
+    "title": {"type": "string"},
+    "url": {"type": "string", "pattern": "^https?://"},
+    "publisher": {"type": "string"},
+    "author": {"type": "string"},
+    "source_type": {"enum": ["sap_help", "sap_product_doc", "abap_keyword_doc", "sap_learning", "sap_developers", "sap_api_hub", "sap_discovery_center", "sap_roadmap", "sap_architecture_center", "sap_github", "sap_note", "sap_community_sap_author", "sap_community_member", "sap_event", "independent_publication", "job_posting", "market_report", "open_source", "vendor_doc", "standard_body"]},
+    "authority_rank": {"type": "integer", "minimum": 1, "maximum": 16},
+    "published": {"type": "string"},
+    "last_modified": {"type": "string"},
+    "accessed": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "access": {"enum": ["public", "login_required", "restricted", "paywalled", "not_retrievable"]},
+    "retrieval": {"enum": ["read_in_full", "read_partially", "search_snippet_only", "cited_by_other_source"]},
+    "notes": {"type": "string"},
+    "used_by": {"type": "array", "items": {"type": "string"}}
+  }
+}

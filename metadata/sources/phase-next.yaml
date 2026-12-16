@@ -1,0 +1,33 @@
+- id: SRC-PHASE-001
+  title: Explaining Developer Extensibility
+  url: https://learning.sap.com/courses/practicing-clean-core-extensibility-for-sap-s-4hana-cloud/explaining-developer-extensibility_f2683861-d69e-4a59-9e3e-01e3cc20fb0f
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: search_snippet_only
+  notes: Official overview of developer extensibility; does not establish object availability
+    on any individual system.
+- id: SRC-PHASE-002
+  title: Transactional Event Queues
+  url: https://cap.cloud.sap/docs/guides/events/event-queues
+  publisher: SAP CAP documentation
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: search_snippet_only
+  notes: Explains CAP transaction-linked outgoing queues and processing; validate
+    configuration and runtime details separately.
+- id: SRC-PHASE-003
+  title: Cloud Foundry, Kyma, or Both?
+  url: https://help.sap.com/docs/btp/btp-admin-guide/ec8a269c4312416dbb83deb9e5b6bc5b.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: search_snippet_only
+  notes: SAP guidance for choosing a BTP application runtime; no region entitlements
+    or prices inferred.

@@ -1,0 +1,316 @@
+# Source registry fragment: enterprise architecture (19-Enterprise-Architecture)
+# and architecture patterns (31-Architecture-Patterns).
+# Schema: metadata/schemas/source.schema.json. Merged into metadata/source-registry.json.
+- id: SRC-EA-001
+  title: "Investigating the SAP Enterprise Architecture Methodology (SAP Learning, SAP Enterprise Architecture Framework foundation)"
+  url: https://learning.sap.com/courses/sap-enterprise-architecture-framework-foundation-introduction/investigating-the-sap-enterprise-architecture-methodology
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "SAP EA Framework has five pillars (Methodology, Reference Architecture Content, Tooling, Practices, Services). Methodology based on TOGAF, BPMN, UML and APQC PCF; concepts, artifacts, techniques, meta-model, principles; domains with capability, process, data and organization views; artifacts include Business Capability Map, Solution Component Diagram, Requirements, Risk and Architecture Decision Catalogs; development cycle follows the TOGAF ADM; roles enterprise, business, solution and IT architects."
+- id: SRC-EA-002
+  title: "Discovering the Reference Architecture Content (SAP Learning, SAP Enterprise Architecture Framework foundation)"
+  url: https://learning.sap.com/courses/sap-enterprise-architecture-framework-foundation-introduction/discovering-the-reference-architecture-content
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Reference Business Architecture (business capability model, business process model) and Reference Solution Architecture (high-level for full scope, detailed for selected scope with process and integration detail, validated via integration tests); APIs published in SAP Business Accelerator Hub."
+- id: SRC-EA-003
+  title: "SAP Architecture Center (home page)"
+  url: https://architecture.learning.sap.com/
+  publisher: SAP SE
+  source_type: sap_architecture_center
+  authority_rank: 9
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Reference architectures grouped by technology domain (AI and ML, application development and automation, data and analytics, integration, operation and security), partner architectures, community content, solution diagram templates, Terraform templates; open source under Apache-2.0 with GitHub contributions. No ADR section or validator seen."
+- id: SRC-EA-004
+  title: "SAP Architecture Center - reference architecture list"
+  url: https://architecture.learning.sap.com/docs/ref-arch
+  publisher: SAP SE
+  source_type: sap_architecture_center
+  authority_rank: 9
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Listing showed domain counts (a cached copy from October 2026 reported 58 unique documents); counts change often and are not repeated in the knowledge base."
+- id: SRC-EA-005
+  title: "Enterprise architecture management - SAP LeanIX (SAP product page)"
+  url: https://www.sap.com/products/business-transformation-management/enterprise-architecture-management.html
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "SAP LeanIX described as a cloud-based EA management platform: application inventory, technical and functional fit, technology lifecycle risk, business capability model with applications mapped to it; standalone but used together with SAP Signavio and WalkMe."
+- id: SRC-EA-006
+  title: "Business transformation management (SAP product page: SAP LeanIX, SAP Signavio, WalkMe)"
+  url: https://www.sap.com/products/business-transformation-management.html
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Portfolio of three products: SAP LeanIX (enterprise architecture, including an AI Agent Hub), SAP Signavio (process analysis and design), WalkMe (digital adoption)."
+- id: SRC-EA-007
+  title: "The TOGAF Standard (The Open Group)"
+  url: https://www.opengroup.org/togaf
+  publisher: The Open Group
+  source_type: standard_body
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "TOGAF Standard, 10th Edition listed first; standard divided into Fundamental Content and Series Guides. Release year not stated on the page."
+- id: SRC-EA-008
+  title: "Architectural Decision Records (adr.github.io)"
+  url: https://adr.github.io/
+  publisher: ADR GitHub organization
+  source_type: open_source
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "An ADR captures a single architectural decision and its rationale; the set of ADRs forms the decision log; architecturally significant requirements; Nygard template, Y-statements and MADR mentioned."
+- id: SRC-EA-009
+  title: "Documenting Architecture Decisions (Michael Nygard, 2011)"
+  url: https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions
+  publisher: Cognitect
+  author: Michael Nygard
+  source_type: independent_publication
+  authority_rank: 15
+  published: "2011-11-15"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: cited_by_other_source
+  notes: "Original post that popularised ADRs (title, status, context, decision, consequences); cited by adr.github.io. Not read directly in this session."
+- id: SRC-EA-010
+  title: "Adopting the SAP Application Extension Methodology (SAP Learning, Becoming an SAP BTP Solution Architect)"
+  url: https://learning.sap.com/courses/becoming-an-sap-btp-solution-architect/adopting-the-sap-application-extension-methodology
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Technology-agnostic method for an extension strategy in three phases: assess extension use case, assess extension technology (extension styles, tasks, building blocks), define extension target solution (solution diagram); personas enterprise architect, solution architect, software architect, business user; core and side-by-side extension domains."
+- id: SRC-EA-011
+  title: "Exploring SAP Integration Solution Advisory Methodology (SAP Learning, Introducing the Architectural Methodologies)"
+  url: https://learning.sap.com/courses/introducing-the-architectural-methodologies/exploring-sap-integration-solution-advisory-methodology_cebaef26-ccb1-4686-9454-d43915ded270
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Course covers SAP Application Extension Methodology, SAP Data and Analytics Advisory Methodology and ISA-M. ISA-M phases: assess integration strategy, design hybrid integration platform, define integration best practices, enable a practice of empowerment; integration styles data, process, analytics integration."
+- id: SRC-EA-012
+  title: "Analyzing each phase of SAP Activate (SAP Learning)"
+  url: https://learning.sap.com/courses/discovering-sap-activate-implementation-tools-and-methodology/analyzing-each-phase-of-sap-activate
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Prepare, Explore (fit-to-standard workshops), Realize (build in waves), Deploy (cutover), Run; accelerators in the SAP Activate Roadmap Viewer."
+- id: SRC-EA-013
+  title: "SAP Activate (SAP product page)"
+  url: https://www.sap.com/products/erp/activate-methodology.html
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Six phases Discover, Prepare, Explore, Realize, Deploy, Run; task content and accelerators embedded in SAP Cloud ALM."
+- id: SRC-PATTERN-001
+  title: "Introducing the Background Processing Framework (bgPF)"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/introducing-the-background-processing-framework/ba-p/13579056
+  publisher: SAP Community (SAP author)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2023-12-14"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "bgPF built on bgRFC, available in cloud and on-premise from 2023; IF_BGMC_OP_SINGLE (transactional controlled, uses CL_ABAP_TX=>SAVE) and IF_BGMC_OP_SINGLE_TX_UNCONTR; CL_BGMC_PROCESS_FACTORY=>GET_DEFAULT, SAVE_FOR_EXECUTION must be called in the save sequence, process starts only after COMMIT WORK; exactly-once and, from 2505, exactly-once-in-order via GET_FOR_QUEUE; automatic retry up to 3 times from 2505; monitoring via process monitor, bgRFC monitor, AIF (on-premise), ABAP Cross Trace. On-premise needs inbound bgRFC destination BGPF (SBGRFCCONF)."
+- id: SRC-PATTERN-002
+  title: "abap-platform-application-jobs (SAP-samples GitHub repository)"
+  url: https://github.com/SAP-samples/abap-platform-application-jobs
+  publisher: SAP SE
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Job class implements IF_APJ_DT_EXEC_OBJECT~GET_PARAMETERS and IF_APJ_RT_EXEC_OBJECT~EXECUTE; job catalog entry and job template required; CL_APJ_RT_API=>SCHEDULE_JOB called from the RAP additional save; application log via CL_BALI_LOG_DB; supports ABAP Platform 2021 and higher, BTP ABAP environment and S/4HANA Cloud ABAP environment."
+- id: SRC-PATTERN-003
+  title: "Application Jobs in On-Premise Systems - Part 1"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/application-jobs-in-on-premise-systems-part1/ba-p/13970908
+  publisher: SAP Community (SAP author)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Fiori apps Application Jobs (F1240), Application Job Templates (F2058), Maintain Job User (F6156), Application Logs (F1487); authorization objects S_START, S_APJ_TPL and legacy S_BTCH_JOB."
+- id: SRC-PATTERN-004
+  title: "Designing Event-Driven Applications on SAP BTP (SAP Architecture Center reference architecture)"
+  url: https://architecture.learning.sap.com/docs/ref-arch/196eba
+  publisher: SAP SE
+  source_type: sap_architecture_center
+  authority_rank: 9
+  published: "2025-10-10"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Page flagged as more than a year old. SAP Cloud Application Event Hub for SAP cloud application events; SAP Integration Suite, advanced event mesh (distributed multi-broker mesh) and Event Mesh capability of Integration Suite (starter, small volume); Cloud Integration for event mediation and bridging; RAP for derived and custom events, AIF for older S/4HANA and ECC; business events published on SAP Business Accelerator Hub."
+- id: SRC-PATTERN-005
+  title: "SAP's Event-Driven Ecosystem Revisited"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/sap-s-event-driven-ecosystem-revisited/ba-p/13531685
+  publisher: SAP Community (SAP author)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2022-09-01"
+  last_modified: "2023-11-14"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Notification events (minimal, consumer reads back), data events (full data, larger, less access control), decision events (hybrid); SAP events usually in CloudEvents format; S/4HANA standard events are notification events; RAP-based custom events can be notification or data events. Product details dated; broker names have changed since."
+- id: SRC-PATTERN-006
+  title: "What do you mean by Event-Driven? (Martin Fowler)"
+  url: https://martinfowler.com/articles/201701-event-driven.html
+  publisher: martinfowler.com
+  author: Martin Fowler
+  source_type: independent_publication
+  authority_rank: 15
+  published: "2017-02-07"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Event notification, event-carried state transfer, event sourcing and CQRS defined with trade-offs."
+- id: SRC-PATTERN-007
+  title: "Strangler Fig Application (Martin Fowler, bliki)"
+  url: https://martinfowler.com/bliki/StranglerFigApplication.html
+  publisher: martinfowler.com
+  author: Martin Fowler
+  source_type: independent_publication
+  authority_rank: 15
+  published: "2024-08-22"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Gradual replacement of a legacy system; outcomes, seams, incremental delivery, organisational change; transitional architecture that is removed later."
+- id: SRC-PATTERN-008
+  title: "Create a Business Configuration Maintenance Object (SAP Developers tutorial)"
+  url: https://developers.sap.com/tutorials/abap-environment-business-configuration-object.html
+  publisher: SAP Developers
+  source_type: sap_developers
+  authority_rank: 5
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "BC maintenance object declares a service binding as relevant for business configuration and is listed in the Custom Business Configurations app; generated from a table via ADT 'Generate ABAP Repository Objects' with transport selection; tables with delivery class C; BTP ABAP environment and S/4HANA Cloud Public Edition."
+- id: SRC-PATTERN-009
+  title: "Custom Business Configuration apps in SAP S/4HANA Cloud, on-premise and in SAP BTP ABAP environment"
+  url: https://groups.community.sap.com/t5/enterprise-resource-planning-blogs-by-sap/custom-business-configuration-apps-in-sap-s-4hana-cloud-on-premise-and-in/ba-p/13562860
+  publisher: SAP Community (SAP author)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "On-premise and private cloud: generating a business configuration object in ADT available from 2022; classic CTS customizing transports; at time of writing no generic Custom Business Configurations app on-premise, a dedicated Fiori app per object; SM30/SE54 maintenance views remain possible. Later releases may differ (not verified)."
+- id: SRC-PATTERN-010
+  title: "Repeatable Requests for REST APIs"
+  url: https://community.sap.com/t5/technology-blogs-by-sap/repeatable-requests-for-rest-apis/ba-p/13491506
+  publisher: SAP Community (SAP author)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Lightweight header-based mechanism from the OASIS OData Technical Committee for exactly-once (at-least-once plus at-most-once) REST calls; an early variant called Idempotent Services existed in SAP NetWeaver Gateway for OData V2 since 2013."
+- id: SRC-PATTERN-011
+  title: "OData Repeatable Requests Version 1.0 (OASIS Committee Note draft)"
+  url: https://docs.oasis-open.org/odata/repeatable-requests/v1.0/cnprd01/repeatable-requests-v1.0-cnprd01.html
+  publisher: OASIS
+  source_type: standard_body
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: "Defines the Repeatability-Request-ID and related headers. Header names taken from search results; which SAP APIs support them must be checked per API."
+- id: SRC-PATTERN-012
+  title: "Step by step for implementing Idempotent Process Call - SAP Cloud Integration"
+  url: https://blogs.sap.com/2022/01/29/step-by-step-for-implementing-idempotent-process-call-sap-cloud-integration/
+  publisher: SAP Community
+  source_type: sap_community_member
+  authority_rank: 14
+  published: "2022-01-29"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Idempotent Process Call checks a message ID (for example a business key from the payload) against an idempotent repository; duplicates flagged with CamelDuplicateMessage. Author affiliation not shown."
+- id: SRC-PATTERN-013
+  title: "Explaining Foundation Services and Data Products (SAP Learning, Introducing SAP Business Data Cloud)"
+  url: https://learning.sap.com/courses/introducing-sap-business-data-cloud/explaining-foundation-services-and-data-products
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Data products are self-describing, read-only datasets managed by their provider; SAP-managed products from S/4HANA built on CDS views, replicated by Foundation Services into an object store; discovery through Open Resource Discovery; consumption in SAP Datasphere or SAP Databricks through Delta Sharing (zero-copy); custom fields land but standard models do not use them; customer-managed data products use the Datasphere object store."
+- id: SRC-PATTERN-014
+  title: "Optimizing Data Movement in SAP Datasphere: Replication Flow or Remote Table Replication?"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/optimizing-data-movement-in-sap-datasphere-replication-flow-or-remote-table/ba-p/14179771
+  publisher: SAP Community (SAP author)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2025-08-14"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Replication flow (Cloud Connector, many objects, external targets, initial, delta-only, initial plus delta) versus remote table (DP Agent, one object, no replication = live federation, snapshot, real-time via triggers); decision table by scenario. Limits quoted in the post are volatile and not repeated."
+- id: SRC-PATTERN-015
+  title: "API Management (SAP Integration Suite capability, SAP product page)"
+  url: https://www.sap.com/products/technology-platform/integration-suite/api-management.html
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: "API lifecycle management capability of SAP Integration Suite (API proxies, policies, developer portal). Feature details not read in this session."
+- id: SRC-PATTERN-016
+  title: "cloud-cf-feature-flags-sample (SAP-samples GitHub repository)"
+  url: https://github.com/SAP-samples/cloud-cf-feature-flags-sample
+  publisher: SAP SE
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Spring Boot sample consuming the Feature Flags service on SAP BTP Cloud Foundry (lite, standard, dashboard plans). Current availability of the service not stated; requires verification."
+- id: SRC-PATTERN-017
+  title: "Integration flow design guidelines for exactly-once scenarios (SAP Cloud Integration)"
+  url: https://blogs.sap.com/2021/12/06/integration-flow-design-guidelines-for-exactly-once-scenarios/
+  publisher: SAP Community
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2021-12-06"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: "Design guidance for exactly-once processing in Cloud Integration iFlows; content not read in this session."

@@ -1,0 +1,50 @@
+name: Quality checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+      - name: Validate front matter, IDs, references, links and JSON
+        run: python3 scripts/validate_kb.py
+      - name: Generated indexes are up to date
+        run: python3 scripts/build_indexes.py --check
+      - name: Agent configuration files match AGENTS.md
+        run: python3 scripts/sync_agent_configs.py --check
+      - name: Freshness report (informational)
+        run: python3 scripts/freshness_report.py
+      - name: Markdown lint
+        uses: DavidAnson/markdownlint-cli2-action@v16
+        with:
+          globs: "**/*.md"
+        continue-on-error: true
+
+  secrets:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      # Gitleaks lists commits in the pull request before scanning.
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Secret scanning
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

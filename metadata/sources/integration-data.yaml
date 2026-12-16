@@ -1,0 +1,430 @@
+# Source registry fragment: Integration (10-Integration) and Data and analytics (11-Data-Analytics).
+# Schema: metadata/schemas/source.schema.json. Merged into metadata/source-registry.json.
+# Reused sources from other fragments (not duplicated here): SRC-ARCH-008, SRC-ARCH-012, SRC-CC-001,
+# SRC-CLOUD-004, SRC-RAP-002, SRC-RAP-003, SRC-RAP-025, SRC-CDS-009, SRC-CDS-010, SRC-CDS-016,
+# SRC-CDS-017, SRC-CDS-018.
+
+- id: SRC-INT-001
+  title: "Exploring SAP Integration Suite Capabilities (SAP Learning, Exploring SAP Business AI Platform Architecture)"
+  url: https://learning.sap.com/courses/exploring-sap-business-ai-platform-architecture/exploring-sap-integration-suite-capabilities_a9b6721a-dcdf-4d52-baca-36579a919c76
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Course version 2610. Capabilities listed: Cloud Integration, API Management, Open Connectors, Integration Assessment,
+    Migration Assessment, Integration Advisor; SAP Event Mesh and SAP Integration Suite, advanced event mesh described as
+    standalone services under SAP Business AI Platform discussed alongside the suite. Deployment options public cloud and
+    SAP Edge Integration Cell (hybrid runtime, design and monitoring in cloud, execution in customer-managed landscape).
+    Quality of service BE, EO, EOIO. MCP Gateway in SAP Integration Suite and Agent Gateway (A2A). PI/PO migration with
+    Migration Assessment and Migration Tool; partner test tools free for up to 12 months during migration.
+  used_by: [SAP-INT-OVERVIEW-001, SAP-INT-SUITE-001, SAP-INT-EVENTS-001, SAP-INT-PATTERNS-001]
+
+- id: SRC-INT-002
+  title: "Understanding the Event Mesh Capability in SAP Integration Suite (SAP Learning, integration developer course)"
+  url: https://learning.sap.com/courses/integration-developer/understanding-the-event-mesh-capability-in-sap-integration-suite_a436e2ab-c040-412f-b05a-9f2f7b9d5cf2
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Event Mesh is available both as standalone SAP Event Mesh and as a capability within SAP Integration Suite; functionality
+    stated as identical, implementation and usage differ. Patterns publish/subscribe and point-to-point. Exercise flow:
+    activate capability, create message client (Event Mesh instance, message-client plan), service key for OAuth client,
+    queue and topic subscription, S/4HANA Cloud Public Edition communication arrangement as channel with outbound topic,
+    iFlow consumes CloudEvent from queue.
+  used_by: [SAP-INT-SUITE-001, SAP-INT-EVENTS-001]
+
+- id: SRC-INT-003
+  title: "Call an External API and Parse the Response / Business Partner outbound call (SAP Developers tutorial abap-environment-business-partner-outbound-call)"
+  url: https://developers.sap.com/tutorials/abap-environment-business-partner-outbound-call.html
+  publisher: SAP Developers
+  source_type: sap_developers
+  authority_rank: 5
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    BTP ABAP environment. Outbound service with path prefix, custom communication scenario with outbound service
+    (Basic, X.509, OAuth 2.0 SAML Bearer for principal propagation), service consumption model from EDMX,
+    cl_http_destination_provider=>create_by_comm_arrangement( comm_scenario, service_id ),
+    cl_web_http_client_manager=>create_by_http_destination, /iwbep/cl_cp_factory_remote=>create_v2_remote_proxy.
+    Communication system and arrangement configured by an administrator.
+  used_by: [SAP-INT-API-CONSUMPTION-001]
+
+- id: SRC-INT-004
+  title: "Generate an RFC proxy with a service consumption model (SAP Developers tutorial abap-environment-generation-rfc-proxy)"
+  url: https://developers.sap.com/tutorials/abap-environment-generation-rfc-proxy.html
+  publisher: SAP Developers
+  source_type: sap_developers
+  authority_rank: 5
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    RFC metadata downloaded with transaction ACO_PROXY on the on-premise system; service consumption model of type RFC
+    generates a proxy class; destination from CL_RFC_DESTINATION_PROVIDER=>CREATE_BY_CLOUD_DESTINATION through Cloud
+    Connector; exceptions CX_ACO_COMMUNICATION_FAILURE, CX_ACO_SYSTEM_FAILURE, CX_ACO_APPLICATION_EXCEPTION.
+  used_by: [SAP-INT-API-CONSUMPTION-001, SAP-INT-IDOC-RFC-001]
+
+- id: SRC-INT-005
+  title: "Consume a SOAP web service in ABAP Cloud (SAP Developers tutorial abap-environment-soap-web-services)"
+  url: https://developers.sap.com/tutorials/abap-environment-soap-web-services.html
+  publisher: SAP Developers
+  source_type: sap_developers
+  authority_rank: 5
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Service consumption model with remote consumption mode Web Service from WSDL; generated proxy class;
+    cl_soap_destination_provider=>create_by_url (trial without destination service); exceptions cx_soap_destination_error,
+    cx_ai_system_fault and generated fault class.
+  used_by: [SAP-INT-API-CONSUMPTION-001]
+
+- id: SRC-INT-006
+  title: "Create an HTTP service (SAP Developers tutorial abap-environment-create-http-service)"
+  url: https://developers.sap.com/tutorials/abap-environment-create-http-service.html
+  publisher: SAP Developers
+  source_type: sap_developers
+  authority_rank: 5
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Handler class implements IF_HTTP_SERVICE_EXTENSION, method handle_request; inbound communication scenario with the
+    HTTP service, communication system, inbound communication user, communication arrangement.
+  used_by: [SAP-INT-API-CONSUMPTION-001]
+
+- id: SRC-INT-007
+  title: "Connect to an on-premise system using RFC from ABAP Cloud (SAP Developers tutorial abap-env-rfc)"
+  url: https://developers.sap.com/tutorials/abap-env-rfc.html
+  publisher: SAP Developers
+  source_type: sap_developers
+  authority_rank: 5
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    cl_rfc_destination_provider=>create_by_comm_arrangement( comm_scenario, service_id, comm_system_id ), get_destination_name,
+    CALL FUNCTION ... DESTINATION with system_failure and communication_failure; Cloud Connector resources (exact name or prefix);
+    unreleased structures need own types.
+  used_by: [SAP-INT-API-CONSUMPTION-001, SAP-INT-IDOC-RFC-001]
+
+- id: SRC-INT-008
+  title: "Introducing the Background Processing Framework"
+  url: https://community.sap.com/t5/technology-blogs-by-sap/introducing-the-background-processing-framework/ba-p/13579056
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    bgPF built on bgRFC; CL_BGMC_PROCESS_FACTORY, IF_BGMC_PROCESS_SINGLE_OP (SET_OPERATION, SAVE_FOR_EXECUTION),
+    IF_BGMC_OP_SINGLE (controlled, RAP modify/save phases with CL_ABAP_TX) and IF_BGMC_OP_SINGLE_TX_UNCONTR; available in
+    ABAP environment and S/4HANA cloud; on-premise from 2023 with inbound bgRFC destination BGPF in SBGRFCCONF.
+    Read through an answers.sap.com mirror of the post; date not shown.
+  used_by: [SAP-INT-IDOC-RFC-001, SAP-INT-PATTERNS-001]
+
+- id: SRC-INT-009
+  title: "SAP API Policy (v.4.2026a)"
+  url: https://help.sap.com/doc/sap-api-policy/latest/en-US/API_Policy_latest.pdf
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Published APIs are those on SAP Business Accelerator Hub or in product documentation; customer and third-party apps must not
+    use non-published APIs except where documentation permits (for example custom ABAP interfaces in private cloud and
+    on-premise); no systematic large-scale extraction or replication except through SAP-endorsed pathways; autonomous or
+    generative AI calling sequences of APIs only within SAP-endorsed architectures; no circumvention of API controls through
+    intermediaries; deprecation schedules live in product documentation and the API hub.
+  used_by: [SAP-INT-OVERVIEW-001, SAP-INT-SUITE-001, SAP-DATA-REPLICATION-001]
+
+- id: SRC-INT-010
+  title: "SAP API Policy overview (SAP user group webinar deck, 2026)"
+  url: https://assets.dm.ux.sap.com/sap-user-groups/pdfs/260530_sap_api_policy_overview.pdf
+  publisher: SAP SE
+  source_type: sap_event
+  authority_rank: 13
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    API Policy published 2026-04-27. ODP-RFC named as the concrete unpermitted interface for customer or partner use (an SAP
+    Note classifies it; the number is not shown in the deck); self-assessment tool via SAP Note; security patch shipped
+    June 9; temporary suspension until 2026-12-31; endorsed architectures based on A2A, MCP and zero-copy sharing; MCP
+    Gateway in Integration Suite; existing integrations with published APIs for documented purposes not expected to be affected.
+  used_by: [SAP-INT-OVERVIEW-001, SAP-DATA-REPLICATION-001]
+
+- id: SRC-INT-011
+  title: "Event processing in an SAP S/4HANA on-premise system (SAP Developers tutorial abap-environment-event-processing-s4h-onpremise)"
+  url: https://developers.sap.com/tutorials/abap-environment-event-processing-s4h-onpremise.html
+  publisher: SAP Developers
+  source_type: sap_developers
+  authority_rank: 5
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    RAP supports native consumption and exposure of business events from release 2022. Transactions /IWXBE/CONFIG (channel
+    with Event Mesh service key), /IWXBE/OUTBOUND_CFG, /IWXBE/INBOUND_CFG, /IWXBE/SUBSCRIPTION. Event consumption model
+    generated from AsyncAPI JSON downloaded from the Business Accelerator Hub. Topic example
+    sap/s4/beh/businesspartner/v1/BusinessPartner/Created/v1.
+  used_by: [SAP-INT-EVENTS-001]
+
+- id: SRC-INT-012
+  title: "Event-driven integrations CodeJam, exercise 01: events in the SAP ecosystem (SAP-samples)"
+  url: https://sap-samples.github.io/event-driven-integrations-codejam/exercises/01-events-sap-ecosystem
+  publisher: SAP SE (SAP-samples on GitHub)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    SAP uses CloudEvents as the common event format; S/4HANA Business Partner Changed event carries only the key (notification
+    event), details read through the A2X API; data events carry the payload; event type names such as
+    sap.s4.beh.businesspartner.v1.BusinessPartner.Changed.v1; Business Accelerator Hub lists more than 350 events.
+  used_by: [SAP-INT-EVENTS-001]
+
+- id: SRC-INT-013
+  title: "CloudEvents specification (CNCF, spec.md, version 1.0.x)"
+  url: https://github.com/cloudevents/spec/blob/main/cloudevents/spec.md
+  publisher: Cloud Native Computing Foundation
+  source_type: standard_body
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Required attributes id, source, specversion, type; source plus id unique per distinct event, consumers may treat repeated source plus id as duplicates."
+  used_by: [SAP-INT-EVENTS-001, SAP-INT-PATTERNS-001]
+
+- id: SRC-INT-014
+  title: "SAP Cloud ALM integration monitoring: available monitoring content for SAP S/4HANA and SAP Business Suite"
+  url: https://support.sap.com/en/alm/sap-cloud-alm/operations/expert-portal/integration-monitoring/calm-s4-onprem.html
+  publisher: SAP SE (SAP Support Portal)
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Message monitoring for AIF, IDoc, web services and web service proxies, PI; exception monitoring for ABAP web service
+    provider and consumer and ABAP Gateway errors (ST-PI 7.40 SP16).
+  used_by: [SAP-INT-PATTERNS-001]
+
+- id: SRC-INT-015
+  title: "Setting up principal propagation (SAP Mobile Start series, Cloud Connector to on-premise ABAP)"
+  url: https://blogs.sap.com/2021/09/06/setting-up-principal-propagation/
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2021-09-06"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Cloud Connector system certificate and CA certificate; destination authentication PrincipalPropagation; STRUST import;
+    CERTRULE rule-based mapping; profile parameters icm/trusted_reverse_proxy_0, login/certificate_mapping_rulebased = 1,
+    icm/HTTPS/verify_client.
+  used_by: [SAP-INT-SECURITY-001]
+
+- id: SRC-INT-016
+  title: "RFC 8705: OAuth 2.0 Mutual-TLS Client Authentication and Certificate-Bound Access Tokens"
+  url: https://www.rfc-editor.org/rfc/rfc8705
+  publisher: IETF
+  source_type: standard_body
+  authority_rank: 16
+  published: "2020-02"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: "Standard reference for mTLS client authentication in OAuth 2.0; related standards RFC 6749 (OAuth 2.0), RFC 7519 (JWT) and OpenID Connect Core 1.0 are referenced by name only."
+  used_by: [SAP-INT-SECURITY-001]
+
+- id: SRC-DATA-001
+  title: "What is SAP Business Data Cloud? (SAP product page)"
+  url: https://www.sap.com/products/data-cloud/what-is-sap-business-data-cloud.html
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: >-
+    Components: Datasphere, SAP Analytics Cloud, SAP Business Warehouse, SAP Databricks, SAP Master Data Governance, SAP HANA
+    Cloud; plus Joule agents, intelligent content, governed data products, knowledge core, business data fabric, open data
+    ecosystem, SAP Business Data Cloud Connect with zero-copy sharing (SAP Databricks, Snowflake, Microsoft Fabric, Google
+    BigQuery, Amazon Athena). FAQ states BDC is not the same as Datasphere; Datasphere is a core component.
+  used_by: [SAP-DATA-BDC-001, SAP-DATA-DATASPHERE-001]
+
+- id: SRC-DATA-002
+  title: "Discover SAP Business Data Cloud in 2026 (SAP product management webinar deck)"
+  url: https://assets.dm.ux.sap.com/sap-user-groups/pdfs/260129_discover_sap_business_data_cloud_in_2026.pdf
+  publisher: SAP SE
+  source_type: sap_event
+  authority_rank: 13
+  published: "2026-01-29"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    SAP-managed data products delivered with intelligent applications (S/4HANA PCE, SuccessFactors, Ariba, Concur); customer
+    data products; BDC Connect partnerships with Google, Snowflake and Microsoft announced Q4 2025; BW data product generator;
+    16 data centres; roadmap items marked preview and subject to change (Data Product Studio, SAP IBP integration Q2 2026).
+  used_by: [SAP-DATA-BDC-001, SAP-DATA-BW-001]
+
+- id: SRC-DATA-003
+  title: "The smart path to SAP BW modernization (SAP webinar deck, 2026)"
+  url: https://assets.dm.ux.sap.com/sap-user-groups/260205_the_smart_path_to_sap_bw_modernization.pdf
+  publisher: SAP SE
+  source_type: sap_event
+  authority_rank: 13
+  published: "2026-02-05"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Paths: lift to SAP BW private cloud edition on NetWeaver (maintenance until end of 2030), optional conversion to BW/4HANA
+    PCE (maintenance beyond 2030), move to Datasphere with Data Product Generator pushing BW InfoProviders to the Datasphere
+    object store; BW/4HANA 2023 as current release.
+  used_by: [SAP-DATA-BW-001, SAP-DATA-BDC-001]
+
+- id: SRC-DATA-004
+  title: "Empowering SAP Datasphere users with SAP Business Data Cloud innovations (SAP webinar deck, 2026)"
+  url: https://assets.dm.ux.sap.com/sap-user-groups/pdfs/260219_empowering_sap_datasphere_users_with_sap_business_data_cloud_innovations.pdf
+  publisher: SAP SE
+  source_type: sap_event
+  authority_rank: 13
+  published: "2026-02-19"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Datasphere standalone and integrated in BDC; spaces with HANA storage and Spark compute; replication flows (delta-only,
+    views as sources), transformation flows (Python and SQL), analytic model stacking, catalog and marketplace convergence;
+    Data Product Studio planned H1 2026; tenant rewiring SAP Note 3650483 (not read).
+  used_by: [SAP-DATA-DATASPHERE-001, SAP-DATA-BDC-001]
+
+- id: SRC-DATA-005
+  title: "Explaining Foundation Services and Data Products (SAP Learning, Introducing SAP Business Data Cloud)"
+  url: https://learning.sap.com/courses/introducing-sap-business-data-cloud/explaining-foundation-services-and-data-products
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Data products: self-describing datasets with metadata, read-only analytical use, described through Open Resource Discovery
+    (ORD). S/4HANA uses CDS views; Foundation Services build pipelines for initial and delta replication into an SAP HANA Cloud
+    data lake object store; consumers install products into Datasphere or SAP Databricks; Delta Sharing (zero copy); custom
+    fields land in the store but are ignored by SAP standard models; custom data products use the Datasphere object store.
+  used_by: [SAP-DATA-BDC-001, SAP-DATA-REPLICATION-001]
+
+- id: SRC-DATA-006
+  title: "Working with Replication Flows (SAP Learning, Exploring SAP Datasphere)"
+  url: https://learning.sap.com/courses/exploring-sap-datasphere-1/working-with-replication-flows_f38ca7cf-56b7-43a0-a8ae-62da2e0613b2
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    S/4HANA container types CDS_EXTRACTION, SQL_SERVICE, ODP_BW, ODP_SAPI, SLT (mass transfer ID, DMIS add-on); load types
+    Initial Only, Initial and Delta, Delta Only; failed runs restart where they failed; pause and resume; up to 16 parallel
+    jobs for initial load; only simple projections, complex logic in transformation flows.
+  used_by: [SAP-DATA-DATASPHERE-001, SAP-DATA-REPLICATION-001]
+
+- id: SRC-DATA-007
+  title: "SAP BW/4HANA to extend maintenance in alignment with SAP Business Suite and SAP S/4HANA"
+  url: https://blogs.sap.com/2020/04/08/sap-bw-4hana-to-extend-maintenance-in-alignment-with-sap-business-suite-and-sap-s-4hana/
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2020-04-08"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "BW/4HANA maintained until at least 2040; BW 7.5 mainstream maintenance to end of 2027 with extended maintenance to 2030."
+  used_by: [SAP-DATA-BW-001]
+
+- id: SRC-DATA-008
+  title: "Describing Embedded Analytics (SAP Learning, Implementing SAP S/4HANA Cloud Private Edition)"
+  url: https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-private-edition/describing-embedded-analytics_d536b335-62e2-402f-a2d3-c30bdc6a3a76
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    VDM CDS views, analytical queries, View Browser, Custom CDS Views, Query Browser, Custom Analytical Queries, Manage KPIs
+    and Reports, Analytical List Page, Multidimensional Reports (Web Dynpro), Review Booklets, SAC stories through a live
+    connection.
+  used_by: [SAP-DATA-EMBEDDED-001]
+
+- id: SRC-DATA-009
+  title: "SAP Analytics Cloud Feature Scope Description"
+  url: https://help.sap.com/doc/67a70d4fa9f74cc7890547e7b4d9153a/release/en-US/SAC_Feature_Scope_Description.pdf
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    Scripting API in optimized stories; custom widgets and widget add-ons; analytics designer; OData calls from scripts;
+    post message APIs for embedding; live connections (HANA, HANA Cloud, S/4HANA, BW, BPC embedded, universes, Datasphere)
+    versus import connections; seamless planning with master and fact data stored in Datasphere; Joule; Content Network.
+  used_by: [SAP-DATA-SAC-001, SAP-DATA-EMBEDDED-001]
+
+- id: SRC-DATA-010
+  title: "Export Data with the Data Export Service Open API (SAP Analytics Cloud help)"
+  url: https://help.sap.com/doc/00f68c2e08b941f081002fd3691d86a7/2022.10/en-US/40528c71abe14ec5a8c2e72c2a584a29.html
+  publisher: SAP SE
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: "Page title confirms the Data Export Service Open API for SAC models; content not read (help.sap.com blocks automated retrieval)."
+  used_by: [SAP-DATA-SAC-001]
+
+- id: SRC-DATA-011
+  title: "Identifying Use Cases (SAP Learning, Real-time replication with SAP LT Replication Server)"
+  url: https://learning.sap.com/courses/real-time-replication-with-sap-lt-replication-server/identifying-use-cases
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: >-
+    SLT based on NetWeaver, trigger-based change data capture; targets SAP HANA, SAP BW (ODP or table-based), custom targets
+    through SLT SDK BAdI (DMIS 2011 SP15, DMIS 2018 SP00); use cases CAR side-car, Central Finance, S/4HANA including CDS
+    and compatibility views.
+  used_by: [SAP-DATA-REPLICATION-001]
+
+- id: SRC-DATA-012
+  title: "Tech note: SAP Note 3255746 (Matillion documentation)"
+  url: https://docs.matillion.com/metl/docs/tech-note-sap-3255746/
+  publisher: Matillion
+  source_type: vendor_doc
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: >-
+    Third-party vendor note naming SAP Note 3255746 as the note on unpermitted use of ODP RFC APIs by third-party tools. Used
+    only to identify the note number; SAP-authored deck SRC-INT-010 confirms the policy but not the number.
+  used_by: [SAP-DATA-REPLICATION-001]

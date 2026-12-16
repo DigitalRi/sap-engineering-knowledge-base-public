@@ -1,0 +1,12 @@
+- id: SRC-PROOF-001
+  title: Checking Syntax of DDL Source Code
+  url: https://help.sap.com/docs/ABAP_PLATFORM_NEW/f2e545608079437ab165c105649b89db/4ed273866e391014adc9fffe4e204223.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-15'
+  access: public
+  retrieval: read_partially
+  notes: The SAP ADT guide describes explicit syntax checks for DDL sources and their
+    Problems view diagnostics. Passing a syntax check does not verify authorization
+    or business behavior.

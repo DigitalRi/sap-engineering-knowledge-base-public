@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "last_reviewed",
+    "entries"
+  ],
+  "properties": {
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "legacy_approach",
+          "category",
+          "current_status",
+          "modern_alternative",
+          "clean_core_impact",
+          "migration_complexity",
+          "verification"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^REPL-[0-9]{3}$"
+          },
+          "current_status": {
+            "enum": [
+              "supported",
+              "supported_not_recommended",
+              "restricted",
+              "deprecated",
+              "obsolete",
+              "not_available_in_cloud",
+              "context_dependent"
+            ]
+          },
+          "migration_complexity": {
+            "enum": [
+              "low",
+              "medium",
+              "high"
+            ]
+          },
+          "verification": {
+            "enum": [
+              "documentation_verified",
+              "partially_verified",
+              "requires_verification",
+              "expert_judgment"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

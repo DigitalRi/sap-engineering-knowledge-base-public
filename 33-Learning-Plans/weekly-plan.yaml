@@ -1,0 +1,109 @@
+weeks:
+- focus: Modern ABAP and tests
+  topics:
+  - SAP-ABAP-SQL-001
+  - SAP-ABAP-UNIT-001
+  - SAP-PROJECT-REPORT-MODERNIZATION-001
+  hours:
+    5: 5
+    10: 10
+    15: 15
+- focus: Clean Core and deployment gates
+  topics:
+  - SAP-CC-LEVELS-001
+  - SAP-CLOUD-RELEASED-APIS-001
+  - SAP-DM-ON-STACK-VS-SIDE-BY-SIDE-001
+  hours:
+    5: 5
+    10: 10
+    15: 15
+- focus: CDS modeling and access control
+  topics:
+  - SAP-CDS-ASSOCIATIONS-001
+  - SAP-CDS-DCL-001
+  - SAP-PROJECT-SEASON-MASTER-DATA-MODEL-001
+  hours:
+    5: 5
+    10: 10
+    15: 15
+- focus: CDS query performance
+  topics:
+  - SAP-HANA-SQL-ANALYSIS-001
+  - SAP-HANA-CDS-PERF-001
+  - SAP-PROJECT-CDS-PERFORMANCE-DIAGNOSIS-001
+  hours:
+    5: 5
+    10: 10
+    15: 15
+- focus: Managed RAP behavior and draft
+  topics:
+  - SAP-RAP-DRAFT-001
+  - SAP-RAP-TESTING-001
+  - SAP-PROJECT-MANAGED-RAP-PURCHASE-REQUEST-001
+  hours:
+    5: 5
+    10: 10
+    15: 15
+- focus: Fiori elements and backend roles
+  topics:
+  - SAP-RAP-ODATA-001
+  - SAP-CAP-UI5-FIORI-001
+  - SAP-PROJECT-FIORI-ELEMENTS-OPERATIONS-WORKLIST-001
+  hours:
+    5: 5
+    10: 10
+    15: 15
+- focus: Unmanaged RAP and legacy save
+  topics:
+  - SAP-RAP-UNMANAGED-001
+  - SAP-CC-WRAPPER-001
+  - SAP-PROJECT-UNMANAGED-RAP-LEGACY-BRIDGE-001
+  hours:
+    5: 5
+    10: 10
+    15: 15
+- focus: Extraction and reconciliation
+  topics:
+  - SAP-CDS-CDC-001
+  - SAP-DATA-REPLICATION-001
+  - SAP-PROJECT-CDC-EXTRACTION-RECONCILIATION-001
+  hours:
+    5: 5
+    10: 10
+    15: 15
+- focus: BTP CAP extension and identity
+  topics:
+  - SAP-CAP-REMOTE-S4-001
+  - SAP-BTP-CONNECTIVITY-001
+  - SAP-PROJECT-CAP-SIDE-BY-SIDE-SUPPLIER-COMMITMENTS-001
+  hours:
+    5: 5
+    10: 10
+    15: 15
+- focus: Events and operational recovery
+  topics:
+  - SAP-INT-EVENTS-001
+  - SAP-INT-PATTERNS-001
+  - SAP-PROJECT-EVENT-DRIVEN-ORDER-CHANGE-PIPELINE-001
+  hours:
+    5: 5
+    10: 10
+    15: 15
+- focus: Retail variant and IBP feed
+  topics:
+  - SAP-RETAIL-ARTICLE-001
+  - SAP-IBP-INTEGRATION-001
+  - SAP-PROJECT-RETAIL-VARIANT-AND-IBP-FEED-001
+  hours:
+    5: 5
+    10: 10
+    15: 15
+- focus: Architecture and migration capstone
+  topics:
+  - SAP-MIG-CUSTOM-CODE-001
+  - SAP-EA-ADR-001
+  - SAP-PROJECT-ARCHITECTURE-CAPSTONE-FOR-A-SPLIT-EXTENSION-001
+  hours:
+    5: 5
+    10: 10
+    15: 15

@@ -1,0 +1,15 @@
+name: Research task
+description: A topic to research or a module to write
+labels: [research]
+body:
+  - type: input
+    id: topic
+    attributes: {label: Topic or module, description: "Folder and proposed ID, e.g. 05-CDS / SAP-CDS-CDC-001"}
+    validations: {required: true}
+  - type: textarea
+    id: scope
+    attributes: {label: Scope and questions to answer}
+    validations: {required: true}
+  - type: textarea
+    id: sources
+    attributes: {label: Known sources, description: "Primary SAP sources first"}

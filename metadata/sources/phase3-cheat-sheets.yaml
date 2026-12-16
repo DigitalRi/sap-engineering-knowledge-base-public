@@ -1,0 +1,155 @@
+# SAP primary references for the Phase 3 quick-reference pages.
+- id: SRC-CHEAT-001
+  title: Cloud-Optimized ABAP Language
+  url: https://help.sap.com/docs/abap-cloud/abap-cloud-background-concepts-and-overview/cloud-optimized-abap-language
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: Distinguishes language versions and eligible same-component or released dependencies.
+  used_by: [SAP-CHEAT-ABAP-CLOUD-SYNTAX-001]
+- id: SRC-CHEAT-002
+  title: Metadata Extensions
+  url: https://help.sap.com/docs/abap-cloud/abap-data-models/metadata-extensions
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Metadata extension placement and layer priority.
+  used_by: [SAP-CHEAT-CDS-ANNOTATIONS-001]
+- id: SRC-CHEAT-003
+  title: AccessControl.authorizationCheck
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/accesscontrol-authorizationcheck?locale=en-US&state=PRODUCTION&version=classic_2025
+  publisher: SAP Help Portal
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: DCL must exist for CHECK to apply row restriction; missing DCL produces a syntax warning.
+  used_by: [SAP-CHEAT-CDS-ANNOTATIONS-001]
+- id: SRC-CHEAT-004
+  title: Displaying the Active Annotation Values of a CDS View
+  url: https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/displaying-active-annotation-values-of-cds-view
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: ADT displays active values and their source on supported targets.
+  used_by: [SAP-CHEAT-CDS-ANNOTATIONS-001]
+- id: SRC-CHEAT-005
+  title: Lock Definition
+  url: https://help.sap.com/docs/abap-cloud/abap-rap/lock-definition
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: RAP enqueue locks are pessimistic and are defined at the interface behavior layer.
+  used_by: [SAP-CHEAT-RAP-BDEF-001]
+- id: SRC-CHEAT-006
+  title: Entity Manipulation Language (EML)
+  url: https://help.sap.com/docs/abap-cloud/abap-rap/entity-manipulation-language-eml
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: EML operates on RAP business objects; local mode is internal logic.
+  used_by: [SAP-CHEAT-EML-001]
+- id: SRC-CHEAT-007
+  title: Message Behavior in EML (Entity Manipulation Language)
+  url: https://help.sap.com/docs/abap-cloud/abap-rap/message-behavior-in-eml-entity-manipulation-language?locale=en-US
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Distinguishes save-phase responses from request responses and describes reading state messages.
+  used_by: [SAP-CHEAT-EML-001]
+- id: SRC-CHEAT-008
+  title: APIs on SAP Business Accelerator Hub
+  url: https://help.sap.com/docs/r/0f69f8fb28ac4bf48d2b57b9637e81fa/LATEST/en-US/1e60f14bdc224c2c975c8fa8bcfd7f3f.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Product-specific API documentation and relation to inbound/outbound communication scenarios.
+  used_by: [SAP-CHEAT-RELEASED-API-LOOKUP-001]
+- id: SRC-CHEAT-009
+  title: Test and Analysis Tools in ABAP
+  url: https://help.sap.com/saphelp_em900/helpdata/en/49/1aa66f87041903e10000000a42189c/content.htm?no_cache=true
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_in_full
+  notes: Classic AS ABAP tools including ST22, SM21, SAT and ST05; not proof of availability in cloud deployments.
+  used_by: [SAP-CHEAT-TOOLS-001]
+- id: SRC-CHEAT-010
+  title: Analyzing Authorization Checks
+  url: https://help.sap.com/saphelp_em92/helpdata/en/52/6716b3439b11d1896f0000e8322d00/content.htm?no_cache=true
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Documented classic SU53 access-denial diagnostic.
+  used_by: [SAP-CHEAT-TOOLS-001]
+- id: SRC-CHEAT-011
+  title: Using the System Trace to Record Authorization Checks
+  url: https://help.sap.com/docs/SAP_NETWEAVER_731_BW_ABAP/c6e6d078ab99452db94ed7b3b7bbcccf/927ac87d293a47d8a17368c9f45661f4.html?version=7.31.25
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Classic transaction STAUTHTRACE records authorization checks.
+  used_by: [SAP-CHEAT-TOOLS-001]
+- id: SRC-CHEAT-012
+  title: SAP Gateway Error Log
+  url: https://help.sap.com/docs/SUPPORT_CONTENT/abapconn/3354079375.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: Classic Gateway diagnostics; check topology, component and permissions.
+  used_by: [SAP-CHEAT-TOOLS-001]
+- id: SRC-CHEAT-013
+  title: Problem and Performance Analysis
+  url: https://help.sap.com/docs/SAP_CAPITAL_YIELD_TAX_MGMT_FOR_BANKING_FOR_SAP_S4HANA/f923c9159433454b9238b9ed7884ad08/2a6b5e4063ab4e7787b19d367923664a.html?locale=en-US&state=PRODUCTION&version=1.0.00
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Documents classic SM37 batch-job overview and SLG1 application log.
+  used_by: [SAP-CHEAT-TOOLS-001]
+- id: SRC-CHEAT-014
+  title: Monitor Message Processing
+  url: https://help.sap.com/docs/cloud-integration/sap-cloud-integration/monitor-message-processing
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: SAP Cloud Integration message processing monitor.
+  used_by: [SAP-CHEAT-TOOLS-001]

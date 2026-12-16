@@ -1,0 +1,497 @@
+# Source registry fragment: SAP BTP (08-BTP) and CAP / full-stack (09-CAP-Fullstack).
+# Schema: metadata/schemas/source.schema.json. Merged into metadata/source-registry.json.
+# Note on retrieval: SAP Help Portal pages for SAP BTP, Connectivity, Job Scheduling,
+# Credential Store and Business Application Studio are published from the SAP-docs
+# GitHub repositories (Open Documentation Initiative). Where the URL is a help.sap.com
+# page, the text was read from the matching Markdown source in github.com/SAP-docs on
+# the access date, because help.sap.com could not be fetched directly in this session.
+# For those entries the URL is the GitHub source page (verified), which SAP publishes
+# 1:1 to the SAP Help Portal; authority rank 1 is kept because the content is SAP Help.
+
+# ---------------------------------------------------------------- SAP BTP platform
+- id: SRC-BTP-001
+  title: "Account Model (SAP BTP documentation)"
+  url: https://help.sap.com/docs/btp/sap-business-technology-platform/account-model
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Read from SAP-docs/btp-cloud-platform docs/10-concepts/account-model-8ed4a70.md. Global account = contract; region- and environment-independent; subaccounts are region-specific and independent of each other; CF org 1:1 with subaccount, Kyma clusters 1:n; directories up to 7 levels in total (max 5 directory levels); optional Manage Entitlements and Manage Authorizations features; labels replace custom properties."
+- id: SRC-BTP-002
+  title: "Entitlements and Quotas (SAP BTP documentation)"
+  url: https://help.sap.com/docs/btp/sap-business-technology-platform/entitlements-and-quotas
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Services and service plans; entitlement = right to provision a plan; quota fixed (subscription) or unlimited (consumption-based); numeric vs non-numeric assignments; directory quota reservation and auto-assignment; Kyma must be entitled before enabling, Cloud Foundry available by default; CF space quota plans; resource providers (AWS RDS and Azure PostgreSQL)."
+- id: SRC-BTP-003
+  title: "Commercial Models (SAP BTP documentation)"
+  url: https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/10-concepts/commercial-models-263d400.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Two commercial models for enterprise accounts: consumption-based (flavours SAP BTPEA, CPEA, Pay-As-You-Go) and subscription-based. Both models can be combined; only one consumption flavour per global account. Prices are referred to sap.com and the Discovery Center."
+- id: SRC-BTP-004
+  title: "What Is the Consumption-Based Commercial Model? (SAP BTP documentation)"
+  url: https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/10-concepts/what-is-the-consumption-based-commercial-model-7047eb4.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "BTPEA and CPEA: prepaid cloud credits, annual commitment, monthly balance statement, minimum investment, overages billed in arrears at list price. Pay-As-You-Go: no upfront payment, monthly billing in arrears, non-discountable, transition to CPEA possible. Default 200 GB CF runtime memory quota per subaccount in consumption-based accounts."
+- id: SRC-BTP-005
+  title: "What Is the Subscription-Based Commercial Model? (SAP BTP documentation)"
+  url: https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/10-concepts/what-is-the-subscription-based-commercial-model-239b6e0.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Fixed price and period (typically 1 to 3 years); only subscribed services; paid in advance; user or resource metrics; bundles."
+- id: SRC-BTP-006
+  title: "Trial Accounts and Free Tier (SAP BTP documentation)"
+  url: https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/10-concepts/trial-accounts-and-free-tier-046f127.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Trial: 90 days, suspended after 30 days without sign-in, not for production or team development; trial scope (4 GB app memory, 2 Cloud Connector systems, daily app stop, shared HANA HDI only on cf-us10). Free tier = free service plans inside an enterprise account (PAYG or CPEA), community support only; Kyma free plan once per global account for up to 30 days; Free Tier and Always Free tags in Discovery Center."
+- id: SRC-BTP-007
+  title: "Getting a Global Account (SAP BTP documentation)"
+  url: https://help.sap.com/docs/btp/sap-business-technology-platform/getting-global-account
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Trial vs enterprise accounts; customer accounts, partner accounts, self-registration for free tier; only the recipient of the access e-mail has initial access."
+- id: SRC-BTP-008
+  title: "Environments (SAP BTP documentation)"
+  url: https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/10-concepts/environments-15547f7.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Environments are the PaaS offering, anchored at subaccount level; multi-environment subaccounts (not Neo); environment instances created via cockpit, marketplace or btp CLI 'btp create accounts/environment-instance'."
+- id: SRC-BTP-009
+  title: "Cloud Foundry Environment (SAP BTP documentation)"
+  url: https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/10-concepts/cloud-foundry-environment-9c7092c.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Polyglot runtime based on open-source Cloud Foundry; buildpacks; integrates with SAP HANA XS advanced model. The page names the service 'Cloud Foundry runtime on SAP platform' (naming in transition in 2026)."
+- id: SRC-BTP-010
+  title: "Kyma Environment (SAP BTP documentation)"
+  url: https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/10-concepts/kyma-environment-468c2f3.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Managed Kubernetes runtime based on open-source Kyma; Gardener clusters; Kyma modules with release channels; supports CAP, SAP Cloud SDK, application router and HTML5 deployer; serverless Functions; 'Kyma runtime on SAP platform'."
+- id: SRC-BTP-011
+  title: "ABAP Environment (SAP BTP documentation, concepts)"
+  url: https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/10-concepts/abap-environment-11d6265.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Based on the latest ABAP platform cloud release also used for S/4HANA Cloud; RAP, Fiori, CDS; released objects; one dedicated SAP HANA Cloud database per ABAP system (1:1). Related pages use the name 'SAP Business AI Platform, ABAP environment'."
+- id: SRC-BTP-012
+  title: "SAP Business Technology Platform - guide entry page and Neo environment page (SAP BTP documentation)"
+  url: https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/sap-business-technology-platform-6a2c1ab.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Guide still titled 'SAP Business Technology Platform' in its GitHub source on the access date; describes portfolios (application development, process automation, integration, data/analytics/planning, AI) and refers Neo users to 'Migrating from the Neo Environment to the Multi-Cloud Foundation'."
+- id: SRC-BTP-013
+  title: "Introduction to Identity and Access Management on SAP BTP"
+  url: https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/10-concepts/introduction-to-identity-and-access-management-on-sap-btp-51c1677.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Cloud Identity Services as central IAM component with four parts: Identity Authentication, Identity Provisioning, Identity Directory, Authorization Management Service (AMS, tight CAP integration). Customers entitled to at least two tenants (test and production); trial accounts get one trial tenant."
+- id: SRC-BTP-014
+  title: "Business Users; Roles and Role Collections (SAP BTP documentation)"
+  url: https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/10-concepts/business-users-2e68494.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Business vs platform users; trust to an application IdP, shadow users, role collections assigned to users or mapped to IdP groups; SAP strongly recommends a custom Cloud Identity Services tenant connected to the corporate IdP. Roles are instances of role templates; role collections bundle roles."
+- id: SRC-BTP-015
+  title: "What Is the SAP Authorization and Trust Management Service?"
+  url: https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/60-security/what-is-the-sap-authorization-and-trust-management-service-649961f.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "XSUAA acts as OAuth 2.0 authorization server; one service instance per application; application router as gateway (authentication, XSRF, routing, static content); available in Cloud Foundry, Kyma and Neo; grant types authorization code, client credentials, SAML 2.0 bearer."
+
+# ---------------------------------------------------------------- Connectivity
+- id: SRC-BTP-016
+  title: "What is SAP BTP Connectivity? (SAP BTP Connectivity documentation)"
+  url: https://github.com/SAP-docs/btp-connectivity/blob/main/docs/1-connectivity-documentation/what-is-sap-btp-connectivity-e54cc8f.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Read from SAP-docs/btp-connectivity. Components: Connectivity service, Destination service, Cloud Connector, Connectivity Proxy and Transparent Proxy (Kubernetes/Kyma). Destination service for Internet targets; Connectivity service plus Cloud Connector for on-premise; inbound via Cloud Connector service channels."
+- id: SRC-BTP-017
+  title: "Connectivity Entities (SAP BTP Connectivity documentation)"
+  url: https://github.com/SAP-docs/btp-connectivity/blob/main/docs/1-connectivity-documentation/connectivity-entities-e723277.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Destinations store URL, credentials and certificates; destination fragments override properties; certificates; trust configuration for user propagation."
+- id: SRC-BTP-018
+  title: "Principal Propagation and Cloud to On-Premise (SAP BTP Connectivity documentation)"
+  url: https://github.com/SAP-docs/btp-connectivity/blob/main/docs/1-connectivity-documentation/principal-propagation-e2cbb48.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "JWT as exchange format; cloud-to-on-premise uses Connectivity service and authentication type PrincipalPropagation, Cloud Connector verifies the JWT and issues a short-lived X.509 certificate (or uses Kerberos) towards the backend; cloud-to-cloud uses OAuth2SAMLBearerAssertion or OAuth2JWTBearer destinations. Also covers configuring principal propagation in the Cloud Connector (trust, CA certificate, subject patterns)."
+- id: SRC-BTP-019
+  title: "Cloud Connector (SAP BTP Connectivity documentation)"
+  url: https://github.com/SAP-docs/btp-connectivity/blob/main/docs/1-connectivity-documentation/cloud-connector-e6c7616.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "On-premise agent acting as reverse invoke proxy; no inbound firewall opening; fine-grained access control; HTTP and RFC; audit logging; high-availability setup; basic setup steps: install, initial configuration, add subaccounts, configure access control, consume via Connectivity service or Connectivity Proxy."
+- id: SRC-BTP-020
+  title: "HTTP Destinations: proxy types and authentication types (SAP BTP Connectivity documentation)"
+  url: https://github.com/SAP-docs/btp-connectivity/blob/main/docs/1-connectivity-documentation/http-destinations-42a0e6b.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "ProxyType Internet (default), OnPremise, PrivateLink. Lists authentication types (NoAuthentication, Basic, client certificate, PrincipalPropagation, OAuth SAML bearer, OAuth client credentials, user token exchange, JWT bearer, technical user propagation, token exchange and others). Destination types HTTP, RFC, LDAP, TCP, MAIL. URL.headers and URL.queries additional properties."
+
+# ---------------------------------------------------------------- Services
+- id: SRC-BTP-021
+  title: "HTML5 Application Repository and Managed Application Router (SAP BTP documentation)"
+  url: https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/30-development/html5-application-repository-f8520f5.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Central storage of static HTML5 content consumed by an application router; zero-downtime updates; 100 MB per app-host instance; rate limits. Managed application router is provided by SAP Build Work Zone (standard and advanced editions) and SAP Cloud Portal."
+- id: SRC-BTP-022
+  title: "What Is SAP Job Scheduling Service?"
+  url: https://github.com/SAP-docs/btp-job-scheduling-service/blob/main/docs/what-is-sap-job-scheduling-service-22c2df4.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Read from SAP-docs/btp-job-scheduling-service. One-time and recurring HTTP and Cloud Foundry task jobs; cron, repeatAt, repeatInterval; synchronous and asynchronous mode; multitenancy; XSUAA or IAS for securing the action endpoint."
+- id: SRC-BTP-023
+  title: "What Is SAP Credential Store?"
+  url: https://github.com/SAP-docs/btp-credential-store/blob/main/docs/what-is-sap-credential-store-02e8f7d.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Read from SAP-docs/btp-credential-store. Repository for passwords, keys and keyrings accessed via REST API; Cloud Foundry and Kyma; instance sharing; optional customer-controlled encryption keys via SAP Data Custodian."
+- id: SRC-BTP-024
+  title: "What Is SAP Business Application Studio?"
+  url: https://github.com/SAP-docs/btp-business-application-studio/blob/main/docs/what-is-sap-business-application-studio-8f46c6e.md
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Read from SAP-docs/btp-business-application-studio. Cloud IDE based on Code - OSS; dev spaces (isolated, typed by scenario such as SAP Fiori, S/4HANA extension, full-stack); MTA build and deploy; regional availability in the Discovery Center."
+- id: SRC-BTP-025
+  title: "SAP Business AI Platform (SAP product page, FAQ section)"
+  url: https://www.sap.com/products/ai-platform.html
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Marketing page. FAQ states that SAP Business Technology Platform capabilities are a core part of SAP Business AI Platform; lists Business Data Cloud components and Joule Studio. Used only for naming and positioning; no technical claims."
+- id: SRC-BTP-026
+  title: "SAP Build Work Zone: Frequently Asked Questions (SAP Community topic page)"
+  url: https://pages.community.sap.com/topics/work-zone/faq
+  publisher: "SAP Community (SAP-authored topic page)"
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Standard edition (formerly SAP Launchpad service) vs advanced edition (formerly SAP Work Zone); standard edition in free tier and trial, advanced edition via CPEA or PAYG; Neo environment sunset on 31 December 2028 stated on the page. Read through a summarising fetch tool, so details were not checked line by line."
+- id: SRC-BTP-027
+  title: "SAP Build Code - generative AI-based code development (SAP product page)"
+  url: https://www.sap.com/products/technology-platform/developer-tools.html
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "SAP Build Code for Java and JavaScript: Business Application Studio, CAP, SAPUI5, Fiori elements, Mobile Services, Joule copilot; positioned next to SAP Build low-code and the ABAP environment. Read through a summarising fetch tool."
+- id: SRC-BTP-028
+  title: "Introducing SAP Build Code (SAP Learning, Create applications and extensions using SAP Build Code)"
+  url: https://learning.sap.com/courses/create-applications-and-extensions-using-sap-build-code/welcoming-to-sap-build-code
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Describes SAP Build Code as a turn-key environment for coding, testing, integrations and lifecycle management with Joule, CAP, SAPUI5, Fiori elements, Web Components, mobile, and runtime services such as CI/CD, Connectivity, Destination, Cloud Logging. Read through a summarising fetch tool."
+- id: SRC-BTP-029
+  title: "SAP Integration Suite, advanced event mesh (SAP product page)"
+  url: https://www.sap.com/products/technology-platform/integration-suite/advanced-event-mesh.html
+  publisher: SAP SE
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: "Product page title confirmed by search; content not read. Technical positioning in this knowledge base relies on SRC-CAP-012 and SRC-RAP-025."
+
+# ---------------------------------------------------------------- CAP (capire and packages)
+- id: SRC-CAP-001
+  title: "CAP documentation (capire): Getting Started and Introduction to CAP"
+  url: https://cap.cloud.sap/docs/get-started/
+  publisher: "SAP (CAP documentation, source github.com/cap-js/docs)"
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Setup with Node.js and @sap/cds-dk, optional SapMachine JDK and Maven for CAP Java; 'grow as you go'; fast inner loops with SQLite and mocked services; late-cut microservices. Read from the Markdown source in github.com/cap-js/docs (get-started/index.md, features.md)."
+- id: SRC-CAP-002
+  title: "CAP documentation (capire): Core Concepts of CAP"
+  url: https://cap.cloud.sap/docs/get-started/concepts
+  publisher: "SAP (CAP documentation, source github.com/cap-js/docs)"
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Domain models (CDL, associations, aspects), services as interfaces and facades, events and handlers, CQL and push-down, agnostic design / hexagonal architecture, protocol adapters, intrinsic extensibility, Calesi pattern."
+- id: SRC-CAP-003
+  title: "CAP documentation (capire): CDS Definition Language (CDL) and @sap/cds/common"
+  url: https://cap.cloud.sap/docs/cds/cdl
+  publisher: "SAP (CAP documentation, source github.com/cap-js/docs)"
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Entities, types, calculated elements, views 'as select from' and 'as projection on', managed and unmanaged associations, compositions and managed compositions of aspects, annotate directives, annotation propagation. Common reuse aspects cuid, managed, temporal; types Country, Currency, Language."
+- id: SRC-CAP-004
+  title: "CAP documentation (capire): Authentication"
+  url: https://cap.cloud.sap/docs/guides/security/authentication
+  publisher: "SAP (CAP documentation, source github.com/cap-js/docs)"
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Mock users locally; IAS (OpenID Connect, cross-landscape) is the first choice - 'Start new projects with IAS'; XSUAA supports existing applications; hybrid mode for migration; 'cds add ias' creates an identity service instance (plan application); IAS requires mTLS and a cert route; at most one IAS binding per CAP app; 'cds add xsuaa' generates xs-security.json."
+- id: SRC-CAP-005
+  title: "CAP documentation (capire): Authorization"
+  url: https://cap.cloud.sap/docs/guides/security/authorization
+  publisher: "SAP (CAP documentation, source github.com/cap-js/docs)"
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "@requires and @restrict with grant, to, where; WRITE virtual event; @readonly as shortcut; instance-based filters with $user attributes; metadata endpoints restricted by @requires."
+- id: SRC-CAP-006
+  title: "CAP documentation (capire): Outbound Authentication"
+  url: https://cap.cloud.sap/docs/guides/security/remote-authentication
+  publisher: "SAP (CAP documentation, source github.com/cap-js/docs)"
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Remote service abstraction handles authentication, destination resolution and user propagation; co-located services with forwardAuthToken; external services via BTP destinations; IAS App-2-App token exchange."
+- id: SRC-CAP-007
+  title: "CAP documentation (capire): CAP-Level Service Integration (the 'Calesi' pattern)"
+  url: https://cap.cloud.sap/docs/guides/integration/calesi
+  publisher: "SAP (CAP documentation, source github.com/cap-js/docs)"
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Remote services consumed as if local via cds.connect.to; cds import for OData, OpenAPI, AsyncAPI, data products and ABAP RFC; consumption views; automatic mocking; cds mock; XTravels sample is a CAP re-implementation of the ABAP Flight reference scenario."
+- id: SRC-CAP-008
+  title: "CAP documentation source: Consuming Services (guides/services/consuming-services.md)"
+  url: https://github.com/cap-js/docs/blob/main/guides/services/consuming-services.md
+  publisher: "SAP (GitHub cap-js/docs)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "cds import --as cds adds srv/external model and a cds.requires entry (kind odata-v2 for OData V2 EDMX); [production] credentials with destination and path; destinationOptions selectionStrategy and useCache; CAP uses SAP Cloud SDK destination capabilities; cds bind for hybrid testing; MTA with destination and connectivity services. The page was not found in the current Services menu of capire; it may be superseded by the Calesi guide."
+- id: SRC-CAP-009
+  title: "CAP documentation (capire): Using SAP HANA Cloud for Production"
+  url: https://cap.cloud.sap/docs/guides/databases/hana
+  publisher: "SAP (CAP documentation, source github.com/cap-js/docs)"
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "npm add @cap-js/hana (hdb driver default); cds add hana preferred; cds build generates HDI artefacts (.hdbtable, .hdbview, .hdiconfig, .hdinamespace); custom HDI artefacts in db/src; cds deploy --to hana creates an hdi-shared service; hybrid profile; cds up."
+- id: SRC-CAP-010
+  title: "CAP documentation (capire): Deploy to Cloud Foundry"
+  url: https://cap.cloud.sap/docs/guides/deploy/to-cf
+  publisher: "SAP (CAP documentation, source github.com/cap-js/docs)"
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Prerequisites (HANA Cloud, cds-dk, MBT, cf CLI with MTA plugin); cds add hana, xsuaa, mta, portal, app-frontend (beta), workzone, html5-repo approuter, multitenancy; remote calls via SAP Cloud SDK packages or CAP native fetch client; cds up wraps mbt build and cf deploy."
+- id: SRC-CAP-011
+  title: "CAP documentation (capire): Serving SAP Fiori UIs"
+  url: https://cap.cloud.sap/docs/guides/uis/fiori
+  publisher: "SAP (CAP documentation, source github.com/cap-js/docs)"
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Fiori preview, adding Fiori apps with SAP Fiori tools in VS Code or BAS, OData annotations, value helps (@cds.odata.valuelist), draft with @odata.draft.enabled and @fiori.draft.enabled, draft locks and validation, tree views with @hierarchy."
+- id: SRC-CAP-012
+  title: "CAP documentation (capire): Events and Messaging guides (SAP Event Mesh, SAP Cloud Application Event Hub, Advanced Event Mesh, events from S/4HANA)"
+  url: https://cap.cloud.sap/docs/guides/events/
+  publisher: "SAP (CAP documentation, source github.com/cap-js/docs)"
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Event Mesh via kind enterprise-messaging (paid account, not trial); SAP Cloud Application Event Hub described as 'the new default offering for messaging' on BTP, plugin @cap-js/event-broker; Advanced Event Mesh plugins for Node.js and Java; receiving S/4HANA events via cds import of the API and event reference on SAP Business Accelerator Hub."
+- id: SRC-CAP-013
+  title: "CAP documentation (capire): Plugins (CAP plugins catalogue)"
+  url: https://cap.cloud.sap/docs/plugins/
+  publisher: "SAP (CAP documentation, source github.com/cap-js/docs)"
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "OData V2 adapter, attachments, audit logging, change tracking, telemetry (OpenTelemetry, SAP Cloud Logging), Event Hub, Advanced Event Mesh, ABAP RFC (@sap/cds-rfc), AI plugin (SAP AI Core; Java version alpha), CAP Operator for Kubernetes."
+- id: SRC-CAP-014
+  title: "CAP documentation (capire): Event Handlers and Actions & Functions"
+  url: https://cap.cloud.sap/docs/guides/services/custom-code
+  publisher: "SAP (CAP documentation, source github.com/cap-js/docs)"
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "this.before/on/after handler registration for CRUD events and actions; bound and unbound actions and functions declared in CDS."
+- id: SRC-CAP-015
+  title: "npm registry metadata for @sap/cds, @sap/cds-dk, @cap-js/hana, @cap-js/sqlite, @sap/approuter, @sap/xssec"
+  url: https://registry.npmjs.org/@sap/cds
+  publisher: "npm registry (packages published by SAP)"
+  source_type: vendor_doc
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "dist-tags on the access date: @sap/cds latest 10.2.2 (published 2026-10-28), @sap/cds-dk 10.2.1, @cap-js/hana 3.2.0, @cap-js/sqlite 3.1.3, @sap/approuter 23.5.0, @sap/xssec 4.16.0. Version facts are volatile."
+- id: SRC-CAP-016
+  title: "Maven Central metadata for com.sap.cds:cds-services-api and com.sap.cloud.sdk:sdk-core"
+  url: https://repo1.maven.org/maven2/com/sap/cds/cds-services-api/maven-metadata.xml
+  publisher: "Maven Central (artifacts published by SAP)"
+  source_type: vendor_doc
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Latest CAP Java cds-services-api 5.2.0 (metadata updated 2026-12-14); SAP Cloud SDK for Java sdk-core latest 5.35.0. Version facts are volatile."
+- id: SRC-CAP-017
+  title: "npm registry metadata for SAP Cloud SDK for JavaScript (@sap-cloud-sdk/http-client) and OpenUI5 (@openui5/sap.m)"
+  url: https://registry.npmjs.org/@sap-cloud-sdk/http-client
+  publisher: "npm registry (packages published by SAP)"
+  source_type: vendor_doc
+  authority_rank: 16
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "@sap-cloud-sdk/http-client latest 4.10.0; @openui5/sap.m latest 1.154.0 (UI5 1.x line still the current npm 'latest' on the access date). @sap/generator-fiori latest 1.34.0. Version facts are volatile."
+- id: SRC-CAP-018
+  title: "Introducing OpenUI5 2.x (SAP Community open source blog)"
+  url: https://community.sap.com/t5/open-source-blogs/introducing-openui5-2-x/ba-p/13580633
+  publisher: "SAP Community (SAP-authored)"
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: "Announces UI5 2.x as the next major version that removes deprecated APIs; companion posts on the UI5 linter. Only title and snippet seen; release timing not confirmed."
+- id: SRC-CAP-019
+  title: "CAP documentation (capire): Multitenancy and Deploy to Kyma"
+  url: https://cap.cloud.sap/docs/guides/multitenancy/
+  publisher: "SAP (CAP documentation, source github.com/cap-js/docs)"
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "cds add multitenancy, MTX services (sidecar), SaaS provisioning and tenant onboarding; Kyma/Kubernetes deployment with Helm charts and CAP Operator. Skimmed for headings and key statements only."

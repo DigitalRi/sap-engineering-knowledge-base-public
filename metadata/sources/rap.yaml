@@ -1,0 +1,255 @@
+# Source registry fragment: ABAP RESTful Application Programming Model (RAP).
+# Schema: metadata/schemas/source.schema.json. Merged into metadata/source-registry.json.
+- id: SRC-RAP-001
+  title: "ABAP RESTful Application Programming Model (development guide overview)"
+  url: https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: Entry page of the RAP development guide. Recommends ABAP for Cloud Development for all environments; same BO can be exposed through OData V2 and V4. Lists product validity for S/4HANA Cloud Public, Private, the ABAP environment and S/4HANA on-premise.
+- id: SRC-RAP-002
+  title: "Business Events (RAP development guide)"
+  url: https://help.sap.com/docs/abap-cloud/abap-rap/business-events
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: Events are raised in the late save phase; event bindings map an event to namespace, BO and BO operation; local events releasable (C1) with a released BO interface, remote event bindings releasable (C2).
+- id: SRC-RAP-003
+  title: "Business Event Consumption (RAP development guide)"
+  url: https://help.sap.com/docs/abap-cloud/abap-rap/business-event-consumption
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: Local consumption through an event handler class FOR EVENTS OF; remote consumption through SAP Event Mesh with communication arrangement and event consumption model.
+- id: SRC-RAP-004
+  title: "Draft (RAP development guide)"
+  url: https://help.sap.com/docs/abap-cloud/abap-rap/draft
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: Draft concepts, draft tables, exclusive versus collaborative draft, restrictions of draft-enabled BOs.
+- id: SRC-RAP-005
+  title: "Collaborative Draft (RAP development guide)"
+  url: https://help.sap.com/docs/abap-cloud/abap-rap/collaborative-draft
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: with collaborative draft header option and draft action Share. Minimum release not stated on the page.
+- id: SRC-RAP-006
+  title: "Service Binding (RAP development guide)"
+  url: https://help.sap.com/docs/abap-cloud/abap-rap/service-binding
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: Binding types OData V2, OData V4, InA, SQL; UI versus Web API; feature comparison V2 versus V4; publishing; on-premise transport behaviour of generated artifacts.
+- id: SRC-RAP-007
+  title: "Side Effects (RAP development guide)"
+  url: https://help.sap.com/docs/abap-cloud/abap-rap/side-effects
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: Side effect types (field, action, determine action, $self, event), targets (field, permissions, entity, messages), reuse in projections with use side effects.
+- id: SRC-RAP-008
+  title: "Test (RAP development guide), including Used Frameworks and Tools and managed scenario test examples"
+  url: https://help.sap.com/docs/abap-cloud/abap-rap/test
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: Several pages of the Test chapter read. Frameworks - ABAP SQL test double, CDS test double, RAP BO test double (transactional buffer double and mocked EML API), RAP event test double (CL_RAP_EVENT_TEST_ENVIRONMENT). Handler test with FRIENDS and CREATE OBJECT ... FOR TESTING.
+- id: SRC-RAP-009
+  title: "ABAP Keyword Documentation - ABAP RAP Business Objects"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/abap-rap-business-objects
+  publisher: SAP Help Portal (ABAP Keyword Documentation)
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: BO = data model (composition tree), behavior (BDEF), business service. Derived types are the contract between consumer and provider.
+- id: SRC-RAP-010
+  title: "ABAP Keyword Documentation - ABAP for RAP Business Objects"
+  url: https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/abap-for-rap-business-objects
+  publisher: SAP Help Portal (ABAP Keyword Documentation)
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: Behavior pools, handler and saver classes, managed versus unmanaged transactional buffer.
+- id: SRC-RAP-011
+  title: "ABAP Keyword Documentation 8.16 - RAP BDL, BDEF header"
+  url: https://help.sap.com/doc/abapdocu_816_index_htm/8.16/en-US/abenbdl_bdef_header.html
+  publisher: SAP Help Portal (ABAP Keyword Documentation)
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: Header options managed/unmanaged, saving options, implementation in class unique, strict, auxiliary class, extensible, with draft, with privileged mode disabling, foreign entity, authorization context.
+- id: SRC-RAP-012
+  title: "ABAP Keyword Documentation 8.16 - ABAP EML, PRIVILEGED"
+  url: https://help.sap.com/doc/abapdocu_816_index_htm/8.16/en-US/ABAPEML_PRIVILEGED.html
+  publisher: SAP Help Portal (ABAP Keyword Documentation)
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: PRIVILEGED addition for MODIFY, READ and GET PERMISSIONS; requires with privileged mode in the BDEF; pragma ##NO_PRIVILEGED.
+- id: SRC-RAP-013
+  title: "ABAP Keyword Documentation 8.16 - CL_ABAP_TX"
+  url: https://help.sap.com/doc/abapdocu_816_index_htm/8.16/en-US/ABAPRAP_CL_ABAP_TX.html
+  publisher: SAP Help Portal (ABAP Keyword Documentation)
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: Event handler methods start in the modify phase; cl_abap_tx=>save( ) needed before database changes in local event handlers; commit statements not allowed where RAP is transaction owner.
+- id: SRC-RAP-014
+  title: "ABAP Keyword Documentation 8.16 - METHODS, FOR ENTITY EVENT"
+  url: https://help.sap.com/doc/abapdocu_816_index_htm/8.16/en-US/ABENMETHOD_FOR_ENTITY_EVENT.html
+  publisher: SAP Help Portal (ABAP Keyword Documentation)
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: RAP event handler methods are called locally and processed asynchronously after RAISE ENTITY EVENT.
+- id: SRC-RAP-015
+  title: "ABAP cheat sheet - ABAP for RAP: Entity Manipulation Language (ABAP EML)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/08_EML_ABAP_for_RAP.md
+  publisher: SAP (GitHub, SAP-samples)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: Handler and saver classes, saver method sequence, COMMIT ENTITIES forms, phase rules, IN LOCAL MODE, AUGMENTING, %cid and other component groups, SET LOCKS, GET PERMISSIONS, local event handling, CL_ABAP_BEHV_AUX, test doubles.
+- id: SRC-RAP-016
+  title: "ABAP cheat sheet - ABAP for RAP: Behavior Definition Language (BDL)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/36_RAP_Behavior_Definition_Language.md
+  publisher: SAP (GitHub, SAP-samples)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: BDEF syntax for numbering, ETag, locking, authorization, field characteristics, actions, functions, determinations, validations, determine actions, events, side effects, draft actions.
+- id: SRC-RAP-017
+  title: "ABAP cheat sheet - ABAP Unit Tests"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/14_ABAP_Unit_Tests.md
+  publisher: SAP (GitHub, SAP-samples)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: RAP-related part read - CL_BOTD_TXBUFDBL_BO_TEST_ENV and CL_BOTD_MOCKEMLAPI_BO_TEST_ENV usage, builder classes, configure_call and verify APIs.
+- id: SRC-RAP-018
+  title: "abap-platform-rap100 - Build a RAP app (RAP100 workshop)"
+  url: https://github.com/SAP-samples/abap-platform-rap100
+  publisher: SAP (GitHub, SAP-samples)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: Managed draft-enabled single-node Travel app; early numbering, determinations, validations, actions, dynamic feature control, ABAP Unit, EML, streams. Runs on BTP ABAP env, S/4HANA Cloud Public, S/4HANA and Private Cloud 2022 or higher.
+- id: SRC-RAP-019
+  title: "abap-platform-rap110 - Advanced RAP (RAP110 workshop)"
+  url: https://github.com/SAP-samples/abap-platform-rap110
+  publisher: SAP (GitHub, SAP-samples)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: Two-node Travel/Booking with late numbering, virtual elements, determine actions, factory actions, side effects, functions, business events, additional save. Requires 2023 or higher on-premise/Private Cloud.
+- id: SRC-RAP-020
+  title: "abap-platform-refscen-flight - ABAP Flight Reference Scenario"
+  url: https://github.com/SAP-samples/abap-platform-refscen-flight
+  publisher: SAP (GitHub, SAP-samples)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: Reference scenario (/DMO/ namespace) with branches per release (cloud, 2019 to 2023, 2025). Managed, unmanaged and draft examples incl. legacy wrapping.
+- id: SRC-RAP-021
+  title: "abap-platform-rap-workshops - RAP workshop collection"
+  url: https://github.com/SAP-samples/abap-platform-rap-workshops
+  publisher: SAP (GitHub, SAP-samples)
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: Index of RAP workshops incl. RAP400 (ABAP Unit for RAP), RAP630 (RAP extensibility) and RAP640 (extensions for S/4HANA Private Cloud and on-premise).
+- id: SRC-RAP-022
+  title: "Implement a Wrapper for the Create Purchase Requisition (BAPI_PR_CREATE) function module"
+  url: https://developers.sap.com/tutorials/abap-s4hanacloud-purchasereq-create-wrapper
+  publisher: SAP Developers
+  source_type: sap_developers
+  authority_rank: 5
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: Wrapper interface, factory class and wrapper class around BAPI_PR_CREATE in classic ABAP, released C1 for ABAP Cloud use.
+- id: SRC-RAP-023
+  title: "Integrate the Wrapper into the Shopping Cart RAP BO"
+  url: https://developers.sap.com/tutorials/abap-s4hanacloud-purchasereq-integrate-wrapper
+  publisher: SAP Developers
+  source_type: sap_developers
+  author: Matthäus Schüle (SAP)
+  authority_rank: 5
+  last_modified: "2026-07-24"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: Unmanaged save with save_modified calling the wrapper; BAPI test run in a validation; strict(1) needed because of authorization checks during save; BAPI must run in late save because of CALL FUNCTION IN UPDATE TASK.
+- id: SRC-RAP-024
+  title: "Replace the Wrapper with the Released API I_PurchaseRequisitionTP"
+  url: https://developers.sap.com/tutorials/abap-s4hanacloud-purchasereq-replace-wrapper
+  publisher: SAP Developers
+  source_type: sap_developers
+  authority_rank: 5
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: EML against released BO interface I_PurchaseRequisitionTP (late numbering) in an action; CONVERT KEY in save_modified; return to strict(2).
+- id: SRC-RAP-025
+  title: "SAP S/4HANA integration with SAP Integration Suite, Advanced Event Mesh"
+  url: https://community.sap.com/t5/enterprise-resource-planning-blogs-by-sap/sap-s-4hana-integration-with-sap-integration-suite-advanced-event-mesh/ba-p/13577271
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2023-11-09"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: S/4HANA 2023 can connect to Advanced Event Mesh through Enterprise Event Enablement channel; SM59 destination, certificate authentication, outbound bindings.

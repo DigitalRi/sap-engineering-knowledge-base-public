@@ -1,0 +1,15 @@
+name: Content error
+description: Something in the knowledge base is wrong or outdated
+labels: [documentation, outdated]
+body:
+  - type: input
+    id: doc
+    attributes: {label: Document ID or path}
+    validations: {required: true}
+  - type: textarea
+    id: problem
+    attributes: {label: What is wrong}
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes: {label: Evidence, description: "Link to the SAP source that shows the correct information"}

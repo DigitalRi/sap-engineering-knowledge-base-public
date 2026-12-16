@@ -1,0 +1,20 @@
+- id: SRC-ASSESS-001
+  title: Building Transactional Apps with the ABAP RESTful Application Programming Model
+  url: https://learning.sap.com/courses/building-transactional-apps-with-the-abap-restful-application-programming-model
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: Course overview, prerequisite skills and unit sequence checked; not evidence of target availability or individual competence.
+- id: SRC-ASSESS-002
+  title: Becoming an SAP Enterprise Architect
+  url: https://learning.sap.com/learning-journeys/becoming-an-sap-enterprise-architect
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: Learning journey overview used for the architecture skill prompts, not as a source for numeric ratings.

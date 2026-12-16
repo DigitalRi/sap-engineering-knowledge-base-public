@@ -1,0 +1,30 @@
+- id: SRC-UPD-001
+  title: SAP Developer Center API and Developer Tools
+  url: https://developers.sap.com/api-docs/
+  publisher: SAP Developer Center
+  source_type: sap_developers
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: read_partially
+  notes: Read the hosted MCP documentation. A separate anonymous tutorial search succeeded; neither the index nor the tutorial proves a feature is available on a given system.
+- id: SRC-UPD-002
+  title: SAP Business AI Platform ABAP environment roadmap information
+  url: https://help.sap.com/docs/abap-cross-product/roadmap-info/sap-btp-abap-environment-roadmap-information
+  publisher: SAP Help Portal
+  source_type: sap_roadmap
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: A discovery source for planned items, not evidence of availability.
+- id: SRC-UPD-003
+  title: ABAP development tools for Visual Studio Code What's New
+  url: https://help.sap.com/docs/abap-cloud/abap-development-tools-for-visual-studio-code/what-s-new?locale=en-US&state=PRODUCTION&version=sap_cross_product_abap
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: '2026-12-16'
+  access: public
+  retrieval: search_snippet_only
+  notes: Versioned editor features and backend prerequisites are separate; check both.

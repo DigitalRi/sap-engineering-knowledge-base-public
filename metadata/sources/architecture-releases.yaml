@@ -1,0 +1,298 @@
+# Source registry fragment: SAP architecture (ARCH), release compatibility (REL)
+# and technology radar (RADAR).
+# Schema: metadata/schemas/source.schema.json. Merged into metadata/source-registry.json.
+# All entries accessed 2026-12-15. "read_partially" means the page was read through a
+# fetch tool that returned a summary or a stored copy, not the full text.
+
+- id: SRC-ARCH-001
+  title: "Maintenance strategy for SAP Business Suite 7 and SAP S/4HANA (SAP Support Portal)"
+  url: https://support.sap.com/en/release-upgrade-maintenance/maintenance-information/maintenance-strategy/s4hana-business-suite7.html
+  publisher: SAP SE (SAP Support Portal)
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Business Suite 7 core applications mainstream maintenance until end of 2027; optional extended maintenance 2028-2030 at a premium of two percentage points on the maintenance basis; customer-specific maintenance afterwards; commitment (announced 4 Feb 2020) that at least one S/4HANA release is in maintenance until 2040. Points to SAP Note 2881788. Read through a stored copy."
+
+- id: SRC-ARCH-002
+  title: "Planning Beyond 2030: What SAP Business Suite 7 and SAP NetWeaver Customers Using Third-Party Databases or Java Need to Know"
+  url: https://news.sap.com/?p=247604
+  publisher: SAP News Center (SAP SE)
+  author: Philipp Herzig (SAP)
+  source_type: sap_product_doc
+  authority_rank: 2
+  published: "2026-10-07"
+  last_modified: "2026-11-16"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Official SAP news article. Confirms Business Suite 7 mainstream maintenance to 31 Dec 2027 and optional extended maintenance to 31 Dec 2030 (unchanged since 2020). Describes the Transition Option for SAP ERP: time-bound subscription covering 2031-2033 for large, complex landscapes; systems must move to SAP ERP, private edition on SAP HANA before 31 Dec 2030; Java-dependent capabilities not supported; SAP Note 3591251 for product coverage."
+
+- id: SRC-ARCH-003
+  title: "Release and maintenance strategy (SAP Support Portal)"
+  url: https://support.sap.com/releasestrategy
+  publisher: SAP SE (SAP Support Portal)
+  source_type: sap_product_doc
+  authority_rank: 2
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Defines releases versus feature deliveries (feature packs); no enhancement packages for S/4HANA; maintenance of a sequence of S/4HANA releases until 31 Dec 2040; concrete dates deferred to SAP Note 2900388 and the PAM. Read through a stored copy."
+
+- id: SRC-ARCH-004
+  title: "New SAP S/4HANA Release and Maintenance Strategy to Deliver Greater Innovation and Flexibility"
+  url: https://news.sap.com/2022/09/new-sap-s4hana-release-maintenance-strategy/
+  publisher: SAP News Center (SAP SE)
+  source_type: sap_product_doc
+  authority_rank: 2
+  published: "2022-09-15"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "From S/4HANA 2023 (October 2023): two-year release cycle, seven years of mainstream maintenance per release (previously five), feature packs every six months in the first two years. Extended maintenance option 2023-2025 for 1709, 1809, 1909."
+
+- id: SRC-ARCH-005
+  title: "Navigating Release Upgrades (Implementing SAP S/4HANA Cloud Private Edition)"
+  url: https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-private-edition/navigating-release-upgrades_ae2d796c-bafd-4e04-8b41-562ebda9eb49
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Private Edition follows the on-premise release cycle; two-year base releases after 2023; FPS every six months; mainstream maintenance seven years; at least one upgrade every seven years; RISE entitles one SAP-performed technical upgrade per year. The page also says 'once per year' in one place, which conflicts with the two-year cycle."
+
+- id: SRC-ARCH-006
+  title: "Navigating Release Upgrades (Implementing SAP S/4HANA Cloud Public Edition)"
+  url: https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition/navigating-release-upgrades
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Two major releases per year (February and August); naming YYMM plus feature delivery suffix (e.g. 2408.2); continuous feature delivery between majors; test system upgraded first, development and production about three weeks later; SAP pushes upgrades on scheduled dates."
+
+- id: SRC-ARCH-007
+  title: "Differentiating GROW and RISE with SAP (Exploring SAP Cloud ERP)"
+  url: https://learning.sap.com/courses/exploring-sap-cloud-erp/differentiating-grow-and-rise-with-sap
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "GROW targets new customers with S/4HANA Cloud Public Edition (greenfield, always latest release); RISE targets existing customers with Private Edition (greenfield or brownfield); two-tier ERP possible. Commercial package names include 'SAP Cloud ERP' and 'SAP Cloud ERP Private'."
+
+- id: SRC-ARCH-008
+  title: "SAP Debuts Business Data Cloud with Databricks to Turbocharge Business AI"
+  url: https://news.sap.com/?p=231445
+  publisher: SAP News Center (SAP SE)
+  source_type: sap_product_doc
+  authority_rank: 2
+  published: "2025-02-13"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Launch of SAP Business Data Cloud: SAP-managed data products from S/4HANA, Ariba, SuccessFactors; insight apps; embedded Databricks; positioned as data foundation for Joule agents."
+
+- id: SRC-ARCH-009
+  title: "SAP Sapphire 2026 Innovation News Guide"
+  url: https://www.sap.com/topics/events/sapphire/innovation-news-guide-2026
+  publisher: SAP SE
+  source_type: sap_event
+  authority_rank: 13
+  published: "2026-05"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Lists Sapphire 2026 announcements with GA status: SAP Business AI Platform services (generative AI hub, AI Agent Hub), Joule Work and Joule Studio (Joule Studio GA planned Q3 2026), Business Data Cloud (HANA Cloud in BDC GA), Integration Suite (MCP API exposure, PI/PO migration agent), RISE assistants. Only first 100,000 characters read."
+
+- id: SRC-ARCH-010
+  title: "SAP Business AI Platform, ABAP environment - New Product Name"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/sap-business-ai-platform-abap-environment-new-product-name/ba-p/14492854
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2026-09-29"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "At Sapphire 2026 SAP renamed SAP Business Technology Platform (BTP) to SAP Business AI Platform; SAP BTP ABAP environment is now 'SAP Business AI Platform, ABAP environment'. No effect on licences, features or positioning. ADT MCP server major update released October 2026."
+
+- id: SRC-ARCH-011
+  title: "What's New in SAP S/4HANA 2025? FPS02, FPS03, Dates (IDES24)"
+  url: https://www.ides24.de/en/knowledge/what-s-new-in-s4hana-2025
+  publisher: IDES24 (independent)
+  source_type: independent_publication
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Independent summary: 2025 FPS00 8 Oct 2025, FPS01 25 Feb 2026, FPS02 7 Oct 2026, FPS03 expected Q1 2027 (no exact date). Mainstream maintenance to end of 2032 is the site's own estimate. Used only for FPS dates not confirmed elsewhere."
+
+- id: SRC-ARCH-012
+  title: "Understanding the Rationale for a Migration (SAP Process Orchestration to SAP Integration Suite)"
+  url: https://learning.sap.com/courses/sap-process-orchestration-to-sap-integration-suite-migration/understanding-the-rationale-for-a-migration
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "SAP NetWeaver 7.5 (basis of SAP Process Orchestration) in mainstream maintenance to end of 2027, optional extended maintenance to end of 2030."
+
+- id: SRC-REL-001
+  title: "ABAP Platform in SAP S/4HANA Cloud Private Edition and SAP S/4HANA 2025"
+  url: https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/abap-platform-in-sap-s-4hana-cloud-private-edition-and-sap-s-4hana-2025/ba-p/14289979
+  publisher: SAP Community (SAP-authored)
+  author: Olga Dolinskaja (SAP)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2025-12-14"
+  last_modified: "2026-08-25"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "S/4HANA 2025 released 8 Oct 2025 on ABAP Platform 2025 (SAP_BASIS 816), HANA only. New: CDS table entities (persistence for managed RAP without draft), collaborative draft, cross-BO, tree views, event-driven side effects, CDS updatable view entities, static CDS external entities, reusable measures, AMDP test doubles, extension field wizard, key-user behavior extensions, OAuth PKCE, TLS 1.3. SAP Note 3612209."
+
+- id: SRC-REL-002
+  title: "ABAP Platform for SAP S/4HANA 2023"
+  url: https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/abap-platform-for-sap-s-4hana-2023/ba-p/13573791
+  publisher: SAP Community (SAP-authored)
+  author: Olga Dolinskaja (SAP)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2023-11-27"
+  last_modified: "2026-06-19"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "S/4HANA 2023 released 11 Oct 2023 on ABAP Platform 2023 (SAP_BASIS 758). New: RAP side effects, local consumption of RAP business events, SAP object types, background processing framework (bgPF), CDS simple and enumerated types, CDS scalar functions, new cardinality syntax, BOPF-to-RAP and DDIC-view-to-view-entity migration tools, Custom Code Migration app using the Cloudification Repository. SAP Note 3346290."
+
+- id: SRC-REL-003
+  title: "ABAP Platform Roadmap Information - Implementation"
+  url: https://help.sap.com/docs/abap-cross-product/roadmap-info/implementation
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Planned releases per product: SAP Business AI Platform, ABAP environment (2611, 2702, 2705), S/4HANA Cloud Public Edition (2702, 2708), SAP S/4HANA and Private Edition 2027. Items: CDS table entities extended scope and extensibility, cell-based authorizations, native boolean type, typed literals, RAP change operations for data records, cloud-ready AMDP schema access. Roadmap items are plans, not commitments."
+
+- id: SRC-REL-004
+  title: "ABAP Platform - Roadmap Information (overview)"
+  url: https://help.sap.com/docs/abap-cross-product/roadmap-info
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "States that ABAP Cloud is delivered as part of S/4HANA Cloud Public Edition, SAP Business AI Platform ABAP environment, SAP S/4HANA and Private Edition, and that the available ABAP Cloud scope depends on the product."
+
+- id: SRC-REL-005
+  title: "SAP BTP ABAP Environment - Release 2511"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/sap-btp-abap-environment-release-2511/ba-p/14257787
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2025-11-18"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Release 2511 available since 15 Nov 2025, successor of 2508. RAP global side effects, RAP change operations for data records (read entity ... with changes), Fiori analytical table, partner classic APIs in ATC 'Usage of APIs', business configuration sets editor."
+
+- id: SRC-REL-006
+  title: "SAP Business AI Platform, ABAP environment - Release 2611"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/sap-business-ai-platform-abap-environment-release-2611/ba-p/14523181
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2026-11-18"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Release 2611 GA 14 Nov 2026, successor of 2608. ADT MCP server available for Eclipse and VS Code; many more object types in ADT for VS Code; CDS entity indexes (DEFINE INDEX) for CDS table entities; static caches; ABAP AI SDK data extraction from images."
+
+- id: SRC-REL-007
+  title: "ABAP development tools for Visual Studio Code is now available on the VS Code marketplace"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/abap-development-tools-for-visual-studio-code-is-now-available-on-the-vs/ba-p/14402120
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  published: "2026-06-01"
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "First version of ADT for VS Code; usable against any ABAP system that supports ADT for Eclipse; built-in ADT MCP server disabled by default; focus on RAP UI service development; missing object types (DDIC tables, programs, function groups) planned. Comments report early RFC/SNC logon limits for on-premise and private cloud."
+
+- id: SRC-REL-008
+  title: "SAP S/4HANA Cloud Public Edition 2608 - What's New: ABAP RESTful Application Programming Model"
+  url: https://help.sap.com/docs/SAP_S4HANA_CLOUD/a098626518824cfe80907fd6f51b069b/ddbdbaafcbc54e26b23ca566698240ab.html
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: "Search snippet shows a 2608 item 'Support of CDS Table Entities as Draft Persistence in RAP' (APPL-RAP-0014) in the Public Edition ABAP environment. Full page not read."
+
+- id: SRC-REL-009
+  title: "ABAP CDS - Feature Tables (ABAP Keyword Documentation 8.16)"
+  url: https://help.sap.com/doc/abapdocu_816_index_htm/8.16/en-US/ABENCDS_LANGUAGE_ELEMENTS.html
+  publisher: SAP Help Portal (ABAP Keyword Documentation)
+  source_type: abap_keyword_doc
+  authority_rank: 3
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: "Feature tables per CDS language element and environment (BTP ABAP environment, S/4HANA Cloud Public Edition, on-premise). Only the snippet was read; use as the primary check when verifying individual CDS rows of the matrix."
+
+- id: SRC-REL-010
+  title: "gCTS is here"
+  url: https://blogs.sap.com/2019/11/14/gcts-is-here/
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2019-11-14"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: "Announcement of git-enabled Change and Transport System (gCTS) with SAP S/4HANA 1909. Only title and snippet seen; minimum release requires verification."
+
+- id: SRC-RADAR-001
+  title: "SAP Offers On-Prem ERP Customers Additional Three-Year Support Until 2033 - With Conditions"
+  url: https://www.forrester.com/blogs/sap-offers-on-prem-erp-customers-additional-3-year-support-till-2033-with-conditions
+  publisher: Forrester
+  source_type: independent_publication
+  authority_rank: 15
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: "Independent analyst commentary on the 2031-2033 transition option. Used only as evidence that the market treats 2030-2033 as the hard ECC horizon."
+
+- id: SRC-RADAR-002
+  title: "SAP ECC 6.0 lives to fight another decade under Rimini Street"
+  url: https://www.theregister.com/2025/06/20/rimini_street_sap_ecc/
+  publisher: The Register
+  source_type: independent_publication
+  authority_rank: 15
+  published: "2025-06-20"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: "Third-party support offering for ECC beyond SAP maintenance. Evidence that some customers will keep ECC running past 2030 without SAP support; title and snippet only."
+
+- id: SRC-RADAR-003
+  title: "From BTP to BAIP: SAP's Platform Rename Is a Much Bigger Architectural Signal Than It Looks"
+  url: https://community.sap.com/t5/technology-blog-posts-by-members/from-btp-to-baip-sap-s-platform-rename-is-a-much-bigger-architectural/ba-p/14440430
+  publisher: SAP Community (member)
+  source_type: sap_community_member
+  authority_rank: 14
+  accessed: "2026-12-15"
+  access: public
+  retrieval: search_snippet_only
+  notes: "Community member interpretation of the BTP to SAP Business AI Platform rename. Opinion only; title and snippet seen."

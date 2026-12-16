@@ -1,0 +1,362 @@
+# Source registry fragment: enhancements and debugging (13-Enhancements-Debugging, SRC-ENH)
+# and migration (17-Migration, SRC-MIG). Schema: metadata/schemas/source.schema.json.
+# Reused from other fragments (not repeated here): SRC-CC-001, SRC-CC-002, SRC-CC-006, SRC-CC-018,
+# SRC-CC-022, SRC-CLOUD-017, SRC-HANA-001, SRC-HANA-003, SRC-HANA-006, SRC-AI-010.
+- id: SRC-ENH-001
+  title: "Troubleshooting Tools for RAP-based Apps (SAP Community topic page)"
+  url: https://pages.community.sap.com/topics/abap-testing-analysis/troubleshooting
+  publisher: SAP Community (SAP-maintained topic page)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  last_modified: "2025-07-18"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Lists ADT troubleshooting tools: Feed Reader (central for runtime errors in BTP ABAP environment and S/4HANA Cloud), ABAP Runtime Error Log, SAP Gateway Error Log in ADT, ABAP Debugger, ABAP Cross Trace (Gateway, SADL, RAP BO behavior runtime), ABAP Profiling perspective, Dynamic Logpoints (on-premise only), Relation Explorer, CDS tools (Data Preview, Dictionary Log, Active Annotations, Dependency Analyzer, Show SQL CREATE). Links ADT user guide pages."
+  used_by: [SAP-ENH-DEBUGGER-001, SAP-ENH-DUMPS-LOGS-001, SAP-ENH-FINDING-001, SAP-ENH-RCA-001, SAP-ENH-TRACES-001]
+- id: SRC-ENH-002
+  title: "ABAP cheat sheet: Enhancements Using BAdIs (35_BAdIs.md, SAP-samples/abap-cheat-sheets)"
+  url: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/35_BAdIs.md
+  publisher: "SAP (GitHub SAP-samples)"
+  source_type: sap_github
+  authority_rank: 10
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Kernel BAdI concept: enhancement spot, BAdI definition, IF_BADI_INTERFACE, filters, single vs multiple use (multiple use allows only importing and changing parameters), fallback class, context (IF_BADI_CONTEXT), GET BADI and CALL BADI static and dynamic variants (CL_BADI_BASE, FILTER-TABLE badi_filter_bindings, PARAMETER-TABLE). Points to api.sap.com category Business Add-Ins for usable standard BAdIs."
+  used_by: [SAP-ENH-CATALOGUE-001, SAP-ENH-FINDING-001]
+- id: SRC-ENH-003
+  title: "Implement a BAdI check for purchase requisitions (SAP Developers tutorial abap-s4hanacloud-procurement-purchasereq-checks)"
+  url: https://developers.sap.com/tutorials/abap-s4hanacloud-procurement-purchasereq-checks.html
+  publisher: SAP Developers
+  source_type: sap_developers
+  authority_rank: 5
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Released Objects tree in ADT, path MM-PUR-REQ > Enhancements > Enhancement Spots > MM_PUR_S4_PR; BAdI MM_PUR_S4_PR_CHECK, interface IF_MM_PUR_S4_PR_CHECK, method CHECK; BAdI Enhancement Implementation wizard in ADT. Retrieved through a summarising fetch."
+  used_by: [SAP-ENH-CATALOGUE-001, SAP-ENH-FINDING-001]
+- id: SRC-ENH-004
+  title: "Debug a BAdI implementation and use the ABAP Cross Trace (SAP Developers tutorial abap-s4hcloud-procurement-po-debugging)"
+  url: https://developers.sap.com/tutorials/abap-s4hcloud-procurement-po-debugging.html
+  publisher: SAP Developers
+  source_type: sap_developers
+  authority_rank: 5
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "ABAP Cross Trace with component ABAP-BAdIs > BAdI Calls at trace level (4) Verbose to find the implementing class of IF_MM_PUR_S4_PR_MODIFY_ITEM~MODIFY_ITEM; toggle breakpoint, Debug perspective, conditional breakpoint via Breakpoint Properties, watchpoints only during a debug session."
+  used_by: [SAP-ENH-DEBUGGER-001, SAP-ENH-FINDING-001]
+- id: SRC-ENH-005
+  title: "Developer extensibility for SAP S/4HANA Cloud on the SAP Business Accelerator Hub"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/developer-extensibility-for-sap-s-4hana-cloud-on-the-sap-business/ba-p/13540713
+  publisher: SAP Community (SAP-authored)
+  author: jayprakash (SAP Product and Topic Expert)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Developer extensibility artifacts published on api.sap.com (products/SAPS4HANACloud/developerextensibility): BAdIs, classes, interfaces, CDS views, behavior definitions, authorization objects; key user persona: BAdIs and CDS views."
+  used_by: [SAP-ENH-CATALOGUE-001, SAP-ENH-FINDING-001, SAP-MIG-ABAP-CLOUD-PATH-001, SAP-MIG-PATHS-001]
+- id: SRC-ENH-006
+  title: "ADT ABAP Debugger - what to do if your program does not stop at breakpoints"
+  url: https://blogs.sap.com/2020/04/21/adt-abap-debugger-what-to-do-if-your-program-does-not-stop-at-breakpoints/
+  publisher: SAP Community (SAP-authored)
+  author: Armin Beil (SAP, ADT debugger team)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2020-04-21"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Breakpoint marker meanings (soft, temporary, AMDP, terminal-ID and project mode, conditions), profile parameter rfc/ext_debugging, user mismatch through RFC and OData user switches, SM37 job debugging from SAP_BASIS 7.55, update debugging, system debugging, cross-client not possible, dynamic logpoint counter to prove code is reached, components BC-DWB-AIE-TST and BC-DWB-TOO-DBG, SAP Note 1718597 for connections."
+  used_by: [SAP-ENH-DEBUGGER-001, SAP-ENH-FINDING-001, SAP-ENH-RCA-001, SAP-ENH-TRACES-001]
+- id: SRC-ENH-007
+  title: "Secrets of the ABAP debugger - advanced ABAP debugging techniques"
+  url: https://blogs.sap.com/2018/01/22/secrets-of-the-abap-debugger-advanced-abap-debugging-techniques/
+  publisher: SAP Community
+  author: Marco Dahms
+  source_type: sap_community_member
+  authority_rank: 14
+  published: "2018-01-22"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "SAP GUI debugger: debugger scripting, statement breakpoints (for example AUTHORITY-CHECK), watchpoints, update debugging, system debugging; comments on layer-aware debugging and memory analysis. Author affiliation not stated; used only for classic debugger practice."
+  used_by: [SAP-ENH-DEBUGGER-001, SAP-ENH-FINDING-001]
+- id: SRC-ENH-008
+  title: "Dynamic Logpoints (SAP Help, ABAP Development Tools, AS ABAP 7.5)"
+  url: https://help.sap.com/doc/saphelp_nw75/7.5.5/en-US/4d/a3ee2c6c964af2a7d326866df45588/content.htm
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Logpoints set like breakpoints without changing source; condition-based logging of variable values, call stack, SQL trace or table buffer trace for single statements; active or inactive status. Activation duration and scope not in retrieved text."
+  used_by: [SAP-ENH-DEBUGGER-001, SAP-ENH-FINDING-001, SAP-ENH-TRACES-001]
+- id: SRC-ENH-009
+  title: "Enhancement Framework: concept (SAP Help, SAP NetWeaver 7.3)"
+  url: https://help.sap.com/doc/saphelp_nw73/7.3.16/en-US/42/d356adddec036fe10000000a114cbd/content.htm
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Implicit vs explicit enhancement options, simple and composite enhancement spots, enhancement implementations as separate transport objects, no standalone BAdI outside a spot, advantage over modifications at upgrade."
+  used_by: [SAP-ENH-CATALOGUE-001]
+- id: SRC-ENH-010
+  title: "Business Transaction Events (SAP Help, SAP R/3 4.70)"
+  url: https://help.sap.com/saphelp_470/helpdata/en/95/1632f0ba9511d29e310000e839cd96/content.htm
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "BTEs (Publish and Subscribe or informative interfaces) attach function modules to events in FI standard processing; SAP delivers SAMPLE function modules per event to copy; configuration in IMG Business Transaction Events. Process interfaces and transaction FIBF not in retrieved text."
+  used_by: [SAP-ENH-CATALOGUE-001]
+- id: SRC-ENH-011
+  title: "Switch Framework (SAP Help, SAP NetWeaver 7.3)"
+  url: https://help.sap.com/saphelp_nw73/helpdata/en/3a/fc8441fd86030de10000000a1550b0/content.htm
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Business function sets, business functions and switches; switches group development objects switched on together; business functions are switched on, usually as a customizing activity."
+  used_by: [SAP-ENH-CATALOGUE-001, SAP-ENH-FINDING-001]
+- id: SRC-ENH-012
+  title: "Create application logs and attach them to an application job in ABAP Cloud"
+  url: https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/create-application-logs-and-attach-it-to-application-job-in-abap-cloud/ba-p/13574237
+  publisher: SAP Community (SAP-authored)
+  author: Bunny (SAP Product and Topic Expert)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "CL_BALI_LOG create_with_header and add_item; CL_BALI_HEADER_SETTER, CL_BALI_MESSAGE_SETTER (create, create_from_sy), CL_BALI_FREE_TEXT_SETTER, CL_BALI_EXCEPTION_SETTER; CL_BALI_LOG_DB save_log with assign_to_current_appl_job; Application Log Object created in ADT; Fiori app Application Logs."
+  used_by: [SAP-ENH-DUMPS-LOGS-001]
+- id: SRC-ENH-013
+  title: "ABAP Development Tools user guide: Debugging ABAP Code"
+  url: https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/debugging-abap-code
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: cited_by_other_source
+  notes: "Automated retrieval blocked (robots). Cited by SRC-ENH-001 as the reference for the ADT ABAP debugger; content statements in this KB rely on SRC-ENH-004 and SRC-ENH-006."
+  used_by: [SAP-ENH-DEBUGGER-001]
+- id: SRC-ENH-014
+  title: "ABAP Development Tools user guide: Working with ABAP Cross Trace"
+  url: https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/working-with-abap-cross-trace
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: cited_by_other_source
+  notes: "Automated retrieval blocked (robots). Cited by SRC-ENH-001; usage shown in SRC-ENH-004."
+  used_by: [SAP-ENH-TRACES-001]
+- id: SRC-ENH-015
+  title: "ABAP Development Tools user guide: ABAP Runtime Errors and Short Dumps"
+  url: https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/abap-runtime-errors-and-short-dumps
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: cited_by_other_source
+  notes: "Automated retrieval blocked (robots). Cited by SRC-ENH-001 for the ABAP Runtime Error Log viewer and Feed Reader."
+  used_by: [SAP-ENH-DUMPS-LOGS-001]
+- id: SRC-MIG-001
+  title: "SAP S/4HANA System Conversion - Custom code adaptation process"
+  url: https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/sap-s-4hana-system-conversion-custom-code-adaptation-process/ba-p/13337309
+  publisher: SAP Community (SAP-authored)
+  author: Olga Dolinskaja (SAP)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2017-02-15"
+  last_modified: "2026-01-08"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: "Scoping with SCMON and SUSG (or UPL), usage data for at least one year; S/4HANA checks (Field Extension, Search DB Operations, usages of simplified objects, DDIC enhancements, base tables of views, S/4HANA-related syntax errors) with pseudo comments CI_FLDEXT_OK, CI_DB_OPERATION_OK, CI_USAGE_OK; central ATC with simplification database imported in SYCM (SAP Notes 2436688, 2241080); Custom Code Migration app from ABAP platform 1809 and in BTP ABAP environment; SPDD, SPAU, SPAU_ENH; top 10 simplification item notes (2215424, 2198647, 1976487, 2220005, 2214585, 2223144, 2206980, 2227579, 2226131, 2296016); quick fixes for MATNR, VBFA, VBUK, VBUP, KONV, BSEG, VBTYPE; SQLM for performance tuning; links Custom Code Migration Guide 2025."
+  used_by: [SAP-MIG-CUSTOM-CODE-001, SAP-MIG-PLAN-001, SAP-MIG-REMEDIATION-001]
+- id: SRC-MIG-002
+  title: "Custom Code Migration Guide for SAP S/4HANA 2025 (CustomCodeMigration_EndToEnd.pdf)"
+  url: https://help.sap.com/doc/9dcbc5e47ba54a5cbb509afaa49dd5a1/2025.000/en-US/CustomCodeMigration_EndToEnd.pdf
+  publisher: SAP Help Portal
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "First ~100,000 characters read through a summarising fetch. Phases preparation (scoping, analysis) and realization (adaptation, tuning); scoping supported only in the Custom Code Migration app; central check system options (S/4HANA with the app, AS ABAP 7.52 with ATC in SAP GUI, SAP BTP ABAP environment with the app via Cloud Connector); check variants S4HANA_READINESS_2025 (MATNR 40, extended fields) and S4HANA_READINESS_2025_NO_FLE; SYCM, SPDD, SPAU, SPAU_ENH, SQLM; communication arrangement SAP_COM_0464; CIAS automated setup; remote stubs SAP Note 2599695."
+  used_by: [SAP-MIG-ABAP-CLOUD-PATH-001, SAP-MIG-CUSTOM-CODE-001, SAP-MIG-PLAN-001, SAP-MIG-REMEDIATION-001]
+- id: SRC-MIG-003
+  title: "Simplification List for SAP S/4HANA 2025 FPS02 and SAP S/4HANA Cloud Private Edition 2025 FPS02 (SIMPL_OP2025.pdf)"
+  url: https://help.sap.com/doc/0df2ffddebab40cf9338488b2f18dc41/2025.latest/en-US/SIMPL_OP2025.pdf
+  publisher: SAP Help Portal
+  source_type: sap_product_doc
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "First 25 of 1528 pages read (introduction and table of contents). Item titles used: ABAPTWL End of Support for Pool Tables, S4TWL Material Number Field Length Extension, Amount Field Length Extension, SD Simplified Data Models, Data Model Changes in SD Pricing, DATA MODEL IN INVENTORY MANAGEMENT (MM-IM), Business Partner Approach, Batch Input for Customer Master/Supplier Master, Custom Fields, Output Management, and the Retail chapter 13.15 (Season Field Length Extension, Segment Field Length Extension, Article Hierarchy, SAP Retail Store, Retail Obsolete Transactions, Generic Article Harmonization, Fashion Functionality, SAP AFS Integration, Business Partner in Site Master, Fashion Season Conversion from ERP, and others)."
+  used_by: [SAP-MIG-CUSTOM-CODE-001, SAP-MIG-PATHS-001, SAP-MIG-REMEDIATION-001]
+- id: SRC-MIG-004
+  title: "Using the Simplification Item Catalog (SAP Learning, Functions and innovations in SAP S/4HANA Sales)"
+  url: https://learning.sap.com/courses/functions-innovations-in-sap-s-4hana-sales/using-the-simplification-item-catalog_a0206f27-5847-4602-a7a6-8f6c82d747ae
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Simplification Item Catalog on the SAP ONE Support Portal replaces the PDF list as the recommended way; items have business and/or technical impact; example of a table no longer filled affecting custom code; Settlement Management replaces SD rebates; SAP Note 2713963 (CVI FAQ)."
+  used_by: [SAP-MIG-CUSTOM-CODE-001, SAP-MIG-PATHS-001, SAP-MIG-REMEDIATION-001]
+- id: SRC-MIG-005
+  title: "Simplifications to the Data Model for SAP S/4HANA Sales (SAP Learning)"
+  url: https://learning.sap.com/learning-journeys/exploring-functions-and-innovations-in-sap-s-4hana-sales/identifying-data-model-simplifications-in-sap-s-4hana_fd1c3867-7016-40f1-9e98-3d44a5e81f25
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "VBUK and VBUP eliminated; status fields in VBAK/VBAP, LIKP/LIPS, VBRK; VBTYP (CHAR1) replaced by VBTYPL (CHAR4); index tables VAKPA, VAPMA, VLKPA, VLPMA, VRKPA, VRPMA and rebate index VBOX no longer used (SAP Note 2200691); KONV replaced by PRCD_ELEMENTS, cluster tables not supported, KONV remains as communication structure, read-only CDS view V_KONV_CDS; SAP Note 2220005."
+  used_by: [SAP-MIG-REMEDIATION-001]
+- id: SRC-MIG-006
+  title: "Listing simplifications for the material master in SAP S/4HANA (SAP Learning)"
+  url: https://learning.sap.com/learning-journeys/exploring-functions-and-innovation-in-sap-s-4hana-sourcing-and-procurement/listing-simplifications-for-the-material-master-in-sap-s-4hana_acda4aa1-4ce7-4bb4-a41b-745dd33621f9
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "MATNR extended from 18 to 40 characters; no data conversion normally, except concatenated content; extended functionality not active by default, activated in client-dependent customizing (transaction FLETS), output format OMSL; interfaces (BAPI, RFC, IDoc) keep the old field and add a new field at the end of the structure or a new parameter; released web services allow up to 60 characters."
+  used_by: [SAP-MIG-REMEDIATION-001]
+- id: SRC-MIG-007
+  title: "SAP S/4HANA inventory management tables: new simplified data model (NSDM)"
+  url: https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/sap-s-4hana-inventory-management-tables-new-simplified-data-model-nsdm/ba-p/13497469
+  publisher: SAP Community (SAP-authored)
+  author: gabriel_kunz (SAP Product and Topic Expert)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "MATDOC holds header and item data; MATDOC_EXTRACT for stock calculation (pre-compaction report NSDM_MTDCSA_PRECOMP); hybrid tables such as MARD keep master data and stock fields are calculated; SELECT on the table is redirected in the database interface to the assigned CDS view (MARD example: NSDM_V_MARD, NSDM_DDL_MARD, NSDM_E_MARD); master-data-only views V_Mxxx_MD such as V_MARD_MD; MATDOC is insert-only."
+  used_by: [SAP-MIG-REMEDIATION-001]
+- id: SRC-MIG-008
+  title: "CDS view V_KONV in SAP S/4HANA on-premise"
+  url: https://groups.community.sap.com/t5/enterprise-resource-planning-blogs-by-sap/cds-view-quot-v-konv-quot-in-sap-s-4hana-on-premise/bc-p/13444722
+  publisher: SAP Community (SAP S/4HANA Customer Care and RIG)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "KONV no longer used; PRCD_ELEMENTS holds pricing results; CDS view V_KONV presents PRCD_ELEMENTS data in KONV shape for existing code; notes 2220005, 2267442, 2267308; reports a scaling difference in sample values that must be verified."
+  used_by: [SAP-MIG-REMEDIATION-001]
+- id: SRC-MIG-009
+  title: "Compatibility views for customer-defined programs (SAP Help, SAP Simple Finance 3.0)"
+  url: https://help.sap.com/saphelp_sfin300/helpdata/en/6c/6cd354b65ced05e10000000a4450e5/content.htm
+  publisher: SAP Help Portal
+  source_type: sap_help
+  authority_rank: 1
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Totals tables GLT0, FAGLFLEXT, FMGLFLEXT, PSGLFLEXT, JVGLFLEXT are provided as views for customer programs (SAP Note 2221298); views keep the names of the tables; customer fields in BSEG and index tables generated into same-named views; data model enhancements through the coding block."
+  used_by: [SAP-MIG-REMEDIATION-001]
+- id: SRC-MIG-010
+  title: "Compatibility scope: what happens after 2025 and 2030"
+  url: https://blogs.sap.com/2022/08/09/compatibility-scope-what-happens-after-2025-2030/
+  publisher: SAP Community (SAP-authored)
+  author: Anja Wilde (SAP)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2022-08-09"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Compatibility scope usage rights end 2025-12-31, selected LE-TRA, CS and PPPI items extended to 2030-12-31; SAP Note 2269324 way-forward list; find affected custom code with ATC and piece lists; relevance report /SDF/RC_START_CHECK."
+  used_by: [SAP-MIG-CUSTOM-CODE-001, SAP-MIG-PATHS-001, SAP-MIG-REMEDIATION-001]
+- id: SRC-MIG-011
+  title: "Amount field length extension (AFLE) limitations in SAP S/4HANA"
+  url: https://blogs.sap.com/2020/01/13/amount-field-length-extension-afle-limitations-in-sap-s-4-hana/
+  publisher: SAP Community
+  author: Mandeep Singh Grover
+  source_type: sap_community_member
+  authority_rank: 14
+  published: "2020-01-13"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "AFLE from S/4HANA 1809, not active by default, activation in FLETS cannot be reversed; amounts from 13,2 to 23,2; cites SAP Notes 2628654, 2601956, 2602659. Member source; used only together with SRC-MIG-003 item title."
+  used_by: [SAP-MIG-REMEDIATION-001]
+- id: SRC-MIG-012
+  title: "Performing the Custom Code Analysis (SAP Learning, SAP S/4HANA conversion and SAP system upgrade)"
+  url: https://learning.sap.com/courses/sap-s-4hana-conversion-and-sap-system-upgrade/performing-the-custom-code-analysis
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Scoping, analysis, adaptation, tuning; central check system on SAP_BASIS 7.52 or higher; notes 2485231, 2270689, 2190065 in checked systems and 2436688, 2364916 in the central system; SYCM import; ATC system role ATC Checks by Object Providers Only; run series with variant S4HANA_READINESS_REMOTE; ATC Result Browser."
+  used_by: [SAP-MIG-CUSTOM-CODE-001]
+- id: SRC-MIG-013
+  title: "Describing the customer transition paths to SAP S/4HANA Cloud Private Edition (SAP Learning)"
+  url: https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition/describing-the-customer-transition-paths-to-sap-s-4hana-cloud-private-edition_b8aa0951-21d6-44d0-b9f5-81cd24b2b8bb
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "New implementation (Migration Cockpit, open items and master data), system conversion (SUM, DMO, keeps data, processes and custom code), selective data transition (shell conversion, mix and match; SAP does not certify third-party SDT products)."
+  used_by: [SAP-MIG-PATHS-001]
+- id: SRC-MIG-014
+  title: "Migrating data to SAP S/4HANA Cloud Private Edition (SAP Learning, Migration Cockpit)"
+  url: https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-private-edition/migrating-data-to-sap-s-4hana-cloud-private-edition_a200507c-9d05-4e05-bc27-34b594a90acf
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Migrate Your Data app; staging tables (local schema with XML/CSV templates, remote SAP HANA schema) and direct transfer from SAP ERP via RFC; Migration Object Modeler app; custom fields added to supported migration objects."
+  used_by: [SAP-MIG-PATHS-001]
+- id: SRC-MIG-015
+  title: "Enhanced custom code analysis in SAP Readiness Check for SAP S/4HANA"
+  url: https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/enhanced-custom-code-analysis-in-sap-readiness-check-for-sap-s-4hana/ba-p/13580469
+  publisher: SAP Community (SAP-authored)
+  author: astridtschense (SAP Product and Topic Expert)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Report RC_COLLECT_ANALYSIS_DATA collects ATC-based custom code analysis; baseline and exemptions; dashboard by exemption state, remediation type, priority, scope, usage; scope and usage information and actual quick-fix detection only with the Custom Code Migration app."
+  used_by: [SAP-MIG-CUSTOM-CODE-001, SAP-MIG-PATHS-001, SAP-MIG-PLAN-001]
+- id: SRC-MIG-016
+  title: "Semi-automatic custom code adaptation after SAP S/4HANA system conversion"
+  url: https://blogs.sap.com/2018/10/02/semi-automatic-custom-code-adaptation-after-sap-s4hana-system-conversion/
+  publisher: SAP Community
+  source_type: sap_community_member
+  authority_rank: 14
+  published: "2018-10-02"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Author not visible in retrieved text; linked as further reading from SAP-authored SRC-MIG-001. ADT quick fixes (Ctrl+1) for ATC findings: ORDER BY before READ BINARY SEARCH, VBFA, VBUK, VBUP, KONV, BSEG, VBTYPE (SAP Note 2738251), MATNR (SAP Note 2364938); mass Recommended Quick Fixes with ADT 3.0 and ABAP platform 1809 FPS01."
+  used_by: [SAP-MIG-CUSTOM-CODE-001, SAP-MIG-PLAN-001, SAP-MIG-REMEDIATION-001]

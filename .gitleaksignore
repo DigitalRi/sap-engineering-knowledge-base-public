@@ -1,0 +1,5 @@
+# Exact historical false positives: I_PurchaseOrderItemAPI01 is a documented SAP CDS view, not a credential.
+# https://help.sap.com/docs/SAP_S4HANA_CLOUD/c0c54048d35849128be8e872df5bea6d/33192c1211354eed9e40fac66e55fcc1.html
+5a877e3f0284c6c68d17d6e92036c98c37ae4a55:26-Replacement-Catalogue/01-replacement-catalogue.md:generic-api-key:201
+5a877e3f0284c6c68d17d6e92036c98c37ae4a55:26-Replacement-Catalogue/01-replacement-catalogue.md:generic-api-key:463
+5a877e3f0284c6c68d17d6e92036c98c37ae4a55:metadata/api-replacement-index.json:generic-api-key:1344

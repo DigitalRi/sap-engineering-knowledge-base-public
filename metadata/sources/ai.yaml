@@ -1,0 +1,31 @@
+- id: SRC-AI-001
+  title: "Sapphire 2026 recap: Joule for Developers Agentic ABAP AI is generally available"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/sapphire-2026-recap-joule-for-developers-agentic-abap-ai-is-generally/ba-p/14405739
+  publisher: SAP Community (SAP-authored)
+  author: Jan Matthes (SAP)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2026-05-28"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+  notes: GA in first weeks of June 2026 of agentic orchestration in Eclipse and VS Code with ABAP MCP server; ABAP AI for S/4HANA Cloud Private Edition >= 2021; AI Unit commercial model; side-by-side third-party IDEs, orchestrators and LLMs; agentic custom code migration. Links to SAP Help for J4D, ABAP AI SDK, ABAP-1 model, ADT for VS Code.
+- id: SRC-AI-002
+  title: "Agentic ABAP Development FAQ"
+  url: https://pages.community.sap.com/topics/abap/abap-ai-faq
+  publisher: SAP Community topic page (SAP-maintained)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full
+- id: SRC-AI-003
+  title: "Our 2026 Roadmap for Joule for Developers ABAP AI capabilities"
+  url: https://community.sap.com/t5/technology-blog-posts-by-sap/our-2026-roadmap-for-joule-for-developers-abap-ai-capabilities/ba-p/14360358
+  publisher: SAP Community (SAP-authored)
+  source_type: sap_community_sap_author
+  authority_rank: 12
+  published: "2026-03-28"
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_in_full

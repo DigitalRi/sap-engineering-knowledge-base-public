@@ -1,0 +1,10 @@
+- id: SRC-CERT-001
+  title: "SAP Certified - Back-End Developer - ABAP Cloud (C_ABAPD) - SAP Learning"
+  url: https://learning.sap.com/certifications/sap-certified-associate-back-end-developer-abap-cloud
+  publisher: SAP Learning
+  source_type: sap_learning
+  authority_rank: 4
+  accessed: "2026-12-15"
+  access: public
+  retrieval: read_partially
+  notes: "Page retrieved 2026-12-15 (stored copy) showed exam code C_ABAPD, system-based assessment, 3 hours, cut score 67 percent, English. Topic weights listed as Using ABAP and Building Data Models 61%, Designing Effective Object-Oriented Code 21-30%, Applying Basic Techniques and Concepts 11-20%. The 61% figure looks inconsistent with ranges; re-verify on the live page."

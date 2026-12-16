@@ -1,0 +1,3 @@
+# IDs that were used once and must never be reused.
+# Format: - {id: SAP-XXX-YYY-001, retired: 2026-01-01, replaced_by: SAP-XXX-ZZZ-001, reason: "..."}
+retired: []
