@@ -14,7 +14,7 @@ reported 178 documents, 418 sources, zero errors and zero warnings. Index,
 configuration and freshness checks passed. The local MkDocs build passed with
 five asset-routing warnings.
 
-The baseline GitHub [quality run](https://github.com/DigitalRi/sap-engineering-knowledge-base/actions/runs/49585824350)
+The baseline GitHub quality run (run 49585824350, in the earlier private repository)
 failed the Gitleaks job on three occurrences of a documented SAP CDS view name
 in one historical commit. The continuation adds just those exact fingerprints
 to `.gitleaksignore`; it does not disable scanning, exempt a rule, change the
@@ -175,8 +175,8 @@ a GitHub Release, or an assertion that all SAP examples are proven.
 - Baseline: GitHub main at `6ab894c15f0f38170bcdcd871479ee3710abe3ba`, after PR #3
   merged. A shell clone could not authenticate; the authorized GitHub connection
   supplied 367 files, and every blob SHA and the entire Git tree matched before
-  checks. Main's GitHub [quality](https://github.com/DigitalRi/sap-engineering-knowledge-base/actions/runs/49719688100)
-  and [private docs build](https://github.com/DigitalRi/sap-engineering-knowledge-base/actions/runs/49719688184)
+  checks. Main's GitHub quality run (49719688100)
+  and docs build (49719688184), both in the earlier private repository,
   passed; local baseline validated 254 records and 484 sources with no errors or
   warnings. Local Gitleaks used a temporary mapping for the same three already
   reviewed historic public-CDS false positives, because the snapshot commit

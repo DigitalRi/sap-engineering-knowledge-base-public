@@ -3,7 +3,7 @@
 | Field | Value |
 | --- | --- |
 | Project | SAP Engineering Knowledge Base |
-| Repository | `DigitalRi/sap-engineering-knowledge-base` |
+| Repository | `DigitalRi/sap-engineering-knowledge-base-public` (the only working repository since 2026-12-16) |
 | Current version | v1.0 review candidate (untagged) |
 | Current phase | Phase 4 merged; prepared for public release (licences, disclaimer, edited brief); no milestone tagged |
 | Last updated | 2026-12-16 (IST) |

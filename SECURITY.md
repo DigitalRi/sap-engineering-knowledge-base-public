@@ -18,10 +18,10 @@
 
 | Control | Where |
 | --- | --- |
-| `.gitignore` for secrets and personal progress files | [.gitignore](https://github.com/DigitalRi/sap-engineering-knowledge-base/blob/main/.gitignore) |
-| Secret scanning in CI (gitleaks) | [.github/workflows/quality.yml](https://github.com/DigitalRi/sap-engineering-knowledge-base/blob/main/.github/workflows/quality.yml) |
+| `.gitignore` for secrets and personal progress files | [.gitignore](.gitignore) |
+| Secret scanning in CI (gitleaks) | [.github/workflows/quality.yml](.github/workflows/quality.yml) |
 | GitHub secret scanning and push protection | Enable in repository settings (owner action) |
-| Pull-request template asks for a confidentiality check | [.github/pull_request_template.md](https://github.com/DigitalRi/sap-engineering-knowledge-base/blob/main/.github/pull_request_template.md) |
+| Pull-request template asks for a confidentiality check | [.github/pull_request_template.md](.github/pull_request_template.md) |
 | AI agents instructed not to paste confidential material into prompts | [AGENTS.md](AGENTS.md) Part A rule 4 |
 
 ## Using AI tools with SAP code
