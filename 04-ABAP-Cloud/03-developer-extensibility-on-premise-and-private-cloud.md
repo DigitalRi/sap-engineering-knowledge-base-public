@@ -36,7 +36,7 @@ volatility: moderate
 estimated_hours: 8
 tags: [developer-extensibility, embedded-steampunk, software-component, language-version, package, transport, landscape, s4hana-2023, s4hana-2025, wrapper]
 aliases: [Embedded Steampunk on-premise, on-stack developer extensibility, ABAP Cloud on-premise, software component language version]
-sources: [SRC-CLOUD-002, SRC-CLOUD-004, SRC-CLOUD-005, SRC-CLOUD-013, SRC-CLOUD-014, SRC-CC-001, SRC-CC-002]
+sources: [SRC-CLOUD-002, SRC-CLOUD-004, SRC-CLOUD-005, SRC-CLOUD-010, SRC-CLOUD-013, SRC-CLOUD-014, SRC-CC-001, SRC-CC-002]
 ---
 
 # Developer extensibility (ABAP Cloud) on S/4HANA on-premise and Private Edition
@@ -483,9 +483,12 @@ flowchart LR
 
 ## 21. Hands-on exercises
 
-1. In the ABAP Cloud Developer Trial (on-premise trial image), create a
-   software component with language version ABAP for Cloud and a structure
-   package; create a class and confirm its language version.
+1. In an authorised S/4HANA on-premise or Private Edition sandbox matching
+   the target release, create a software component with language version
+   ABAP for Cloud and a structure package; create a class and confirm its
+   language version. If you lack a matching system, treat this as a design
+   exercise. The local trial image was retired (SRC-CLOUD-010); the BTP ABAP
+   trial does not verify this on-stack setup.
 2. Write a Standard ABAP wrapper around a classic API of your choice, release
    its interface with C1 and call it from an ABAP Cloud class.
 3. Draft a one-page team rule set based on section 4.5.
@@ -560,5 +563,5 @@ review of the wrapper register against new SAP releases.
 
 - Last verification date: 2026-12-15
 - Confidence: Medium. Set-up steps come from an SAP Community post from 2023 (SRC-CLOUD-005) and should be checked against the set-up documentation of your release.
-- Verified against: SRC-CLOUD-002, SRC-CLOUD-004, SRC-CLOUD-005, SRC-CLOUD-013, SRC-CLOUD-014, SRC-CC-002
+- Verified against: SRC-CLOUD-002, SRC-CLOUD-004, SRC-CLOUD-005, SRC-CLOUD-010, SRC-CLOUD-013, SRC-CLOUD-014, SRC-CC-002
 - Not verified: cross-component visibility between two ABAP Cloud software components; Public Edition tenant client numbers; SAP Note numbers needed for set-up per release.

@@ -20,6 +20,9 @@ project uses semantic versioning for releases (see [ROADMAP.md](ROADMAP.md)).
 
 ### Fixed
 
+- Repaired four SAP source URLs and replaced obsolete local ABAP trial setup guidance with the retirement notice and release-scoped practice options. Marked two unavailable Payscale sources as historical rather than using them for current estimates.
+- Added an authoring instruction to check relevant `watcher` issues and verify findings against primary sources before editing.
+
 - Corrected the phase 16 tracker to count the existing radar and release matrix.
 
 - Repaired three governance links that did not resolve from the generated docs.

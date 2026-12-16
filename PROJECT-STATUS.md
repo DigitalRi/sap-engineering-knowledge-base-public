@@ -86,6 +86,10 @@ Work is staged as seven review checkpoints on the continuation branch.
 | 27 | Cheat sheet | `27-Cheat-Sheets/` | Draft (six one-page references) |
 | 28 | "What should I learn next?" guide | `33-Learning-Plans/` | Draft (role paths with evidence gates) |
 
+## Source watcher follow-up
+
+- [Watcher issue #2](https://github.com/DigitalRi/sap-engineering-knowledge-base-public/issues/2): repaired four official SAP links and documented retirement of the local ABAP Cloud Developer Trial. Two Payscale URLs are unavailable; their historical records remain for provenance, without current estimates. The BTP ABAP trial is a separate learning option; tenant access and code execution were not verified.
+
 ## Known gaps and risks
 
 - Historical Gitleaks false positives for one public CDS identifier are

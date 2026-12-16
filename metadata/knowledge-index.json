@@ -206,7 +206,7 @@
         "5. Releases",
         "6. If you are short on time or context"
       ],
-      "word_count": 571
+      "word_count": 573
     },
     {
       "id": "SAP-PROJ-SPECIFICATION-001",
@@ -2374,6 +2374,7 @@
         "SRC-CLOUD-002",
         "SRC-CLOUD-004",
         "SRC-CLOUD-005",
+        "SRC-CLOUD-010",
         "SRC-CLOUD-013",
         "SRC-CLOUD-014",
         "SRC-CC-001",
@@ -2415,7 +2416,7 @@
         "26. Official documentation and references",
         "27. Verification"
       ],
-      "word_count": 3083
+      "word_count": 3123
     },
     {
       "id": "SAP-CLOUD-BTP-ABAP-001",
@@ -2526,7 +2527,7 @@
         "26. Official documentation and references",
         "27. Verification"
       ],
-      "word_count": 2908
+      "word_count": 2884
     },
     {
       "id": "SAP-CLOUD-TOOLING-001",
@@ -2630,7 +2631,7 @@
         "26. Official documentation and references",
         "27. Verification"
       ],
-      "word_count": 2778
+      "word_count": 2804
     },
     {
       "id": "SAP-IDX-ABAP-CLOUD-001",
@@ -13357,7 +13358,7 @@
         "6. How to repeat the research",
         "Sources"
       ],
-      "word_count": 1482
+      "word_count": 1497
     },
     {
       "id": "SAP-CAREER-DEMAND-001",
@@ -13501,7 +13502,7 @@
         "4. What the numbers say for the learner",
         "Sources"
       ],
-      "word_count": 1886
+      "word_count": 1877
     },
     {
       "id": "SAP-CAREER-COUNTRIES-001",
@@ -13847,7 +13848,8 @@
         "SRC-CERT-008",
         "SRC-CERT-009",
         "SRC-CERT-010",
-        "SRC-CERT-013"
+        "SRC-CERT-013",
+        "SRC-CLOUD-010"
       ],
       "headings": [
         "1. Exam facts (verified 2026-12-15)",
@@ -13859,7 +13861,7 @@
         "6. After the exam",
         "Sources"
       ],
-      "word_count": 1329
+      "word_count": 1335
     },
     {
       "id": "SAP-CERT-PRACTICE-001",
@@ -13912,18 +13914,19 @@
         "SRC-CERT-013",
         "SRC-CERT-014",
         "SRC-CERT-015",
+        "SRC-CLOUD-010",
         "SRC-MKT-001"
       ],
       "headings": [
         "1. Summary",
         "2. SAP BTP trial with ABAP environment",
         "3. SAP BTP ABAP environment free tier plan",
-        "4. ABAP Cloud Developer Trial (docker image)",
+        "4. Retired local ABAP Cloud Developer Trial",
         "5. SAP Learning practice systems (paid)",
         "6. Which option to use",
         "Sources"
       ],
-      "word_count": 1297
+      "word_count": 1150
     },
     {
       "id": "SAP-IDX-CERTIFICATIONS-001",

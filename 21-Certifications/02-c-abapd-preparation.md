@@ -18,7 +18,7 @@ volatility: volatile
 estimated_hours: 100
 tags: [certification, c-abapd, abap-cloud, rap, cds, joule-for-developers, study-plan, practical-exam]
 aliases: [C_ABAPD preparation, ABAP Cloud certification study plan, backend developer ABAP Cloud exam]
-sources: [SRC-CERT-001, SRC-CERT-002, SRC-CERT-003, SRC-CERT-005, SRC-CERT-007, SRC-CERT-008, SRC-CERT-009, SRC-CERT-010, SRC-CERT-013]
+sources: [SRC-CERT-001, SRC-CERT-002, SRC-CERT-003, SRC-CERT-005, SRC-CERT-007, SRC-CERT-008, SRC-CERT-009, SRC-CERT-010, SRC-CERT-013, SRC-CLOUD-010]
 ---
 
 # Preparation plan: SAP Certified - Backend Developer - ABAP Cloud (C_ABAPD)
@@ -105,11 +105,11 @@ The journey also offers expert-led "Get started" and "Get certified" live sessio
 
 - **SAP Learning Hub practice systems** in the journey (subscription; the exam-attempts product includes 10 hours) are preconfigured for the course exercises (SRC-CERT-002, SRC-CERT-009).
 - **SAP BTP ABAP environment trial** is the free alternative for ABAP Cloud and RAP practice (SRC-CERT-010).
-- **ABAP Cloud Developer Trial** (docker image) gives a local system for longer practice, with heavy hardware needs (SRC-CERT-013).
+- **Local ABAP Cloud Developer Trial:** retired on 2026-11-17 (SRC-CLOUD-010, SRC-CERT-013). Use an authorised, release-matched sandbox when the exercise requires on-stack behaviour.
 
 Details, limits and dates: [03-practice-environments.md](03-practice-environments.md).
 
-> **Unverified:** Whether Joule for developers is available in the free BTP trial or the ABAP Cloud Developer Trial was not checked. If it is not, practise the same review discipline with the AI assistant you have, and use the subscription practice systems for Joule itself.
+> **Unverified:** Whether Joule for developers is available in the free BTP trial was not checked. If it is not, practise the same review discipline with the AI assistant you have, and use the subscription practice systems for Joule itself.
 
 ## 5. Exam-day checklist
 
@@ -126,4 +126,4 @@ Details, limits and dates: [03-practice-environments.md](03-practice-environment
 
 ## Sources
 
-SRC-CERT-001, SRC-CERT-002, SRC-CERT-003, SRC-CERT-005, SRC-CERT-007, SRC-CERT-008, SRC-CERT-009, SRC-CERT-010, SRC-CERT-013.
+SRC-CERT-001, SRC-CERT-002, SRC-CERT-003, SRC-CERT-005, SRC-CERT-007, SRC-CERT-008, SRC-CERT-009, SRC-CERT-010, SRC-CERT-013, SRC-CLOUD-010.

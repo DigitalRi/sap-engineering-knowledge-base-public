@@ -172,11 +172,11 @@
     attribute; planning operators such as the supply planning operator.
 - id: SRC-RETAIL-013
   title: "Describing Model Components - Master Data Types and Key Figures (SAP Learning, Mastering SAP IBP for Demand)"
-  url: https://learning.sap.com/courses/mastering-sap-ibp-for-demand/describing-model-components-master-data-types-and-key-figures-1
+  url: https://learning.sap.com/courses/mastering-sap-ibp-for-demand/describing-model-components-master-data-types-and-key-figures_b93b4364-107d-4684-ac50-3ebfd47cd6af
   publisher: SAP Learning
   source_type: sap_learning
   authority_rank: 4
-  accessed: "2026-12-15"
+  accessed: "2026-12-16"
   access: public
   retrieval: read_partially
   notes: >-

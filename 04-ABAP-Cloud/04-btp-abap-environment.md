@@ -89,7 +89,7 @@ documents.
 - Design a side-by-side extension and compare it with on-stack developer
   extensibility.
 - Explain the cost model at a conceptual level (ACU, HCU, hibernation).
-- Choose a free practice option (trial, free tier, local trial image).
+- Compare the BTP ABAP trial and free tier as practice options.
 
 ## 3. Prerequisites
 
@@ -208,17 +208,16 @@ From SAP's FAQ and product page (SRC-CLOUD-006, SRC-CLOUD-007):
 
 ### 4.6 Practising for free
 
-| Option | What you get | Limits (as stated in sources) | Status on 2026-12-15 |
+| Option | What you get | Limits (as stated in sources) | Status on 2026-12-16 |
 | --- | --- | --- | --- |
-| BTP trial with ABAP environment (shared trial system) | Shared ABAP system, set up with the booster "Prepare an Account for ABAP Trial" (SRC-CLOUD-009) | Shared instance; time-limited (SRC-CLOUD-006) | Tutorial last updated May 2025; availability **requires verification** |
+| BTP trial with ABAP environment (shared trial system) | Shared ABAP system, set up with the booster "Prepare an Account for ABAP Trial" (SRC-CLOUD-009) | Shared instance; time-limited (SRC-CLOUD-006) | SAP documents onboarding; tenant availability **requires verification** |
 | Free tier plan of the ABAP environment | Private instance, one system, consumption-based accounts only; convertible to a standard system | 90-day limit since 3 April 2024 (SRC-CLOUD-008); not for subscription-based partner TDD contracts (SRC-CLOUD-006) | Requires verification |
-| ABAP Cloud Developer Trial (Docker image) | Full AS ABAP + HANA on your machine, on-premise flavour, supports ABAP Cloud development (2022+) | Education/demo only; 3-month licence renewable; 4 CPUs, 16 GB RAM (32 GB recommended), 150-170 GB disk (SRC-CLOUD-010) | Image tags 2023 SP00 and 2022 SP01 listed |
+| Local ABAP Cloud Developer Trial image (retired) | Historical self-hosted ABAP platform option | No new Docker downloads or licence extensions since 2026-11-17 (SRC-CLOUD-010) | Not a setup option for new learners |
 
-> **Expert judgment:** For learning RAP and released APIs against S/4HANA
-> data models, the local trial image is the most realistic for an on-premise
-> developer, because it contains S/4HANA-style content and allows comparison
-> with classic code. The BTP trial is the quickest way to experience the
-> pure cloud constraints and the communication arrangement model.
+> **Recommended practice:** Use the BTP trial, where available, to learn
+> RAP and ABAP Cloud constraints. It does not verify classic ABAP or
+> S/4HANA APIs and data models; use an authorised sandbox matching the
+> target edition and release for those checks.
 
 ## 5. Internal working and architecture
 
@@ -476,8 +475,9 @@ fallback for learning only.
 6. **When would you choose side-by-side over on-stack?** Independent
    lifecycle, multiple backends, separate scaling; not when transactional local
    access is needed.
-7. **How can you practise without a licence?** BTP trial, the free tier plan
-   (90-day limit), or the local ABAP Cloud Developer Trial image.
+7. **How can you practise ABAP Cloud without a company system?** Check
+   BTP trial availability and the separate free tier eligibility and terms.
+   SAP retired the local ABAP Cloud Developer Trial image.
 8. **What is the release cycle?** Quarterly, with a pre-upgrade option about
    four weeks earlier (SRC-CLOUD-006).
 9. **How do you reach an on-premise system?** Through the SAP Cloud Connector,
@@ -506,7 +506,7 @@ fallback for learning only.
 - SRC-CLOUD-007 SAP product page
 - SRC-CLOUD-008 Free tier changes
 - SRC-CLOUD-009 Trial onboarding tutorial
-- SRC-CLOUD-010 ABAP Cloud Developer Trial image
+- SRC-CLOUD-010 Discontinuation of the local ABAP Cloud Developer Trial
 - SRC-CLOUD-015 SAP Developers topic page (current naming)
 - SRC-CC-002 Central ATC recommendation
 
