@@ -117,6 +117,7 @@ After this module you can:
 ### 4.1 The landscape at a glance
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph S4[S/4HANA]
     API[Released OData and SOAP APIs]
@@ -542,6 +543,7 @@ Authorization: Bearer <token>
 ### 11.1 Master decision tree
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A[New integration requirement] --> B{Bulk data for analytics,<br/>planning or AI?}
   B -- yes --> B1[Replication: CDS extraction/CDC,<br/>replication flows, BDC data products<br/>see SAP-DATA-REPLICATION-001]
@@ -561,6 +563,7 @@ flowchart TD
 ### 11.2 Clean Core level of common interface designs
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   A[Level A] --- A1[Released OData/SOAP API]
   A --- A2[Custom RAP OData V4 on released views/BOs]

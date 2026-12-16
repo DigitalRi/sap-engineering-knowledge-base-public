@@ -199,6 +199,7 @@ Team KPIs to add yourself (**recommended practice**, not SAP-defined):
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     subgraph BTP["SAP BTP ABAP environment"]
       ATC["Central ATC<br/>(check variants)"]

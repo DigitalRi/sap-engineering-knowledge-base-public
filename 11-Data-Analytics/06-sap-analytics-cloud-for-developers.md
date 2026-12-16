@@ -110,6 +110,7 @@ extend standard SAC charts instead of replacing them (SRC-DATA-009).
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   S4[S/4HANA analytical queries] -->|live InA| SAC[SAC stories + scripts]
   DSP[Datasphere analytic models] -->|live| SAC
@@ -212,6 +213,7 @@ if (selections.length > 0) {
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A[SAC scenario] --> B{Planning with write-back?}
   B -- yes --> C[Import or Seamless Planning model<br/>+ export/OData to S/4HANA]

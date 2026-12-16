@@ -219,6 +219,7 @@ Example 9.1 keeps toggles in one table and one service with an interface so code
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     subgraph Maintenance
       M1[DEV-M] --> M2[QAS-M] --> P[PRD]

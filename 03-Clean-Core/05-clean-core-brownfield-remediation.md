@@ -114,6 +114,7 @@ Usage data sources: ABAP call monitor (SCMON) and usage procedure logging (UPL),
 ## 5. Internal working: the assessment pipeline
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     INV["Object inventory<br/>(packages, namespaces)"] --> USE["Usage data<br/>(SCMON / UPL)"]
     INV --> ATC["Remote ATC<br/>clean core variant"]

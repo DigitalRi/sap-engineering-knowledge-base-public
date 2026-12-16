@@ -108,6 +108,7 @@ Developers own the application log; they must make it useful without making it a
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     CODE[ABAP code] -->|business events, no secrets| APPLOG[Application log CL_BALI_*]
     CODE -->|credentials via| CA[Communication arrangement / SM59]
@@ -232,6 +233,7 @@ Example 9.1 wraps the application log API behind a small class so processes log 
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     S[Found a secret in code or Git] --> R[Rotate credential immediately]
     R --> M[Move to destination / arrangement / store]

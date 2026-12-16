@@ -90,6 +90,7 @@ Two approaches exist:
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     SRC[Git repository] --> BUILD[mbt build -> app.mtar]
     BUILD --> DEPLOY_T[cf deploy to test space]
@@ -183,6 +184,7 @@ Example 9.1 shows the two ways to deploy: `cds up` (convenient, runs `mbt build`
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
     PR[Pull request] --> CI[Lint + unit tests]
     CI --> MAIN[Merge to main] --> STG[Deploy to staging]

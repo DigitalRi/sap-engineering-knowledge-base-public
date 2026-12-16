@@ -167,6 +167,7 @@ see a completeness score, and **release** the style to the e-commerce team.
 ### P1.4 Architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph S4[S/4HANA]
     ART[Generic and variant articles<br/>standard master data]
@@ -749,6 +750,7 @@ notified when critical exceptions appear or are resolved.
 ### P3.4 Architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   IBP[SAP IBP<br/>planning run alerts] -->|integration flow<br/>requires verification| API
   DP[Data platform] -->|OData V4 Web API| API[ZAPI_SCX_ALERT_O4]

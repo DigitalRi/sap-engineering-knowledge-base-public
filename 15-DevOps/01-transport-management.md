@@ -127,6 +127,7 @@ SAP Cloud ALM organises changes as **features** with statuses (Not Planned, In S
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     subgraph DEV[DEV system]
       T1[Task] --> R1[Request]
@@ -285,6 +286,7 @@ Example 9.2 expresses a release gate as logic so that it can be implemented in a
 ### 11.1 Maintenance and project tracks with retrofit
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
     subgraph Maintenance track
       MDEV[DEV-M] --> MQAS[QAS-M] --> PRD[PRD]
@@ -299,6 +301,7 @@ flowchart TB
 ### 11.2 Hybrid change orchestration with SAP Cloud ALM
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     F[SAP Cloud ALM feature] --> CTS[CTS requests in S/4HANA DEV]
     F --> TMS[SAP Cloud Transport Management nodes]

@@ -256,6 +256,7 @@ licensed. **None is supported by SAP.**
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph Laptop[Developer machine]
     Host[MCP host: Copilot / Claude Code / Gemini CLI]

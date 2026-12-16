@@ -280,6 +280,7 @@ DATA(is_ok) = xsdbool( supplier IS INITIAL OR blocked <> abap_true ).
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   G[Clean ABAP guide<br/>rules + reasons] --> T[Team rule subset]
   T --> P[ABAP Cleaner team profile]

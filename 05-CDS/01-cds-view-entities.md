@@ -164,6 +164,7 @@ becomes a left outer join (with the declared cardinality) in the generated SQL. 
 only exposed (published) cost nothing at runtime until a consumer follows them.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   DDL[DDL source in ADT] --> Check[View entity syntax check]
   Check --> SQLView[(SQL view on SAP HANA)]
@@ -531,6 +532,7 @@ define view entity ZI_PoItemOld with parameters p_date : abap.dats
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   subgraph Persistence
     T1[(DDIC table EKKO / EKPO)]
@@ -557,6 +559,7 @@ flowchart TB
 ```
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   A[List candidates: RUTDDLS_MIGRATION_CANDIDATES] --> B[Find usages of SQL view: RUT_WHERE_USE_SQLVIEW]
   B --> C{Blockers?}

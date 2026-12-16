@@ -164,6 +164,7 @@ In ADT, where-used is available from the context menu on any object (shortcut Ct
 ## 8. Diagram
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     R["Defect report"] --> RP["Reproduce: data, user,<br/>channel, system, time"]
     RP --> LO["Locate the wrong value<br/>(debugger, trace, dump)"]

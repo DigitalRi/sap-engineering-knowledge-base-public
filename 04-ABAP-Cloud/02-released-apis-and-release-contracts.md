@@ -223,16 +223,17 @@ Successors relevant to a purchasing and supply chain developer, read from
 ### 4.5 Where to look, in order
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
-  Q[Need: read/change/extend X] --> ADT[1. ADT: API State tab of X<br/>and Released Objects tree]
+  Q[Need: read/change/extend X] --> ADT[1. ADT: API State tab of X and Released Objects tree]
   ADT -->|released| USE[Use it]
-  ADT -->|not released| CR[2. Cloudification Repository viewer<br/>or JSON: successor?]
+  ADT -->|not released| CR[2. Cloudification Repository viewer or JSON: successor?]
   CR -->|successor| MAP[Map fields/behaviour to successor]
-  CR -->|none| HUB[3. Business Accelerator Hub:<br/>remote API or event?]
+  CR -->|none| HUB[3. Business Accelerator Hub: remote API or event?]
   HUB -->|found, remote use ok| REM[Use C2 API]
-  HUB -->|none| CL[4. objectClassifications_SAP.json:<br/>classic API?]
-  CL -->|classicAPI| WRAP[Level B wrapper,<br/>release wrapper with C1]
-  CL -->|noAPI / not classified| INF[5. Customer Influence request;<br/>escalate design decision]
+  HUB -->|none| CL[4. objectClassifications_SAP.json: classic API?]
+  CL -->|classicAPI| WRAP[Level B wrapper, release wrapper with C1]
+  CL -->|noAPI / not classified| INF[5. Customer Influence request; escalate design decision]
 ```
 
 1. **ADT.** In the *Project Explorer*, the *Released Objects* tree lists
@@ -481,6 +482,7 @@ ENDIF.
 Lifecycle of an API state:
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 stateDiagram-v2
   [*] --> NotReleased
   NotReleased --> Released: SAP assigns contract (C0-C4)

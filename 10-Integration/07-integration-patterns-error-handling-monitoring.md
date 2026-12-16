@@ -164,6 +164,7 @@ troubleshooting takes hours.
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph S4[S/4HANA]
     BL[Business logic] -->|same LUW| OB[(Outbox: bgRFC unit / RAP event)]
@@ -297,6 +298,7 @@ WHERE  s.business_day = CURRENT_DATE - 1
 ### 11.1 Realistic architecture 1: retail POS to S/4HANA and analytics
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   POS[Store POS systems] -->|batches per store, receipt id| EIC[Edge Integration Cell]
   EIC -->|IDoc WPUBON or released API| S4[S/4HANA on-premise<br/>POS inbound / sales audit]
@@ -313,6 +315,7 @@ volume peaks (edge runtime sizing), inbound IDoc errors (AIF or BD87 reprocessin
 ### 11.2 Realistic architecture 2: purchasing with suppliers
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   S4C[S/4HANA Cloud Public Edition] -->|PO released event| EM[Event Mesh capability]
   EM --> CPI[Cloud Integration iFlow]
@@ -328,6 +331,7 @@ Failure modes: supplier unreachable (JMS retries, then error queue), confirmatio
 ### 11.3 Realistic architecture 3: side-by-side supply chain exceptions
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   S4[S/4HANA] -->|delivery events| AEM[Advanced event mesh]
   AEM --> CAP[CAP exception app on BTP]

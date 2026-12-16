@@ -147,6 +147,7 @@ After the first conversion, every upgrade repeats a smaller version of the same 
 ## 5. Internal working: how a conversion treats custom code
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     P["Prepare (ECC)<br/>usage, readiness checks,<br/>CVI, prerequisites"] --> R["Realize: SUM (+DMO)<br/>conversion of a copy"]
     R --> S1["SPDD during<br/>Dictionary phase"]

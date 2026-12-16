@@ -566,6 +566,7 @@ sequenceDiagram
 ### 11.2 Migration path
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   A[Classic RAP BO calls BAPI directly<br/>not ABAP Cloud] --> B[ABAP Cloud BO + released wrapper<br/>Level B, strict 1 if needed]
   B --> C[ABAP Cloud BO + EML on I_PurchaseRequisitionTP<br/>Level A, strict 2]

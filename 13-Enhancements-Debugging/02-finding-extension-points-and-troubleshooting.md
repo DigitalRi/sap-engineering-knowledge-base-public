@@ -137,6 +137,7 @@ Work through these in order; each step eliminates a class of causes.
 ### 6.3 Flow diagram
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     S["Enhancement seems not to run"] --> P{"Proven reached?<br/>(logpoint, trace, SAP-side breakpoint)"}
     P -- yes --> L["Runs, but effect lost:<br/>swallowed exception, local copy,<br/>later overwrite"]

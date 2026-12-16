@@ -463,6 +463,7 @@ ENDMETHOD.
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   Q{What do you need?} --> A[Build a structure/table] --> V[VALUE]
   Q --> B[Create object or data reference] --> N[NEW]

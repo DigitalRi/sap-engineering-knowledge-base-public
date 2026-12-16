@@ -232,6 +232,7 @@ system rather than in BTP destinations from application code. Details are in
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph BTP["BTP subaccount"]
     APP["App (CAP / Cloud SDK)"]
@@ -415,6 +416,7 @@ module.exports = { readSuppliers };
 Choosing the authentication type (expert judgment):
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A[Outbound call from BTP app] --> B{Target in private network?}
   B -->|Yes| C{Act as the business user?}

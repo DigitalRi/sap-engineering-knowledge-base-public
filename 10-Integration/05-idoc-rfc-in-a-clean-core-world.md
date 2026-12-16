@@ -273,6 +273,7 @@ INT-0105  qRFC queue Z_DELIVERY_* to WMS                   custom qRFC         L
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A[Existing interface] --> B{Technology}
   B -- Standard IDoc / extension --> C[Level B: keep; plan event/API only if business case]

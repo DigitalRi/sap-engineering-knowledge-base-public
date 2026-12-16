@@ -116,6 +116,7 @@ then classic options (SRC-CC-001). It complements the decision trees in
 [SAP-CC-DECISIONS-001](../03-Clean-Core/03-clean-core-decision-trees.md).
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   R[New requirement] --> S{Standard or<br/>configuration fits?}
   S -- yes --> STD[Use standard<br/>no pattern needed]
@@ -141,6 +142,7 @@ flowchart TD
 ## 5. How the patterns relate
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   P07[P07 Key-user first] --> P01[P01 On-stack RAP]
   P01 --> P03[P03 Wrapper / ACL]

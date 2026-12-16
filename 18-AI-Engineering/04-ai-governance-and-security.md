@@ -159,6 +159,7 @@ transports (SRC-AI-004). These are governance actions and must remain
 human-only.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph Safe[Allowed without approval]
     R[Read / search / outline]
@@ -246,6 +247,7 @@ model, which tools were invoked, which human reviewed and approved.
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   Dev[Developer] -->|prompt| Host[AI host / IDE]
   Host -->|context: files, tool results| LLM[Model provider]

@@ -211,6 +211,7 @@ section 9.6 shows an ABAP reconciliation query; SAP-INT-PATTERNS-001 shows the t
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph S4[S/4HANA / ECC]
     T[(Application tables)]
@@ -403,6 +404,7 @@ WHEN NOT MATCHED AND s.change_mode <> 'D' THEN
 ### 11.2 Decision tree
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A[Need SAP data outside the ERP] --> B{Few records or a process trigger?}
   B -- yes --> C[Released API / business event]

@@ -20,6 +20,8 @@ project uses semantic versioning for releases (see [ROADMAP.md](ROADMAP.md)).
 
 ### Fixed
 
+- Fixed clipped Mermaid labels by switching to native SVG text, and adjusted the quadrant and Gantt charts to keep their labels on the canvas. Added a browser audit for diagram regressions.
+
 - Repaired four SAP source URLs and replaced obsolete local ABAP trial setup guidance with the retirement notice and release-scoped practice options. Marked two unavailable Payscale sources as historical rather than using them for current estimates.
 - Added an authoring instruction to check relevant `watcher` issues and verify findings against primary sources before editing.
 

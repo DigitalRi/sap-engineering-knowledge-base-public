@@ -188,6 +188,7 @@ includes cutover (SRC-EA-012). Task content and accelerators are embedded in SAP
 | Run | Continuous improvement, upgrade planning, technical debt reduction | Clean Core KPI trend, exemption review, retirement plan | Clean core architect |
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   D[Discover<br/>options, value] --> P[Prepare<br/>principles, governance]
   P --> E[Explore<br/>fit-to-standard, gaps]
@@ -392,6 +393,7 @@ Spike proposed: 2 days to check API availability in the target release.
 Role relationships in a typical S/4HANA programme (judgment):
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   EA[Enterprise architect<br/>landscape, principles, roadmap]
   BA[Business architect<br/>capabilities, processes]
@@ -414,6 +416,7 @@ flowchart TB
 Developer-to-architect transitions and the main shift at each step:
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   A[Senior developer<br/>builds it right] --> B[Technical lead<br/>team builds it right]
   B --> C[Clean core architect<br/>builds the right kind of extension]

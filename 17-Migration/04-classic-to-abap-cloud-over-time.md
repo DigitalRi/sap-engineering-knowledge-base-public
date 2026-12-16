@@ -122,6 +122,7 @@ Each upgrade, check wrappers for newly released SAP APIs and retire wrappers; tr
 ## 5. Diagram
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     S0["Stage 0<br/>Converted<br/>(classic, C/D)"] --> S1["Stage 1<br/>ATC baseline,<br/>block new C/D"]
     S1 --> S2["Stage 2<br/>New code in<br/>ABAP Cloud + wrappers"]

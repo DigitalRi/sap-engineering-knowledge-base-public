@@ -143,6 +143,7 @@ both and many BTP projects use CAP.
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   subgraph S4["S/4HANA"]
     RAPON["RAP on-stack<br/>(ABAP Cloud)"] --- S4DB[("S/4 DB:<br/>released CDS views")]
@@ -282,6 +283,7 @@ this.on('confirm', Commitments, async (req) => {
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A[New application or extension] --> B{Must run in S/4HANA<br/>transaction / LUW?}
   B -->|Yes| RON[RAP on-stack]

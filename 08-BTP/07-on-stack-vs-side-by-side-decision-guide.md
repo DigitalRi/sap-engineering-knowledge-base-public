@@ -84,6 +84,7 @@ This guide does not repeat the extension families; it helps you choose.
 ## 3. Decision tree
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A[Requirement not covered by standard or key-user tools] --> B{Must run inside the<br/>S/4HANA transaction / LUW?}
   B -->|Yes| C{Released BAdI or<br/>RAP extension point exists?}

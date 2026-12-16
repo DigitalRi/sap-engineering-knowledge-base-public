@@ -243,6 +243,7 @@ From the SAP Learning lesson on IBP data import (SRC-CDS-016):
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph S4[S/4HANA]
     T1[(EKKO)] -- trigger --> LOG[(Logging tables)]
@@ -547,6 +548,7 @@ SELECT FROM zi_poschedlineextrex
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   Start[New extraction need] --> SAPV{SAP-delivered extraction view exists?}
   SAPV -- yes --> UseSAP[Use it; extend with C0 if needed]

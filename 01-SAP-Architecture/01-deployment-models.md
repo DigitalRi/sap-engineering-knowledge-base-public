@@ -269,6 +269,7 @@ Sources: SRC-ARCH-005, SRC-ARCH-006, SRC-REL-001, SRC-REL-003, SRC-REL-006, SRC-
 ### 5.2 Decision flow
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A[Customer ERP decision] --> B{Existing SAP ERP with heavy custom code?}
     B -- Yes --> C{Need to keep history and processes?}
@@ -419,6 +420,7 @@ ENDCLASS.
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     subgraph OnPremLine[S/4HANA on-premise code line]
         OP[On-premise]
@@ -438,16 +440,17 @@ flowchart LR
 ```
 
 ```mermaid
+%%{init: {"gantt": {"useWidth": 900}}}%%
 gantt
-    title ECC and S/4HANA maintenance horizon (SAP statements, see sources)
+    title ECC and S/4HANA maintenance horizons
     dateFormat YYYY-MM-DD
     section ECC / Business Suite 7
     Mainstream maintenance        :done, 2020-01-01, 2027-12-31
     Extended maintenance optional :2028-01-01, 2030-12-31
     Transition Option (conditions):2031-01-01, 2033-12-31
     section S/4HANA
-    S/4HANA 2023 mainstream (7 years from Oct 2023, exact end in PAM) :2023-10-11, 2030-12-31
-    S/4HANA 2025 mainstream (7 years from Oct 2025, exact end in PAM) :2025-10-08, 2032-12-31
+    S/4HANA 2023 mainstream (approximate) :2023-10-11, 2030-12-31
+    S/4HANA 2025 mainstream (approximate) :2025-10-08, 2032-12-31
     S/4HANA maintenance commitment :2020-02-04, 2040-12-31
 ```
 

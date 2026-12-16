@@ -138,6 +138,7 @@ SRC-PATTERN-006). Version the payload schema; add fields compatibly.
 replay where configured), Cloud Integration for mapping, consumer-side persistence.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   BO[RAP BO save_modified] -->|event with payload<br/>key + attributes| B[Event broker]
   B --> C1[Planning extension<br/>local replica]
@@ -295,6 +296,7 @@ identifiers and models into SAP ones.
 services, SAP Business Accelerator Hub, Cloud Connector, Identity Authentication.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   P[Marketplace / partner] --> AM[API Management<br/>auth, quota, analytics]
   AM --> COMP[Composition service<br/>CAP or iFlow]
@@ -385,6 +387,7 @@ ENDIF.
 ```
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   M[Inbound message<br/>with idempotency key] --> MW{Middleware<br/>idempotent repository<br/>seen key?}
   MW -- yes --> SKIP[Skip / return stored result]

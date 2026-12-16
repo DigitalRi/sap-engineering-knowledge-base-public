@@ -163,6 +163,7 @@ For reports that read large data sets in classic ABAP, checking `AUTHORITY-CHECK
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     U[User] --> R[Business role / PFCG role]
     R --> P[Generated profile / authorizations]
@@ -415,6 +416,7 @@ Example 9.1 shows the basic rule: deny on any non-zero `sy-subrc` and raise a me
 ### 11.1 ABAP Cloud authorization chain
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     F[Authorization field] --> O[Authorization object]
     O --> DCL[Access control - read]
@@ -429,6 +431,7 @@ flowchart LR
 ### 11.2 Decision: which mechanism?
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     Q[What is protected?] -->|Reading lists of data| D[CDS access control]
     Q -->|Operation on a RAP BO| R[RAP global + instance authorization]

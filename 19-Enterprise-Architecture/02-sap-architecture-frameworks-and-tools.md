@@ -141,6 +141,7 @@ SAP's cycle follows the **TOGAF Architecture Development Method (ADM)** with req
 management at the centre (SRC-EA-001):
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   PRE[Preliminary] --> A[A Architecture vision]
   A --> B[B Business architecture]
@@ -241,6 +242,7 @@ custom objects, 40 % Level C or D, and 3 critical interfaces", which management 
 ## 5. Internal working: how the pieces fit together
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   subgraph Method[Methods]
     EAM[SAP EA Methodology<br/>TOGAF-based]
@@ -320,6 +322,7 @@ ADRs next to the code.
 **Solution component diagram (Mermaid, illustrative)**
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   U[Category manager] --> FE[Fiori elements app]
   FE --> RAP[RAP BO Z article enrichment<br/>ABAP Cloud, Level A]

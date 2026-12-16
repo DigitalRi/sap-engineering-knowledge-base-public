@@ -159,6 +159,7 @@ integration options are available in the public edition was not verified for thi
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph S4[S/4HANA Retail]
     MD[Article, price, promotion] --> CP[Change pointers]

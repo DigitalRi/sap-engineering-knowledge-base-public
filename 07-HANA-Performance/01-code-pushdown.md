@@ -127,6 +127,7 @@ structure.
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph Before[Data-to-code]
     A1[SELECT * FROM ekpo] --> A2[100k rows to ABAP]
@@ -325,6 +326,7 @@ ENDIF.
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   L[Logic to implement] --> Q1{Set-based? filter/join/aggregate}
   Q1 -- yes --> Q2{Reused by several consumers?}

@@ -556,6 +556,7 @@ sequenceDiagram
 ### 11.2 Where which EML variant belongs
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   A{Where does the code run?}
   A -- behavior pool of the same BO --> L[EML IN LOCAL MODE, no commit]

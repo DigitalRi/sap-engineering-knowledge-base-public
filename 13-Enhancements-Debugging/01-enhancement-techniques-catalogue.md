@@ -473,6 +473,7 @@ ENDENHANCEMENT.
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     R["Requirement to change<br/>SAP standard behaviour"] --> A{"Can it be asynchronous?"}
     A -- yes --> EV["Business event<br/>(Level A)"]

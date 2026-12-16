@@ -129,6 +129,7 @@ The generic format misses things SAP architects always need. The template in sec
 ### 4.4 Lifecycle
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 stateDiagram-v2
   [*] --> Proposed
   Proposed --> Accepted: design authority approves
@@ -426,6 +427,7 @@ Option 2 now; Option 3 re-evaluated for the analytics use case in Q3 2027.
 How ADRs connect to other artifacts:
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   GAP[Gap / requirement] --> ADR[ADR]
   PAT[Pattern P-xx] --> ADR

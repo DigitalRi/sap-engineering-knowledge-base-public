@@ -144,6 +144,7 @@ also has a section on working with the SQL Monitor, and the ABAP data model guid
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
   P[Problem report: slow app or job] --> M[Measure end to end]
   M --> S{Where is time?}

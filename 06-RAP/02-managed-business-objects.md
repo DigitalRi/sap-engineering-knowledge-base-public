@@ -567,6 +567,7 @@ Full file: [`zc_pra_request.asbdef`](../30-Code-Examples/rap/zc_pra_request.asbd
 ### 11.1 Composition tree and objects
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph Base[Base BO - ZR_]
     R[ZR_PRA_Request root] -- composition 0..* --> I[ZR_PRA_Item]

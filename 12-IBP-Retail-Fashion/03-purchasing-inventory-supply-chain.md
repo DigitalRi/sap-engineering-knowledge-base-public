@@ -198,6 +198,7 @@ aATP building blocks:
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   F[Forecast<br/>IBP / CAR / S4] --> R[MRP or replenishment]
   R --> PR[Purchase requisition]
@@ -389,6 +390,7 @@ MODIFY ENTITIES OF i_purchaseordertp_2
 See section 5. The aATP landscape:
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   D[Demand: sales orders, STOs, e-commerce] --> PAC[Product availability check]
   PAC --> PAL[Product allocation<br/>ATP_PAL_* BAdIs]

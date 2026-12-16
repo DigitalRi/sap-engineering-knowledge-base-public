@@ -119,6 +119,7 @@ the fastest feedback loop for HANA-specific behaviour.
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   CDS["db/*.cds<br/>srv/*.cds"] -->|"cds build"| GEN["gen/db<br/>.hdbtable .hdbview<br/>.hdiconfig"]
   SRC["db/src<br/>native artefacts"] --> GEN

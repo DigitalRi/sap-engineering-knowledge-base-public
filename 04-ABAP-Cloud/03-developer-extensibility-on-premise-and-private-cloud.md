@@ -96,6 +96,7 @@ Public Edition for subsidiaries and on-premise for headquarters.
 ### 4.1 The language version hierarchy
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   SWC["Software component<br/>(e.g. ZCLOUD_PUR, language version: ABAP for Cloud Development)"]
   SP["Structure package ZPUR_CLOUD"]
@@ -385,6 +386,7 @@ ENDCLASS.
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph A["ABAP for Cloud Development (Level A)"]
     RAP[RAP BO / service class]

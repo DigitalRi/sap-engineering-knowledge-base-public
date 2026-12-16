@@ -196,6 +196,7 @@ SAP HANA changes the performance profile: aggregate queries become cheap, but "S
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     subgraph ECC["Source: SAP ERP (production and dev copy)"]
         SC["SCMON + SUSG<br/>usage data"]
@@ -326,6 +327,7 @@ READ TABLE lt_prices_sorted INTO DATA(ls_price_sorted)
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A["Start usage collection<br/>(SCMON + SUSG, 12+ months)"] --> B["Set up check platform<br/>(CCM app on BTP or S/4, or central ATC)"]
     B --> C["Prepare ECC: RFC stubs,<br/>recommended notes, RFC / Cloud Connector"]

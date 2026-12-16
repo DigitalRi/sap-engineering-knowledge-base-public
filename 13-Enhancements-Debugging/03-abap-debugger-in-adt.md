@@ -217,6 +217,7 @@ A conditional breakpoint inside the loop stops only for the suspicious instance,
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     B["Breakpoint set in ADT<br/>(user = DEVELOPER1)"] --> S[(AS ABAP<br/>breakpoint store)]
     G["SAP GUI dialog<br/>user DEVELOPER1"] --> W1["Work process"]

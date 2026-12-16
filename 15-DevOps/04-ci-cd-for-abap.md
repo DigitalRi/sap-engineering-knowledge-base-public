@@ -119,6 +119,7 @@ The SAP-managed service runs in the Cloud Foundry environment, connects to your 
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     subgraph Trigger
       REL[Transport release / gCTS commit / PR]
@@ -317,6 +318,7 @@ Example 9.1 mirrors the gCTS scenario on the Piper documentation: deploy the com
 ### 11.1 Target picture after the Piper archive (expert judgment)
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
     DEV[ABAP DEV system] -- ATC on release --> GATE1[Gate 1: ATC + ABAP Unit in system]
     DEV -- gCTS commit or abapGit export --> GIT[Git repository]

@@ -366,6 +366,7 @@ ENDCLASS.
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   subgraph Roles for ZI_PurOrdItemEx
     R1[Role A: PFCG on EKORG - OR mode]

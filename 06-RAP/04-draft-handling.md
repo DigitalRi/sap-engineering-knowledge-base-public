@@ -488,6 +488,7 @@ Full method: [`zbp_r_pra_request.locals_imp.abap`](../30-Code-Examples/rap/zbp_r
 ### 11.1 Draft life cycle
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 stateDiagram-v2
   [*] --> NewDraft: Create (Fiori)
   Active --> EditDraft: Edit (lock active)

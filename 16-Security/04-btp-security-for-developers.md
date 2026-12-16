@@ -219,6 +219,7 @@ Example 9.1 shows the key principle: the ABAP code names a scenario and service,
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     DEVR[Developer] -->|defines| CS[Communication scenario]
     ADM[Administrator] -->|creates| SYS[Communication system]

@@ -162,6 +162,7 @@ AI assistants reproduce common patterns, including insecure ones such as string-
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     IN[Untrusted input: UI, RFC/OData params, persisted data] --> V{Validated / escaped / allowlisted?}
     V -- no --> S[Sensitive statement: dynamic SQL, dynamic call, file, command, HTML output, code generation]
@@ -410,6 +411,7 @@ Example 9.1 shows the classic injection: the input `x' OR 'a' = 'a` turns the co
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     A[Need dynamic behaviour?] -->|No| S[Static code - done]
     A -->|Yes: dynamic value in SQL| B[Host variable / reference by name]

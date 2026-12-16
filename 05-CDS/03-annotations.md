@@ -204,6 +204,7 @@ service metadata (`$metadata`) by merging: element annotations from the DDL, pro
 metadata extensions by layer.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   Src[DDL source annotations] --> Merge[Annotation merge]
   Prop[Propagated element annotations] --> Merge
@@ -424,6 +425,7 @@ mapping for joins, is in [extraction and CDC](06-cds-extraction-and-cdc.md).
 ## 11. Diagrams
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   subgraph DDL[DDL source]
     A1[AccessControl, AbapCatalog, Metadata]

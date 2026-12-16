@@ -82,8 +82,9 @@ The plan follows the four phases of custom code migration (scoping, analysis, ad
 | Post go-live | `SQLM`/`SWLT` performance tuning (SRC-MIG-001); clean core roadmap start (SAP-MIG-ABAP-CLOUD-PATH-001) | Tuned system; remediation backlog |
 
 ```mermaid
+%%{init: {"gantt": {"useWidth": 900}}}%%
 gantt
-    title Illustrative custom code timeline (relative weeks, not a benchmark)
+    title Custom code migration: illustrative weeks
     dateFormat  X
     axisFormat  %s
     section Analysis
@@ -99,6 +100,8 @@ gantt
     Production conversion and hypercare  :c2, 46, 50
     Performance tuning                   :c3, 48, 56
 ```
+
+The timeline shows relative weeks for illustration, not a benchmark.
 
 ## 5. Estimation model
 

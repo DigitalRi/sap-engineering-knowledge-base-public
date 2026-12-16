@@ -167,6 +167,7 @@ uses communication scenario `SAP_COM_0720` (SRC-RETAIL-014).
 ## 5. Internal working and architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   subgraph PA[Planning area]
     AT[Attributes] --> MDT[Master data types]
@@ -184,6 +185,7 @@ flowchart TB
 ### 5.1 Retail mapping example
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   A[Variant ART-001-002] --> P[PRDID]
   G[Generic ART-001 + colour] --> PA2[Product attributes<br/>style, colour, season]

@@ -519,6 +519,7 @@ explained in modules 02 to 10.
 ### 11.1 Layers of a RAP application
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   subgraph Consumers
     FE[Fiori elements app]
