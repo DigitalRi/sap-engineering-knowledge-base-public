@@ -1,20 +1,3 @@
----
-id: SAP-TMPL-CLEAN-CORE-ASSESSMENT-001
-title: Clean Core assessment template
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, clean-core, dependency-inventory, atc]
-sources: [SRC-CC-001, SRC-CC-002, SRC-EDITION-008]
----
-
 # Clean Core assessment template
 
 Assess each dependency, including those hidden by wrappers. Keep design-time
@@ -57,3 +40,5 @@ classification separate from actual target API state and ATC evidence.
 See [Clean Core levels](../03-Clean-Core/01-clean-core-levels.md),
 [ATC governance](../03-Clean-Core/02-atc-clean-core-governance.md)
 and [wrapper pattern](../03-Clean-Core/04-wrapper-pattern.md).
+
+[Machine-readable metadata (YAML)](05-clean-core-assessment.meta.yaml)

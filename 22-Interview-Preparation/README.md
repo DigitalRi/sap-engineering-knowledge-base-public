@@ -1,18 +1,3 @@
----
-id: SAP-IDX-INTERVIEW-PREPARATION-001
-title: "Interview preparation"
-domain: IDX
-type: index
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-tags: [index, interview-preparation]
-sources: []
----
-
 # Interview preparation
 
 Interview question bank (target 300+), competency matrix levels 0-5 and answer frameworks.
@@ -43,3 +28,5 @@ The bank contains 300 distinct prompts: ten topics, five seniority levels, with 
 ## Related folders
 
 See the full map in the [README](../README.md) and the generated [INDEX.md](../INDEX.md).
+
+[Machine-readable metadata (YAML)](README.meta.yaml)

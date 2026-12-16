@@ -1,0 +1,30 @@
+id: SAP-DM-CDS-VIEW-ENTITY-VS-TABLE-FUNCTION-001
+title: CDS view entity vs table function
+domain: DM
+type: matrix
+difficulty: advanced
+priority: P1
+prerequisites:
+- SAP-CDS-VIEW-ENTITIES-001
+- SAP-CDS-TABLE-FUNCTIONS-001
+- SAP-HANA-CDS-PERF-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- decision-matrix
+- view-entity-table-function
+sources:
+- SRC-CDS-001
+- SRC-CDS-002
+- SRC-CDS-020
+- SRC-HANA-006
+- SRC-CDS-003

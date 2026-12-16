@@ -1,0 +1,34 @@
+id: SAP-MIG-CUSTOM-CODE-001
+title: Custom Code Migration to SAP S/4HANA - Scoping, ATC Readiness Checks, Custom Code Migration App and Adaptation
+domain: MIG
+type: module
+difficulty: advanced
+priority: P0
+prerequisites:
+  - SAP-MIG-PATHS-001
+related_topics:
+  - SAP-MIG-PATHS-001
+  - SAP-MIG-REMEDIATION-001
+  - SAP-MIG-ABAP-CLOUD-PATH-001
+  - SAP-MIG-PLAN-001
+  - SAP-ENH-CATALOGUE-001
+  - SAP-AI-MIGRATION-001
+  - SAP-CC-BROWNFIELD-001
+  - SAP-CC-ATC-001
+  - SAP-HANA-SQL-ANALYSIS-001
+  - SAP-ARCH-RELEASES-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Central ATC check system: SAP_BASIS 7.52 or higher (SRC-MIG-012). Custom Code Migration app: ABAP platform 1809 or later, or SAP BTP ABAP environment (SRC-MIG-001, SRC-MIG-002). Checked systems: SAP ERP releases supported by the remote stubs note."
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 12
+tags: [migration, s4hana-conversion, custom-code-migration, atc, s4hana-readiness, simplification-items, scmon, susg, upl, custom-code-migration-app, readiness-check, spdd, spau, quick-fixes, sqlm]
+aliases: [custom code adaptation, S/4HANA readiness checks, S4HANA_READINESS, SYCM, simplification database, CCM app, ABAP call monitor, usage procedure logging, SPAU_ENH, remote ATC]
+sources: [SRC-MIG-001, SRC-MIG-002, SRC-MIG-003, SRC-MIG-004, SRC-MIG-010, SRC-MIG-012, SRC-MIG-015, SRC-MIG-016, SRC-CC-002, SRC-AI-010, SRC-HANA-003]

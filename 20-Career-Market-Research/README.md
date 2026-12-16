@@ -1,18 +1,3 @@
----
-id: SAP-IDX-CAREER-MARKET-RESEARCH-001
-title: "Career and market research"
-domain: IDX
-type: index
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-tags: [index, career-market-research]
-sources: []
----
-
 # Career and market research
 
 Job market sample, demand by skill and country, salary ranges with dated currency conversion, and career path analysis.
@@ -36,3 +21,5 @@ Status of each document is tracked in [PROJECT-STATUS.md](../PROJECT-STATUS.md).
 ## Related folders
 
 See the full map in the [README](../README.md) and the generated [INDEX.md](../INDEX.md).
+
+[Machine-readable metadata (YAML)](README.meta.yaml)

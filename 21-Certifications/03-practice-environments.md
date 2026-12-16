@@ -1,40 +1,10 @@
----
-id: SAP-CERT-PRACTICE-001
-title: "Free and low-cost practice environments for ABAP Cloud (verified December 2026)"
-domain: CERT
-type: guide
-difficulty: foundation
-priority: P1
-related_topics:
-  - SAP-CERT-ROADMAP-001
-  - SAP-CERT-CABAPD-001
-deployment_models: [BTP_ABAP_ENVIRONMENT, S4HANA_ON_PREMISE]
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 3
-tags: [practice, btp-trial, abap-environment, abap-cloud-developer-trial, docker, learning-hub, adt, certification]
-aliases: [ABAP trial system, free ABAP system, practice system, BTP trial ABAP]
-sources: [SRC-CERT-002, SRC-CERT-007, SRC-CERT-008, SRC-CERT-009, SRC-CERT-010, SRC-CERT-011, SRC-CERT-012, SRC-CERT-013, SRC-CERT-014, SRC-CERT-015, SRC-CLOUD-010, SRC-MKT-001]
----
-
 # Free and low-cost practice environments for ABAP Cloud (verified December 2026)
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Foundation |
-| Estimated effort | 1 to 3 hours to set up the BTP trial, when available |
-| Market relevance | Indirect - hands-on practice is what makes RAP and ABAP Cloud skills credible |
-| Future relevance | High, but each offer's terms change often |
-| Clean Core relevance | Cloud systems enforce ABAP Cloud rules, which is the point of practising there |
-| Products and releases | SAP BTP ABAP environment (trial); matching S/4HANA sandbox for on-stack practice |
-| Deployment models | BTP ABAP environment; on-premise and Private Edition (authorised sandbox) |
 
 > **Release note:** Every offer below was checked on **2026-12-15**. Two pages were read as stored copies of unknown date (marked). The local trial retirement was rechecked on **2026-12-16**. Trial terms, regions and availability change; check the linked SAP page before relying on any limit.
 
 ## 1. Summary
+
+**Applies to:** SAP BTP ABAP environment (trial); matching S/4HANA sandbox for on-stack practice
 
 | Option | Cost | What you get | Limits | Verified | Source |
 | --- | --- | --- | --- | --- | --- |
@@ -109,3 +79,17 @@ Also consider your employer: a sandbox client on an S/4HANA 2022 or later develo
 ## Sources
 
 SRC-CERT-002, SRC-CERT-007 to SRC-CERT-015, SRC-CLOUD-010; exchange rate SRC-MKT-001.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Foundation |
+| Estimated effort | 1 to 3 hours to set up the BTP trial, when available |
+| Market relevance | Indirect - hands-on practice is what makes RAP and ABAP Cloud skills credible |
+| Future relevance | High, but each offer's terms change often |
+| Clean Core relevance | Cloud systems enforce ABAP Cloud rules, which is the point of practising there |
+| Products and releases | SAP BTP ABAP environment (trial); matching S/4HANA sandbox for on-stack practice |
+| Deployment models | BTP ABAP environment; on-premise and Private Edition (authorised sandbox) |
+
+[Machine-readable metadata (YAML)](03-practice-environments.meta.yaml)

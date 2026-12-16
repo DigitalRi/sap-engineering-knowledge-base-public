@@ -1,0 +1,40 @@
+id: SAP-INT-OVERVIEW-001
+title: "SAP integration technology landscape and decision guide: RFC, BAPI, IDoc, SOAP, REST, OData V2/V4, events, files and APIs with their Clean Core level"
+domain: INT
+type: module
+difficulty: advanced
+priority: P0
+prerequisites:
+  - SAP-CC-LEVELS-001
+  - SAP-CLOUD-RELEASED-APIS-001
+related_topics:
+  - SAP-INT-SUITE-001
+  - SAP-INT-API-CONSUMPTION-001
+  - SAP-INT-EVENTS-001
+  - SAP-INT-IDOC-RFC-001
+  - SAP-INT-SECURITY-001
+  - SAP-INT-PATTERNS-001
+  - SAP-DATA-REPLICATION-001
+  - SAP-CC-DECISIONS-001
+  - SAP-RAP-ODATA-001
+  - SAP-RAP-EVENTS-001
+  - SAP-ARCH-LANDSCAPE-001
+  - SAP-ARCH-EXTENSIONS-001
+  - SAP-PATTERN-INTEGRATION-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+  - BTP_CLOUD_FOUNDRY
+minimum_release: "Technology-dependent; RAP business events from S/4HANA 2022 on-premise (SRC-INT-011); bgPF from 2023 on-premise (SRC-INT-008)"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 12
+tags: [integration, decision-guide, rfc, bapi, idoc, ale, soap, rest, odata, odata-v4, events, file-interface, api-policy, clean-core, synchronous, asynchronous, api-lifecycle, versioning]
+aliases: [integration decision tree, integration technology selection, interface technology matrix, which integration technology, SAP API strategy]
+sources: [SRC-INT-001, SRC-INT-008, SRC-INT-009, SRC-INT-010, SRC-INT-011, SRC-INT-012, SRC-INT-013, SRC-CC-001, SRC-ARCH-012, SRC-RAP-002, SRC-CLOUD-004]

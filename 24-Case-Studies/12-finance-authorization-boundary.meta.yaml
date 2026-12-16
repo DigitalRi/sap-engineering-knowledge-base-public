@@ -1,0 +1,16 @@
+id: SAP-CASE-FINANCE-AUTHORIZATION-BOUNDARY-001
+title: "Finance authorization across company codes and approval steps"
+domain: CASE
+type: case-study
+difficulty: advanced
+priority: P1
+prerequisites: ["SAP-SEC-AUTH-001","SAP-CDS-DCL-001","SAP-INT-SECURITY-001"]
+deployment_models: ["S4HANA_PUBLIC_CLOUD"]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-16'
+review_frequency: quarterly
+volatility: moderate
+tags: ["case-study","finance","authorization","company-code","segregation-of-duties"]
+sources: ["SRC-CASE-003","SRC-CASE-004","SRC-TRBL-005"]

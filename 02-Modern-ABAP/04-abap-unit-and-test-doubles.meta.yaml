@@ -1,0 +1,33 @@
+id: SAP-ABAP-UNIT-001
+title: ABAP Unit and test doubles - OO doubles, test seams, SQL, CDS and RAP BO test doubles
+domain: ABAP
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites:
+  - SAP-ABAP-OO-001
+related_topics:
+  - SAP-ABAP-SYNTAX-001
+  - SAP-ABAP-SQL-001
+  - SAP-ABAP-OO-001
+  - SAP-ABAP-CLEAN-001
+  - SAP-CLOUD-MODEL-001
+  - SAP-CLOUD-RELEASED-APIS-001
+  - SAP-CLOUD-TOOLING-001
+  - SAP-SWE-TEST-001
+  - SAP-DEVOPS-CICD-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "ABAP Unit in all releases; CL_ABAP_TESTDOUBLE 7.40 SP09+ (requires verification); test seams 7.50; SQL/CDS test double frameworks 7.51+ (requires verification); RAP BO test doubles in S/4HANA 2022+ and BTP (requires verification)"
+clean_core_status: level_a
+verification_status: documentation_verified
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: moderate
+estimated_hours: 16
+tags: [abap-unit, test-doubles, cl_abap_testdouble, test-seams, osql-test-environment, cds-test-environment, rap-bo-test-double, coverage, tdd]
+aliases: [AUnit, ABAP Unit Test, test double framework, TDF]
+sources: [SRC-ABAP-003, SRC-ABAP-004, SRC-ABAP-010, SRC-ABAP-011, SRC-CLOUD-004]

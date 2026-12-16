@@ -1,0 +1,66 @@
+id: SAP-REL-MATRIX-001
+title: 'Release compatibility matrix: ABAP Cloud, RAP, CDS, clean core governance,
+  tools and AI features across S/4HANA 2023, 2025, Public Edition, ABAP environment
+  and ECC'
+domain: REL
+type: matrix
+difficulty: intermediate
+priority: P0
+prerequisites:
+- SAP-ARCH-RELEASES-001
+related_topics:
+- SAP-ARCH-DEPLOYMENT-001
+- SAP-ARCH-RELEASES-001
+- SAP-ARCH-EXTENSIONS-001
+- SAP-RADAR-OVERVIEW-001
+- SAP-RADAR-METHOD-001
+deployment_models:
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+- BTP_ABAP_ENVIRONMENT
+minimum_release: Compares SAP ECC 6.0 EhP8, S/4HANA 2023, S/4HANA 2025, Public Edition
+  (2608 current) and ABAP environment (2611 current)
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-16'
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 2
+tags:
+- release-compatibility
+- matrix
+- abap-cloud
+- rap
+- cds
+- clean-core
+- atc
+- adt
+- joule
+- abap-ai
+- feature-availability
+aliases:
+- feature matrix
+- availability matrix
+- release matrix
+- which release has
+sources:
+- SRC-REL-001
+- SRC-REL-002
+- SRC-REL-003
+- SRC-REL-004
+- SRC-REL-005
+- SRC-REL-006
+- SRC-REL-007
+- SRC-REL-008
+- SRC-REL-009
+- SRC-REL-010
+- SRC-CC-001
+- SRC-CC-002
+- SRC-CC-003
+- SRC-AI-001
+- SRC-AI-002
+- SRC-ARCH-002
+- SRC-ARCH-006
+- SRC-ARCH-010

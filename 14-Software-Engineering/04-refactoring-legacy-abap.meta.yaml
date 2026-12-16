@@ -1,0 +1,32 @@
+id: SAP-SWE-REFACTOR-001
+title: Refactoring legacy ABAP safely - characterization tests, seams and incremental strangling
+domain: SWE
+type: module
+difficulty: advanced
+priority: P1
+prerequisites:
+  - SAP-SWE-TEST-001
+  - SAP-ABAP-OO-001
+related_topics:
+  - SAP-SWE-TEST-001
+  - SAP-SWE-DESIGN-001
+  - SAP-SWE-REVIEW-001
+  - SAP-SWE-DOCS-001
+  - SAP-DEVOPS-BRANCHING-001
+  - SAP-CC-BROWNFIELD-001
+  - SAP-CC-WRAPPER-001
+  - SAP-ABAP-CLEAN-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+minimum_release: "Test seams: Standard ABAP 7.50+ (verify); other techniques: any release with ABAP Objects"
+clean_core_status: context_dependent
+verification_status: expert_judgment
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: stable
+estimated_hours: 8
+tags: [refactoring, legacy-code, characterization-tests, test-seams, strangler-fig, extract-method, abap-cleaner, technical-debt, brownfield]
+aliases: [legacy ABAP modernisation, working with legacy code, strangler pattern]
+sources: [SRC-ABAP-003, SRC-ABAP-006, SRC-ABAP-007, SRC-SWE-004]

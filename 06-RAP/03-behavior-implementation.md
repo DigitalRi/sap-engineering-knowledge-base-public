@@ -1,55 +1,10 @@
----
-id: SAP-RAP-BEHAVIOR-001
-title: Behavior implementation - determinations, validations, actions, feature and authorization control
-domain: RAP
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-RAP-MANAGED-001
-related_topics:
-  - SAP-RAP-OVERVIEW-001
-  - SAP-RAP-MANAGED-001
-  - SAP-RAP-DRAFT-001
-  - SAP-RAP-EML-001
-  - SAP-RAP-EVENTS-001
-  - SAP-RAP-ODATA-001
-  - SAP-RAP-PROJECTS-001
-  - SAP-RAP-TESTING-001
-  - SAP-RAP-UNMANAGED-001
-  - SAP-SEC-AUTH-001
-  - SAP-PATTERN-INTEGRATION-001
-  - SAP-PATTERN-DATA-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "S/4HANA 2022+ for determinations, validations, actions and feature control; determine actions and side effects with S/4HANA 2023+ (RAP110 baseline); default functions: requires_verification"
-clean_core_status: level_a
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 12
-tags: [rap, determination, validation, action, factory-action, function, feature-control, authorization-control, side-effects, messages, determine-action, precheck]
-aliases: [RAP behavior pool, RAP handler methods, dynamic feature control, instance authorization, RAP messages]
-sources: [SRC-RAP-015, SRC-RAP-016, SRC-RAP-010, SRC-RAP-011, SRC-RAP-007, SRC-RAP-018, SRC-RAP-019, SRC-RAP-001]
----
-
 # Behavior implementation - determinations, validations, actions, feature and authorization control
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 12 hours (at 10 h/week: about 1.5 weeks) |
-| Market relevance | High - this is where RAP projects spend most of their effort and where interviews go deep. |
-| Future relevance | High - the same handler patterns apply to extensions of SAP's own RAP BOs (RAP extensibility). |
-| Clean Core relevance | Level A when the logic uses released APIs only. |
-| Products and releases | S/4HANA 2022+ (2023+ for determine actions and side effects), S/4HANA Cloud Public Edition, BTP ABAP environment |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
-
 ## 1. Executive summary
+
+**Applies to:** S/4HANA 2022+ (2023+ for determine actions and side effects), S/4HANA Cloud Public Edition, BTP ABAP environment
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 The behavior definition declares *what* a business object can do; the
 behavior pool implements *how*. This module covers every kind of behavior
@@ -963,3 +918,17 @@ produces draft state messages.
 | Confidence | High for concepts and BDEF syntax (SAP cheat sheets and help read in full); medium for handler code details |
 | Verified against | SRC-RAP-015, SRC-RAP-016, SRC-RAP-007 |
 | Not verified | Exact component names for association feature control (`%assoc-...`); default functions; declarative mandatory action parameters; minimum release of determine actions and side effects on-premise (taken from RAP110's 2023 requirement). No code was activated or executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 12 hours (at 10 h/week: about 1.5 weeks) |
+| Market relevance | High - this is where RAP projects spend most of their effort and where interviews go deep. |
+| Future relevance | High - the same handler patterns apply to extensions of SAP's own RAP BOs (RAP extensibility). |
+| Clean Core relevance | Level A when the logic uses released APIs only. |
+| Products and releases | S/4HANA 2022+ (2023+ for determine actions and side effects), S/4HANA Cloud Public Edition, BTP ABAP environment |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](03-behavior-implementation.meta.yaml)

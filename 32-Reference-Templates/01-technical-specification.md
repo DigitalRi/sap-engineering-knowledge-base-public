@@ -1,20 +1,3 @@
----
-id: SAP-TMPL-TECHNICAL-SPECIFICATION-001
-title: Technical specification template
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, technical-specification, traceability, delivery]
-sources: [SRC-RAP-001]
----
-
 # Technical specification template
 
 Use after the functional outcomes are clear. Design the change so a reviewer
@@ -48,3 +31,5 @@ can trace every acceptance criterion to a technical boundary and test.
 
 See [technical documentation](../14-Software-Engineering/05-technical-documentation-and-adrs.md)
 and [RAP design](../06-RAP/02-managed-business-objects.md).
+
+[Machine-readable metadata (YAML)](01-technical-specification.meta.yaml)

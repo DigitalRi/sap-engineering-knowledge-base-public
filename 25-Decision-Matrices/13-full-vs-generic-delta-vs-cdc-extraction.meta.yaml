@@ -1,0 +1,30 @@
+id: SAP-DM-FULL-VS-GENERIC-DELTA-VS-CDC-EXTRACTION-001
+title: Full vs generic delta vs CDC extraction
+domain: DM
+type: matrix
+difficulty: advanced
+priority: P1
+prerequisites:
+- SAP-CDS-CDC-001
+- SAP-DATA-REPLICATION-001
+- SAP-CDS-ASSOCIATIONS-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- decision-matrix
+- full-delta-cdc
+sources:
+- SRC-CDS-008
+- SRC-DATA-006
+- SRC-CDS-001
+- SRC-CDS-003

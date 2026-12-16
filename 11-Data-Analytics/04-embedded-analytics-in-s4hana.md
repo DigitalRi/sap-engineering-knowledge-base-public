@@ -1,55 +1,12 @@
----
-id: SAP-DATA-EMBEDDED-001
-title: "Embedded analytics in SAP S/4HANA: VDM, analytical queries, key user tools, Fiori analytical apps and SAC live connections"
-domain: DATA
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-CDS-ANALYTICS-001
-  - SAP-CDS-VDM-001
-related_topics:
-  - SAP-CDS-ANALYTICS-001
-  - SAP-CDS-VDM-001
-  - SAP-CDS-DCL-001
-  - SAP-HANA-CDS-PERF-001
-  - SAP-DATA-SAC-001
-  - SAP-DATA-DATASPHERE-001
-  - SAP-DATA-BW-001
-  - SAP-DATA-REPLICATION-001
-  - SAP-DATA-BDC-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-minimum_release: "S/4HANA all releases; analytical projection views from 2022 (see SAP-CDS-ANALYTICS-001)"
-clean_core_status: level_a
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 6
-tags: [embedded-analytics, vdm, analytical-query, cds, custom-analytical-queries, custom-cds-views, query-browser, view-browser, kpi, analytical-list-page, multidimensional-reports, sac-live-connection, ina]
-aliases: [S/4HANA embedded analytics, Custom Analytical Queries, Query Browser, View Browser, Manage KPIs and Reports, analytical list page, Data Analyzer]
-sources: [SRC-DATA-008, SRC-DATA-009, SRC-CDS-015]
----
-
 # Embedded analytics in SAP S/4HANA
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 6 hours |
-| Market relevance | High - every S/4HANA project needs operational reporting |
-| Future relevance | High |
-| Clean Core relevance | Level A when built on released CDS views and key user tools or ABAP Cloud CDS |
-| Products | S/4HANA (all editions) |
 
 > **Scope note:** Modelling analytical CDS views (data categories, measures, analytical projection views,
 > hierarchies) is covered in [Analytical CDS models](../05-CDS/07-analytical-cds-models.md)
 > (SAP-CDS-ANALYTICS-001). This module covers the **tools, architecture and positioning** of embedded analytics.
 
 ## 1. Executive summary
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 Embedded analytics means **real-time operational analytics inside S/4HANA**, directly on the transactional data,
 without replication. It is built on the **Virtual Data Model (VDM)** of CDS views and the **analytic engine**
@@ -301,3 +258,16 @@ items with a custom field; management dashboards run in SAC on Datasphere with t
 - Confidence: Medium-high.
 - Not verified: availability of Web Dynpro-based Multidimensional Reports in public cloud releases; SAC live connection
   setup details; key user tool scope per edition.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 6 hours |
+| Market relevance | High - every S/4HANA project needs operational reporting |
+| Future relevance | High |
+| Clean Core relevance | Level A when built on released CDS views and key user tools or ABAP Cloud CDS |
+| Products | S/4HANA (all editions) |
+
+[Machine-readable metadata (YAML)](04-embedded-analytics-in-s4hana.meta.yaml)

@@ -1,0 +1,35 @@
+id: SAP-DEVOPS-CICD-001
+title: CI/CD for ABAP - ATC and ABAP Unit in pipelines, project Piper status and SAP Continuous Integration and Delivery
+domain: DEVOPS
+type: module
+difficulty: advanced
+priority: P0
+prerequisites:
+  - SAP-DEVOPS-GIT-001
+  - SAP-ABAP-UNIT-001
+  - SAP-CC-ATC-001
+related_topics:
+  - SAP-DEVOPS-TRANSPORT-001
+  - SAP-DEVOPS-GIT-001
+  - SAP-DEVOPS-BRANCHING-001
+  - SAP-DEVOPS-BTP-CAP-001
+  - SAP-SWE-TEST-001
+  - SAP-SWE-REVIEW-001
+  - SAP-SEC-CVA-001
+  - SAP-CC-ATC-001
+  - SAP-ABAP-UNIT-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+  - BTP_CLOUD_FOUNDRY
+minimum_release: "gCTS pipeline scenario: S/4HANA 2020+ (per Piper docs); ABAP environment pipeline: current; SAP Continuous Integration and Delivery: current cloud service"
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 14
+tags: [ci-cd, pipeline, atc, abap-unit, project-piper, jenkins, github-actions, abaplint, gcts, sap-continuous-integration-and-delivery, quality-gate, devops]
+aliases: [Continuous integration for ABAP, project Piper, jenkins-library, SAP CI/CD service, ABAP environment pipeline]
+sources: [SRC-DEVOPS-003, SRC-DEVOPS-004, SRC-DEVOPS-005, SRC-DEVOPS-006, SRC-DEVOPS-007, SRC-DEVOPS-008, SRC-DEVOPS-013, SRC-DEVOPS-017, SRC-SWE-003, SRC-CC-002, SRC-CC-008]

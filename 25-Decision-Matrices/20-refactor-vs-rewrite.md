@@ -1,37 +1,3 @@
----
-id: SAP-DM-REFACTOR-VS-REWRITE-001
-title: Refactor vs rewrite
-domain: DM
-type: matrix
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-SWE-REFACTOR-001
-- SAP-MIG-CUSTOM-CODE-001
-- SAP-SWE-TEST-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- decision-matrix
-- refactor-rewrite
-sources:
-- SRC-ABAP-003
-- SRC-ABAP-006
-- SRC-MIG-002
-- SRC-CDS-014
----
-
 # Refactor vs rewrite
 
 ## Scenario and assumptions
@@ -74,3 +40,5 @@ sources:
 - [Clean ABAP style guide (SAP/styleguides)](https://github.com/SAP/styleguides/blob/main/clean-abap/CleanABAP.md) (SRC-ABAP-006)
 - [Custom Code Migration Guide for SAP S/4HANA 2025 (CustomCodeMigration_EndToEnd.pdf)](https://help.sap.com/doc/9dcbc5e47ba54a5cbb509afaa49dd5a1/2025.000/en-US/CustomCodeMigration_EndToEnd.pdf) (SRC-MIG-002)
 - [ABAP cheat sheet: ABAP Unit tests (14_ABAP_Unit_Tests.md)](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/14_ABAP_Unit_Tests.md) (SRC-CDS-014)
+
+[Machine-readable metadata (YAML)](20-refactor-vs-rewrite.meta.yaml)

@@ -1,25 +1,3 @@
----
-id: SAP-TRBL-RAP-SAVE-001
-title: "RAP behavior, save and concurrency troubleshooting"
-domain: TRBL
-type: guide
-difficulty: intermediate
-priority: P1
-prerequisites: ["SAP-RAP-BEHAVIOR-001","SAP-RAP-EML-001"]
-related_topics: []
-deployment_models: ["S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD","S4HANA_PUBLIC_CLOUD","BTP_ABAP_ENVIRONMENT"]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-16
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 1
-tags: ["rap","eml","draft","etag","save-sequence"]
-aliases: ["RAP save failed","RAP action disabled","draft activation failed"]
-sources: ["SRC-TRBL-008","SRC-TRBL-009","SRC-TRBL-010","SRC-TRBL-011","SRC-RAP-006","SRC-RAP-015","SRC-ENH-014"]
----
-
 # RAP behavior, save and concurrency troubleshooting
 
 Identify the BO implementation (managed or unmanaged), draft state, operation, consumer and service binding (if any). A buffered modify, a draft update and an active save are different outcomes. An EML failure and an OData failure should be correlated, not assumed identical.
@@ -61,3 +39,5 @@ See [RAP EML](../06-RAP/05-eml.md), [draft handling](../06-RAP/04-draft-handling
 - SRC-RAP-006: [Service Binding (RAP development guide)](https://help.sap.com/docs/abap-cloud/abap-rap/service-binding)
 - SRC-RAP-015: [ABAP cheat sheet - ABAP for RAP: Entity Manipulation Language (ABAP EML)](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/08_EML_ABAP_for_RAP.md)
 - SRC-ENH-014: [ABAP Development Tools user guide: Working with ABAP Cross Trace](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/working-with-abap-cross-trace)
+
+[Machine-readable metadata (YAML)](03-rap-behavior-and-save.meta.yaml)

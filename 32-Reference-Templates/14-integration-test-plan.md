@@ -1,22 +1,3 @@
----
-id: SAP-TMPL-INTEGRATION-TEST-PLAN-001
-title: "Integration test plan template"
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-prerequisites: [SAP-INT-PATTERNS-001]
-deployment_models: [NOT_APPLICABLE]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, integration-testing]
-sources: [SRC-INT-014]
----
-
 # Integration test plan template
 
 Test the actual boundary in an approved sandbox if available. A stubbed
@@ -54,3 +35,5 @@ mock runs separately and hold boundary acceptance if the target is unavailable.
 
 See [integration patterns and monitoring](../10-Integration/07-integration-patterns-error-handling-monitoring.md)
 and [SAP Cloud ALM monitoring scope](https://support.sap.com/en/alm/sap-cloud-alm/operations/expert-portal/integration-monitoring/calm-s4-onprem.html) (SRC-INT-014).
+
+[Machine-readable metadata (YAML)](14-integration-test-plan.meta.yaml)

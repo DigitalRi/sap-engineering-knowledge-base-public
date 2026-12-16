@@ -1,37 +1,6 @@
----
-id: SAP-PROJECT-CDS-PERFORMANCE-DIAGNOSIS-001
-title: CDS performance diagnosis
-domain: PROJECT
-type: project
-difficulty: intermediate
-priority: P1
-prerequisites:
-- SAP-HANA-SQL-ANALYSIS-001
-- SAP-HANA-CDS-PERF-001
-- SAP-CDS-ASSOCIATIONS-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: illustrative
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- hands-on
-- intermediate
-sources:
-- SRC-HANA-006
-- SRC-HANA-002
-- SRC-CDS-003
-- SRC-CDS-001
-estimated_hours: 10
----
-
 # CDS performance diagnosis
+
+**Jump to:** [Acceptance criteria](#acceptance-criteria) · [Implementation steps and fixtures](#implementation-steps-and-fixtures)
 
 ## Goal and scope
 
@@ -81,3 +50,5 @@ No sample code supplied for this lab. **Illustrative; not executed or activated 
 - [Analyzing SQL statements (ABAP Development Tools user guide)](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/analyzing-sql-statements) (SRC-HANA-002)
 - [ABAP Keyword Documentation - CDS View Entity, cardinality](https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/ABENCDS_CARDINALITY_V2.html) (SRC-CDS-003)
 - [ABAP Keyword Documentation (latest) - ABAP CDS chapters](https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/index.htm) (SRC-CDS-001)
+
+[Machine-readable metadata (YAML)](03-cds-performance-diagnosis.meta.yaml)

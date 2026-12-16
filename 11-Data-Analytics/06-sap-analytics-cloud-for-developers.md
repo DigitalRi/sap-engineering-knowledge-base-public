@@ -1,48 +1,8 @@
----
-id: SAP-DATA-SAC-001
-title: "SAP Analytics Cloud for developers: connections, scripting, custom widgets, planning integration, embedding and APIs"
-domain: DATA
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-DATA-EMBEDDED-001
-related_topics:
-  - SAP-DATA-EMBEDDED-001
-  - SAP-DATA-DATASPHERE-001
-  - SAP-DATA-BDC-001
-  - SAP-DATA-BW-001
-  - SAP-DATA-REPLICATION-001
-  - SAP-CDS-ANALYTICS-001
-  - SAP-RAP-ODATA-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - NOT_APPLICABLE
-minimum_release: "SAP Analytics Cloud (SaaS, quarterly releases); optimized story experience required for current scripting features (verify)"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 6
-tags: [sap-analytics-cloud, sac, live-connection, import-connection, optimized-story-experience, scripting, custom-widgets, analytics-designer, planning, data-actions, multi-actions, seamless-planning, embedding, data-export-service, odata]
-aliases: [SAC, SAP Analytics Cloud, analytic application, custom widget, SAC planning, Seamless Planning, Data Export Service]
-sources: [SRC-DATA-009, SRC-DATA-010, SRC-DATA-001]
----
-
 # SAP Analytics Cloud for developers
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 6 hours |
-| Market relevance | High - SAC is SAP's BI and planning front end and part of BDC |
-| Future relevance | High |
-| Products | SAP Analytics Cloud (SaaS) |
-
 ## 1. Executive summary
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 SAP Analytics Cloud (SAC) combines **BI (stories)**, **planning** and **predictive** functions in one SaaS
 product and is a component of SAP Business Data Cloud (SRC-DATA-001). For developers it offers (SRC-DATA-009):
@@ -317,3 +277,15 @@ planning script.
 - Confidence: Medium.
 - Not verified: exact scripting API method names; custom widget metadata fields; Data Export Service details;
   content transport options; Seamless Planning prerequisites.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 6 hours |
+| Market relevance | High - SAC is SAP's BI and planning front end and part of BDC |
+| Future relevance | High |
+| Products | SAP Analytics Cloud (SaaS) |
+
+[Machine-readable metadata (YAML)](06-sap-analytics-cloud-for-developers.meta.yaml)

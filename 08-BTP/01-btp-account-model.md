@@ -1,49 +1,4 @@
----
-id: SAP-BTP-ACCOUNT-MODEL-001
-title: "SAP BTP account model: global accounts, directories, subaccounts, entitlements and quotas"
-domain: BTP
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-ARCH-LANDSCAPE-001
-related_topics:
-  - SAP-BTP-RUNTIMES-001
-  - SAP-BTP-CONNECTIVITY-001
-  - SAP-BTP-IDENTITY-SECURITY-001
-  - SAP-BTP-COMMERCIAL-001
-  - SAP-BTP-SERVICES-001
-  - SAP-BTP-EXTENSION-DECISION-001
-  - SAP-CLOUD-BTP-ABAP-001
-  - SAP-ARCH-LANDSCAPE-001
-  - SAP-ARCH-DEPLOYMENT-001
-deployment_models:
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-  - BTP_KYMA
-minimum_release: "Cloud service (continuous delivery); state as of 2026-12-15"
-clean_core_status: not_applicable
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 6
-tags: [btp, business-ai-platform, account-model, global-account, directory, subaccount, entitlements, quota, service-plan, region, cloud-foundry-org, kyma-cluster, labels, btp-cli, terraform, governance]
-aliases: [BTP account structure, global account, subaccount, BTP directories, entitlements and quotas, SAP Business AI Platform account model]
-sources: [SRC-BTP-001, SRC-BTP-002, SRC-BTP-003, SRC-BTP-006, SRC-BTP-007, SRC-BTP-008, SRC-BTP-011, SRC-BTP-012, SRC-BTP-025, SRC-ARCH-010, SRC-CLOUD-006]
----
-
 # SAP BTP account model: global accounts, directories, subaccounts, entitlements and quotas
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 6 hours (at 10 h/week: under 1 week), plus 2 hours in a trial or free tier account |
-| Market relevance | High - every BTP, CAP, ABAP environment and Integration Suite project starts with an account and entitlement design; technical leads are expected to own it. |
-| Future relevance | High - the structure is unchanged by the 2026 platform branding; it is the administrative base for all side-by-side work. |
-| Clean Core relevance | Indirect - side-by-side extensions (Level A when they use released remote APIs) live in subaccounts; a clean landscape layout supports clean core governance. |
-| Products and releases | SAP BTP (marketed from 2026 under the SAP Business AI Platform brand), all regions and environments |
-| Deployment models | BTP ABAP environment, Cloud Foundry, Kyma |
 
 > **Release note (naming, checked 2026-12-15):** At Sapphire 2026 SAP introduced
 > the **SAP Business AI Platform** brand. An SAP-authored post states that SAP BTP
@@ -59,6 +14,10 @@ sources: [SRC-BTP-001, SRC-BTP-002, SRC-BTP-003, SRC-BTP-006, SRC-BTP-007, SRC-B
 > cockpit and documentation still use it. Re-check the naming every quarter.
 
 ## 1. Executive summary
+
+**Applies to:** SAP BTP (marketed from 2026 under the SAP Business AI Platform brand), all regions and environments
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 SAP BTP organises everything you pay for and everything you deploy in a
 three-level hierarchy (SRC-BTP-001):
@@ -665,3 +624,17 @@ sharing mechanism.
   Terraform resource attributes other than `btp_subaccount_entitlement`; service
   and plan technical names (examples only); whether SAP Help will retitle the
   BTP guide under the new brand.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 6 hours (at 10 h/week: under 1 week), plus 2 hours in a trial or free tier account |
+| Market relevance | High - every BTP, CAP, ABAP environment and Integration Suite project starts with an account and entitlement design; technical leads are expected to own it. |
+| Future relevance | High - the structure is unchanged by the 2026 platform branding; it is the administrative base for all side-by-side work. |
+| Clean Core relevance | Indirect - side-by-side extensions (Level A when they use released remote APIs) live in subaccounts; a clean landscape layout supports clean core governance. |
+| Products and releases | SAP BTP (marketed from 2026 under the SAP Business AI Platform brand), all regions and environments |
+| Deployment models | BTP ABAP environment, Cloud Foundry, Kyma |
+
+[Machine-readable metadata (YAML)](01-btp-account-model.meta.yaml)

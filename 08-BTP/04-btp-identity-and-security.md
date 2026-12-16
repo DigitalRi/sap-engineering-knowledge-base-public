@@ -1,49 +1,10 @@
----
-id: SAP-BTP-IDENTITY-SECURITY-001
-title: "BTP identity and security: Cloud Identity Services, XSUAA vs IAS, role collections"
-domain: BTP
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-BTP-ACCOUNT-MODEL-001
-related_topics:
-  - SAP-BTP-ACCOUNT-MODEL-001
-  - SAP-BTP-CONNECTIVITY-001
-  - SAP-BTP-SERVICES-001
-  - SAP-CAP-OVERVIEW-001
-  - SAP-CAP-HANA-SERVICE-001
-  - SAP-CDS-DCL-001
-  - SAP-INT-SECURITY-001
-deployment_models:
-  - BTP_CLOUD_FOUNDRY
-  - BTP_KYMA
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Cloud services (continuous delivery); CAP 10.x for the CAP examples"
-clean_core_status: not_applicable
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 6
-tags: [btp, security, identity, sap-cloud-identity-services, identity-authentication, ias, identity-provisioning, xsuaa, authorization-and-trust-management, ams, role-collection, role-template, scope, xs-security-json, app-router, oauth2, oidc, saml, jwt, cap-authorization]
-aliases: [XSUAA vs IAS, SAP Cloud Identity Services, BTP role collections, xs-security.json, Authorization Management Service, BTP authentication]
-sources: [SRC-BTP-013, SRC-BTP-014, SRC-BTP-015, SRC-BTP-021, SRC-CAP-004, SRC-CAP-005, SRC-CAP-006, SRC-BTP-001, SRC-CAP-013, SRC-CAP-015]
----
-
 # BTP identity and security: Cloud Identity Services, XSUAA vs IAS, role collections
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 6 hours |
-| Market relevance | High - security design is mandatory in every project and a frequent interview topic |
-| Future relevance | High - SAP is moving new development toward SAP Cloud Identity Services; XSUAA remains for existing apps |
-| Clean Core relevance | Indirect |
-| Products and releases | SAP Cloud Identity Services (Identity Authentication, Identity Provisioning, Identity Directory, Authorization Management Service), SAP Authorization and Trust Management service (XSUAA) |
-| Deployment models | BTP Cloud Foundry, Kyma, ABAP environment |
-
 ## 1. Executive summary
+
+**Applies to:** SAP Cloud Identity Services (Identity Authentication, Identity Provisioning, Identity Directory, Authorization Management Service), SAP Authorization and Trust Management service (XSUAA)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 Two families of identity services matter for BTP developers (SRC-BTP-013):
 
@@ -459,3 +420,17 @@ SRC-CAP-006.
 - Verified against: SRC-BTP-013 to SRC-BTP-015, SRC-CAP-004 to SRC-CAP-006.
 - Not verified: AMS set-up steps in CAP (only summarised); mock user configuration
   keys for the newest CAP version.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 6 hours |
+| Market relevance | High - security design is mandatory in every project and a frequent interview topic |
+| Future relevance | High - SAP is moving new development toward SAP Cloud Identity Services; XSUAA remains for existing apps |
+| Clean Core relevance | Indirect |
+| Products and releases | SAP Cloud Identity Services (Identity Authentication, Identity Provisioning, Identity Directory, Authorization Management Service), SAP Authorization and Trust Management service (XSUAA) |
+| Deployment models | BTP Cloud Foundry, Kyma, ABAP environment |
+
+[Machine-readable metadata (YAML)](04-btp-identity-and-security.meta.yaml)

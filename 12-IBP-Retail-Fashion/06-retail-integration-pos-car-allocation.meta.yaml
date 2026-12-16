@@ -1,0 +1,32 @@
+id: SAP-RETAIL-INTEGRATION-001
+title: "Retail-specific integration: POS inbound and outbound, SAP Customer Activity Repository, allocation, store apps and delivery schedules"
+domain: RETAIL
+type: module
+difficulty: advanced
+priority: P2
+prerequisites:
+  - SAP-RETAIL-ARTICLE-001
+  - SAP-SCM-PROCESSES-001
+related_topics:
+  - SAP-RETAIL-ARTICLE-001
+  - SAP-SCM-PROCESSES-001
+  - SAP-IBP-INTEGRATION-001
+  - SAP-RETAIL-COOKBOOK-001
+  - SAP-RETAIL-FUTURE-001
+  - SAP-RETAIL-LANDSCAPE-001
+  - SAP-CDS-CDC-001
+  - SAP-RAP-EVENTS-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+minimum_release: "Released object states from the Cloudification Repository PCE list on 2026-12-15; CAR release not determined"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 8
+tags: [retail, pos, point-of-sale, pos-outbound, pos-inbound, car, customer-activity-repository, pos-data-management, allocation, allocation-table, store-apps, in-store-picking, order-delivery-schedules, badi, released-api, omnichannel]
+aliases: [POS DM, CAR, POS outbound, assortment list, allocation table, RFM_ALLOCATION_STRATEGY, RFM_POS_OUT_FLD_MAP_MOD]
+sources: [SRC-RETAIL-022, SRC-RETAIL-024, SRC-RETAIL-025, SRC-RETAIL-017, SRC-RETAIL-023]

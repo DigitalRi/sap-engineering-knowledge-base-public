@@ -1,54 +1,10 @@
----
-id: SAP-CDS-ANALYTICS-001
-title: Analytical CDS models - cubes, dimensions, queries and hierarchies
-domain: CDS
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-CDS-VIEW-ENTITIES-001
-  - SAP-CDS-ASSOCIATIONS-001
-  - SAP-CDS-ANNOTATIONS-001
-related_topics:
-  - SAP-CDS-ASSOCIATIONS-001
-  - SAP-CDS-ANNOTATIONS-001
-  - SAP-CDS-VDM-001
-  - SAP-CDS-CDC-001
-  - SAP-DATA-DATASPHERE-001
-  - SAP-DATA-EMBEDDED-001
-  - SAP-DATA-REPLICATION-001
-  - SAP-DATA-SAC-001
-  - SAP-PATTERN-DATA-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Analytical projection views: BTP ABAP environment 2111; on S/4HANA on-premise check the keyword documentation of your release (documented in 8.16)"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 8
-tags: [cds, analytics, cube, dimension, analytical-query, analytical-projection-view, hierarchy, embedded-analytics, sac, ina]
-aliases: [analytical CDS view, CDS cube, CDS query, analytical query, transient view entity, provider contract analytical_query, embedded analytics]
-sources: [SRC-CDS-006, SRC-CDS-008, SRC-CDS-015, SRC-CDS-012, SRC-CDS-001]
----
-
 # Analytical CDS models - cubes, dimensions, queries and hierarchies
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
-| Market relevance | Medium to high - embedded analytics in S/4HANA and SAP Analytics Cloud live connections |
-| Future relevance | High for analytical projection views; older `@Analytics.query` views remain for existing content |
-| Clean Core relevance | Context dependent - custom queries on released cubes are Level A |
-| Products and releases | S/4HANA embedded analytics; analytical projection views in newer releases |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
-
 ## 1. Executive summary
+
+**Applies to:** S/4HANA embedded analytics; analytical projection views in newer releases
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 S/4HANA embedded analytics runs analytical queries directly on CDS models through the analytic engine
 (the same engine BW uses). The model has three parts:
@@ -502,3 +458,17 @@ query has `#NOT_ALLOWED`.
 - Not verified: `DEFINE HIERARCHY` syntax and analytics hierarchy annotations; on-premise minimum release
   of analytical projection views; service binding type for InA exposure; path expressions in restricted
   measures. No code was executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
+| Market relevance | Medium to high - embedded analytics in S/4HANA and SAP Analytics Cloud live connections |
+| Future relevance | High for analytical projection views; older `@Analytics.query` views remain for existing content |
+| Clean Core relevance | Context dependent - custom queries on released cubes are Level A |
+| Products and releases | S/4HANA embedded analytics; analytical projection views in newer releases |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](07-analytical-cds-models.meta.yaml)

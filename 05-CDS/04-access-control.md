@@ -1,56 +1,14 @@
----
-id: SAP-CDS-DCL-001
-title: CDS access control (DCL roles and PFCG aspects)
-domain: CDS
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-CDS-VIEW-ENTITIES-001
-  - SAP-CDS-ANNOTATIONS-001
-related_topics:
-  - SAP-CDS-VIEW-ENTITIES-001
-  - SAP-CDS-ANNOTATIONS-001
-  - SAP-CDS-VDM-001
-  - SAP-HANA-CDS-PERF-001
-  - SAP-BTP-IDENTITY-SECURITY-001
-  - SAP-CAP-CDS-VS-ABAP-CDS-001
-  - SAP-DATA-EMBEDDED-001
-  - SAP-SEC-AUTH-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "CDS access control since ABAP 7.40 SP10; DCL session variables and enumerated constants in literal conditions: 8.16"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 8
-tags: [cds, dcl, access-control, authorization, pfcg, pfcg-auth, inheritance, security, row-level-security]
-aliases: [CDS DCL, data control language, define role, aspect pfcg_auth, CDS authorization]
-sources: [SRC-CDS-001, SRC-CDS-002, SRC-CDS-005, SRC-CDS-013, SRC-CDS-014]
----
-
 # CDS access control (DCL roles and PFCG aspects)
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
-| Market relevance | High - every exposed CDS model needs row-level authorization |
-| Future relevance | High - the only authorization mechanism for ABAP SQL reads of CDS entities in ABAP Cloud |
-| Clean Core relevance | Context dependent - custom roles on custom views are Level A; SAP roles are inherited, not modified |
-| Products and releases | ABAP 7.40 SP10 onwards; latest additions in 8.16 |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
 
 ## 1. Executive summary
 
 CDS access control lets you declare, in a separate DCL source (`DEFINE ROLE`), which rows of a CDS entity a
 user may read. ABAP SQL adds the resulting condition to every `SELECT` on that entity automatically. You
 no longer write `AUTHORITY-CHECK` loops after reading data; the database returns only permitted rows.
+
+**Applies to:** ABAP 7.40 SP10 onwards; latest additions in 8.16
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 Key facts for an experienced developer:
 
@@ -540,3 +498,17 @@ creator. What does a user see? *Solution:* the union (OR) of both sets.
 - Not verified: authorization objects `M_BEST_EKO`, `M_BEST_WRK` and their field names (check in SU21);
   DCL options of the CDS test double framework; tools that display effective conditions; behaviour of a
   `#CHECK` entity without any role in each release. No code was executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
+| Market relevance | High - every exposed CDS model needs row-level authorization |
+| Future relevance | High - the only authorization mechanism for ABAP SQL reads of CDS entities in ABAP Cloud |
+| Clean Core relevance | Context dependent - custom roles on custom views are Level A; SAP roles are inherited, not modified |
+| Products and releases | ABAP 7.40 SP10 onwards; latest additions in 8.16 |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](04-access-control.meta.yaml)

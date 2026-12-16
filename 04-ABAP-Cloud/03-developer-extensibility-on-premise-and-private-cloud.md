@@ -1,55 +1,4 @@
----
-id: SAP-CLOUD-ONPREM-001
-title: Developer extensibility (ABAP Cloud) on S/4HANA on-premise and Private Edition
-domain: CLOUD
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-CLOUD-MODEL-001
-  - SAP-CLOUD-RELEASED-APIS-001
-related_topics:
-  - SAP-CLOUD-MODEL-001
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-CLOUD-BTP-ABAP-001
-  - SAP-CLOUD-TOOLING-001
-  - SAP-ABAP-OO-001
-  - SAP-ABAP-CLEAN-001
-  - SAP-CC-LEVELS-001
-  - SAP-CC-WRAPPER-001
-  - SAP-BTP-EXTENSION-DECISION-001
-  - SAP-INT-API-CONSUMPTION-001
-  - SAP-RETAIL-COOKBOOK-001
-  - SAP-ENH-CATALOGUE-001
-  - SAP-SEC-AUTH-001
-  - SAP-MIG-ABAP-CLOUD-PATH-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-minimum_release: "S/4HANA 2022"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 8
-tags: [developer-extensibility, embedded-steampunk, software-component, language-version, package, transport, landscape, s4hana-2023, s4hana-2025, wrapper]
-aliases: [Embedded Steampunk on-premise, on-stack developer extensibility, ABAP Cloud on-premise, software component language version]
-sources: [SRC-CLOUD-002, SRC-CLOUD-004, SRC-CLOUD-005, SRC-CLOUD-010, SRC-CLOUD-013, SRC-CLOUD-014, SRC-CC-001, SRC-CC-002]
----
-
 # Developer extensibility (ABAP Cloud) on S/4HANA on-premise and Private Edition
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced (system set-up and governance decisions) |
-| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
-| Market relevance | High - most S/4HANA customers run on-premise or Private Edition (RISE) and must combine existing classic code with new ABAP Cloud code. |
-| Future relevance | High - Clean Core governance and RISE contracts push teams toward this hybrid model. |
-| Clean Core relevance | Context dependent: ABAP Cloud packages are Level A; classic packages in the same system are Level B to D. |
-| Products and releases | S/4HANA 2022, 2023, 2025 on-premise and Cloud Private Edition; landscape section also covers Public Edition |
-| Deployment models | On-premise, private cloud (public cloud for comparison) |
 
 ## 1. Executive summary
 
@@ -59,6 +8,10 @@ is an attribute of each repository object; in practice you control it at the
 level of the **software component** and its **structure package**, so that
 everything created below that package is ABAP for Cloud Development
 (SRC-CLOUD-005).
+
+**Applies to:** S/4HANA 2022, 2023, 2025 on-premise and Cloud Private Edition; landscape section also covers Public Edition
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 A practical set-up for a 2023 or 2025 on-premise team therefore has:
 
@@ -567,3 +520,17 @@ review of the wrapper register against new SAP releases.
 - Confidence: Medium. Set-up steps come from an SAP Community post from 2023 (SRC-CLOUD-005) and should be checked against the set-up documentation of your release.
 - Verified against: SRC-CLOUD-002, SRC-CLOUD-004, SRC-CLOUD-005, SRC-CLOUD-010, SRC-CLOUD-013, SRC-CLOUD-014, SRC-CC-002
 - Not verified: cross-component visibility between two ABAP Cloud software components; Public Edition tenant client numbers; SAP Note numbers needed for set-up per release.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced (system set-up and governance decisions) |
+| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
+| Market relevance | High - most S/4HANA customers run on-premise or Private Edition (RISE) and must combine existing classic code with new ABAP Cloud code. |
+| Future relevance | High - Clean Core governance and RISE contracts push teams toward this hybrid model. |
+| Clean Core relevance | Context dependent: ABAP Cloud packages are Level A; classic packages in the same system are Level B to D. |
+| Products and releases | S/4HANA 2022, 2023, 2025 on-premise and Cloud Private Edition; landscape section also covers Public Edition |
+| Deployment models | On-premise, private cloud (public cloud for comparison) |
+
+[Machine-readable metadata (YAML)](03-developer-extensibility-on-premise-and-private-cloud.meta.yaml)

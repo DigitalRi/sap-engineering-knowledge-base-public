@@ -1,23 +1,3 @@
----
-id: SAP-UPD-RELEASE-MAINTENANCE-001
-title: Maintain SAP release evidence and knowledge base updates
-domain: UPD
-type: guide
-difficulty: intermediate
-priority: P1
-prerequisites: [SAP-PROJ-CONTINUATION-001, SAP-REL-MATRIX-001]
-deployment_models: [NOT_APPLICABLE]
-minimum_release: not_applicable
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-16
-review_frequency: quarterly
-volatility: volatile
-tags: [release-notes, maintenance, review, evidence, compatibility]
-aliases: [maintaining the repo, check SAP releases, release review]
-sources: [SRC-UPD-001, SRC-UPD-002, SRC-UPD-003, SRC-CLOUD-004, SRC-EDITION-001]
----
-
 # Maintain SAP release evidence and knowledge base updates
 
 Maintain what readers can act on. A new editor version, a new backend feature,
@@ -164,3 +144,5 @@ so each run costs money on the API key's account; the watcher above stays free.
 - [ABAP development tools for VS Code: What's New](https://help.sap.com/docs/abap-cloud/abap-development-tools-for-visual-studio-code/what-s-new?locale=en-US&state=PRODUCTION&version=sap_cross_product_abap) (SRC-UPD-003)
 - [SAP Cloudification Repository](https://github.com/SAP/abap-atc-cr-cv-s4hc) (SRC-CLOUD-004)
 - [Finding Released APIs and Deprecated Objects](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/finding-released-apis-and-deprecated-objects) (SRC-EDITION-001)
+
+[Machine-readable metadata (YAML)](01-maintaining-release-evidence.meta.yaml)

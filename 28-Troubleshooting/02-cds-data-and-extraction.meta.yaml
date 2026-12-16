@@ -1,0 +1,19 @@
+id: SAP-TRBL-CDS-DATA-001
+title: "CDS data, access and extraction troubleshooting"
+domain: TRBL
+type: guide
+difficulty: intermediate
+priority: P1
+prerequisites: ["SAP-CDS-VIEW-ENTITIES-001","SAP-CDS-ASSOCIATIONS-001"]
+related_topics: []
+deployment_models: ["S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD","S4HANA_PUBLIC_CLOUD","BTP_ABAP_ENVIRONMENT"]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-16
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 1
+tags: ["cds","dcl","cardinality","odqmon","cdc"]
+aliases: ["CDS row multiplication","CDS empty results","delta missing"]
+sources: ["SRC-TRBL-005","SRC-TRBL-006","SRC-TRBL-007","SRC-CDS-003","SRC-HANA-002","SRC-CDS-017"]

@@ -1,48 +1,12 @@
----
-id: SAP-DEVOPS-BTP-CAP-001
-title: DevOps for SAP Business AI Platform (BTP) and CAP - MTA, mbt build, cf deploy and transports
-domain: DEVOPS
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-DEVOPS-TRANSPORT-001
-related_topics:
-  - SAP-DEVOPS-TRANSPORT-001
-  - SAP-DEVOPS-CICD-001
-  - SAP-SEC-BTP-001
-  - SAP-SEC-SECRETS-001
-  - SAP-ARCH-EXTENSIONS-001
-deployment_models:
-  - BTP_CLOUD_FOUNDRY
-  - BTP_KYMA
-minimum_release: "Current cloud services; CAP tooling versions change frequently (check @sap/cds-dk release notes)"
-clean_core_status: level_a
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 8
-tags: [cap, mta, mbt, cf-deploy, cloud-foundry, kyma, github-actions, ctms, sap-continuous-integration-and-delivery, side-by-side]
-aliases: [Multitarget application, MTA, Cloud MTA Build Tool, cds up, side-by-side extension DevOps]
-sources: [SRC-DEVOPS-007, SRC-DEVOPS-008, SRC-DEVOPS-016, SRC-DEVOPS-017, SRC-DEVOPS-003]
----
-
 # DevOps for SAP Business AI Platform (BTP) and CAP - MTA, mbt build, cf deploy and transports
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 8 hours |
-| Market relevance | High for side-by-side extension teams; medium for pure ABAP teams - architects must understand both release paths. |
-| Future relevance | High - side-by-side extensions are a core Clean Core option. |
-| Clean Core relevance | Level A - side-by-side apps consume released APIs only. |
-| Products and releases | SAP Business AI Platform (formerly SAP BTP) Cloud Foundry and Kyma runtimes, SAP Cloud Application Programming Model (CAP) |
-| Deployment models | Cloud Foundry, Kyma |
 
 ## 1. Executive summary
 
 CAP applications on Cloud Foundry are packaged as **multitarget applications (MTA)**: an `mta.yaml` deployment descriptor lists modules (service, database deployer, UI, app router) and resources (SAP HANA Cloud, authentication service, destinations). The **Cloud MTA Build Tool (`mbt`)** builds an `.mtar` archive and the Cloud Foundry CLI with the **MTA plug-in** deploys it with `cf deploy`. CAP wraps this in `cds add mta` and `cds up` (SRC-DEVOPS-016). Pipelines can be generated for GitHub Actions with `cds add github-actions` or configured in **SAP Continuous Integration and Delivery**, which has a predefined CAP pipeline (SRC-DEVOPS-017, SRC-DEVOPS-007). Production imports should go through **SAP Cloud Transport Management**, which transports MTA archives between subaccounts with audit trail and separation of duties (SRC-DEVOPS-008).
+
+**Applies to:** SAP Business AI Platform (formerly SAP BTP) Cloud Foundry and Kyma runtimes, SAP Cloud Application Programming Model (CAP)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 For an ABAP developer, the mental model is: `mta.yaml` is like a transport's object list plus its target configuration; `mbt build` is the export; `cf deploy` or a cTMS import is the import.
 
@@ -291,3 +255,17 @@ A purchasing team builds a CAP approval app that reads purchase requisitions thr
 | Confidence | High for CAP commands and pipeline generation; medium for MTA extension syntax |
 | Verified against | SRC-DEVOPS-016, SRC-DEVOPS-017, SRC-DEVOPS-007, SRC-DEVOPS-008 |
 | Not verified | MTA schema details of example 9.2; zero-downtime deployment options; Kyma specifics. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 8 hours |
+| Market relevance | High for side-by-side extension teams; medium for pure ABAP teams - architects must understand both release paths. |
+| Future relevance | High - side-by-side extensions are a core Clean Core option. |
+| Clean Core relevance | Level A - side-by-side apps consume released APIs only. |
+| Products and releases | SAP Business AI Platform (formerly SAP BTP) Cloud Foundry and Kyma runtimes, SAP Cloud Application Programming Model (CAP) |
+| Deployment models | Cloud Foundry, Kyma |
+
+[Machine-readable metadata (YAML)](05-devops-for-btp-and-cap.meta.yaml)

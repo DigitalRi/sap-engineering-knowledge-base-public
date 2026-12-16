@@ -1,22 +1,3 @@
----
-id: SAP-PROJ-SPECIFICATION-001
-title: Original project specification
-domain: PROJ
-type: reference
-difficulty: mixed
-priority: n/a
-related_topics: [SAP-PROJ-RESEARCH-PLAN-001, SAP-PROJ-CONTINUATION-001]
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: stable
-tags: [scope, specification, governance]
-aliases: [spec, requirements, original prompt]
-sources: []
----
-
 # Original project specification
 
 This is the project brief for the knowledge base, kept as the scope
@@ -2091,3 +2072,5 @@ a downloadable archive.
 
 At completion, provide the repository URL, documentation
 access instructions, release status and remaining tasks.
+
+[Machine-readable metadata (YAML)](ORIGINAL-SPECIFICATION.meta.yaml)

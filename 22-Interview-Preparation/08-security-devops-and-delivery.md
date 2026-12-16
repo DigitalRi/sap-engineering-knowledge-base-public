@@ -1,53 +1,10 @@
----
-id: SAP-INTV-SECURITY-DEVOPS-AND-DELIVERY-001
-title: Security DevOps and delivery
-domain: INTV
-type: question-bank
-difficulty: mixed
-priority: P1
-prerequisites:
-- SAP-SEC-AUTH-001
-- SAP-SEC-SECRETS-001
-- SAP-SEC-BTP-001
-- SAP-DEVOPS-TRANSPORT-001
-- SAP-DEVOPS-CICD-001
-- SAP-SWE-REVIEW-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- interview
-- question-bank
-sources:
-- SRC-SEC-010
-- SRC-SEC-011
-- SRC-SEC-018
-- SRC-SEC-019
-- SRC-SEC-020
-- SRC-DEVOPS-008
-- SRC-DEVOPS-007
-- SRC-DEVOPS-003
-- SRC-DEVOPS-004
-- SRC-ABAP-006
-- SRC-ABAP-007
----
-
 # Security DevOps and delivery
 
 ## How to use this set
 
 Answer against a named product/edition, deployment and target release when the scenario depends on them. Treat the model answers as reasoning guides, not proof of runtime or entitlement. For a follow-up, ask the candidate to name the smallest fixture, trace, target-system check or ADR that would prove the critical part of their answer. For Architect-level questions, also ask what would reverse the decision.
+
+**Jump to:** [Intermediate](#intermediate) · [Advanced](#advanced) · [Expert](#expert)
 
 ## Foundation
 
@@ -386,3 +343,5 @@ Answer against a named product/edition, deployment and target release when the s
 - [SAP-archive/project-piper-action README (deprecation notice)](https://github.com/SAP-archive/project-piper-action) (SRC-DEVOPS-004)
 - [Clean ABAP style guide (SAP/styleguides)](https://github.com/SAP/styleguides/blob/main/clean-abap/CleanABAP.md) (SRC-ABAP-006)
 - [ABAP cleaner (SAP/abap-cleaner) README](https://github.com/SAP/abap-cleaner) (SRC-ABAP-007)
+
+[Machine-readable metadata (YAML)](08-security-devops-and-delivery.meta.yaml)

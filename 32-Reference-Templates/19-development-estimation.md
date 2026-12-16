@@ -1,22 +1,3 @@
----
-id: SAP-TMPL-DEVELOPMENT-ESTIMATION-001
-title: "Development estimation template"
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-prerequisites: [SAP-MIG-PLAN-001]
-deployment_models: [NOT_APPLICABLE]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, estimation]
-sources: []
----
-
 # Development estimation template
 
 Estimate in ranges and name what changes the range. Effort is not elapsed
@@ -58,3 +39,5 @@ than committing to this range. Re-estimate after the compatibility check
 and test-data handoff.
 
 See [migration planning and estimation](../17-Migration/05-migration-project-plan-and-estimation.md).
+
+[Machine-readable metadata (YAML)](19-development-estimation.meta.yaml)

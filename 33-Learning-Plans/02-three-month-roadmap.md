@@ -1,22 +1,3 @@
----
-id: SAP-PLAN-THREE-MONTH-ROADMAP-001
-title: Three-month SAP engineering roadmap
-domain: PLAN
-type: plan
-difficulty: intermediate
-priority: P1
-prerequisites: [SAP-ARCH-DEPLOYMENT-001, SAP-ABAP-SYNTAX-001]
-deployment_models: [ECC, S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT, BTP_CLOUD_FOUNDRY]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: quarterly
-volatility: moderate
-tags: [learning-plan, roadmap, abap, clean-core, portfolio]
-sources: [SRC-ABAP-003, SRC-RAP-001, SRC-CAP-001]
----
-
 # Three-month SAP engineering roadmap
 
 **Outcome:** One reviewable vertical slice and an honest account of where it
@@ -67,3 +48,5 @@ or defer.
 - [SAP-samples: ABAP Unit tests](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/14_ABAP_Unit_Tests.md) (SRC-ABAP-003).
 - [SAP Help: RAP development guide](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model) (SRC-RAP-001).
 - [SAP CAP documentation: Getting Started](https://cap.cloud.sap/docs/get-started/) (SRC-CAP-001).
+
+[Machine-readable metadata (YAML)](02-three-month-roadmap.meta.yaml)

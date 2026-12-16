@@ -1,0 +1,19 @@
+id: SAP-TRBL-INTEGRATION-RECOVERY-001
+title: "Integration delivery, retries and recovery troubleshooting"
+domain: TRBL
+type: guide
+difficulty: intermediate
+priority: P1
+prerequisites: ["SAP-INT-PATTERNS-001","SAP-INT-SUITE-001"]
+related_topics: []
+deployment_models: ["ECC","S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD","S4HANA_PUBLIC_CLOUD","BTP_CLOUD_FOUNDRY"]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-16
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 1
+tags: ["integration","message-processing-log","idempotency","idoc","event-mesh","retry"]
+aliases: ["iFlow failure","IDoc status 51","duplicate message"]
+sources: ["SRC-TRBL-020","SRC-TRBL-021","SRC-TRBL-022","SRC-TRBL-023","SRC-TRBL-024","SRC-INT-014","SRC-INT-002"]

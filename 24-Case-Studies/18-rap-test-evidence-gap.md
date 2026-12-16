@@ -1,27 +1,10 @@
----
-id: SAP-CASE-RAP-TEST-EVIDENCE-GAP-001
-title: "Closing the gap between green ABAP Unit and a failing RAP save"
-domain: CASE
-type: case-study
-difficulty: advanced
-priority: P1
-prerequisites: ["SAP-ABAP-UNIT-001","SAP-RAP-TESTING-001","SAP-TRBL-RAP-SAVE-001"]
-deployment_models: ["BTP_ABAP_ENVIRONMENT","S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD","S4HANA_PUBLIC_CLOUD"]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-16'
-review_frequency: quarterly
-volatility: moderate
-tags: ["case-study","abap-unit","rap","eml","odata","testing"]
-sources: ["SRC-CASE-014","SRC-CASE-015","SRC-RAP-008","SRC-TRBL-008"]
----
-
 # Closing the gap between green ABAP Unit and a failing RAP save
 
 ## Context
 
 > **Illustrative case, not a customer account:** A synthetic managed RAP request validates a permitted amount locally. The class-level test is green, yet a permitted Fiori user cannot activate one valid draft and a review finds no real denial test for a read-only role.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -66,3 +49,5 @@ Verify framework availability, RAP variant, draft and protocol support, non-prod
 - [RAP Test Concepts](https://help.sap.com/docs/abap-cloud/abap-rap/test-concepts) (SRC-CASE-015)
 - [Test (RAP development guide), including Used Frameworks and Tools and managed scenario test examples](https://help.sap.com/docs/abap-cloud/abap-rap/test) (SRC-RAP-008)
 - [RAP Validations](https://help.sap.com/docs/abap-cloud/abap-rap/validations) (SRC-TRBL-008)
+
+[Machine-readable metadata (YAML)](18-rap-test-evidence-gap.meta.yaml)

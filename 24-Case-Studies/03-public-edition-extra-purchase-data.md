@@ -1,44 +1,10 @@
----
-id: SAP-CASE-PUBLIC-EDITION-EXTRA-PURCHASE-DATA-001
-title: Public Edition extra purchase data
-domain: CASE
-type: case-study
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-CLOUD-RELEASED-APIS-001
-- SAP-ARCH-EXTENSIONS-001
-- SAP-RAP-ODATA-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- case-study
-- cross-edition
-sources:
-- SRC-EDITION-001
-- SRC-EDITION-002
-- SRC-EDITION-004
-- SRC-CLOUD-001
-- SRC-RAP-006
----
-
 # Public Edition extra purchase data
 
 ## Context
 
 > **Illustrative case, not a customer account:** A Public Edition buyer wants a new supplier-note field for viewing and a conditional mandatory rule when orders cross a threshold. No coordinates, hostnames or business data represent a live project.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -79,3 +45,5 @@ Verify tenant landscape, business context, transport path, usage visibility, fie
 - [Developer Extensibility in SAP S/4HANA Cloud Public Edition](https://help.sap.com/docs/SAP_S4HANA_CLOUD/6aa39f1ac05441e5a23f484f31e477e7/657285a09f7148d894c27bb8e17827cf.html) (SRC-EDITION-004)
 - [ABAP Keyword Documentation - glossary entry 'release contract' (ABAP Cloud)](https://help.sap.com/docs/abap-cloud/abap-keyword/release-contract) (SRC-CLOUD-001)
 - [Service Binding (RAP development guide)](https://help.sap.com/docs/abap-cloud/abap-rap/service-binding) (SRC-RAP-006)
+
+[Machine-readable metadata (YAML)](03-public-edition-extra-purchase-data.meta.yaml)

@@ -1,24 +1,3 @@
----
-id: SAP-CAREER-DATA-001
-title: "Job postings sample: data dictionary"
-domain: CAREER
-type: reference
-difficulty: foundation
-priority: n/a
-related_topics:
-  - SAP-CAREER-METHOD-001
-  - SAP-CAREER-DEMAND-001
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-tags: [career, job-market, dataset, csv, data-dictionary]
-aliases: [job postings CSV, market sample data]
-sources: [SRC-MKT-014, SRC-MKT-015, SRC-MKT-016, SRC-MKT-017]
----
-
 # Job postings sample: data dictionary
 
 This folder holds the documented sample of SAP technical job postings used by the
@@ -78,3 +57,5 @@ reliably, so that split is discussed qualitatively in the demand analysis.
 - Never add a row that a search tool or a page did not actually return.
 - Keep `sample_id` values stable; append new rows with new IDs and a new `date_seen`.
 - Do not add company names as a column. Employer identity stays in the URL only.
+
+[Machine-readable metadata (YAML)](README.meta.yaml)

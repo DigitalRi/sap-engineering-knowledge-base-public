@@ -1,38 +1,3 @@
----
-id: SAP-DM-STANDARD-FUNCTIONALITY-VS-CUSTOM-BUILD-001
-title: Standard functionality vs custom build
-domain: DM
-type: matrix
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-CC-DECISIONS-001
-- SAP-ARCH-EXTENSIONS-001
-- SAP-EA-ADR-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- decision-matrix
-- standard-custom
-sources:
-- SRC-PHASE-001
-- SRC-CC-002
-- SRC-EA-001
-- SRC-EA-008
----
-
 # Standard functionality vs custom build
 
 ## Scenario and assumptions
@@ -75,3 +40,5 @@ sources:
 - [ABAP test cockpit (ATC) recommendations for governance of clean core ABAP development](https://community.sap.com/t5/technology-blog-posts-by-sap/abap-test-cockpit-atc-recommendations-for-governance-of-clean-core-abap/ba-p/14186130) (SRC-CC-002)
 - [Investigating the SAP Enterprise Architecture Methodology (SAP Learning, SAP Enterprise Architecture Framework foundation)](https://learning.sap.com/courses/sap-enterprise-architecture-framework-foundation-introduction/investigating-the-sap-enterprise-architecture-methodology) (SRC-EA-001)
 - [Architectural Decision Records (adr.github.io)](https://adr.github.io/) (SRC-EA-008)
+
+[Machine-readable metadata (YAML)](18-standard-functionality-vs-custom-build.meta.yaml)

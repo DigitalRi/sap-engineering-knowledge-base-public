@@ -1,53 +1,10 @@
----
-id: SAP-RAP-MANAGED-001
-title: Building a managed RAP business object end to end
-domain: RAP
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-RAP-OVERVIEW-001
-  - SAP-CDS-VIEW-ENTITIES-001
-related_topics:
-  - SAP-RAP-OVERVIEW-001
-  - SAP-RAP-BEHAVIOR-001
-  - SAP-RAP-DRAFT-001
-  - SAP-RAP-EML-001
-  - SAP-RAP-ODATA-001
-  - SAP-RAP-PROJECTS-001
-  - SAP-RAP-TESTING-001
-  - SAP-RAP-UNMANAGED-001
-  - SAP-CLOUD-MODEL-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "S/4HANA 2022 or higher on-premise/Private Cloud for the features used here (RAP100 baseline); 2023 or higher for side effects and events in the full example (RAP110 baseline)"
-clean_core_status: level_a
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 10
-tags: [rap, managed, business-object, numbering, late-numbering, early-numbering, etag, locking, projection, bdef]
-aliases: [managed BO, managed RAP scenario, RAP numbering, RAP ETag, RAP locking]
-sources: [SRC-RAP-009, SRC-RAP-010, SRC-RAP-011, SRC-RAP-015, SRC-RAP-016, SRC-RAP-018, SRC-RAP-019, SRC-RAP-020, SRC-RAP-004, SRC-RAP-006]
----
-
 # Building a managed RAP business object end to end
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 10 hours (at 10 h/week: 1 week), including building the example |
-| Market relevance | High - managed BOs are the default for new transactional development in ABAP Cloud and the core of SAP's RAP workshops. |
-| Future relevance | High - the managed scenario is where SAP adds new RAP features first (events, side effects, collaborative draft). |
-| Clean Core relevance | Level A - custom tables, CDS view entities and a behavior pool in ABAP for Cloud Development. |
-| Products and releases | S/4HANA 2022+ (2023+ for the complete example), S/4HANA Cloud Public Edition, BTP ABAP environment |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
-
 ## 1. Executive summary
+
+**Applies to:** S/4HANA 2022+ (2023+ for the complete example), S/4HANA Cloud Public Edition, BTP ABAP environment
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 A managed business object is a RAP BO in which the framework owns the
 transactional buffer and writes the database. You define the data model in
@@ -839,3 +796,17 @@ late numbering only a preliminary ID is known until the save.
 | Confidence | High for BDEF concepts (numbering, ETag, lock) - taken from SAP's BDL cheat sheet and keyword docs; medium for the exact code, which was assembled from several sources |
 | Verified against | SRC-RAP-011, SRC-RAP-015, SRC-RAP-016, SRC-RAP-018, SRC-RAP-019 |
 | Not verified | Release state of `CL_NUMBERRANGE_RUNTIME` and `I_CompanyCode` in on-premise systems; exact shape of `mapped` in `adjust_numbers`; data element names `ABP_*`. No code was activated or executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 10 hours (at 10 h/week: 1 week), including building the example |
+| Market relevance | High - managed BOs are the default for new transactional development in ABAP Cloud and the core of SAP's RAP workshops. |
+| Future relevance | High - the managed scenario is where SAP adds new RAP features first (events, side effects, collaborative draft). |
+| Clean Core relevance | Level A - custom tables, CDS view entities and a behavior pool in ABAP for Cloud Development. |
+| Products and releases | S/4HANA 2022+ (2023+ for the complete example), S/4HANA Cloud Public Edition, BTP ABAP environment |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](02-managed-business-objects.meta.yaml)

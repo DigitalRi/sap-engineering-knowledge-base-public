@@ -1,37 +1,3 @@
----
-id: SAP-DM-MANAGED-VS-UNMANAGED-RAP-001
-title: Managed vs unmanaged RAP
-domain: DM
-type: matrix
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-RAP-MANAGED-001
-- SAP-RAP-UNMANAGED-001
-- SAP-RAP-TESTING-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- decision-matrix
-- managed-unmanaged
-sources:
-- SRC-RAP-009
-- SRC-RAP-010
-- SRC-RAP-022
-- SRC-RAP-023
-- SRC-RAP-008
-- SRC-RAP-015
----
-
 # Managed vs unmanaged RAP
 
 ## Scenario and assumptions
@@ -76,3 +42,5 @@ sources:
 - [Integrate the Wrapper into the Shopping Cart RAP BO](https://developers.sap.com/tutorials/abap-s4hanacloud-purchasereq-integrate-wrapper) (SRC-RAP-023)
 - [Test (RAP development guide), including Used Frameworks and Tools and managed scenario test examples](https://help.sap.com/docs/abap-cloud/abap-rap/test) (SRC-RAP-008)
 - [ABAP cheat sheet - ABAP for RAP: Entity Manipulation Language (ABAP EML)](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/08_EML_ABAP_for_RAP.md) (SRC-RAP-015)
+
+[Machine-readable metadata (YAML)](05-managed-vs-unmanaged-rap.meta.yaml)

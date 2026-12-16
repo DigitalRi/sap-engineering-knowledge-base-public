@@ -1,22 +1,3 @@
----
-id: SAP-CHEAT-EML-001
-title: RAP EML quick reference
-domain: CHEAT
-type: reference
-difficulty: intermediate
-priority: P0
-prerequisites: [SAP-RAP-EML-001]
-deployment_models: [S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: documentation_verified
-last_verified: 2026-12-16
-review_frequency: quarterly
-volatility: moderate
-tags: [cheat-sheet, rap, eml, transaction]
-sources: [SRC-RAP-010, SRC-RAP-015, SRC-CHEAT-006, SRC-CHEAT-007]
----
-
 # RAP Entity Manipulation Language (EML)
 
 Use EML for RAP business object operations; ABAP SQL does not execute RAP actions, checks or save logic. This is a keyword map, not runnable ABAP.
@@ -34,3 +15,5 @@ Use EML for RAP business object operations; ABAP SQL does not execute RAP action
 - A behavior handler must not issue its own commit. `IN LOCAL MODE` is for internal own-BO logic where allowed, not an external consumer or an authorization test. Exercise denied operations through the ordinary consumer path.
 
 **References:** [SAP EML guide](https://help.sap.com/docs/abap-cloud/abap-rap/entity-manipulation-language-eml) · [SAP message behavior](https://help.sap.com/docs/abap-cloud/abap-rap/message-behavior-in-eml-entity-manipulation-language?locale=en-US) · [EML module](../06-RAP/05-eml.md)
+
+[Machine-readable metadata (YAML)](04-eml.meta.yaml)

@@ -1,50 +1,10 @@
----
-id: SAP-INTV-BTP-CAP-AND-PLATFORM-OPERATIONS-001
-title: BTP CAP and platform operations
-domain: INTV
-type: question-bank
-difficulty: mixed
-priority: P1
-prerequisites:
-- SAP-BTP-RUNTIMES-001
-- SAP-BTP-CONNECTIVITY-001
-- SAP-BTP-COMMERCIAL-001
-- SAP-CAP-REMOTE-S4-001
-- SAP-CAP-HANA-SERVICE-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- interview
-- question-bank
-sources:
-- SRC-BTP-008
-- SRC-BTP-009
-- SRC-BTP-016
-- SRC-BTP-017
-- SRC-BTP-003
-- SRC-BTP-004
-- SRC-CAP-008
-- SRC-CAP-007
-- SRC-CAP-009
-- SRC-CAP-010
----
-
 # BTP CAP and platform operations
 
 ## How to use this set
 
 Answer against a named product/edition, deployment and target release when the scenario depends on them. Treat the model answers as reasoning guides, not proof of runtime or entitlement. For a follow-up, ask the candidate to name the smallest fixture, trace, target-system check or ADR that would prove the critical part of their answer. For Architect-level questions, also ask what would reverse the decision.
+
+**Jump to:** [Intermediate](#intermediate) · [Advanced](#advanced) · [Expert](#expert)
 
 ## Foundation
 
@@ -381,3 +341,5 @@ Answer against a named product/edition, deployment and target release when the s
 - [CAP documentation (capire): CAP-Level Service Integration (the 'Calesi' pattern)](https://cap.cloud.sap/docs/guides/integration/calesi) (SRC-CAP-007)
 - [CAP documentation (capire): Using SAP HANA Cloud for Production](https://cap.cloud.sap/docs/guides/databases/hana) (SRC-CAP-009)
 - [CAP documentation (capire): Deploy to Cloud Foundry](https://cap.cloud.sap/docs/guides/deploy/to-cf) (SRC-CAP-010)
+
+[Machine-readable metadata (YAML)](05-btp-cap-and-platform-operations.meta.yaml)

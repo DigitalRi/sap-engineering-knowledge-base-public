@@ -1,37 +1,3 @@
----
-id: SAP-PROMPT-LIBRARY-001
-title: SAP development prompt library
-domain: PROMPT
-type: catalogue
-difficulty: mixed
-priority: P0
-prerequisites:
-  - SAP-AI-ASSISTANTS-001
-related_topics:
-  - SAP-AI-JOULE-001
-  - SAP-AI-ASSISTANTS-001
-  - SAP-AI-GOVERNANCE-001
-  - SAP-AI-MIGRATION-001
-  - SAP-PROMPT-SKILLS-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-minimum_release: not applicable (each prompt states the release as a placeholder)
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 4
-tags: [prompts, prompt-engineering, abap, rap, cds, fiori-elements, cap, abap-unit, atc, clean-core, code-review, interview-practice, learning]
-aliases: [prompt templates, SAP prompts, ABAP prompts, Joule prompts, Copilot prompts for SAP]
-sources: [SRC-AI-002, SRC-AI-005, SRC-AI-007, SRC-AI-013, SRC-AI-015, SRC-AI-027, SRC-CC-001, SRC-CC-002, SRC-CC-003]
----
-
 # SAP development prompt library
 
 Thirty-six reusable prompts for SAP development and learning, written for
@@ -1249,3 +1215,5 @@ compare with SAP documentation on CDS-based extraction.
 - Last verification date: 2026-12-15
 - Confidence: Medium (prompt design is expert judgment; references to SAP tools verified against the listed sources)
 - Not verified: behaviour of these prompts in each assistant; class and annotation names mentioned as examples inside prompts (for example CL_ABAP_DYN_PRG) must be confirmed in the target system.
+
+[Machine-readable metadata (YAML)](01-prompt-library.meta.yaml)

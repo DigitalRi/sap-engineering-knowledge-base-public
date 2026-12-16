@@ -1,47 +1,10 @@
----
-id: SAP-REPL-SUCCESSORS-001
-title: "How to find the released successor of a legacy SAP object"
-domain: REPL
-type: guide
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-CC-LEVELS-001
-related_topics:
-  - SAP-REPL-CATALOGUE-001
-  - SAP-CC-DECISIONS-001
-  - SAP-CC-ATC-001
-  - SAP-CC-WRAPPER-001
-  - SAP-CLOUD-RELEASED-APIS-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Any SAP S/4HANA release for the repository lookup; in-system views need a release where they are delivered"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 4
-tags: [cloudification-repository, successor, released-api, classic-api, atc, clean-core, method]
-aliases: [find successor API, Cloudification Repository lookup, successor lookup method]
-sources: [SRC-REPL-001, SRC-CLOUD-004, SRC-CC-003, SRC-CC-001, SRC-CC-002, SRC-CC-006, SRC-CLOUD-003, SRC-CLOUD-017]
----
-
 # How to find the released successor of a legacy SAP object
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 4 hours including exercises |
-| Market relevance | High - every clean core assessment and ABAP Cloud migration needs successor lookups |
-| Future relevance | High - SAP adds successors with each release; the method stays the same |
-| Clean Core relevance | The successor decides whether an extension can reach Level A |
-| Products and releases | SAP S/4HANA Cloud Public Edition, SAP S/4HANA Cloud Private Edition, SAP S/4HANA on-premise, SAP BTP ABAP environment |
-
 ## 1. Executive summary
+
+**Applies to:** SAP S/4HANA Cloud Public Edition, SAP S/4HANA Cloud Private Edition, SAP S/4HANA on-premise, SAP BTP ABAP environment
+
+**Jump to:** [Mastery checklist](#15-mastery-checklist) · [Exercises with reference solutions](#13-exercises-with-reference-solutions)
 
 Every row of the [replacement catalogue](01-replacement-catalogue.md) that names a successor object was checked with the method in this guide. The method has five steps:
 
@@ -257,3 +220,16 @@ Run the script with Python's isolated mode (`python3 -I`), because the JSON file
 - File structure, counts and example entries: read from the downloaded files on 2026-12-15.
 - Commit dates of the files could not be retrieved (GitHub API access was not available in this research environment).
 - The in-system views and the web viewer are named from SAP sources; they were not opened in a system.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 4 hours including exercises |
+| Market relevance | High - every clean core assessment and ABAP Cloud migration needs successor lookups |
+| Future relevance | High - SAP adds successors with each release; the method stays the same |
+| Clean Core relevance | The successor decides whether an extension can reach Level A |
+| Products and releases | SAP S/4HANA Cloud Public Edition, SAP S/4HANA Cloud Private Edition, SAP S/4HANA on-premise, SAP BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](02-how-to-find-successors.meta.yaml)

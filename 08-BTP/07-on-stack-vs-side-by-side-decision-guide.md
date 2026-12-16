@@ -1,42 +1,3 @@
----
-id: SAP-BTP-EXTENSION-DECISION-001
-title: "Decision guide: on-stack vs side-by-side extensions on SAP BTP"
-domain: BTP
-type: guide
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-ARCH-EXTENSIONS-001
-  - SAP-BTP-RUNTIMES-001
-related_topics:
-  - SAP-BTP-RUNTIMES-001
-  - SAP-BTP-ACCOUNT-MODEL-001
-  - SAP-BTP-CONNECTIVITY-001
-  - SAP-BTP-COMMERCIAL-001
-  - SAP-CAP-RAP-DECISION-001
-  - SAP-ARCH-EXTENSIONS-001
-  - SAP-CC-DECISIONS-001
-  - SAP-CC-LEVELS-001
-  - SAP-CLOUD-ONPREM-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-  - BTP_KYMA
-minimum_release: "S/4HANA 2022 or higher for on-stack ABAP Cloud; BTP cloud services current"
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 3
-tags: [extension-architecture, on-stack, side-by-side, developer-extensibility, abap-cloud, btp, cap, rap, clean-core, decision-matrix, architecture-decision-record]
-aliases: [on-stack vs side-by-side, in-app vs side-by-side extension, where to build an S/4HANA extension]
-sources: [SRC-CC-001, SRC-CC-002, SRC-CLOUD-007, SRC-CLOUD-008, SRC-BTP-008, SRC-BTP-016, SRC-CAP-001, SRC-ARCH-010]
----
-
 # Decision guide: on-stack vs side-by-side extensions on SAP BTP
 
 > **Expert judgment:** This guide combines SAP's extensibility guidance
@@ -189,3 +150,5 @@ prefer the option your team can operate best.
   the linked documents), SRC-BTP-008, SRC-CAP-001.
 - Not verified: weights and thresholds are opinions; SAP product names for data
   platforms change often.
+
+[Machine-readable metadata (YAML)](07-on-stack-vs-side-by-side-decision-guide.meta.yaml)

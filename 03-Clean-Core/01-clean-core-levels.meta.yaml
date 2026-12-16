@@ -1,0 +1,41 @@
+id: SAP-CC-LEVELS-001
+title: Clean Core Levels A to D
+domain: CC
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites: []
+related_topics:
+  - SAP-CC-ATC-001
+  - SAP-CC-DECISIONS-001
+  - SAP-CC-WRAPPER-001
+  - SAP-CC-BROWNFIELD-001
+  - SAP-CC-CHEATSHEET-001
+  - SAP-ARCH-EXTENSIONS-001
+  - SAP-CLOUD-MODEL-001
+  - SAP-CLOUD-RELEASED-APIS-001
+  - SAP-CLOUD-ONPREM-001
+  - SAP-CDS-VIEW-ENTITIES-001
+  - SAP-CDS-VDM-001
+  - SAP-BTP-EXTENSION-DECISION-001
+  - SAP-INT-IDOC-RFC-001
+  - SAP-RETAIL-COOKBOOK-001
+  - SAP-ENH-CATALOGUE-001
+  - SAP-MIG-PATHS-001
+  - SAP-EA-NFR-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Level A on-stack: S/4HANA 2022 (ABAP Cloud). Level concept guidance: August 2025 extensibility guide."
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 8
+tags: [clean-core, extensibility, levels, abap-cloud, classic-api, released-api, governance, three-tier-model]
+aliases: [clean core level concept, Level A, Level B, Level C, Level D, clean core maturity model, 3-tier model successor]
+sources: [SRC-CC-001, SRC-CC-002, SRC-CC-003, SRC-CC-004, SRC-CC-005, SRC-CC-006, SRC-CC-009, SRC-CC-010, SRC-CC-011, SRC-CC-012, SRC-CC-013, SRC-CC-014, SRC-CC-018]

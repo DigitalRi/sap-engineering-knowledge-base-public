@@ -1,0 +1,29 @@
+id: SAP-DEVOPS-BRANCHING-001
+title: Branching strategies and release management that work with ABAP transports
+domain: DEVOPS
+type: module
+difficulty: advanced
+priority: P1
+prerequisites:
+  - SAP-DEVOPS-TRANSPORT-001
+  - SAP-DEVOPS-GIT-001
+related_topics:
+  - SAP-DEVOPS-TRANSPORT-001
+  - SAP-DEVOPS-GIT-001
+  - SAP-DEVOPS-CICD-001
+  - SAP-SWE-DOCS-001
+  - SAP-SWE-REFACTOR-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Concepts apply to all releases; gCTS branching S/4HANA 1909+; software component branches in the ABAP environment (current)"
+clean_core_status: not_applicable
+verification_status: expert_judgment
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 6
+tags: [branching, trunk-based, release-train, retrofit, dual-maintenance, feature-toggle, gcts, software-component, release-management]
+aliases: [ABAP branching strategy, release train, dual maintenance, retrofit]
+sources: [SRC-DEVOPS-001, SRC-DEVOPS-009, SRC-DEVOPS-011]

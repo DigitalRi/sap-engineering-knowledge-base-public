@@ -1,38 +1,6 @@
----
-id: SAP-PROJECT-SEASON-MASTER-DATA-MODEL-001
-title: Season master data model
-domain: PROJECT
-type: project
-difficulty: foundation
-priority: P1
-prerequisites:
-- SAP-CDS-VIEW-ENTITIES-001
-- SAP-CDS-ASSOCIATIONS-001
-- SAP-CDS-DCL-001
-- SAP-RETAIL-ARTICLE-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: illustrative
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- hands-on
-- foundation
-sources:
-- SRC-CDS-001
-- SRC-CDS-002
-- SRC-CDS-003
-- SRC-RETAIL-016
-estimated_hours: 7
----
-
 # Season master data model
+
+**Jump to:** [Acceptance criteria](#acceptance-criteria) · [Implementation steps and fixtures](#implementation-steps-and-fixtures)
 
 ## Goal and scope
 
@@ -84,3 +52,5 @@ No sample code supplied for this lab. **Illustrative; not executed or activated 
 - [ABAP Keyword Documentation - News for ABAP Release 8.1x (release mapping and CDS news for 8.16)](https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/ABENNEWS-81.html) (SRC-CDS-002)
 - [ABAP Keyword Documentation - CDS View Entity, cardinality](https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/ABENCDS_CARDINALITY_V2.html) (SRC-CDS-003)
 - [Creating a Generic Article (SAP Learning, Configuring Master Data in SAP S/4HANA Cloud Private Edition, Retail)](https://learning.sap.com/courses/configuring-master-data-in-sap-s-4hana-cloud-private-edition-retail/creating-a-generic-article-1-1) (SRC-RETAIL-016)
+
+[Machine-readable metadata (YAML)](02-season-master-data-model.meta.yaml)

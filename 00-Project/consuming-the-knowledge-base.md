@@ -1,22 +1,3 @@
----
-id: SAP-PROJ-CONSUMPTION-001
-title: Using this knowledge base from other SAP development repositories
-domain: PROJ
-type: guide
-difficulty: intermediate
-priority: n/a
-related_topics: [SAP-PROJ-CONTINUATION-001]
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-tags: [agents, submodule, mcp, rag, workspace, reuse]
-aliases: [cross-project access, reuse knowledge base]
-sources: [SRC-AI-001]
----
-
 # Using this knowledge base from other SAP development repositories
 
 The goal is that an AI agent working in *another* repository (for example an
@@ -83,3 +64,5 @@ this one serves your curated guidance.
 
 > **Illustrative:** the MCP server above is a design, not an implemented
 > component. Implementation is tracked in `PROJECT-STATUS.md`.
+
+[Machine-readable metadata (YAML)](consuming-the-knowledge-base.meta.yaml)

@@ -1,0 +1,41 @@
+id: SAP-CLOUD-MODEL-001
+title: The ABAP Cloud development model
+domain: CLOUD
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites:
+  - SAP-ABAP-SYNTAX-001
+related_topics:
+  - SAP-CLOUD-RELEASED-APIS-001
+  - SAP-CLOUD-ONPREM-001
+  - SAP-CLOUD-BTP-ABAP-001
+  - SAP-CLOUD-TOOLING-001
+  - SAP-ABAP-SYNTAX-001
+  - SAP-ABAP-SQL-001
+  - SAP-ABAP-UNIT-001
+  - SAP-CC-LEVELS-001
+  - SAP-CC-WRAPPER-001
+  - SAP-RAP-OVERVIEW-001
+  - SAP-RAP-MANAGED-001
+  - SAP-RAP-EML-001
+  - SAP-RAP-UNMANAGED-001
+  - SAP-RAP-PROJECTS-001
+  - SAP-INT-API-CONSUMPTION-001
+  - SAP-ENH-DUMPS-LOGS-001
+  - SAP-SEC-CODING-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "S/4HANA 2022 (on-premise and Private Edition); all releases of BTP ABAP environment; Public Edition 2208"
+clean_core_status: level_a
+verification_status: documentation_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 8
+tags: [abap-cloud, abap-for-cloud-development, language-version, released-api, rap, cds, clean-core, embedded-steampunk, steampunk]
+aliases: [ABAP Cloud, ABAP for Cloud Development, cloud-ready ABAP, Embedded Steampunk, Steampunk, developer extensibility]
+sources: [SRC-CLOUD-001, SRC-CLOUD-002, SRC-CLOUD-003, SRC-CLOUD-004, SRC-CLOUD-017, SRC-CC-001, SRC-CC-002, SRC-AI-001]

@@ -1,44 +1,10 @@
----
-id: SAP-CASE-CLOUD-CONNECTOR-WRONG-USER-INVESTIGATION-001
-title: Cloud Connector wrong user investigation
-domain: CASE
-type: case-study
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-BTP-CONNECTIVITY-001
-- SAP-INT-SECURITY-001
-- SAP-SEC-AUTH-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- case-study
-- cross-edition
-sources:
-- SRC-EDITION-005
-- SRC-EDITION-006
-- SRC-BTP-016
-- SRC-INT-003
-- SRC-SEC-010
----
-
 # Cloud Connector wrong user investigation
 
 ## Context
 
 > **Illustrative case, not a customer account:** A BTP application reaches a private S/4 service, yet two different employee accounts receive the same permission result. No coordinates, hostnames or business data represent a live project.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -79,3 +45,5 @@ Certificate rollover, tenant, location and endpoint mappings, audit identity, ne
 - [What is SAP BTP Connectivity? (SAP BTP Connectivity documentation)](https://github.com/SAP-docs/btp-connectivity/blob/main/docs/1-connectivity-documentation/what-is-sap-btp-connectivity-e54cc8f.md) (SRC-BTP-016)
 - [Call an External API and Parse the Response / Business Partner outbound call (SAP Developers tutorial abap-environment-business-partner-outbound-call)](https://developers.sap.com/tutorials/abap-environment-business-partner-outbound-call.html) (SRC-INT-003)
 - [ABAP Keyword Documentation - Insufficient Authorization Checks](https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap) (SRC-SEC-010)
+
+[Machine-readable metadata (YAML)](06-cloud-connector-wrong-user-investigation.meta.yaml)

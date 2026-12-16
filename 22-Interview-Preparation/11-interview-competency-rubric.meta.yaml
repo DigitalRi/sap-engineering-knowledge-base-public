@@ -1,0 +1,28 @@
+id: SAP-INTV-INTERVIEW-COMPETENCY-RUBRIC-001
+title: Interview competency rubric
+domain: INTV
+type: assessment
+difficulty: mixed
+priority: P1
+prerequisites:
+- SAP-SWE-REVIEW-001
+- SAP-EA-ROLE-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- interview
+- competency
+sources:
+- SRC-ABAP-006
+- SRC-ABAP-007
+- SRC-EA-001

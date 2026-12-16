@@ -1,0 +1,32 @@
+id: SAP-ENH-FINDING-001
+title: Finding Released BAdIs and Extension Points, and Investigating an Enhancement That Does Not Trigger
+domain: ENH
+type: guide
+difficulty: intermediate
+priority: P1
+prerequisites:
+  - SAP-ENH-CATALOGUE-001
+related_topics:
+  - SAP-ENH-CATALOGUE-001
+  - SAP-ENH-DEBUGGER-001
+  - SAP-ENH-TRACES-001
+  - SAP-ENH-RCA-001
+  - SAP-CC-DECISIONS-001
+  - SAP-CLOUD-RELEASED-APIS-001
+  - SAP-CLOUD-TOOLING-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Released Objects tree and ABAP Cross Trace: ADT with S/4HANA 2020 or later (verify per feature). Classic techniques: any release."
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 5
+tags: [enhancements, badi, released-objects, cross-trace, custom-logic, business-accelerator-hub, troubleshooting, enhancement-not-triggered]
+aliases: [find BAdI, which BAdI is called, BAdI not triggered, exit not called, enhancement does not work]
+sources: [SRC-ENH-001, SRC-ENH-002, SRC-ENH-003, SRC-ENH-004, SRC-ENH-005, SRC-ENH-006, SRC-ENH-007, SRC-ENH-008, SRC-ENH-011, SRC-CC-003]

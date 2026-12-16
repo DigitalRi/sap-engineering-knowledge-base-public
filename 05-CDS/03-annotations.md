@@ -1,49 +1,4 @@
----
-id: SAP-CDS-ANNOTATIONS-001
-title: CDS annotations and metadata extensions
-domain: CDS
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-CDS-VIEW-ENTITIES-001
-related_topics:
-  - SAP-CDS-VIEW-ENTITIES-001
-  - SAP-CDS-ASSOCIATIONS-001
-  - SAP-CDS-DCL-001
-  - SAP-CDS-ANALYTICS-001
-  - SAP-CDS-CDC-001
-  - SAP-CDS-VDM-001
-  - SAP-CAP-CDS-VS-ABAP-CDS-001
-  - SAP-CAP-UI5-FIORI-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Metadata extensions since ABAP 7.51; view entity annotation set as documented for 8.16"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 8
-tags: [cds, annotations, metadata-extension, ui-annotations, objectmodel, semantics, search, analytics, consumption, fiori-elements]
-aliases: [CDS annotation, metadata extension, MDE, annotate entity, UI annotations, ObjectModel annotations]
-sources: [SRC-CDS-001, SRC-CDS-002, SRC-CDS-007, SRC-CDS-008, SRC-CDS-012, SRC-CDS-013]
----
-
 # CDS annotations and metadata extensions
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
-| Market relevance | High - Fiori elements, RAP, analytics and extraction are all driven by annotations |
-| Future relevance | High - SAP keeps adding framework annotations; expect new ones each release |
-| Clean Core relevance | Context dependent - annotations on custom views are Level A; metadata extensions of SAP views depend on release state |
-| Products and releases | All CDS releases; metadata extensions from 7.51 |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
 
 ## 1. Executive summary
 
@@ -51,6 +6,10 @@ A CDS annotation adds metadata to an entity, element, parameter or association. 
 how the ABAP runtime builds or checks the object (ABAP annotations such as `@AbapCatalog` or
 `@AccessControl`). Most are framework-specific: they mean nothing to the database but tell a consumer such
 as Fiori elements, the analytic engine, enterprise search or the extraction framework what to do.
+
+**Applies to:** All CDS releases; metadata extensions from 7.51
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 At your level, three things matter more than memorizing names:
 
@@ -608,3 +567,17 @@ It is an ABAP annotation evaluated by the runtime and must be in the DDL source.
 - Not verified: allowed values of `@ObjectModel.supportedCapabilities` and `@ObjectModel.modelingPattern`;
   runtime effect of `@VDM` annotations on customer views; whether the postfix `@<` annotation form is
   accepted in every position in view entities. No code was executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
+| Market relevance | High - Fiori elements, RAP, analytics and extraction are all driven by annotations |
+| Future relevance | High - SAP keeps adding framework annotations; expect new ones each release |
+| Clean Core relevance | Context dependent - annotations on custom views are Level A; metadata extensions of SAP views depend on release state |
+| Products and releases | All CDS releases; metadata extensions from 7.51 |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](03-annotations.meta.yaml)

@@ -1,0 +1,32 @@
+id: SAP-RETAIL-FUTURE-001
+title: "Where the SAP retail, fashion and supply chain planning stack is heading (labelled forecast)"
+domain: RETAIL
+type: report
+difficulty: advanced
+priority: P2
+prerequisites:
+  - SAP-RETAIL-LANDSCAPE-001
+related_topics:
+  - SAP-RETAIL-LANDSCAPE-001
+  - SAP-IBP-INTEGRATION-001
+  - SAP-RETAIL-COOKBOOK-001
+  - SAP-RETAIL-INTEGRATION-001
+  - SAP-IBP-MODEL-001
+  - SAP-RADAR-OVERVIEW-001
+  - SAP-ARCH-RELEASES-001
+  - SAP-AI-ASSISTANTS-001
+  - SAP-RETAIL-ARTICLE-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+minimum_release: "Snapshot as of 2026-12-15"
+clean_core_status: not_applicable
+verification_status: expert_judgment
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 2
+tags: [forecast, roadmap, retail, fashion, ibp, public-cloud, private-cloud, rti, ci-ds, sdi, car, ai, clean-core, career]
+aliases: [retail roadmap, IBP roadmap, future of SAP retail]
+sources: [SRC-RETAIL-008, SRC-RETAIL-009, SRC-RETAIL-015, SRC-RETAIL-017, SRC-RETAIL-020, SRC-RETAIL-022, SRC-RETAIL-023, SRC-RETAIL-024, SRC-RETAIL-025, SRC-RETAIL-026, SRC-RETAIL-027, SRC-RETAIL-003]

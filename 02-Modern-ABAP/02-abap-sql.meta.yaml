@@ -1,0 +1,32 @@
+id: SAP-ABAP-SQL-001
+title: Modern ABAP SQL - expressions, joins, CTEs, window functions and performance
+domain: ABAP
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites:
+  - SAP-ABAP-SYNTAX-001
+related_topics:
+  - SAP-ABAP-SYNTAX-001
+  - SAP-ABAP-UNIT-001
+  - SAP-ABAP-CLEAN-001
+  - SAP-CLOUD-MODEL-001
+  - SAP-CLOUD-RELEASED-APIS-001
+  - SAP-SEC-CODING-001
+  - SAP-MIG-REMEDIATION-001
+  - SAP-REPL-CATALOGUE-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "7.40 SP08 for comma lists and @ host variables; 7.50+ for host expressions; 7.51+ CTE; 7.54+ window expressions"
+clean_core_status: context_dependent
+verification_status: documentation_verified
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: moderate
+estimated_hours: 12
+tags: [abap-sql, open-sql, cte, window-functions, joins, aggregates, case, host-expressions, cds, strict-mode, performance, hana]
+aliases: [Open SQL, new Open SQL, ABAP SQL 7.5x]
+sources: [SRC-ABAP-002, SRC-ABAP-009, SRC-ABAP-010, SRC-ABAP-011, SRC-CLOUD-003, SRC-CLOUD-004]

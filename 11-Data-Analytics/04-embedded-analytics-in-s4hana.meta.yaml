@@ -1,0 +1,33 @@
+id: SAP-DATA-EMBEDDED-001
+title: "Embedded analytics in SAP S/4HANA: VDM, analytical queries, key user tools, Fiori analytical apps and SAC live connections"
+domain: DATA
+type: module
+difficulty: intermediate
+priority: P1
+prerequisites:
+  - SAP-CDS-ANALYTICS-001
+  - SAP-CDS-VDM-001
+related_topics:
+  - SAP-CDS-ANALYTICS-001
+  - SAP-CDS-VDM-001
+  - SAP-CDS-DCL-001
+  - SAP-HANA-CDS-PERF-001
+  - SAP-DATA-SAC-001
+  - SAP-DATA-DATASPHERE-001
+  - SAP-DATA-BW-001
+  - SAP-DATA-REPLICATION-001
+  - SAP-DATA-BDC-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+minimum_release: "S/4HANA all releases; analytical projection views from 2022 (see SAP-CDS-ANALYTICS-001)"
+clean_core_status: level_a
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 6
+tags: [embedded-analytics, vdm, analytical-query, cds, custom-analytical-queries, custom-cds-views, query-browser, view-browser, kpi, analytical-list-page, multidimensional-reports, sac-live-connection, ina]
+aliases: [S/4HANA embedded analytics, Custom Analytical Queries, Query Browser, View Browser, Manage KPIs and Reports, analytical list page, Data Analyzer]
+sources: [SRC-DATA-008, SRC-DATA-009, SRC-CDS-015]

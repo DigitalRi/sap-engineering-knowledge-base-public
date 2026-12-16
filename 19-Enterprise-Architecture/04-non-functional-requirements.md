@@ -1,50 +1,4 @@
----
-id: SAP-EA-NFR-001
-title: "Non-functional requirements for SAP extensions: performance, scalability, availability, reliability, security, upgrade stability, operability and cost"
-domain: EA
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-EA-ROLE-001
-  - SAP-ARCH-EXTENSIONS-001
-related_topics:
-  - SAP-EA-ROLE-001
-  - SAP-EA-ADR-001
-  - SAP-EA-FRAMEWORKS-001
-  - SAP-EA-STAKEHOLDERS-001
-  - SAP-PATTERN-CATALOGUE-001
-  - SAP-PATTERN-EXTENSION-001
-  - SAP-PATTERN-INTEGRATION-001
-  - SAP-PATTERN-DATA-001
-  - SAP-HANA-PUSHDOWN-001
-  - SAP-HANA-SQL-ANALYSIS-001
-  - SAP-CC-LEVELS-001
-  - SAP-INT-PATTERNS-001
-deployment_models: [S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT, BTP_CLOUD_FOUNDRY, BTP_KYMA]
-minimum_release: not applicable
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: moderate
-estimated_hours: 6
-tags: [nfr, non-functional-requirements, performance, scalability, availability, reliability, disaster-recovery, security, upgrade-stability, cost-optimization, operability]
-aliases: [NFR, quality attributes, quality requirements, -ilities]
-sources: [SRC-CC-001, SRC-CC-002, SRC-CC-006, SRC-PATTERN-001, SRC-PATTERN-002, SRC-PATTERN-014, SRC-HANA-001, SRC-HANA-006, SRC-EA-001]
----
-
 # Non-functional requirements for SAP extensions
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 6 hours |
-| Market relevance | High - NFRs, scalability and availability appear in solution architect expectations (judgment) |
-| Future relevance | High - cloud subscriptions make cost and upgrade stability explicit requirements |
-| Clean Core relevance | High - upgrade stability is an NFR that the Clean Core levels measure (SRC-CC-001) |
-| Products and releases | S/4HANA (all editions), SAP Business AI Platform (formerly SAP BTP) runtimes |
-| Deployment models | All S/4HANA and platform runtimes |
 
 > **Technical restriction:** No figure in this module is an SAP benchmark or SLA. Example
 > targets are labelled as examples. Availability and recovery commitments for SAP cloud
@@ -58,6 +12,10 @@ upgrades, how expensive to run. Most production problems in SAP extensions are N
 a batch that no longer fits its window, an interface that duplicates documents after a retry,
 an enhancement that breaks in an upgrade, a side-by-side app whose subscription costs
 exceed its value.
+
+**Applies to:** S/4HANA (all editions), SAP Business AI Platform (formerly SAP BTP) runtimes
+
+**Jump to:** [Diagrams](#11-diagrams) · [Best practices](#12-best-practices) · [Official documentation and references](#26-official-documentation-and-references)
 
 An NFR is useful only if it is **measurable, owned and tested**. This module gives a
 catalogue of NFR categories for SAP extensions, metrics and example targets for each, the SAP
@@ -435,3 +393,17 @@ scaling, non-ABAP skills, multi-system scope, isolation of load from the core.
 - Confidence: Medium. SAP facts are sourced; the catalogue, example targets and trade-offs are
   expert judgment.
 - Not verified: SLA values of individual SAP cloud services (deliberately not stated).
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 6 hours |
+| Market relevance | High - NFRs, scalability and availability appear in solution architect expectations (judgment) |
+| Future relevance | High - cloud subscriptions make cost and upgrade stability explicit requirements |
+| Clean Core relevance | High - upgrade stability is an NFR that the Clean Core levels measure (SRC-CC-001) |
+| Products and releases | S/4HANA (all editions), SAP Business AI Platform (formerly SAP BTP) runtimes |
+| Deployment models | All S/4HANA and platform runtimes |
+
+[Machine-readable metadata (YAML)](04-non-functional-requirements.meta.yaml)

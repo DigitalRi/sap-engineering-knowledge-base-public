@@ -1,25 +1,3 @@
----
-id: SAP-TRBL-BTP-OPERATIONS-001
-title: "BTP runtime, identity and connectivity troubleshooting"
-domain: TRBL
-type: guide
-difficulty: intermediate
-priority: P1
-prerequisites: ["SAP-BTP-RUNTIMES-001","SAP-BTP-CONNECTIVITY-001"]
-related_topics: []
-deployment_models: ["BTP_CLOUD_FOUNDRY","BTP_ABAP_ENVIRONMENT"]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-16
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 1
-tags: ["btp","cloud-foundry","mta","destination","cloud-connector","xsuaa"]
-aliases: ["CF deployment failure","BTP destination unreachable","BTP application 403"]
-sources: ["SRC-TRBL-016","SRC-TRBL-017","SRC-TRBL-018","SRC-TRBL-019","SRC-TRBL-025","SRC-TRBL-028","SRC-BTP-014","SRC-BTP-018","SRC-BTP-020","SRC-CAP-010"]
----
-
 # BTP runtime, identity and connectivity troubleshooting
 
 Record the BTP runtime, subaccount, org/space where applicable, and tenant context. The Cloud Foundry CLI advice here applies to Cloud Foundry, not Kyma or ABAP Environment. Use the equivalent authorized runtime monitor in those environments; do not assume their route, identity or binding models are interchangeable.
@@ -64,3 +42,5 @@ See [connectivity and destinations](../08-BTP/03-btp-connectivity-destinations-c
 - SRC-BTP-018: [Principal Propagation and Cloud to On-Premise (SAP BTP Connectivity documentation)](https://github.com/SAP-docs/btp-connectivity/blob/main/docs/1-connectivity-documentation/principal-propagation-e2cbb48.md)
 - SRC-BTP-020: [HTTP Destinations: proxy types and authentication types (SAP BTP Connectivity documentation)](https://github.com/SAP-docs/btp-connectivity/blob/main/docs/1-connectivity-documentation/http-destinations-42a0e6b.md)
 - SRC-CAP-010: [CAP documentation (capire): Deploy to Cloud Foundry](https://cap.cloud.sap/docs/guides/deploy/to-cf)
+
+[Machine-readable metadata (YAML)](05-btp-runtime-identity-and-connectivity.meta.yaml)

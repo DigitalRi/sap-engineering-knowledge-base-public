@@ -1,34 +1,3 @@
----
-id: SAP-INTV-INTERVIEW-COMPETENCY-RUBRIC-001
-title: Interview competency rubric
-domain: INTV
-type: assessment
-difficulty: mixed
-priority: P1
-prerequisites:
-- SAP-SWE-REVIEW-001
-- SAP-EA-ROLE-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- interview
-- competency
-sources:
-- SRC-ABAP-006
-- SRC-ABAP-007
-- SRC-EA-001
----
-
 # Interview competency rubric
 
 ## Evidence rubric
@@ -59,3 +28,5 @@ Use one question per level per topic. Start with a short answer, ask for counter
 - [Clean ABAP style guide (SAP/styleguides)](https://github.com/SAP/styleguides/blob/main/clean-abap/CleanABAP.md) (SRC-ABAP-006)
 - [ABAP cleaner (SAP/abap-cleaner) README](https://github.com/SAP/abap-cleaner) (SRC-ABAP-007)
 - [Investigating the SAP Enterprise Architecture Methodology (SAP Learning, SAP Enterprise Architecture Framework foundation)](https://learning.sap.com/courses/sap-enterprise-architecture-framework-foundation-introduction/investigating-the-sap-enterprise-architecture-methodology) (SRC-EA-001)
+
+[Machine-readable metadata (YAML)](11-interview-competency-rubric.meta.yaml)

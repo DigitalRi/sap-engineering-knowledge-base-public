@@ -1,0 +1,26 @@
+id: SAP-EA-STAKEHOLDERS-001
+title: "Presenting architecture to stakeholders: stakeholder maps, views per audience, communicating technical risk, build vs buy and leading technical teams"
+domain: EA
+type: guide
+difficulty: intermediate
+priority: P1
+prerequisites:
+  - SAP-EA-ROLE-001
+related_topics:
+  - SAP-EA-ROLE-001
+  - SAP-EA-ADR-001
+  - SAP-EA-NFR-001
+  - SAP-EA-FRAMEWORKS-001
+  - SAP-PATTERN-CATALOGUE-001
+  - SAP-CAREER-PATHS-001
+deployment_models: [NOT_APPLICABLE]
+minimum_release: not applicable
+clean_core_status: not_applicable
+verification_status: expert_judgment
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: stable
+estimated_hours: 4
+tags: [stakeholder-management, presentation, communication, technical-risk, build-vs-buy, requirements-gathering, technical-leadership, mentoring]
+aliases: [architecture presentation, communicating risk, stakeholder map, build versus buy]
+sources: [SRC-EA-001, SRC-EA-012, SRC-CC-007, SRC-EA-008]

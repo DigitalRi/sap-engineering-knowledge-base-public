@@ -1,0 +1,16 @@
+id: SAP-CHEAT-TOOLS-001
+title: SAP engineering transactions and tools quick reference
+domain: CHEAT
+type: reference
+difficulty: intermediate
+priority: P0
+prerequisites: [SAP-ENH-TRACES-001, SAP-ENH-DUMPS-LOGS-001]
+deployment_models: [ECC, S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT, BTP_CLOUD_FOUNDRY]
+minimum_release: requires_verification
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-16
+review_frequency: quarterly
+volatility: moderate
+tags: [cheat-sheet, transactions, adt, troubleshooting]
+sources: [SRC-ENH-013, SRC-ENH-014, SRC-ENH-015, SRC-HANA-002, SRC-CHEAT-009, SRC-CHEAT-010, SRC-CHEAT-011, SRC-CHEAT-012, SRC-CHEAT-013, SRC-CHEAT-014]

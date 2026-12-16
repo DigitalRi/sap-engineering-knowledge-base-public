@@ -1,0 +1,18 @@
+id: SAP-CODE-ABAP-KATAS-001
+title: Self-contained ABAP examples for a sandbox
+domain: CODE
+type: guide
+difficulty: foundation
+priority: P1
+prerequisites: [SAP-ABAP-SYNTAX-001, SAP-ABAP-UNIT-001]
+deployment_models: [BTP_ABAP_ENVIRONMENT]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: requires_verification
+last_verified: '2026-12-16'
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 2
+tags: [abap, abap-cloud, abap-unit, class-run, internal-tables, examples]
+aliases: [ABAP katas, sandbox examples]
+sources: [SRC-CODE-003-CLASSRUN-001, SRC-CODE-003-TABLES-002, SRC-CODE-003-ITERATION-003, SRC-ABAP-001, SRC-ABAP-003]

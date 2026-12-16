@@ -1,0 +1,32 @@
+id: SAP-DM-RAP-VS-CLASSIC-ABAP-APPLICATION-001
+title: RAP vs classic ABAP application
+domain: DM
+type: matrix
+difficulty: advanced
+priority: P1
+prerequisites:
+- SAP-RAP-OVERVIEW-001
+- SAP-CLOUD-MODEL-001
+- SAP-CC-BROWNFIELD-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- decision-matrix
+- rap-classic
+sources:
+- SRC-PHASE-001
+- SRC-RAP-001
+- SRC-RAP-009
+- SRC-CLOUD-001
+- SRC-CLOUD-002
+- SRC-CC-002

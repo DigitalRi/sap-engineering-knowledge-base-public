@@ -1,0 +1,34 @@
+id: SAP-SCM-PROCESSES-001
+title: "Retail purchasing, inventory and supply chain processes for developers: PR, PO, STO, stock, MRP, aATP and clean extension points"
+domain: SCM
+type: module
+difficulty: advanced
+priority: P1
+prerequisites:
+  - SAP-RETAIL-ARTICLE-001
+  - SAP-CC-LEVELS-001
+related_topics:
+  - SAP-RETAIL-ARTICLE-001
+  - SAP-RETAIL-LANDSCAPE-001
+  - SAP-IBP-INTEGRATION-001
+  - SAP-RETAIL-INTEGRATION-001
+  - SAP-RETAIL-COOKBOOK-001
+  - SAP-CC-DECISIONS-001
+  - SAP-RAP-EVENTS-001
+  - SAP-RAP-PROJECTS-001
+  - SAP-CDS-VDM-001
+  - SAP-IBP-MODEL-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+minimum_release: "S/4HANA 2022 or higher for the released objects named; states taken from the Cloudification Repository PCE list on 2026-12-15"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 12
+tags: [purchasing, purchase-requisition, purchase-order, stock-transport-order, inventory-management, matdoc, mrp, replenishment, atp, aatp, product-allocation, backorder-processing, supply-protection, supply-assignment, business-partner, badi, released-api, retail, fashion]
+aliases: [PR, PO, STO, aATP, BOP, PAL, ARun, MATDOC, MM_PUR_S4_PO_MODIFY_ITEM]
+sources: [SRC-RETAIL-024, SRC-RETAIL-021, SRC-RETAIL-019, SRC-RETAIL-022, SRC-RETAIL-017]

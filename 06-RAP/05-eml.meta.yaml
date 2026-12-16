@@ -1,0 +1,34 @@
+id: SAP-RAP-EML-001
+title: ABAP Entity Manipulation Language (EML)
+domain: RAP
+type: module
+difficulty: advanced
+priority: P0
+prerequisites:
+  - SAP-RAP-MANAGED-001
+related_topics:
+  - SAP-RAP-ODATA-001
+  - SAP-RAP-OVERVIEW-001
+  - SAP-RAP-MANAGED-001
+  - SAP-RAP-BEHAVIOR-001
+  - SAP-RAP-DRAFT-001
+  - SAP-RAP-UNMANAGED-001
+  - SAP-RAP-EVENTS-001
+  - SAP-RAP-TESTING-001
+  - SAP-RAP-PROJECTS-001
+  - SAP-CLOUD-MODEL-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Core EML with ABAP Platform 7.54+; PRIVILEGED, GET PERMISSIONS and newer forms: requires_verification per release"
+clean_core_status: level_a
+verification_status: documentation_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 10
+tags: [rap, eml, read-entities, modify-entities, commit-entities, rollback-entities, local-mode, privileged, derived-types, deep-create, convert-key, released-bo-interface]
+aliases: [Entity Manipulation Language, ABAP EML, READ ENTITIES, MODIFY ENTITIES, COMMIT ENTITIES]
+sources: [SRC-RAP-015, SRC-RAP-012, SRC-RAP-010, SRC-RAP-009, SRC-RAP-024, SRC-RAP-013, SRC-RAP-018]

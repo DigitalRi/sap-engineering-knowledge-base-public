@@ -1,51 +1,10 @@
----
-id: SAP-RETAIL-INTEGRATION-001
-title: "Retail-specific integration: POS inbound and outbound, SAP Customer Activity Repository, allocation, store apps and delivery schedules"
-domain: RETAIL
-type: module
-difficulty: advanced
-priority: P2
-prerequisites:
-  - SAP-RETAIL-ARTICLE-001
-  - SAP-SCM-PROCESSES-001
-related_topics:
-  - SAP-RETAIL-ARTICLE-001
-  - SAP-SCM-PROCESSES-001
-  - SAP-IBP-INTEGRATION-001
-  - SAP-RETAIL-COOKBOOK-001
-  - SAP-RETAIL-FUTURE-001
-  - SAP-RETAIL-LANDSCAPE-001
-  - SAP-CDS-CDC-001
-  - SAP-RAP-EVENTS-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-minimum_release: "Released object states from the Cloudification Repository PCE list on 2026-12-15; CAR release not determined"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 8
-tags: [retail, pos, point-of-sale, pos-outbound, pos-inbound, car, customer-activity-repository, pos-data-management, allocation, allocation-table, store-apps, in-store-picking, order-delivery-schedules, badi, released-api, omnichannel]
-aliases: [POS DM, CAR, POS outbound, assortment list, allocation table, RFM_ALLOCATION_STRATEGY, RFM_POS_OUT_FLD_MAP_MOD]
-sources: [SRC-RETAIL-022, SRC-RETAIL-024, SRC-RETAIL-025, SRC-RETAIL-017, SRC-RETAIL-023]
----
-
 # Retail-specific integration: POS, CAR, allocation and store processes
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 8 hours (at 10 h/week: about one week) |
-| Market relevance | High in grocery and multi-channel retail; POS and store integration is often the largest interface volume (expert judgment) |
-| Future relevance | Medium-High - POS integration stays; the analytics and planning layer around it (CAR, IBP, cloud services) is changing |
-| Clean Core relevance | High - several retail outbound, allocation and store app BAdIs are released |
-| Products and releases | S/4HANA Retail, public edition retail, SAP Customer Activity Repository (CAR) |
-| Deployment models | On-premise, private cloud, public cloud (scope varies) |
-
 ## 1. Executive summary
+
+**Applies to:** S/4HANA Retail, public edition retail, SAP Customer Activity Repository (CAR)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 Retail adds integration flows that a discrete-manufacturing S/4HANA does not have:
 
@@ -382,3 +341,17 @@ SAP-RETAIL-FUTURE-001.
 - Confidence: High for released object names; Low-Medium for CAR internals and POS message types
 - Verified against: SRC-RETAIL-017, SRC-RETAIL-022, SRC-RETAIL-023, SRC-RETAIL-024, SRC-RETAIL-025
 - Not verified: CAR roadmap and current release, POS IDoc and SOAP message names, allocation BAdI method signature, public edition POS scope. No code was executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 8 hours (at 10 h/week: about one week) |
+| Market relevance | High in grocery and multi-channel retail; POS and store integration is often the largest interface volume (expert judgment) |
+| Future relevance | Medium-High - POS integration stays; the analytics and planning layer around it (CAR, IBP, cloud services) is changing |
+| Clean Core relevance | High - several retail outbound, allocation and store app BAdIs are released |
+| Products and releases | S/4HANA Retail, public edition retail, SAP Customer Activity Repository (CAR) |
+| Deployment models | On-premise, private cloud, public cloud (scope varies) |
+
+[Machine-readable metadata (YAML)](06-retail-integration-pos-car-allocation.meta.yaml)

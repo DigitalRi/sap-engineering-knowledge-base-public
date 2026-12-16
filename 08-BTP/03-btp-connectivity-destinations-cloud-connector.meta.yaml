@@ -1,0 +1,37 @@
+id: SAP-BTP-CONNECTIVITY-001
+title: "BTP connectivity: destinations, Cloud Connector and principal propagation"
+domain: BTP
+type: module
+difficulty: advanced
+priority: P0
+prerequisites:
+  - SAP-BTP-ACCOUNT-MODEL-001
+  - SAP-BTP-RUNTIMES-001
+related_topics:
+  - SAP-BTP-ACCOUNT-MODEL-001
+  - SAP-BTP-RUNTIMES-001
+  - SAP-BTP-IDENTITY-SECURITY-001
+  - SAP-BTP-SERVICES-001
+  - SAP-CAP-REMOTE-S4-001
+  - SAP-BTP-EXTENSION-DECISION-001
+  - SAP-CLOUD-BTP-ABAP-001
+  - SAP-ARCH-LANDSCAPE-001
+  - SAP-INT-SUITE-001
+  - SAP-INT-SECURITY-001
+  - SAP-PATTERN-INTEGRATION-001
+deployment_models:
+  - BTP_ABAP_ENVIRONMENT
+  - BTP_CLOUD_FOUNDRY
+  - BTP_KYMA
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+minimum_release: "Cloud services (continuous delivery); Cloud Connector current 2.x line - check the release notes"
+clean_core_status: level_a
+verification_status: documentation_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 8
+tags: [btp, connectivity, destination-service, connectivity-service, cloud-connector, principal-propagation, x509, oauth2samlbearerassertion, oauth2clientcredentials, oauth2jwtbearer, on-premise, location-id, connectivity-proxy, transparent-proxy, rfc, sap-cloud-sdk, communication-arrangement]
+aliases: [BTP destinations, SAP Cloud Connector, SCC, principal propagation, on-premise connectivity, Destination service, Connectivity service]
+sources: [SRC-BTP-016, SRC-BTP-017, SRC-BTP-018, SRC-BTP-019, SRC-BTP-020, SRC-BTP-015, SRC-CAP-006, SRC-CAP-008, SRC-CAP-010, SRC-CLOUD-006]

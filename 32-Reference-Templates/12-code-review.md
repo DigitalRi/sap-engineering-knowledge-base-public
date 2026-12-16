@@ -1,22 +1,3 @@
----
-id: SAP-TMPL-CODE-REVIEW-001
-title: "Code review template"
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-prerequisites: [SAP-SWE-REVIEW-001]
-deployment_models: [NOT_APPLICABLE]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, code-review]
-sources: [SRC-ABAP-006, SRC-CC-002, SRC-EDITION-001]
----
-
 # Code review template
 
 Record a review against one revision, not an evolving branch. Copy the form;
@@ -58,3 +39,5 @@ See [code review and static analysis](../14-Software-Engineering/03-code-review-
 [Clean ABAP](https://github.com/SAP/styleguides/blob/main/clean-abap/CleanABAP.md) (SRC-ABAP-006),
 [SAP ATC governance recommendations](https://community.sap.com/t5/technology-blog-posts-by-sap/abap-test-cockpit-atc-recommendations-for-governance-of-clean-core-abap/ba-p/14186130) (SRC-CC-002),
 and [SAP Help: finding released APIs](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/finding-released-apis-and-deprecated-objects) (SRC-EDITION-001).
+
+[Machine-readable metadata (YAML)](12-code-review.meta.yaml)

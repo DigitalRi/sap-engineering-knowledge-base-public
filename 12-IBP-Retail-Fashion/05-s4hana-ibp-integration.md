@@ -1,56 +1,10 @@
----
-id: SAP-IBP-INTEGRATION-001
-title: "S/4HANA and SAP IBP integration in depth: CI-DS, SAP Cloud Integration with the supply chain add-on, Real-Time Integration, OData, extension points and retail specifics"
-domain: IBP
-type: module
-difficulty: expert
-priority: P0
-prerequisites:
-  - SAP-IBP-MODEL-001
-  - SAP-RETAIL-ARTICLE-001
-  - SAP-CDS-CDC-001
-related_topics:
-  - SAP-IBP-MODEL-001
-  - SAP-RETAIL-ARTICLE-001
-  - SAP-SCM-PROCESSES-001
-  - SAP-RETAIL-INTEGRATION-001
-  - SAP-RETAIL-COOKBOOK-001
-  - SAP-RETAIL-FUTURE-001
-  - SAP-CDS-CDC-001
-  - SAP-CC-DECISIONS-001
-  - SAP-CC-WRAPPER-001
-  - SAP-RAP-PROJECTS-001
-  - SAP-ARCH-LANDSCAPE-001
-  - SAP-RETAIL-LANDSCAPE-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-minimum_release: "SAP IBP help version 2611; S/4HANA supply chain integration add-on for SAP IBP 2.0 (SP level as documented in SAP Help); harmonized planning area scenarios from IBP 2508"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 20
-tags: [ibp, s4hana, integration, ci-ds, cloud-integration, integration-suite, rti, real-time-integration, cif, bgrfc, sdi, odata, planning-data-api, key-figure-delta, supply-chain-integration-add-on, extractors, badi, harmonized-planning-area, order-based-planning, time-series, retail, fashion, clean-core]
-aliases: [S4-IBP integration, IBP add-on, /IBP/ namespace, CI-DS, SCI, RTI, IBP OData, SAP_COM_0720, SAPIBP2, SAP7F]
-sources: [SRC-RETAIL-001, SRC-RETAIL-002, SRC-RETAIL-003, SRC-RETAIL-004, SRC-RETAIL-005, SRC-RETAIL-006, SRC-RETAIL-007, SRC-RETAIL-008, SRC-RETAIL-009, SRC-RETAIL-010, SRC-RETAIL-011, SRC-RETAIL-014, SRC-RETAIL-015, SRC-RETAIL-024, SRC-CDS-016]
----
-
 # S/4HANA and SAP IBP integration in depth
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Expert |
-| Estimated effort | 20 hours (at 10 h/week: about two weeks) |
-| Market relevance | Very high for supply chain developers; IBP integration is a standard part of every IBP project and the main area where an S/4HANA developer adds value |
-| Future relevance | High but volatile - SAP is consolidating on SAP Cloud Integration and RTI, CI-DS is moving platforms, SDI for order-based planning is ending (SRC-RETAIL-008, SRC-RETAIL-015) |
-| Clean Core relevance | High - the add-on runs inside S/4HANA; custom extractors, BAdIs and CDS feeds must be placed on the clean core scale |
-| Products and releases | SAP IBP (quarterly cloud releases), S/4HANA and ECC supply chain integration add-on for SAP IBP, SAP Integration Suite (Cloud Integration), CI-DS, SAP Connectivity service and Cloud Connector |
-| Deployment models | S/4HANA on-premise and private cloud (full add-on scenarios); public edition (API-based scenarios, verify per release) |
-
 ## 1. Executive summary
+
+**Applies to:** SAP IBP (quarterly cloud releases), S/4HANA and ECC supply chain integration add-on for SAP IBP, SAP Integration Suite (Cloud Integration), CI-DS, SAP Connectivity service and Cloud Connector
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 There is no single "S/4HANA to IBP interface". SAP Help (version 2611) distinguishes two use cases
 (SRC-RETAIL-001):
@@ -697,3 +651,17 @@ SAP-RETAIL-COOKBOOK-001, SAP-CDS-CDC-001 (CDS extraction, section 4.7), SAP-CC-D
 - Confidence: High for the options and RTI facts from SAP Help; Medium for add-on object names (taken from SAP Help, not checked in a system); Low for the SDI end date (consultant source)
 - Verified against: SRC-RETAIL-001 to SRC-RETAIL-010, SRC-RETAIL-014, SRC-RETAIL-015, SRC-CDS-016
 - Not verified: SAP Notes 3655387 and 3106619 (named, not read); exact spelling of the reconciliation transaction; BAdI interface names; movement type for POS sales; retail supply source table; public edition coverage of the add-on scenarios. No code was executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Expert |
+| Estimated effort | 20 hours (at 10 h/week: about two weeks) |
+| Market relevance | Very high for supply chain developers; IBP integration is a standard part of every IBP project and the main area where an S/4HANA developer adds value |
+| Future relevance | High but volatile - SAP is consolidating on SAP Cloud Integration and RTI, CI-DS is moving platforms, SDI for order-based planning is ending (SRC-RETAIL-008, SRC-RETAIL-015) |
+| Clean Core relevance | High - the add-on runs inside S/4HANA; custom extractors, BAdIs and CDS feeds must be placed on the clean core scale |
+| Products and releases | SAP IBP (quarterly cloud releases), S/4HANA and ECC supply chain integration add-on for SAP IBP, SAP Integration Suite (Cloud Integration), CI-DS, SAP Connectivity service and Cloud Connector |
+| Deployment models | S/4HANA on-premise and private cloud (full add-on scenarios); public edition (API-based scenarios, verify per release) |
+
+[Machine-readable metadata (YAML)](05-s4hana-ibp-integration.meta.yaml)

@@ -1,22 +1,3 @@
----
-id: SAP-TMPL-UPGRADE-IMPACT-ASSESSMENT-001
-title: "Upgrade impact assessment template"
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-prerequisites: [SAP-MIG-CUSTOM-CODE-001]
-deployment_models: [NOT_APPLICABLE]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, upgrade]
-sources: [SRC-MIG-002]
----
-
 # Upgrade impact assessment template
 
 Compare a known source with a defined target. Record missing version or
@@ -53,3 +34,5 @@ rehearsal and fallback are reviewed. Do not mark an unexecuted run green.
 See [custom code migration](../17-Migration/02-custom-code-migration-process.md)
 and [SAP Custom Code Migration Guide](https://help.sap.com/doc/9dcbc5e47ba54a5cbb509afaa49dd5a1/2025.000/en-US/CustomCodeMigration_EndToEnd.pdf) (SRC-MIG-002).
 Use the guide for its stated target; choose the matching edition and release for a real assessment.
+
+[Machine-readable metadata (YAML)](18-upgrade-impact-assessment.meta.yaml)

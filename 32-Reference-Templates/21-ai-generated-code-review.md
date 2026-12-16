@@ -1,22 +1,3 @@
----
-id: SAP-TMPL-AI-GENERATED-CODE-REVIEW-001
-title: "AI-generated code review template"
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-prerequisites: [SAP-AI-GOVERNANCE-001]
-deployment_models: [NOT_APPLICABLE]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, ai-review]
-sources: [SRC-AI-005, SRC-EDITION-001, SRC-CC-002]
----
-
 # AI-generated code review template
 
 Review AI output as an untrusted proposal. A second model's agreement
@@ -57,3 +38,5 @@ See [AI governance](../18-AI-Engineering/04-ai-governance-and-security.md),
 [SAP ABAP agent configuration](https://help.sap.com/docs/abap-ai/generative-ai-in-abap-cloud/agent-configuration) (SRC-AI-005),
 [SAP Help: finding released APIs](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/finding-released-apis-and-deprecated-objects) (SRC-EDITION-001),
 and [SAP ATC governance recommendations](https://community.sap.com/t5/technology-blog-posts-by-sap/abap-test-cockpit-atc-recommendations-for-governance-of-clean-core-abap/ba-p/14186130) (SRC-CC-002).
+
+[Machine-readable metadata (YAML)](21-ai-generated-code-review.meta.yaml)

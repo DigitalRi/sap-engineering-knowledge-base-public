@@ -1,55 +1,10 @@
----
-id: SAP-INT-IDOC-RFC-001
-title: "IDoc, ALE, RFC (sRFC, tRFC, qRFC, bgRFC), BAPIs and bgPF in a clean core world"
-domain: INT
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-INT-OVERVIEW-001
-  - SAP-CC-LEVELS-001
-related_topics:
-  - SAP-INT-OVERVIEW-001
-  - SAP-INT-API-CONSUMPTION-001
-  - SAP-INT-EVENTS-001
-  - SAP-INT-PATTERNS-001
-  - SAP-INT-SUITE-001
-  - SAP-CC-LEVELS-001
-  - SAP-CC-DECISIONS-001
-  - SAP-CC-WRAPPER-001
-  - SAP-RAP-UNMANAGED-001
-  - SAP-DATA-REPLICATION-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Classic techniques on all NetWeaver-based releases; bgRFC from NetWeaver 7.0 EhP1 (verify); bgPF on-premise from S/4HANA 2023 (SRC-INT-008)"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: stable
-estimated_hours: 8
-tags: [idoc, ale, change-pointers, rfc, trfc, qrfc, bgrfc, bgpf, bapi, function-module, partner-profile, distribution-model, clean-core, legacy-integration]
-aliases: [IDoc, ALE, BAPI, tRFC, qRFC, bgRFC, bgPF, WE20, BD64, BD87, SM58, SMQ1, SMQ2, SBGRFCMON, change pointers BD21]
-sources: [SRC-CC-001, SRC-CC-002, SRC-INT-004, SRC-INT-007, SRC-INT-008, SRC-INT-009, SRC-INT-014]
----
-
 # IDoc, RFC and BAPIs in a clean core world
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 8 hours |
-| Market relevance | Very high - almost every brownfield landscape runs IDocs and RFCs |
-| Future relevance | Medium - stable, but new interfaces should prefer APIs and events |
-| Clean Core relevance | IDocs and classic BAPIs: Level B; custom RFC reading SAP tables: Level C; writing SAP tables: Level D (SRC-CC-001, SRC-CC-002) |
-| Products and releases | ECC, S/4HANA on-premise and Private Edition; limited in public cloud; RFC consumption from ABAP Cloud |
-| Deployment models | Mainly on-premise and Private Edition |
-
 ## 1. Executive summary
+
+**Applies to:** ECC, S/4HANA on-premise and Private Edition; limited in public cloud; RFC consumption from ABAP Cloud
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 IDocs and RFCs are the workhorses of SAP integration since R/3. They will not disappear with S/4HANA, and the
 Clean Core level model (August 2025) classifies them explicitly:
@@ -423,3 +378,17 @@ structures.
 - Confidence: High for classic mechanics (stable for many years); medium for cloud availability rows.
 - Not verified: inbound RFC services in the ABAP environment; IDoc use in individual public cloud scenarios;
   bgRFC minimum release; parameter list of `BAPI_PO_CHANGE` in current S/4HANA releases.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 8 hours |
+| Market relevance | Very high - almost every brownfield landscape runs IDocs and RFCs |
+| Future relevance | Medium - stable, but new interfaces should prefer APIs and events |
+| Clean Core relevance | IDocs and classic BAPIs: Level B; custom RFC reading SAP tables: Level C; writing SAP tables: Level D (SRC-CC-001, SRC-CC-002) |
+| Products and releases | ECC, S/4HANA on-premise and Private Edition; limited in public cloud; RFC consumption from ABAP Cloud |
+| Deployment models | Mainly on-premise and Private Edition |
+
+[Machine-readable metadata (YAML)](05-idoc-rfc-in-a-clean-core-world.meta.yaml)

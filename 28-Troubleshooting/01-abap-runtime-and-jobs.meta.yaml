@@ -1,0 +1,19 @@
+id: SAP-TRBL-ABAP-RUNTIME-001
+title: "ABAP runtime, authorization and job troubleshooting"
+domain: TRBL
+type: guide
+difficulty: intermediate
+priority: P1
+prerequisites: ["SAP-ENH-DUMPS-LOGS-001","SAP-ENH-TRACES-001"]
+related_topics: []
+deployment_models: ["ECC","S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD","S4HANA_PUBLIC_CLOUD","BTP_ABAP_ENVIRONMENT"]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-16
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 1
+tags: ["abap","st22","sat","st05","sm37","sm13","authorization-trace"]
+aliases: ["ABAP short dump","background job canceled","slow ABAP report"]
+sources: ["SRC-TRBL-001","SRC-TRBL-002","SRC-TRBL-003","SRC-TRBL-004","SRC-ENH-015","SRC-HANA-002","SRC-ENH-012"]

@@ -1,25 +1,3 @@
----
-id: SAP-TRBL-ABAP-RUNTIME-001
-title: "ABAP runtime, authorization and job troubleshooting"
-domain: TRBL
-type: guide
-difficulty: intermediate
-priority: P1
-prerequisites: ["SAP-ENH-DUMPS-LOGS-001","SAP-ENH-TRACES-001"]
-related_topics: []
-deployment_models: ["ECC","S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD","S4HANA_PUBLIC_CLOUD","BTP_ABAP_ENVIRONMENT"]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-16
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 1
-tags: ["abap","st22","sat","st05","sm37","sm13","authorization-trace"]
-aliases: ["ABAP short dump","background job canceled","slow ABAP report"]
-sources: ["SRC-TRBL-001","SRC-TRBL-002","SRC-TRBL-003","SRC-TRBL-004","SRC-ENH-015","SRC-HANA-002","SRC-ENH-012"]
----
-
 # ABAP runtime, authorization and job troubleshooting
 
 Start with the failing execution context: dialog, HTTP, background or update task. Write down the exact first error and time before comparing paths. Classic transactions below apply only where the relevant tools and permissions exist. In ABAP Cloud, use the supported ADT/runtime and app equivalents rather than assuming SAP GUI access.
@@ -69,3 +47,5 @@ For context, see [runtime tools](../13-Enhancements-Debugging/04-runtime-analysi
 - SRC-ENH-015: [ABAP Development Tools user guide: ABAP Runtime Errors and Short Dumps](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/abap-runtime-errors-and-short-dumps)
 - SRC-HANA-002: [Analyzing SQL statements (ABAP Development Tools user guide)](https://help.sap.com/docs/abap-cloud/abap-development-tools-user-guide/analyzing-sql-statements)
 - SRC-ENH-012: [Create application logs and attach them to an application job in ABAP Cloud](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/create-application-logs-and-attach-it-to-application-job-in-abap-cloud/ba-p/13574237)
+
+[Machine-readable metadata (YAML)](01-abap-runtime-and-jobs.meta.yaml)

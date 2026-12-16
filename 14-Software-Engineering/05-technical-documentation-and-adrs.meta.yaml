@@ -1,0 +1,26 @@
+id: SAP-SWE-DOCS-001
+title: Technical documentation and architecture decision records for SAP teams
+domain: SWE
+type: module
+difficulty: intermediate
+priority: P1
+prerequisites: []
+related_topics:
+  - SAP-SWE-DESIGN-001
+  - SAP-SWE-REVIEW-001
+  - SAP-SWE-REFACTOR-001
+  - SAP-DEVOPS-GIT-001
+  - SAP-DEVOPS-BRANCHING-001
+  - SAP-ABAP-CLEAN-001
+deployment_models:
+  - NOT_APPLICABLE
+minimum_release: "Not release-bound; ABAP Doc requires ADT"
+clean_core_status: not_applicable
+verification_status: expert_judgment
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: stable
+estimated_hours: 4
+tags: [documentation, adr, architecture-decision-record, abap-doc, docs-as-code, arc42, c4-model, knowledge-transfer, runbook]
+aliases: [ADR, decision log, docs as code, technical design document]
+sources: [SRC-SWE-001, SRC-SWE-002, SRC-SWE-004, SRC-ABAP-006]

@@ -1,0 +1,38 @@
+id: SAP-INT-EVENTS-001
+title: "Event-driven architecture with SAP S/4HANA business events, SAP Event Mesh and Advanced Event Mesh"
+domain: INT
+type: module
+difficulty: advanced
+priority: P0
+prerequisites:
+  - SAP-INT-OVERVIEW-001
+  - SAP-RAP-EVENTS-001
+related_topics:
+  - SAP-INT-OVERVIEW-001
+  - SAP-INT-SUITE-001
+  - SAP-INT-API-CONSUMPTION-001
+  - SAP-INT-PATTERNS-001
+  - SAP-INT-SECURITY-001
+  - SAP-RAP-EVENTS-001
+  - SAP-CDS-CDC-001
+  - SAP-DATA-REPLICATION-001
+  - SAP-ARCH-EXTENSIONS-001
+  - SAP-BTP-SERVICES-001
+  - SAP-INT-IDOC-RFC-001
+deployment_models:
+  - S4HANA_PUBLIC_CLOUD
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_ON_PREMISE
+  - BTP_ABAP_ENVIRONMENT
+  - BTP_CLOUD_FOUNDRY
+  - BTP_KYMA
+minimum_release: "S/4HANA 1909+ for Enterprise Event Enablement with SAP Event Mesh (verify per event); RAP-native events from 2022; Advanced Event Mesh channel from 2023 (SRC-RAP-025)"
+clean_core_status: level_a
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 12
+tags: [event-driven-architecture, business-events, cloudevents, event-mesh, advanced-event-mesh, enterprise-event-enablement, pub-sub, queues, topics, idempotency, ordering, webhooks, asyncapi, event-consumption-model]
+aliases: [EDA, S/4HANA business events, SAP Event Mesh, AEM, Solace, Enterprise Event Enablement, /IWXBE/CONFIG, notification events, data events]
+sources: [SRC-INT-001, SRC-INT-002, SRC-INT-011, SRC-INT-012, SRC-INT-013, SRC-RAP-002, SRC-RAP-003, SRC-RAP-025, SRC-INT-009, SRC-CLOUD-004]

@@ -1,0 +1,16 @@
+id: SAP-CASE-TRANSPORT-RECOVERY-AFTER-WRITE-001
+title: "Recovering from a transport after business data changed"
+domain: CASE
+type: case-study
+difficulty: advanced
+priority: P1
+prerequisites: ["SAP-DEVOPS-TRANSPORT-001","SAP-DEVOPS-BRANCHING-001","SAP-EA-NFR-001"]
+deployment_models: ["BTP_CLOUD_FOUNDRY","S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD"]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-16'
+review_frequency: quarterly
+volatility: moderate
+tags: ["case-study","transport","rollback","recovery","cts"]
+sources: ["SRC-CASE-008","SRC-CASE-009","SRC-DEVOPS-008"]

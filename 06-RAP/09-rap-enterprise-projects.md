@@ -1,64 +1,10 @@
----
-id: SAP-RAP-PROJECTS-001
-title: Three enterprise-grade RAP projects - article enrichment, purchasing approval, supply-chain exception cockpit
-domain: RAP
-type: project
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-RAP-MANAGED-001
-  - SAP-RAP-BEHAVIOR-001
-  - SAP-RAP-DRAFT-001
-  - SAP-RAP-EML-001
-related_topics:
-  - SAP-RAP-OVERVIEW-001
-  - SAP-RAP-MANAGED-001
-  - SAP-RAP-BEHAVIOR-001
-  - SAP-RAP-DRAFT-001
-  - SAP-RAP-EML-001
-  - SAP-RAP-UNMANAGED-001
-  - SAP-RAP-EVENTS-001
-  - SAP-RAP-ODATA-001
-  - SAP-RAP-TESTING-001
-  - SAP-CLOUD-MODEL-001
-  - SAP-INT-PATTERNS-001
-  - SAP-RETAIL-ARTICLE-001
-  - SAP-SCM-PROCESSES-001
-  - SAP-IBP-MODEL-001
-  - SAP-IBP-INTEGRATION-001
-  - SAP-RETAIL-COOKBOOK-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Designed for S/4HANA 2023+ (on-premise/private cloud) or BTP ABAP environment; per-project limits stated in each project"
-clean_core_status: context_dependent
-verification_status: illustrative
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 60
-tags: [rap, project, portfolio, retail, fashion, generic-article, variant, purchasing, approval, draft, business-events, supply-chain, exception-management, ibp, clean-core]
-aliases: [RAP portfolio projects, RAP capstone, article enrichment app, purchase requisition approval app, exception cockpit]
-sources: [SRC-RAP-001, SRC-RAP-002, SRC-RAP-004, SRC-RAP-006, SRC-RAP-007, SRC-RAP-008, SRC-RAP-016, SRC-RAP-019, SRC-RAP-020, SRC-RAP-022, SRC-RAP-023, SRC-RAP-024, SRC-CC-001, SRC-CC-002]
----
-
 # Three enterprise-grade RAP projects
 
 > **Illustrative, not activated or tested in SAP.** The listed editions and release are design targets, not proven minimums. Check [exact syntax, dependencies and target evidence](../30-Code-Examples/01-target-verification.md) before copying.
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | About 60 hours for all three (P1 15 h, P2 20 h, P3 25 h); at 10 h/week about 6 weeks |
-| Market relevance | High - the three domains (retail master data, procurement, supply chain) are where S/4HANA customers build most custom transactional apps. |
-| Future relevance | High - the scenarios teach ABAP Cloud patterns. Moving one to another edition or BTP requires a separate check of release state, available APIs, behavior features, bindings and authorization. |
-| Clean Core relevance | Level A by design; one deliberate Level B variant in project 2 for releases without the released purchase requisition BO. |
-| Products and releases | S/4HANA 2023+ on-premise/private cloud; BTP ABAP environment for the parts that do not need S/4HANA data |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment (per project) |
-
 ## How to use this document
+
+**Design target:** S/4HANA 2023+ on-premise/private cloud; BTP ABAP environment for the parts that do not need S/4HANA data
 
 The three projects grow in complexity. Each one uses a different mix of RAP
 features so that, together, they cover the RAP scope in section 4.6 of the
@@ -1093,3 +1039,17 @@ See [SAP-RAP-TESTING-001](10-rap-testing.md) for the techniques.
 | Confidence | Medium - designs are expert judgment; RAP syntax follows SAP documentation and samples; nothing executed |
 | Verified against | SRC-RAP-001, -002, -004, -006, -007, -016, -022, -023, -024 |
 | Not verified | Released product and stock view names; `I_PurchaseRequisitionTP` field names per release; whether a local event handler may commit another BO; bgPF and application job class names; IBP alert interfaces; trial scope. No code was executed, syntax-checked or activated. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | About 60 hours for all three (P1 15 h, P2 20 h, P3 25 h); at 10 h/week about 6 weeks |
+| Market relevance | High - the three domains (retail master data, procurement, supply chain) are where S/4HANA customers build most custom transactional apps. |
+| Future relevance | High - the scenarios teach ABAP Cloud patterns. Moving one to another edition or BTP requires a separate check of release state, available APIs, behavior features, bindings and authorization. |
+| Clean Core relevance | Level A by design; one deliberate Level B variant in project 2 for releases without the released purchase requisition BO. |
+| Products and releases | S/4HANA 2023+ on-premise/private cloud; BTP ABAP environment for the parts that do not need S/4HANA data |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment (per project) |
+
+[Machine-readable metadata (YAML)](09-rap-enterprise-projects.meta.yaml)

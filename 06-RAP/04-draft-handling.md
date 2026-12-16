@@ -1,51 +1,4 @@
----
-id: SAP-RAP-DRAFT-001
-title: Draft handling in RAP
-domain: RAP
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-RAP-MANAGED-001
-  - SAP-RAP-BEHAVIOR-001
-related_topics:
-  - SAP-RAP-OVERVIEW-001
-  - SAP-RAP-MANAGED-001
-  - SAP-RAP-BEHAVIOR-001
-  - SAP-RAP-EML-001
-  - SAP-RAP-ODATA-001
-  - SAP-RAP-PROJECTS-001
-  - SAP-RAP-TESTING-001
-  - SAP-RAP-UNMANAGED-001
-  - SAP-CAP-UI5-FIORI-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Draft for managed BOs with ABAP Platform 7.55 (S/4HANA 2020) according to the flight reference scenario branches - requires_verification; collaborative draft: requires_verification"
-clean_core_status: level_a
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 8
-tags: [rap, draft, draft-table, total-etag, activate, prepare, edit, discard, resume, collaborative-draft, state-messages]
-aliases: [RAP draft, draft-enabled BO, collaborative draft, exclusive draft]
-sources: [SRC-RAP-004, SRC-RAP-005, SRC-RAP-016, SRC-RAP-015, SRC-RAP-007, SRC-RAP-018, SRC-RAP-019]
----
-
 # Draft handling in RAP
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
-| Market relevance | High - almost every transactional Fiori elements app built with RAP is draft-enabled. |
-| Future relevance | High - SAP extends draft (collaborative draft, side effects) rather than replacing it. |
-| Clean Core relevance | Level A - draft is a framework feature with no Clean Core impact of its own. |
-| Products and releases | S/4HANA 2022+ (recommended), S/4HANA Cloud Public Edition, BTP ABAP environment |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
 
 ## 1. Executive summary
 
@@ -57,6 +10,10 @@ perhaps on another device. **Draft** solves this. The RAP runtime keeps the
 user's intermediate state in **draft tables** on the database. Every field
 change is written to the draft; the active data is changed only when the
 user saves, which RAP implements as the **Activate** draft action.
+
+**Applies to:** S/4HANA 2022+ (recommended), S/4HANA Cloud Public Edition, BTP ABAP environment
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 SAP Help lists the benefits: a stateless communication pattern with the
 state stored in shadow tables, the ability to save and continue later, data
@@ -729,3 +686,17 @@ decide something. Why does it behave strangely in draft?
 | Confidence | High for concepts and restrictions (SAP Help read in full); medium for EML draft action details |
 | Verified against | SRC-RAP-004, SRC-RAP-005, SRC-RAP-016 |
 | Not verified | Minimum releases for draft and collaborative draft; lock expiry and draft cleanup timeouts; exact key typing of draft actions in EML. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
+| Market relevance | High - almost every transactional Fiori elements app built with RAP is draft-enabled. |
+| Future relevance | High - SAP extends draft (collaborative draft, side effects) rather than replacing it. |
+| Clean Core relevance | Level A - draft is a framework feature with no Clean Core impact of its own. |
+| Products and releases | S/4HANA 2022+ (recommended), S/4HANA Cloud Public Edition, BTP ABAP environment |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](04-draft-handling.meta.yaml)

@@ -1,50 +1,4 @@
----
-id: SAP-AI-MCP-001
-title: ABAP MCP server and agentic ABAP development
-domain: AI
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-AI-JOULE-001
-related_topics:
-  - SAP-AI-JOULE-001
-  - SAP-AI-ASSISTANTS-001
-  - SAP-AI-GOVERNANCE-001
-  - SAP-AI-MIGRATION-001
-  - SAP-AI-BUSINESS-AI-001
-  - SAP-PROMPT-SKILLS-001
-  - SAP-CAP-OVERVIEW-001
-  - SAP-CAP-TOOLING-001
-  - SAP-INT-SUITE-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "ADT for Eclipse with MCP server capability (SAP blog names ADT 3.60) or ADT for VS Code (June 2026+); agentic tools need J4D entitlement"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 10
-tags: [mcp, model-context-protocol, abap-mcp-server, adt, agents, agentic, claude-code, github-copilot, cursor, gemini-cli, antigravity, security, authorization]
-aliases: [ADT MCP server, ABAP MCP, agentic ABAP, MCP for ABAP]
-sources: [SRC-AI-001, SRC-AI-002, SRC-AI-004, SRC-AI-005, SRC-AI-008, SRC-AI-009, SRC-AI-010, SRC-AI-012, SRC-AI-013, SRC-AI-014, SRC-AI-015, SRC-AI-016, SRC-AI-019, SRC-AI-020, SRC-AI-025, SRC-AI-028, SRC-AI-029, SRC-AI-030, SRC-AI-031, SRC-AI-032]
----
-
 # ABAP MCP server and agentic ABAP development
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 10 hours (at 10 h/week: 1 week) |
-| Market relevance | High - SAP shipped an official ABAP MCP server with ADT in June 2026 and markets "your choice" of agent (SRC-AI-009). |
-| Future relevance | High - SAP's roadmap adds MCP tools (where-used, source code search, documentation) through 2027 (SRC-AI-008). |
-| Clean Core relevance | Context dependent - the MCP server can create and change any object the user may change; Clean Core depends on what the agent writes and on ATC gates. |
-| Products and releases | Any ABAP system reachable from ADT for Eclipse or ADT for VS Code; agentic (AI-backed) tools require J4D eligibility (see SAP-AI-JOULE-001). |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
 
 > **Release note:** MCP tool names, ports and supported clients changed
 > between ADT releases in 2026. The SAP Help toolset table and the SAP
@@ -62,6 +16,10 @@ It runs locally on the developer's machine and exposes ABAP development
 operations (search, read, edit, create, activate, check, run ABAP Unit,
 run ATC, transports, RAP generators, short dumps) to any MCP-capable agent
 (SRC-AI-002, SRC-AI-004).
+
+**Applies to:** Any ABAP system reachable from ADT for Eclipse or ADT for VS Code; agentic (AI-backed) tools require J4D eligibility (see SAP-AI-JOULE-001).
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 This turns an assistant that only *talks about* ABAP into an agent that can
 *work in* an ABAP system, with the developer's own ADT authorizations. It
@@ -731,3 +689,17 @@ prompt library) and submit it yourself through the normal process.
 - Confidence: Medium (SAP tool list from SAP Help; third-party connections partly community-sourced)
 - Verified against: SRC-AI-001, SRC-AI-002, SRC-AI-004, SRC-AI-010, SRC-AI-013, SRC-AI-014, SRC-AI-015, SRC-AI-016, SRC-AI-019, SRC-AI-020
 - Not verified: Claude Code, Cursor, Gemini CLI and Antigravity with SAP's own server; VS Code server authentication; per-tool authorization objects; SAP API policy statement on ADT data access; GA vs experimental status of the VS Code server for your client version.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 10 hours (at 10 h/week: 1 week) |
+| Market relevance | High - SAP shipped an official ABAP MCP server with ADT in June 2026 and markets "your choice" of agent (SRC-AI-009). |
+| Future relevance | High - SAP's roadmap adds MCP tools (where-used, source code search, documentation) through 2027 (SRC-AI-008). |
+| Clean Core relevance | Context dependent - the MCP server can create and change any object the user may change; Clean Core depends on what the agent writes and on ATC gates. |
+| Products and releases | Any ABAP system reachable from ADT for Eclipse or ADT for VS Code; agentic (AI-backed) tools require J4D eligibility (see SAP-AI-JOULE-001). |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](02-abap-mcp-and-agentic-development.meta.yaml)

@@ -1,58 +1,4 @@
----
-id: SAP-RETAIL-COOKBOOK-001
-title: "Retail and fashion extension cookbook: common requirements mapped to Clean Core techniques"
-domain: RETAIL
-type: module
-difficulty: expert
-priority: P0
-prerequisites:
-  - SAP-RETAIL-ARTICLE-001
-  - SAP-SCM-PROCESSES-001
-  - SAP-CC-DECISIONS-001
-related_topics:
-  - SAP-RETAIL-ARTICLE-001
-  - SAP-SCM-PROCESSES-001
-  - SAP-IBP-INTEGRATION-001
-  - SAP-RETAIL-INTEGRATION-001
-  - SAP-RETAIL-LANDSCAPE-001
-  - SAP-RETAIL-FUTURE-001
-  - SAP-CC-DECISIONS-001
-  - SAP-CC-WRAPPER-001
-  - SAP-CC-LEVELS-001
-  - SAP-CC-ATC-001
-  - SAP-CC-BROWNFIELD-001
-  - SAP-RAP-PROJECTS-001
-  - SAP-RAP-EVENTS-001
-  - SAP-RAP-UNMANAGED-001
-  - SAP-CDS-CDC-001
-  - SAP-CLOUD-ONPREM-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-minimum_release: "Released object states from the Cloudification Repository PCE list on 2026-12-15; S/4HANA 2022 or higher assumed for ABAP Cloud developer extensibility on-stack"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 14
-tags: [cookbook, retail, fashion, clean-core, extension, key-user-extensibility, custom-fields, badi, rap, wrapper, side-by-side, events, cds, ibp, article, purchasing, allocation, pos, segmentation, season, abap-cloud]
-aliases: [retail extension recipes, clean core retail patterns, retail requirement to technique mapping]
-sources: [SRC-RETAIL-024, SRC-RETAIL-016, SRC-RETAIL-018, SRC-RETAIL-019, SRC-RETAIL-021, SRC-RETAIL-022, SRC-RETAIL-007, SRC-RETAIL-003, SRC-RETAIL-004]
----
-
 # Retail and fashion extension cookbook
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Expert |
-| Estimated effort | 14 hours to work through all recipes (at 10 h/week: about 1.5 weeks) |
-| Market relevance | Very high - these are the requirements retail developers get every week (expert judgment) |
-| Future relevance | High - the recipes follow SAP's clean core direction; individual object names will change |
-| Clean Core relevance | This is a clean core document |
-| Products and releases | S/4HANA Retail and fashion and vertical business, all editions; SAP IBP |
-| Deployment models | On-premise, private cloud, public cloud (recipes marked where the public edition differs) |
 
 ## 1. Executive summary
 
@@ -60,6 +6,10 @@ This cookbook maps **30 common retail and fashion requirements** to the cleanest
 Each recipe gives: the requirement, the recommended technique, the SAP objects involved (with their
 release state where verified in the Cloudification Repository, SRC-RETAIL-024), the resulting clean
 core level, the fallback when the clean option is not available, and pitfalls.
+
+**Applies to:** S/4HANA Retail and fashion and vertical business, all editions; SAP IBP
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Official documentation and references](#26-official-documentation-and-references)
 
 Rules applied throughout (from SAP-CC-DECISIONS-001 and SAP-CC-LEVELS-001):
 
@@ -483,3 +433,17 @@ SAP-RAP-EVENTS-001, SAP-CDS-CDC-001.
 - Confidence: High for release states of named objects; Medium for recipe recommendations (expert judgment based on SAP clean core guidance); Low for objects marked "verify"
 - Verified against: SRC-RETAIL-024 (names and states), SRC-RETAIL-016, SRC-RETAIL-018, SRC-RETAIL-019, SRC-RETAIL-021, SRC-RETAIL-022, SRC-RETAIL-007
 - Not verified: BAdI signatures and channels; released product validation BAdIs; write API for MRP fields; purchase order business event names; season table; classification of `BAPI_PO_CREATE1` and add-on objects. No code was executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Expert |
+| Estimated effort | 14 hours to work through all recipes (at 10 h/week: about 1.5 weeks) |
+| Market relevance | Very high - these are the requirements retail developers get every week (expert judgment) |
+| Future relevance | High - the recipes follow SAP's clean core direction; individual object names will change |
+| Clean Core relevance | This is a clean core document |
+| Products and releases | S/4HANA Retail and fashion and vertical business, all editions; SAP IBP |
+| Deployment models | On-premise, private cloud, public cloud (recipes marked where the public edition differs) |
+
+[Machine-readable metadata (YAML)](08-retail-extension-cookbook.meta.yaml)

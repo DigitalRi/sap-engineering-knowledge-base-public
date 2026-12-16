@@ -1,51 +1,14 @@
----
-id: SAP-EA-FRAMEWORKS-001
-title: "SAP architecture frameworks and tools: SAP EA Framework and Methodology, SAP Architecture Center, reference architectures, SAP LeanIX, SAP Signavio, SAP Activate and TOGAF"
-domain: EA
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-EA-ROLE-001
-related_topics:
-  - SAP-EA-ROLE-001
-  - SAP-EA-ADR-001
-  - SAP-EA-NFR-001
-  - SAP-EA-STAKEHOLDERS-001
-  - SAP-PATTERN-CATALOGUE-001
-  - SAP-ARCH-LANDSCAPE-001
-  - SAP-ARCH-EXTENSIONS-001
-  - SAP-RADAR-OVERVIEW-001
-deployment_models: [NOT_APPLICABLE]
-minimum_release: not applicable
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 6
-tags: [enterprise-architecture, sap-ea-framework, togaf, leanix, signavio, sap-activate, cloud-alm, architecture-center, reference-architecture, isa-m, capability-map]
-aliases: [SAP EA Framework, SAP EAF, SAP Enterprise Architecture Methodology, SAP Architecture Center, TOGAF in SAP, LeanIX, Signavio]
-sources: [SRC-EA-001, SRC-EA-002, SRC-EA-003, SRC-EA-004, SRC-EA-005, SRC-EA-006, SRC-EA-007, SRC-EA-010, SRC-EA-011, SRC-EA-012, SRC-EA-013, SRC-CC-015, SRC-ARCH-010, SRC-PATTERN-004]
----
-
 # SAP architecture frameworks and tools
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 6 hours (plus the free SAP Learning lessons it points to) |
-| Market relevance | Medium-High - solution and enterprise architect postings ask for TOGAF, LeanIX or SAP methodology knowledge; developer postings rarely do (judgment from the December 2026 sample in [SAP-CAREER-DEMAND-001](../20-Career-Market-Research/02-skill-demand-analysis.md)) |
-| Future relevance | High - SAP is investing in methodology content, reference architectures and the LeanIX/Signavio portfolio (judgment) |
-| Clean Core relevance | Indirect - extension and integration methodologies are where Clean Core decisions are made |
-| Products and releases | SAP LeanIX, SAP Signavio, SAP Cloud ALM, SAP Architecture Center (state 2026-12-15) |
-| Deployment models | Not applicable |
 
 > **Release note:** Product and methodology names in this area change often. In 2026 SAP BTP
 > was renamed **SAP Business AI Platform** (SRC-ARCH-010); several SAP Architecture Center
 > pages still say "SAP BTP". Names below were checked on 2026-12-15.
 
 ## 1. Executive summary
+
+**Applies to:** SAP LeanIX, SAP Signavio, SAP Cloud ALM, SAP Architecture Center (state 2026-12-15)
+
+**Jump to:** [Diagrams](#11-diagrams) · [Best practices](#12-best-practices) · [Official documentation and references](#26-official-documentation-and-references)
 
 An SAP architect works with three kinds of tools:
 
@@ -508,3 +471,17 @@ with ATC and a capability mapping; decide on the tool for portfolio reasons.
 - Not verified: content of the SAP Data and Analytics Advisory Methodology; integration
   between LeanIX, Signavio and Cloud ALM; whether an SAP EA Framework certification exists;
   TOGAF 10th Edition publication year (not stated on the page read).
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 6 hours (plus the free SAP Learning lessons it points to) |
+| Market relevance | Medium-High - solution and enterprise architect postings ask for TOGAF, LeanIX or SAP methodology knowledge; developer postings rarely do (judgment from the December 2026 sample in [SAP-CAREER-DEMAND-001](../20-Career-Market-Research/02-skill-demand-analysis.md)) |
+| Future relevance | High - SAP is investing in methodology content, reference architectures and the LeanIX/Signavio portfolio (judgment) |
+| Clean Core relevance | Indirect - extension and integration methodologies are where Clean Core decisions are made |
+| Products and releases | SAP LeanIX, SAP Signavio, SAP Cloud ALM, SAP Architecture Center (state 2026-12-15) |
+| Deployment models | Not applicable |
+
+[Machine-readable metadata (YAML)](02-sap-architecture-frameworks-and-tools.meta.yaml)

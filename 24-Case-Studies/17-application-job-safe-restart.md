@@ -1,27 +1,10 @@
----
-id: SAP-CASE-APPLICATION-JOB-SAFE-RESTART-001
-title: "Restarting an application job after a partial batch"
-domain: CASE
-type: case-study
-difficulty: advanced
-priority: P1
-prerequisites: ["SAP-TRBL-ABAP-RUNTIME-001","SAP-ENH-DUMPS-LOGS-001","SAP-INT-PATTERNS-001"]
-deployment_models: ["BTP_ABAP_ENVIRONMENT","S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD"]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-16'
-review_frequency: quarterly
-volatility: moderate
-tags: ["case-study","application-jobs","restart","batch","logs"]
-sources: ["SRC-CASE-012","SRC-CASE-013","SRC-CASE-022","SRC-TRBL-004"]
----
-
 # Restarting an application job after a partial batch
 
 ## Context
 
 > **Illustrative case, not a customer account:** A synthetic ABAP Environment application job enriches batches of proposed purchase documents. An operator sees a terminated run and wants to restart as a second scheduled execution approaches. Some business records are already persisted.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -64,3 +47,5 @@ Check target edition/release, deployment and scheduling authority, approved lock
 - [Creating an Application Job](https://help.sap.com/docs/sap-btp-abap-environment/abap-environment/creating-application-job) (SRC-CASE-013)
 - [Application Logs in SAP BTP ABAP environment](https://help.sap.com/docs/sap-btp-abap-environment/abap-environment/application-logs) (SRC-CASE-022)
 - [Monitoring ABAP Error Messages](https://help.sap.com/docs/ABAP_PLATFORM_NEW/3364beced9d145a5ad185c89a1e04658/48bb9ef6ea730783e10000000a42189d.html) (SRC-TRBL-004)
+
+[Machine-readable metadata (YAML)](17-application-job-safe-restart.meta.yaml)

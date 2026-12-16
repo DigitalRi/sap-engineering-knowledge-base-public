@@ -1,0 +1,19 @@
+id: SAP-CERT-PRACTICE-001
+title: "Free and low-cost practice environments for ABAP Cloud (verified December 2026)"
+domain: CERT
+type: guide
+difficulty: foundation
+priority: P1
+related_topics:
+  - SAP-CERT-ROADMAP-001
+  - SAP-CERT-CABAPD-001
+deployment_models: [BTP_ABAP_ENVIRONMENT, S4HANA_ON_PREMISE]
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 3
+tags: [practice, btp-trial, abap-environment, abap-cloud-developer-trial, docker, learning-hub, adt, certification]
+aliases: [ABAP trial system, free ABAP system, practice system, BTP trial ABAP]
+sources: [SRC-CERT-002, SRC-CERT-007, SRC-CERT-008, SRC-CERT-009, SRC-CERT-010, SRC-CERT-011, SRC-CERT-012, SRC-CERT-013, SRC-CERT-014, SRC-CERT-015, SRC-CLOUD-010, SRC-MKT-001]

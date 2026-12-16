@@ -1,54 +1,12 @@
----
-id: SAP-SWE-DESIGN-001
-title: Design principles and modularisation for ABAP - packages, software components, package interfaces and layering
-domain: SWE
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-ABAP-OO-001
-related_topics:
-  - SAP-SWE-TEST-001
-  - SAP-SWE-REVIEW-001
-  - SAP-SWE-REFACTOR-001
-  - SAP-SWE-DOCS-001
-  - SAP-DEVOPS-GIT-001
-  - SAP-DEVOPS-TRANSPORT-001
-  - SAP-ABAP-OO-001
-  - SAP-ABAP-CLEAN-001
-  - SAP-CC-WRAPPER-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Packages and package interfaces: all current releases; software components in the ABAP environment: current"
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: stable
-estimated_hours: 8
-tags: [design-principles, modularisation, packages, package-interface, package-check, software-component, layering, solid, dependency-inversion, cohesion, coupling, domain-driven-design]
-aliases: [ABAP package concept, package encapsulation, ABAP architecture, structure package]
-sources: [SRC-ABAP-004, SRC-ABAP-006, SRC-DEVOPS-011, SRC-SEC-018]
----
-
 # Design principles and modularisation for ABAP - packages, software components, package interfaces and layering
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 8 hours |
-| Market relevance | High for architect roles - interviewers ask how you structure custom code so that it survives upgrades and team changes. |
-| Future relevance | High - Clean Core, Git-based ABAP and AI-assisted development all reward clear module boundaries. |
-| Clean Core relevance | Context dependent - good modularisation isolates Level C/D dependencies behind wrappers so the rest can be Level A. |
-| Products and releases | All ABAP platforms; software components in SAP Business AI Platform (formerly SAP BTP) ABAP environment |
-| Deployment models | On-premise, private cloud, public cloud, ABAP environment |
 
 ## 1. Executive summary
 
 Most ABAP systems grow as one large Z namespace where everything can call everything. The result: changes ripple unpredictably, tests are hard, Clean Core remediation is expensive, and nobody can say which code belongs to which business capability. ABAP has had tools against this for a long time - **packages** with **package interfaces** and **use accesses**, checked by the **package check** - and the ABAP environment adds **software components** as Git-backed deployment units (SRC-DEVOPS-011). Combined with object-oriented design principles (single responsibility, dependency inversion, small interfaces), they let you build custom code as a set of **modules with explicit contracts**.
+
+**Applies to:** All ABAP platforms; software components in SAP Business AI Platform (formerly SAP BTP) ABAP environment
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 This module gives you a practical structure:
 
@@ -387,3 +345,17 @@ A retailer split 3,000 Z objects into eight capabilities over a year, starting w
 | Confidence | Medium - principles are established practice; package check enforcement details and cross-component usage rules not verified in this session |
 | Verified against | SRC-DEVOPS-011, SRC-ABAP-004, SRC-ABAP-006 |
 | Not verified | Package check configuration and enforcement per release; release requirements for cross-software-component usage in the ABAP environment. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 8 hours |
+| Market relevance | High for architect roles - interviewers ask how you structure custom code so that it survives upgrades and team changes. |
+| Future relevance | High - Clean Core, Git-based ABAP and AI-assisted development all reward clear module boundaries. |
+| Clean Core relevance | Context dependent - good modularisation isolates Level C/D dependencies behind wrappers so the rest can be Level A. |
+| Products and releases | All ABAP platforms; software components in SAP Business AI Platform (formerly SAP BTP) ABAP environment |
+| Deployment models | On-premise, private cloud, public cloud, ABAP environment |
+
+[Machine-readable metadata (YAML)](01-design-principles-and-modularisation.meta.yaml)

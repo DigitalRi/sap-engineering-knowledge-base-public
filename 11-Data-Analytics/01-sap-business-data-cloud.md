@@ -1,51 +1,8 @@
----
-id: SAP-DATA-BDC-001
-title: "SAP Business Data Cloud: components, data products, relation to Datasphere, SAP Databricks and BDC Connect"
-domain: DATA
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-ARCH-LANDSCAPE-001
-related_topics:
-  - SAP-DATA-DATASPHERE-001
-  - SAP-DATA-BW-001
-  - SAP-DATA-REPLICATION-001
-  - SAP-DATA-SAC-001
-  - SAP-DATA-EMBEDDED-001
-  - SAP-AI-BUSINESS-AI-001
-  - SAP-RADAR-OVERVIEW-001
-  - SAP-ARCH-LANDSCAPE-001
-deployment_models:
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - S4HANA_ON_PREMISE
-  - BTP_CLOUD_FOUNDRY
-minimum_release: "SAP Business Data Cloud (SaaS, launched February 2025); source support per data product (verify)"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 6
-tags: [business-data-cloud, bdc, data-products, datasphere, sap-databricks, bdc-connect, zero-copy, delta-sharing, intelligent-applications, knowledge-graph, business-data-fabric, open-resource-discovery]
-aliases: [BDC, SAP BDC, SAP Business Data Cloud, SAP Databricks, BDC Connect, data product, intelligent applications]
-sources: [SRC-DATA-001, SRC-DATA-002, SRC-DATA-003, SRC-DATA-004, SRC-DATA-005, SRC-ARCH-008, SRC-ARCH-010, SRC-INT-009, SRC-INT-010]
----
-
 # SAP Business Data Cloud
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 6 hours |
-| Market relevance | High and rising - SAP's central data and AI offering since 2025 |
-| Future relevance | High - SAP positions BDC as the foundation for business AI on SAP data |
-| Clean Core relevance | Indirect: SAP-managed data products replace custom extraction code |
-| Products | SAP Business Data Cloud (SaaS) |
-| Volatility | High - roadmap items change quarterly |
-
 ## 1. Executive summary
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 **SAP Business Data Cloud (BDC)** was announced in February 2025 together with a partnership with Databricks
 (SRC-ARCH-008). It is a **SaaS offering that bundles SAP's data and analytics products** with SAP-managed
@@ -386,3 +343,17 @@ BDC; avoid third-party ODP RFC tools.
 - Not verified: source support for S/4HANA on-premise; availability dates of BDC Connect per partner;
   Data Product Studio timing (SAP decks were inconsistent between Q1 and Q2 2026); data product refresh
   frequency; licensing model.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 6 hours |
+| Market relevance | High and rising - SAP's central data and AI offering since 2025 |
+| Future relevance | High - SAP positions BDC as the foundation for business AI on SAP data |
+| Clean Core relevance | Indirect: SAP-managed data products replace custom extraction code |
+| Products | SAP Business Data Cloud (SaaS) |
+| Volatility | High - roadmap items change quarterly |
+
+[Machine-readable metadata (YAML)](01-sap-business-data-cloud.meta.yaml)

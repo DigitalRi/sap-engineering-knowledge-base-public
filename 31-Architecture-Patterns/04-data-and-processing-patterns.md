@@ -1,53 +1,8 @@
----
-id: SAP-PATTERN-DATA-001
-title: "Data and processing patterns: CQRS-style read model with CDS, data product consumption, replication vs federation, background processing with application jobs and bgPF"
-domain: PATTERN
-type: catalogue
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-PATTERN-CATALOGUE-001
-  - SAP-CDS-VDM-001
-  - SAP-CDS-CDC-001
-related_topics:
-  - SAP-PATTERN-CATALOGUE-001
-  - SAP-PATTERN-EXTENSION-001
-  - SAP-PATTERN-INTEGRATION-001
-  - SAP-CDS-VDM-001
-  - SAP-CDS-CDC-001
-  - SAP-CDS-ANALYTICS-001
-  - SAP-HANA-PUSHDOWN-001
-  - SAP-HANA-SQL-ANALYSIS-001
-  - SAP-RAP-BEHAVIOR-001
-  - SAP-EA-NFR-001
-  - SAP-EA-ADR-001
-  - SAP-RADAR-OVERVIEW-001
-deployment_models: [S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT]
-minimum_release: "Application jobs: ABAP Platform 2021 or higher on-premise; bgPF: 2023; Business Data Cloud: subscription-based (see each pattern)"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 4
-tags: [architecture-patterns, cqrs, cds, read-model, data-products, business-data-cloud, datasphere, replication, federation, application-jobs, bgpf]
-aliases: [read model, data products, replication vs federation, background jobs]
-sources: [SRC-CDS-009, SRC-CDS-010, SRC-CDS-012, SRC-PATTERN-001, SRC-PATTERN-002, SRC-PATTERN-003, SRC-PATTERN-006, SRC-PATTERN-013, SRC-PATTERN-014, SRC-ARCH-008, SRC-HANA-001]
----
-
 # Data and processing patterns (P13-P16)
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 4 hours |
-| Market relevance | High - read performance, analytics feeds and background processing appear in most S/4HANA projects (judgment) |
-| Future relevance | High - SAP Business Data Cloud and data products change how analytics data leaves S/4HANA (SRC-PATTERN-013) |
-| Clean Core relevance | Level A when built on released CDS views, released APIs and SAP-managed data products |
-| Products and releases | S/4HANA 2021+ (application jobs), 2023+ (bgPF), SAP Datasphere, SAP Business Data Cloud, SAP Databricks |
-| Deployment models | See each pattern |
-
 ---
+
+**Applies to:** S/4HANA 2021+ (application jobs), 2023+ (bgPF), SAP Datasphere, SAP Business Data Cloud, SAP Databricks
 
 ## P13 CQRS-style read model with CDS
 
@@ -407,3 +362,17 @@ jobs per site.
 - Requires target-system verification: application job method signatures in your release,
   data product coverage and licensing, connection options (Cloud Connector vs Data
   Provisioning Agent) per source.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 4 hours |
+| Market relevance | High - read performance, analytics feeds and background processing appear in most S/4HANA projects (judgment) |
+| Future relevance | High - SAP Business Data Cloud and data products change how analytics data leaves S/4HANA (SRC-PATTERN-013) |
+| Clean Core relevance | Level A when built on released CDS views, released APIs and SAP-managed data products |
+| Products and releases | S/4HANA 2021+ (application jobs), 2023+ (bgPF), SAP Datasphere, SAP Business Data Cloud, SAP Databricks |
+| Deployment models | See each pattern |
+
+[Machine-readable metadata (YAML)](04-data-and-processing-patterns.meta.yaml)

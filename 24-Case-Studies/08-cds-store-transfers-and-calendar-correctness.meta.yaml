@@ -1,0 +1,29 @@
+id: SAP-CASE-CDS-STORE-TRANSFERS-AND-CALENDAR-CORRECTNESS-001
+title: CDS store transfers and calendar correctness
+domain: CASE
+type: case-study
+difficulty: advanced
+priority: P1
+prerequisites:
+- SAP-CDS-ASSOCIATIONS-001
+- SAP-CDS-DCL-001
+- SAP-HANA-SQL-ANALYSIS-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- case-study
+- cross-edition
+sources:
+- SRC-EDITION-001
+- SRC-EDITION-008
+- SRC-CDS-001
+- SRC-HANA-006

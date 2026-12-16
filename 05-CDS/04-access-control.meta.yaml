@@ -1,0 +1,33 @@
+id: SAP-CDS-DCL-001
+title: CDS access control (DCL roles and PFCG aspects)
+domain: CDS
+type: module
+difficulty: advanced
+priority: P0
+prerequisites:
+  - SAP-CDS-VIEW-ENTITIES-001
+  - SAP-CDS-ANNOTATIONS-001
+related_topics:
+  - SAP-CDS-VIEW-ENTITIES-001
+  - SAP-CDS-ANNOTATIONS-001
+  - SAP-CDS-VDM-001
+  - SAP-HANA-CDS-PERF-001
+  - SAP-BTP-IDENTITY-SECURITY-001
+  - SAP-CAP-CDS-VS-ABAP-CDS-001
+  - SAP-DATA-EMBEDDED-001
+  - SAP-SEC-AUTH-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "CDS access control since ABAP 7.40 SP10; DCL session variables and enumerated constants in literal conditions: 8.16"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 8
+tags: [cds, dcl, access-control, authorization, pfcg, pfcg-auth, inheritance, security, row-level-security]
+aliases: [CDS DCL, data control language, define role, aspect pfcg_auth, CDS authorization]
+sources: [SRC-CDS-001, SRC-CDS-002, SRC-CDS-005, SRC-CDS-013, SRC-CDS-014]

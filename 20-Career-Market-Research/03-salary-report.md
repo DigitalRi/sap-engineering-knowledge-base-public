@@ -1,38 +1,4 @@
----
-id: SAP-CAREER-SALARY-001
-title: "SAP technical salary and rate report (December 2026)"
-domain: CAREER
-type: report
-difficulty: intermediate
-priority: P2
-related_topics:
-  - SAP-CAREER-METHOD-001
-  - SAP-CAREER-DEMAND-001
-  - SAP-CAREER-COUNTRIES-001
-  - SAP-CAREER-PATHS-001
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 1.5
-tags: [career, salary, contract-rates, exchange-rates, inr, india, germany, uk, netherlands, switzerland, uae, us]
-aliases: [SAP ABAP salary, SAP architect salary, SAP day rates]
-sources: [SRC-MKT-001, SRC-MKT-002, SRC-MKT-003, SRC-MKT-004, SRC-MKT-005, SRC-MKT-006, SRC-MKT-007, SRC-MKT-008, SRC-MKT-009, SRC-MKT-010, SRC-MKT-011, SRC-MKT-012, SRC-MKT-013, SRC-MKT-014, SRC-MKT-015, SRC-MKT-016, SRC-MKT-017]
----
-
 # SAP technical salary and rate report (December 2026)
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 1.5 hours |
-| Market relevance | High - for negotiation and market choice |
-| Future relevance | Low - salary data goes stale within a year |
-| Clean Core relevance | Not applicable |
-| Products and releases | Not applicable |
-| Deployment models | Not applicable |
 
 > **Release note:** Figures were read on 2026-12-15. INR conversions use ECB reference rates for **2026-12-14** (SRC-MKT-001): 1 EUR = INR 99.15, 1 USD = INR 92.19, 1 GBP = INR 118.68, 1 CHF = INR 106.54, 1 SGD = INR 70.98; 1 AED = INR 25.10 via the 3.6725 USD peg (SRC-MKT-002). INR in lakh (L, 100,000), rounded.
 
@@ -171,3 +137,17 @@ Day rates are what the contractor receives before their own costs and gaps betwe
 ## Sources
 
 SRC-MKT-001 to SRC-MKT-017. Posting IDs (JP-...) refer to rows in [data/job-postings-sample.csv](data/job-postings-sample.csv), where each row carries its URL.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 1.5 hours |
+| Market relevance | High - for negotiation and market choice |
+| Future relevance | Low - salary data goes stale within a year |
+| Clean Core relevance | Not applicable |
+| Products and releases | Not applicable |
+| Deployment models | Not applicable |
+
+[Machine-readable metadata (YAML)](03-salary-report.meta.yaml)

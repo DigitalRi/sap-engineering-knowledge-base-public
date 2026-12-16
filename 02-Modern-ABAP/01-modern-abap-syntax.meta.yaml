@@ -1,0 +1,29 @@
+id: SAP-ABAP-SYNTAX-001
+title: Modern ABAP syntax - expressions, inline declarations and internal table operations
+domain: ABAP
+type: module
+difficulty: foundation
+priority: P0
+prerequisites: []
+related_topics:
+  - SAP-ABAP-SQL-001
+  - SAP-ABAP-OO-001
+  - SAP-ABAP-UNIT-001
+  - SAP-ABAP-CLEAN-001
+  - SAP-CLOUD-MODEL-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "SAP NetWeaver 7.40 (individual features later; see release table)"
+clean_core_status: not_applicable
+verification_status: documentation_verified
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: moderate
+estimated_hours: 12
+tags: [inline-declaration, constructor-expressions, value, new, conv, corresponding, reduce, filter, cond, switch, string-templates, table-expressions, for, let, final, abap-cloud]
+aliases: [ABAP 7.40 syntax, ABAP 7.5x syntax, new ABAP syntax, expression-oriented ABAP]
+sources: [SRC-ABAP-001, SRC-ABAP-009, SRC-ABAP-010, SRC-ABAP-011, SRC-CLOUD-003, SRC-CLOUD-017]

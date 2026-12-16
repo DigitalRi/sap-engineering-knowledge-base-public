@@ -1,0 +1,38 @@
+id: SAP-CLOUD-ONPREM-001
+title: Developer extensibility (ABAP Cloud) on S/4HANA on-premise and Private Edition
+domain: CLOUD
+type: module
+difficulty: advanced
+priority: P0
+prerequisites:
+  - SAP-CLOUD-MODEL-001
+  - SAP-CLOUD-RELEASED-APIS-001
+related_topics:
+  - SAP-CLOUD-MODEL-001
+  - SAP-CLOUD-RELEASED-APIS-001
+  - SAP-CLOUD-BTP-ABAP-001
+  - SAP-CLOUD-TOOLING-001
+  - SAP-ABAP-OO-001
+  - SAP-ABAP-CLEAN-001
+  - SAP-CC-LEVELS-001
+  - SAP-CC-WRAPPER-001
+  - SAP-BTP-EXTENSION-DECISION-001
+  - SAP-INT-API-CONSUMPTION-001
+  - SAP-RETAIL-COOKBOOK-001
+  - SAP-ENH-CATALOGUE-001
+  - SAP-SEC-AUTH-001
+  - SAP-MIG-ABAP-CLOUD-PATH-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+minimum_release: "S/4HANA 2022"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 8
+tags: [developer-extensibility, embedded-steampunk, software-component, language-version, package, transport, landscape, s4hana-2023, s4hana-2025, wrapper]
+aliases: [Embedded Steampunk on-premise, on-stack developer extensibility, ABAP Cloud on-premise, software component language version]
+sources: [SRC-CLOUD-002, SRC-CLOUD-004, SRC-CLOUD-005, SRC-CLOUD-010, SRC-CLOUD-013, SRC-CLOUD-014, SRC-CC-001, SRC-CC-002]

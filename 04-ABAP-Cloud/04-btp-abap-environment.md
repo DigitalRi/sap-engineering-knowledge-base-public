@@ -1,52 +1,4 @@
----
-id: SAP-CLOUD-BTP-ABAP-001
-title: SAP BTP ABAP environment (Steampunk)
-domain: CLOUD
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-CLOUD-MODEL-001
-related_topics:
-  - SAP-CLOUD-MODEL-001
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-CLOUD-ONPREM-001
-  - SAP-CLOUD-TOOLING-001
-  - SAP-BTP-ACCOUNT-MODEL-001
-  - SAP-BTP-RUNTIMES-001
-  - SAP-BTP-CONNECTIVITY-001
-  - SAP-BTP-COMMERCIAL-001
-  - SAP-CAP-RAP-DECISION-001
-  - SAP-INT-API-CONSUMPTION-001
-  - SAP-DEVOPS-TRANSPORT-001
-  - SAP-DEVOPS-GIT-001
-  - SAP-SEC-BTP-001
-deployment_models:
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-minimum_release: "All current BTP ABAP environment releases (quarterly)"
-clean_core_status: level_a
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 6
-tags: [btp, abap-environment, steampunk, side-by-side, communication-arrangement, communication-scenario, free-tier, trial, acu, hcu, landscape-portal]
-aliases: [Steampunk, SAP BTP ABAP environment, SAP Business AI Platform ABAP environment, ABAP environment, SAP S/4HANA Cloud ABAP Environment]
-sources: [SRC-CLOUD-002, SRC-CLOUD-003, SRC-CLOUD-004, SRC-CLOUD-006, SRC-CLOUD-007, SRC-CLOUD-008, SRC-CLOUD-009, SRC-CLOUD-010, SRC-CLOUD-015, SRC-CLOUD-017, SRC-CLOUD-018, SRC-CC-002, SRC-AI-001]
----
-
 # SAP BTP ABAP environment (Steampunk)
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 6 hours reading + 4 hours practice in a trial |
-| Market relevance | Medium to high - used for side-by-side extensions, partner SaaS, and as the host of central ATC and custom code migration tools. |
-| Future relevance | High - SAP delivers new ABAP features here first (quarterly releases) and positions it inside its AI platform branding. |
-| Clean Core relevance | Level A by construction: only ABAP Cloud is possible. |
-| Products and releases | SAP BTP ABAP environment, quarterly releases (February, May, August, November per SRC-CLOUD-006) |
-| Deployment models | BTP ABAP environment (provisioned from the Cloud Foundry environment of a BTP subaccount) |
 
 > **Release note:** This module is marked `volatile`. Product names, service
 > plans, free-tier rules and commercial terms change often. Prices are never
@@ -60,6 +12,10 @@ ABAP. It runs on SAP HANA Cloud on hyperscaler or SAP data centres, is
 upgraded by SAP every quarter, and allows **only ABAP Cloud**: the language
 version ABAP for Cloud Development, released APIs, ADT, RAP and CDS
 (SRC-CLOUD-006, SRC-CLOUD-002).
+
+**Applies to:** SAP BTP ABAP environment, quarterly releases (February, May, August, November per SRC-CLOUD-006)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 Typical uses:
 
@@ -518,3 +474,17 @@ fallback for learning only.
 - Confidence: Medium. Concepts are stable; commercial terms, trial and free tier availability and naming are volatile.
 - Verified against: SRC-CLOUD-006, SRC-CLOUD-007, SRC-CLOUD-008, SRC-CLOUD-009, SRC-CLOUD-010, SRC-CLOUD-015
 - Not verified: current availability of the BTP trial ABAP environment and the free tier plan; service and plan technical names; `create_by_comm_arrangement` parameter names; official status of the "SAP Business AI Platform, ABAP environment" name.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 6 hours reading + 4 hours practice in a trial |
+| Market relevance | Medium to high - used for side-by-side extensions, partner SaaS, and as the host of central ATC and custom code migration tools. |
+| Future relevance | High - SAP delivers new ABAP features here first (quarterly releases) and positions it inside its AI platform branding. |
+| Clean Core relevance | Level A by construction: only ABAP Cloud is possible. |
+| Products and releases | SAP BTP ABAP environment, quarterly releases (February, May, August, November per SRC-CLOUD-006) |
+| Deployment models | BTP ABAP environment (provisioned from the Cloud Foundry environment of a BTP subaccount) |
+
+[Machine-readable metadata (YAML)](04-btp-abap-environment.meta.yaml)

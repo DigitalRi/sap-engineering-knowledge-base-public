@@ -1,44 +1,6 @@
----
-id: SAP-PROJECT-CAP-SIDE-BY-SIDE-SUPPLIER-COMMITMENTS-001
-title: CAP side by side supplier commitments
-domain: PROJECT
-type: project
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-CAP-HANA-SERVICE-001
-- SAP-CAP-REMOTE-S4-001
-- SAP-BTP-CONNECTIVITY-001
-- SAP-SEC-BTP-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: illustrative
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- hands-on
-- advanced
-sources:
-- SRC-CAP-009
-- SRC-CAP-010
-- SRC-CAP-008
-- SRC-CAP-007
-- SRC-BTP-016
-- SRC-BTP-017
-- SRC-SEC-019
-- SRC-SEC-020
-estimated_hours: 15
----
-
 # CAP side by side supplier commitments
+
+**Jump to:** [Acceptance criteria](#acceptance-criteria) · [Implementation steps and fixtures](#implementation-steps-and-fixtures)
 
 ## Goal and scope
 
@@ -95,3 +57,5 @@ See [illustrative CAP service](../30-Code-Examples/cap/supplier-commitments/srv/
 - [Connectivity Entities (SAP BTP Connectivity documentation)](https://github.com/SAP-docs/btp-connectivity/blob/main/docs/1-connectivity-documentation/connectivity-entities-e723277.md) (SRC-BTP-017)
 - [Overview of security concepts and architecture (CAP documentation, capire)](https://cap.cloud.sap/docs/guides/security/overview) (SRC-SEC-019)
 - [Authentication (CAP documentation, capire)](https://cap.cloud.sap/docs/guides/security/authentication) (SRC-SEC-020)
+
+[Machine-readable metadata (YAML)](08-cap-side-by-side-supplier-commitments.meta.yaml)

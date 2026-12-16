@@ -1,39 +1,3 @@
----
-id: SAP-DM-REST-VS-SOAP-VS-RFC-VS-IDOC-001
-title: REST vs SOAP vs RFC vs IDoc
-domain: DM
-type: matrix
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-INT-OVERVIEW-001
-- SAP-INT-IDOC-RFC-001
-- SAP-INT-SECURITY-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- decision-matrix
-- interface-protocol
-sources:
-- SRC-INT-001
-- SRC-INT-002
-- SRC-PHASE-001
-- SRC-CC-002
-- SRC-INT-003
-- SRC-INT-006
----
-
 # REST vs SOAP vs RFC vs IDoc
 
 ## Scenario and assumptions
@@ -79,3 +43,5 @@ sources:
 - [ABAP test cockpit (ATC) recommendations for governance of clean core ABAP development](https://community.sap.com/t5/technology-blog-posts-by-sap/abap-test-cockpit-atc-recommendations-for-governance-of-clean-core-abap/ba-p/14186130) (SRC-CC-002)
 - [Call an External API and Parse the Response / Business Partner outbound call (SAP Developers tutorial abap-environment-business-partner-outbound-call)](https://developers.sap.com/tutorials/abap-environment-business-partner-outbound-call.html) (SRC-INT-003)
 - [Create an HTTP service (SAP Developers tutorial abap-environment-create-http-service)](https://developers.sap.com/tutorials/abap-environment-create-http-service.html) (SRC-INT-006)
+
+[Machine-readable metadata (YAML)](07-rest-vs-soap-vs-rfc-vs-idoc.meta.yaml)

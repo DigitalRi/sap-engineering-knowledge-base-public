@@ -1,50 +1,12 @@
----
-id: SAP-DEVOPS-BRANCHING-001
-title: Branching strategies and release management that work with ABAP transports
-domain: DEVOPS
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-DEVOPS-TRANSPORT-001
-  - SAP-DEVOPS-GIT-001
-related_topics:
-  - SAP-DEVOPS-TRANSPORT-001
-  - SAP-DEVOPS-GIT-001
-  - SAP-DEVOPS-CICD-001
-  - SAP-SWE-DOCS-001
-  - SAP-SWE-REFACTOR-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Concepts apply to all releases; gCTS branching S/4HANA 1909+; software component branches in the ABAP environment (current)"
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 6
-tags: [branching, trunk-based, release-train, retrofit, dual-maintenance, feature-toggle, gcts, software-component, release-management]
-aliases: [ABAP branching strategy, release train, dual maintenance, retrofit]
-sources: [SRC-DEVOPS-001, SRC-DEVOPS-009, SRC-DEVOPS-011]
----
-
 # Branching strategies and release management that work with ABAP transports
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 6 hours |
-| Market relevance | Medium - every SAP programme with a parallel project track needs a branching answer, even if it is called "dual maintenance" rather than branching. |
-| Future relevance | Medium-high - Git-backed ABAP (gCTS, software components) makes branch semantics explicit. |
-| Clean Core relevance | Context dependent - feature toggles and small increments support clean upgrades. |
-| Products and releases | CTS landscapes, gCTS, SAP Business AI Platform (formerly SAP BTP) ABAP environment software components |
-| Deployment models | On-premise, private cloud, ABAP environment |
 
 ## 1. Executive summary
 
 In Java, a branch is a cheap copy of files. In ABAP, a "branch" that should be **active** needs its own system, because each ABAP system holds one active version per object. That single fact explains why SAP landscapes historically used **parallel system tracks** (maintenance and project) with **retrofit**, and why Git-based ABAP still keeps branching shallow.
+
+**Applies to:** CTS landscapes, gCTS, SAP Business AI Platform (formerly SAP BTP) ABAP environment software components
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 This module gives you three workable strategies and the release management practices around them:
 
@@ -334,3 +296,17 @@ A fashion retailer redesigns size-curve allocation over five months. The team fi
 | Confidence | Medium - strategies are expert judgment; tool facts from cited sources |
 | Verified against | SRC-DEVOPS-001, SRC-DEVOPS-009, SRC-DEVOPS-011 |
 | Not verified | Retrofit automation in SAP Cloud ALM; Mermaid gitGraph rendering in every viewer. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 6 hours |
+| Market relevance | Medium - every SAP programme with a parallel project track needs a branching answer, even if it is called "dual maintenance" rather than branching. |
+| Future relevance | Medium-high - Git-backed ABAP (gCTS, software components) makes branch semantics explicit. |
+| Clean Core relevance | Context dependent - feature toggles and small increments support clean upgrades. |
+| Products and releases | CTS landscapes, gCTS, SAP Business AI Platform (formerly SAP BTP) ABAP environment software components |
+| Deployment models | On-premise, private cloud, ABAP environment |
+
+[Machine-readable metadata (YAML)](03-branching-and-release-management.meta.yaml)

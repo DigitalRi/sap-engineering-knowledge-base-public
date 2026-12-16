@@ -1,56 +1,12 @@
----
-id: SAP-DEVOPS-TRANSPORT-001
-title: Transport management - CTS, CTS+, SAP Cloud Transport Management and SAP Cloud ALM
-domain: DEVOPS
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-ARCH-LANDSCAPE-001
-related_topics:
-  - SAP-DEVOPS-GIT-001
-  - SAP-DEVOPS-BRANCHING-001
-  - SAP-DEVOPS-CICD-001
-  - SAP-DEVOPS-BTP-CAP-001
-  - SAP-SWE-DESIGN-001
-  - SAP-SWE-TEST-001
-  - SAP-CC-ATC-001
-  - SAP-ARCH-LANDSCAPE-001
-  - SAP-CLOUD-BTP-ABAP-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-minimum_release: "CTS: all ABAP releases; gCTS: S/4HANA 1909+; SAP Cloud Transport Management and SAP Cloud ALM: cloud services (current)"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 10
-tags: [cts, stms, se09, transport, cts-plus, ctms, cloud-alm, charm, solution-manager, transport-of-copies, retrofit, devops]
-aliases: [Change and Transport System, Transport Management System, CTS+, cTMS, SAP Cloud Transport Management, TMS]
-sources: [SRC-DEVOPS-001, SRC-DEVOPS-002, SRC-DEVOPS-008, SRC-DEVOPS-009, SRC-DEVOPS-010, SRC-DEVOPS-015, SRC-REL-010, SRC-CC-015]
----
-
 # Transport management - CTS, CTS+, SAP Cloud Transport Management and SAP Cloud ALM
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 10 hours (at 10 h/week: 1 week) |
-| Market relevance | High - every ABAP change in an on-premise or private cloud landscape reaches production through CTS; transport incidents are a top cause of failed go-lives. |
-| Future relevance | High - CTS stays the backbone for ABAP; the orchestration layer moves from SAP Solution Manager (mainstream maintenance ends 2027-12-31) to SAP Cloud ALM, and cloud content moves through SAP Cloud Transport Management. |
-| Clean Core relevance | Context dependent - transports are neutral, but governance hooks on transport release (ATC, approvals) are where Clean Core rules are enforced. |
-| Products and releases | ECC, S/4HANA on-premise and private cloud (CTS, CTS+, gCTS), SAP Business AI Platform (formerly SAP BTP) ABAP environment and Cloud Foundry (cTMS, software components) |
-| Deployment models | All |
 
 ## 1. Executive summary
 
 Transport management is how a change moves from the system where it was built to the system where business users rely on it. In ABAP landscapes this is the **Change and Transport System (CTS)**: transport requests record objects, the **Transport Management System (TMS, transaction STMS)** defines systems and routes, and the `tp`/`R3trans` programs import the content. **CTS+** extends the same requests to selected non-ABAP content. In the cloud, **SAP Cloud Transport Management** (often shortened to cTMS) moves archives such as MTA files and integration content between subaccounts, and **SAP Cloud ALM** orchestrates CTS, cTMS and other transports through *features* with approval statuses.
+
+**Applies to:** ECC, S/4HANA on-premise and private cloud (CTS, CTS+, gCTS), SAP Business AI Platform (formerly SAP BTP) ABAP environment and Cloud Foundry (cTMS, software components)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 You already create and release transports every week. This module turns that habit into architecture knowledge: why sequence matters, how dependencies break imports, when Transport of Copies helps, how retrofit and dual maintenance work during long projects, how to plan a rollback that does not exist as a button, and what changes as SAP Solution Manager reaches the end of mainstream maintenance on **December 31, 2027** (SRC-DEVOPS-010).
 
@@ -459,3 +415,17 @@ Large requests with thousands of objects or big table content import slowly and 
 | Confidence | High for SAP Cloud ALM feature statuses, cTMS scope and Solution Manager date; medium for CTS internals described from long-standing practice |
 | Verified against | SRC-DEVOPS-008, SRC-DEVOPS-009, SRC-DEVOPS-010, SRC-DEVOPS-001, SRC-DEVOPS-002 |
 | Not verified | Exact field names and domain values of `E070`/`E071` used in example 9.1; current CTS+ content support; extended maintenance dates for SAP Solution Manager (not stated in SRC-DEVOPS-010); exact title of SAP Note 3255311. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 10 hours (at 10 h/week: 1 week) |
+| Market relevance | High - every ABAP change in an on-premise or private cloud landscape reaches production through CTS; transport incidents are a top cause of failed go-lives. |
+| Future relevance | High - CTS stays the backbone for ABAP; the orchestration layer moves from SAP Solution Manager (mainstream maintenance ends 2027-12-31) to SAP Cloud ALM, and cloud content moves through SAP Cloud Transport Management. |
+| Clean Core relevance | Context dependent - transports are neutral, but governance hooks on transport release (ATC, approvals) are where Clean Core rules are enforced. |
+| Products and releases | ECC, S/4HANA on-premise and private cloud (CTS, CTS+, gCTS), SAP Business AI Platform (formerly SAP BTP) ABAP environment and Cloud Foundry (cTMS, software components) |
+| Deployment models | All |
+
+[Machine-readable metadata (YAML)](01-transport-management.meta.yaml)

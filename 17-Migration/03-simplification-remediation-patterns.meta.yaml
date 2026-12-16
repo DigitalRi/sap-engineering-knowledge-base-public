@@ -1,0 +1,34 @@
+id: SAP-MIG-REMEDIATION-001
+title: Simplification Remediation Patterns - Field Length Extensions, SD Status and Pricing, MATDOC, Universal Journal, Business Partner and Retail Items
+domain: MIG
+type: module
+difficulty: advanced
+priority: P0
+prerequisites:
+  - SAP-MIG-CUSTOM-CODE-001
+related_topics:
+  - SAP-MIG-CUSTOM-CODE-001
+  - SAP-MIG-PATHS-001
+  - SAP-MIG-ABAP-CLOUD-PATH-001
+  - SAP-MIG-PLAN-001
+  - SAP-ENH-DUMPS-LOGS-001
+  - SAP-CC-BROWNFIELD-001
+  - SAP-CC-WRAPPER-001
+  - SAP-CDS-VDM-001
+  - SAP-ABAP-SQL-001
+  - SAP-RETAIL-LANDSCAPE-001
+  - SAP-AI-MIGRATION-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+minimum_release: "Target S/4HANA (patterns apply from 1511 onwards; amount field length extension from 1809 per SRC-MIG-011); reference release S/4HANA 2025 FPS02"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 14
+tags: [migration, simplification-items, remediation, matnr, material-number-40, afle, field-length-extension, vbuk, vbup, vbtyp, konv, prcd-elements, matdoc, mseg, mkpf, acdoca, bseg, universal-journal, compatibility-views, business-partner, cvi, retail, fashion, season]
+aliases: [MATNR 40, material number extension, amount field length extension, VBUK VBUP replacement, KONV PRCD_ELEMENTS, NSDM, MATDOC migration, ACDOCA, compatibility view, CVI, retail simplification items]
+sources: [SRC-MIG-001, SRC-MIG-002, SRC-MIG-003, SRC-MIG-004, SRC-MIG-005, SRC-MIG-006, SRC-MIG-007, SRC-MIG-008, SRC-MIG-009, SRC-MIG-010, SRC-MIG-011, SRC-MIG-016]

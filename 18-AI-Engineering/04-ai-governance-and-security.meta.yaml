@@ -1,0 +1,35 @@
+id: SAP-AI-GOVERNANCE-001
+title: AI governance and security for SAP development
+domain: AI
+type: module
+difficulty: advanced
+priority: P1
+prerequisites:
+  - SAP-AI-ASSISTANTS-001
+related_topics:
+  - SAP-AI-JOULE-001
+  - SAP-AI-MCP-001
+  - SAP-AI-ASSISTANTS-001
+  - SAP-AI-MIGRATION-001
+  - SAP-AI-BUSINESS-AI-001
+  - SAP-PROMPT-LIBRARY-001
+  - SAP-PROMPT-SKILLS-001
+  - SAP-INT-SECURITY-001
+  - SAP-SEC-CODING-001
+  - SAP-SEC-SECRETS-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+  - BTP_CLOUD_FOUNDRY
+minimum_release: not applicable
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 6
+tags: [ai-governance, security, data-protection, prompt-injection, mcp-security, licensing, auditability, human-review, owasp-llm]
+aliases: [responsible AI for SAP developers, AI policy for ABAP teams, secure AI-assisted development]
+sources: [SRC-AI-002, SRC-AI-004, SRC-AI-005, SRC-AI-018, SRC-AI-019, SRC-AI-020, SRC-AI-022, SRC-AI-027, SRC-AI-030, SRC-AI-031, SRC-CC-002]

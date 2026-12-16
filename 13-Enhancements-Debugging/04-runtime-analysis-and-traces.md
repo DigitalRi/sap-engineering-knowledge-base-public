@@ -1,51 +1,12 @@
----
-id: SAP-ENH-TRACES-001
-title: Runtime Analysis and Traces for Functional Debugging - SAT, ST05, ST12, Dynamic Logpoints and ABAP Cross Trace
-domain: ENH
-type: reference
-difficulty: intermediate
-priority: P1
-prerequisites: []
-related_topics:
-  - SAP-ENH-DEBUGGER-001
-  - SAP-ENH-FINDING-001
-  - SAP-ENH-DUMPS-LOGS-001
-  - SAP-ENH-RCA-001
-  - SAP-HANA-SQL-ANALYSIS-001
-  - SAP-HANA-CDS-PERF-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Varies by tool; dynamic logpoints on-premise only; ABAP Cross Trace in ADT (verify minimum release)"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: moderate
-estimated_hours: 3
-tags: [debugging, traces, sat, abap-profiler, st05, st12, dynamic-logpoints, cross-trace, authorization-trace, gateway-error-log, runtime-analysis]
-aliases: [runtime analysis, ABAP trace, SQL trace, logpoint, cross trace, which tool to use]
-sources: [SRC-ENH-001, SRC-ENH-008, SRC-ENH-014, SRC-ENH-006, SRC-HANA-001, SRC-HANA-006]
----
-
 # Runtime Analysis and Traces for Functional Debugging
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 3 hours |
-| Market relevance | High - every support and migration project needs fast answers to "what does this process actually do?" |
-| Future relevance | Medium-high; cloud editions replace SAP GUI tools with ADT equivalents |
-| Clean Core relevance | Indirect; tracing shows which hooks and objects a process uses |
-| Products and releases | Any AS ABAP; tool availability differs by edition (table below) |
-| Deployment models | All |
 
 > **SAP official:** Performance analysis with these tools (ST05, SAT and the ADT profiler, ST12, SQLM, SWLT, PlanViz, ABAP Cross Trace) is covered in depth in [SQL performance analysis for ABAP on SAP HANA](../07-HANA-Performance/02-sql-performance-analysis.md) (SAP-HANA-SQL-ANALYSIS-001). This reference covers the same tools from the **functional debugging** angle: "what runs, in which order, with which values?" and does not repeat the performance procedures.
 
 ## 1. Executive summary
+
+**Applies to:** Any AS ABAP; tool availability differs by edition (table below)
+
+**Jump to:** [Common mistakes](#9-common-mistakes) · [Mastery checklist](#12-mastery-checklist)
 
 The debugger answers "what happens at this line?". Traces answer "what happens in the whole request?", and logpoints answer "what values occur over many executions?". Pick by question, not by habit:
 
@@ -166,3 +127,17 @@ flowchart TD
 - Confidence: High for logpoints, cross trace scope and the profiler perspective; Medium for ST12 and authorization trace details.
 - Verified against: SRC-ENH-001, SRC-ENH-006, SRC-ENH-008, SRC-HANA-006.
 - Not verified: ST12 availability per release; transaction `STAUTHTRACE`; logpoint lifetime and user scoping; minimum release for ABAP Cross Trace.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 3 hours |
+| Market relevance | High - every support and migration project needs fast answers to "what does this process actually do?" |
+| Future relevance | Medium-high; cloud editions replace SAP GUI tools with ADT equivalents |
+| Clean Core relevance | Indirect; tracing shows which hooks and objects a process uses |
+| Products and releases | Any AS ABAP; tool availability differs by edition (table below) |
+| Deployment models | All |
+
+[Machine-readable metadata (YAML)](04-runtime-analysis-and-traces.meta.yaml)

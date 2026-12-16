@@ -1,54 +1,4 @@
----
-id: SAP-CAP-RAP-DECISION-001
-title: "CAP vs RAP: decision matrix for ABAP developers, and when to learn JavaScript, TypeScript, Java and Python"
-domain: CAP
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-CAP-OVERVIEW-001
-  - SAP-RAP-OVERVIEW-001
-related_topics:
-  - SAP-CAP-OVERVIEW-001
-  - SAP-CAP-CDS-VS-ABAP-CDS-001
-  - SAP-CAP-REMOTE-S4-001
-  - SAP-CAP-UI5-FIORI-001
-  - SAP-CAP-TOOLING-001
-  - SAP-BTP-RUNTIMES-001
-  - SAP-BTP-EXTENSION-DECISION-001
-  - SAP-RAP-OVERVIEW-001
-  - SAP-CLOUD-BTP-ABAP-001
-  - SAP-CAREER-PATHS-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-  - BTP_KYMA
-minimum_release: "RAP: S/4HANA 2022 or higher / BTP ABAP environment; CAP: @sap/cds 10.x, CAP Java 5.x"
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 6
-tags: [cap, rap, decision-matrix, abap-cloud, btp-abap-environment, cloud-foundry, kyma, side-by-side, on-stack, skills, javascript, typescript, java, python, career, architecture-decision-record, clean-core]
-aliases: [RAP vs CAP, CAP or RAP, which SAP programming model, ABAP developer learn JavaScript]
-sources: [SRC-CAP-001, SRC-CAP-002, SRC-CAP-008, SRC-CAP-013, SRC-CAP-019, SRC-BTP-008, SRC-BTP-011, SRC-BTP-027, SRC-CLOUD-006, SRC-CC-001, SRC-ARCH-010]
----
-
 # CAP vs RAP: decision matrix for ABAP developers
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 6 hours (reading, plus one decision record exercise) |
-| Market relevance | Very high - "RAP or CAP?" is asked in nearly every BTP architecture workshop and many interviews |
-| Future relevance | High - SAP invests in both and positions them side by side (SRC-BTP-027) |
-| Clean Core relevance | High - both can produce Level A extensions when they use released APIs |
-| Products and releases | RAP (ABAP Cloud in S/4HANA and the BTP ABAP environment); CAP Node.js and Java on Cloud Foundry and Kyma |
-| Deployment models | All S/4HANA editions (RAP on-stack), BTP ABAP environment, Cloud Foundry, Kyma |
 
 > **Expert judgment:** This module is an architecture guide, not SAP policy.
 > SAP documents both models as strategic and lets customers choose; the
@@ -63,6 +13,10 @@ transactional, OData-based business applications and APIs with CDS models,
 generic CRUD and draft, declarative authorisation, and Fiori elements UIs. They
 differ in **where they run, which languages they use, who operates them, and
 how close they are to S/4HANA data**.
+
+**Applies to:** RAP (ABAP Cloud in S/4HANA and the BTP ABAP environment); CAP Node.js and Java on Cloud Foundry and Kyma
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 | | RAP | CAP |
 | --- | --- | --- |
@@ -524,3 +478,17 @@ Only on-stack RAP has local access to S/4HANA business objects.
 - Not verified: matrix scores are opinions; the RAP snippet was not activated
   (EML syntax follows the RAP modules of this knowledge base); availability of a
   released purchase order check BAdI depends on the S/4HANA release.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 6 hours (reading, plus one decision record exercise) |
+| Market relevance | Very high - "RAP or CAP?" is asked in nearly every BTP architecture workshop and many interviews |
+| Future relevance | High - SAP invests in both and positions them side by side (SRC-BTP-027) |
+| Clean Core relevance | High - both can produce Level A extensions when they use released APIs |
+| Products and releases | RAP (ABAP Cloud in S/4HANA and the BTP ABAP environment); CAP Node.js and Java on Cloud Foundry and Kyma |
+| Deployment models | All S/4HANA editions (RAP on-stack), BTP ABAP environment, Cloud Foundry, Kyma |
+
+[Machine-readable metadata (YAML)](07-cap-vs-rap-decision.meta.yaml)

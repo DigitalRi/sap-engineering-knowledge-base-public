@@ -1,0 +1,30 @@
+id: SAP-CODE-TARGET-VERIFICATION-001
+title: 'Before copying SAP code: target verification'
+domain: CODE
+type: guide
+difficulty: mixed
+priority: P0
+prerequisites:
+- SAP-CLOUD-RELEASED-APIS-001
+deployment_models:
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+- BTP_ABAP_ENVIRONMENT
+- BTP_CLOUD_FOUNDRY
+- BTP_KYMA
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: expert_judgment
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- activation
+- syntax
+- evidence
+- agent-review
+- copy-paste
+sources:
+- SRC-PROOF-001

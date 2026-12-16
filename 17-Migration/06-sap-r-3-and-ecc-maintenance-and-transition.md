@@ -1,39 +1,3 @@
----
-id: SAP-MIG-SAP-R-3-AND-ECC-MAINTENANCE-AND-TRANSITION-001
-title: SAP R/3 and ECC maintenance and transition
-domain: MIG
-type: guide
-difficulty: mixed
-priority: P1
-prerequisites:
-- SAP-ARCH-DEPLOYMENT-001
-- SAP-MIG-PATHS-001
-- SAP-MIG-CUSTOM-CODE-001
-deployment_models:
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- r3
-- r/3
-- ecc
-- legacy-abap
-- migration
-sources:
-- SRC-EDITION-009
-- SRC-EDITION-010
-- SRC-EDITION-011
-- SRC-EDITION-012
-- SRC-EDITION-013
-- SRC-EDITION-014
----
-
 # SAP R/3 and ECC maintenance and transition
 
 ## R/3 is a real product history, not a synonym for ECC
@@ -129,3 +93,5 @@ approval.
 - [Conversion to SAP S/4HANA with SUM](https://help.sap.com/docs/SLTOOLSET/e239e55723bc4d8ca923bba137df205b/7ef3c766f02f45c7b218fed5b2b38157.html) (SRC-EDITION-012)
 - [SAP maintenance strategy](https://support.sap.com/en/offerings-programs/strategy.html) (SRC-EDITION-013)
 - [Unicode aspects of conversion using SUM](https://help.sap.com/docs/SLTOOLSET/e239e55723bc4d8ca923bba137df205b/09733a34c7a14ae7b975c896fcc94da4.html) (SRC-EDITION-014)
+
+[Machine-readable metadata (YAML)](06-sap-r-3-and-ecc-maintenance-and-transition.meta.yaml)

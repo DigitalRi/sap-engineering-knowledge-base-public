@@ -1,52 +1,4 @@
----
-id: SAP-RAP-UNMANAGED-001
-title: Unmanaged RAP, unmanaged save and wrapping legacy BAPIs
-domain: RAP
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-RAP-MANAGED-001
-  - SAP-RAP-EML-001
-related_topics:
-  - SAP-RAP-ODATA-001
-  - SAP-RAP-OVERVIEW-001
-  - SAP-RAP-MANAGED-001
-  - SAP-RAP-BEHAVIOR-001
-  - SAP-RAP-DRAFT-001
-  - SAP-RAP-EML-001
-  - SAP-RAP-PROJECTS-001
-  - SAP-RAP-TESTING-001
-  - SAP-CLOUD-MODEL-001
-  - SAP-INT-API-CONSUMPTION-001
-  - SAP-INT-IDOC-RFC-001
-  - SAP-RETAIL-COOKBOOK-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-minimum_release: "S/4HANA 2022 or higher for the ABAP Cloud plus released-wrapper pattern (developer extensibility on-stack); unmanaged RAP itself is older"
-clean_core_status: level_b
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 10
-tags: [rap, unmanaged, unmanaged-save, legacy, bapi, wrapper, clean-core, level-b, bapi-pr-create, purchase-requisition, i-purchaserequisitiontp]
-aliases: [unmanaged BO, managed with unmanaged save, BAPI wrapper, legacy wrapping, API enablement]
-sources: [SRC-RAP-022, SRC-RAP-023, SRC-RAP-024, SRC-RAP-015, SRC-RAP-016, SRC-RAP-010, SRC-RAP-020, SRC-RAP-021, SRC-CC-001, SRC-CC-002]
----
-
 # Unmanaged RAP, unmanaged save and wrapping legacy BAPIs
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 10 hours (at 10 h/week: 1 week) |
-| Market relevance | High - on-premise and Private Cloud customers have decades of custom and SAP function modules; most early RAP projects there have to integrate them. |
-| Future relevance | Medium to high - the wrapper pattern is a transition tool; SAP keeps releasing RAP BO interfaces that replace BAPIs, which moves solutions from Level B to Level A. |
-| Clean Core relevance | Level B for solutions that call classic APIs through released wrappers; Level A after replacing the wrapper with a released API. |
-| Products and releases | S/4HANA 2022+ on-premise and Private Cloud (wrappers need classic ABAP, which Public Cloud and BTP do not allow) |
-| Deployment models | On-premise, private cloud |
 
 ## 1. Executive summary
 
@@ -55,6 +7,10 @@ On S/4HANA on-premise and Private Cloud you will often need to build a
 modern Fiori app or API over **existing logic**: a custom order engine with
 its own function modules, a BAPI such as `BAPI_PR_CREATE`, or an old
 application whose checks you cannot rewrite.
+
+**Applies to:** S/4HANA 2022+ on-premise and Private Cloud (wrappers need classic ABAP, which Public Cloud and BTP do not allow)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 RAP offers two ways to integrate such logic:
 
@@ -777,3 +733,17 @@ removed; BDEF back to `strict ( 2 )`; wrapper retired; Clean Core level A
 | Confidence | High for the wrapper-to-released-API path (SAP tutorials read in full); medium for the unmanaged skeleton |
 | Verified against | SRC-RAP-022, SRC-RAP-023, SRC-RAP-024, SRC-RAP-015 |
 | Not verified | BAPI field names in the wrapper example; release availability of `I_PurchaseRequisitionTP` per on-premise release; `if_abap_behv=>cause-locked` constant name. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 10 hours (at 10 h/week: 1 week) |
+| Market relevance | High - on-premise and Private Cloud customers have decades of custom and SAP function modules; most early RAP projects there have to integrate them. |
+| Future relevance | Medium to high - the wrapper pattern is a transition tool; SAP keeps releasing RAP BO interfaces that replace BAPIs, which moves solutions from Level B to Level A. |
+| Clean Core relevance | Level B for solutions that call classic APIs through released wrappers; Level A after replacing the wrapper with a released API. |
+| Products and releases | S/4HANA 2022+ on-premise and Private Cloud (wrappers need classic ABAP, which Public Cloud and BTP do not allow) |
+| Deployment models | On-premise, private cloud |
+
+[Machine-readable metadata (YAML)](06-unmanaged-and-legacy-wrapping.meta.yaml)

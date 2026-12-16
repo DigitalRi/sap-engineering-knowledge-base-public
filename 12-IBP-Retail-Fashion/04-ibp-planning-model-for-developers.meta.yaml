@@ -1,0 +1,28 @@
+id: SAP-IBP-MODEL-001
+title: "SAP IBP planning model for developers: planning areas, levels, master data types, key figures, time profiles, order-based vs time-series planning"
+domain: IBP
+type: module
+difficulty: advanced
+priority: P1
+prerequisites:
+  - SAP-RETAIL-LANDSCAPE-001
+related_topics:
+  - SAP-IBP-INTEGRATION-001
+  - SAP-RETAIL-ARTICLE-001
+  - SAP-SCM-PROCESSES-001
+  - SAP-RETAIL-FUTURE-001
+  - SAP-CDS-CDC-001
+  - SAP-RAP-PROJECTS-001
+  - SAP-RETAIL-LANDSCAPE-001
+deployment_models:
+  - NOT_APPLICABLE
+minimum_release: "SAP IBP releases documented on SAP Learning and SAP Help as of 2026-12-15 (help version 2611 for integration content)"
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 12
+tags: [ibp, planning-area, planning-level, master-data-type, key-figure, time-profile, attribute, version, scenario, planning-operator, order-based-planning, time-series-planning, supply-planning, demand-planning, production-data-structure, source-of-supply, transportation-lane, location-product, harmonized-planning-area, sapibp2, sap7f]
+aliases: [IBP planning model, planning area, PA, MDT, KF, OBP, TS planning, PDS, location source, customer source, SAPIBP2, SAP7F]
+sources: [SRC-RETAIL-011, SRC-RETAIL-012, SRC-RETAIL-013, SRC-RETAIL-009, SRC-RETAIL-004, SRC-RETAIL-005, SRC-RETAIL-006, SRC-RETAIL-003, SRC-RETAIL-002, SRC-RETAIL-001, SRC-RETAIL-014]

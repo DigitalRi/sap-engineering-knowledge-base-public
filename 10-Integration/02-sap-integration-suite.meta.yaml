@@ -1,0 +1,34 @@
+id: SAP-INT-SUITE-001
+title: "SAP Integration Suite capabilities and current naming: Cloud Integration, API Management, Event Mesh, advanced event mesh, Integration Advisor, Edge Integration Cell"
+domain: INT
+type: module
+difficulty: intermediate
+priority: P1
+prerequisites:
+  - SAP-INT-OVERVIEW-001
+related_topics:
+  - SAP-INT-OVERVIEW-001
+  - SAP-INT-EVENTS-001
+  - SAP-INT-PATTERNS-001
+  - SAP-INT-SECURITY-001
+  - SAP-INT-IDOC-RFC-001
+  - SAP-BTP-CONNECTIVITY-001
+  - SAP-BTP-SERVICES-001
+  - SAP-AI-MCP-001
+  - SAP-ARCH-LANDSCAPE-001
+deployment_models:
+  - BTP_CLOUD_FOUNDRY
+  - S4HANA_PUBLIC_CLOUD
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_ON_PREMISE
+  - ECC
+minimum_release: "SAP Integration Suite (cloud service, continuous delivery); SAP Learning course content version 2610 used for naming"
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 8
+tags: [integration-suite, cloud-integration, cpi, api-management, event-mesh, advanced-event-mesh, integration-advisor, trading-partner-management, edge-integration-cell, open-connectors, migration-assessment, pi-po-migration, mcp-gateway, agent-gateway]
+aliases: [CPI, SAP Cloud Platform Integration, HCI, SAP Integration Suite, AEM, Edge Integration Cell, ISA-M, PI/PO migration]
+sources: [SRC-INT-001, SRC-INT-002, SRC-ARCH-010, SRC-ARCH-012, SRC-INT-009, SRC-INT-010]

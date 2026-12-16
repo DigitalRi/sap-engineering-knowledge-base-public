@@ -1,51 +1,10 @@
----
-id: SAP-ENH-FINDING-001
-title: Finding Released BAdIs and Extension Points, and Investigating an Enhancement That Does Not Trigger
-domain: ENH
-type: guide
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-ENH-CATALOGUE-001
-related_topics:
-  - SAP-ENH-CATALOGUE-001
-  - SAP-ENH-DEBUGGER-001
-  - SAP-ENH-TRACES-001
-  - SAP-ENH-RCA-001
-  - SAP-CC-DECISIONS-001
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-CLOUD-TOOLING-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Released Objects tree and ABAP Cross Trace: ADT with S/4HANA 2020 or later (verify per feature). Classic techniques: any release."
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 5
-tags: [enhancements, badi, released-objects, cross-trace, custom-logic, business-accelerator-hub, troubleshooting, enhancement-not-triggered]
-aliases: [find BAdI, which BAdI is called, BAdI not triggered, exit not called, enhancement does not work]
-sources: [SRC-ENH-001, SRC-ENH-002, SRC-ENH-003, SRC-ENH-004, SRC-ENH-005, SRC-ENH-006, SRC-ENH-007, SRC-ENH-008, SRC-ENH-011, SRC-CC-003]
----
-
 # Finding Released BAdIs and Extension Points, and Investigating an Enhancement That Does Not Trigger
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 5 hours |
-| Market relevance | High - "which BAdI do I use?" and "why does my BAdI not run?" are daily questions |
-| Future relevance | High; the tools shift from SE18 searches to the Released Objects tree and ABAP Cross Trace |
-| Clean Core relevance | Finding a released extension point first is what keeps an extension at Level A |
-| Products and releases | S/4HANA (all editions) with ADT; ECC for the classic techniques |
-| Deployment models | All; public cloud and BTP ABAP environment only see released objects |
-
 ## 1. Executive summary
+
+**Applies to:** S/4HANA (all editions) with ADT; ECC for the classic techniques
+
+**Jump to:** [Hands-on exercises](#10-hands-on-exercises) · [Mastery checklist](#13-mastery-checklist) · [Exercises with reference solutions](#11-exercises-with-reference-solutions)
 
 Two questions, one toolkit:
 
@@ -249,3 +208,17 @@ Static logpoints are written with the `LOG-POINT` statement and are controlled b
 - Confidence: High for the released objects and cross trace approach (SAP tutorials); Medium for the classic techniques (general knowledge).
 - Verified against: SRC-ENH-001, SRC-ENH-003, SRC-ENH-004, SRC-ENH-005, SRC-ENH-006, SRC-ENH-008.
 - Not verified: minimum releases for the Released Objects tree and the cross trace BAdI component; `CL_EXITHANDLER=>GET_INSTANCE` as a breakpoint target in current releases; availability of `LOG-POINT` in ABAP Cloud; transaction `SAAB`. No code was executed.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 5 hours |
+| Market relevance | High - "which BAdI do I use?" and "why does my BAdI not run?" are daily questions |
+| Future relevance | High; the tools shift from SE18 searches to the Released Objects tree and ABAP Cross Trace |
+| Clean Core relevance | Finding a released extension point first is what keeps an extension at Level A |
+| Products and releases | S/4HANA (all editions) with ADT; ECC for the classic techniques |
+| Deployment models | All; public cloud and BTP ABAP environment only see released objects |
+
+[Machine-readable metadata (YAML)](02-finding-extension-points-and-troubleshooting.meta.yaml)

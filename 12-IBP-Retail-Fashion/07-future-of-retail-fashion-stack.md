@@ -1,49 +1,4 @@
----
-id: SAP-RETAIL-FUTURE-001
-title: "Where the SAP retail, fashion and supply chain planning stack is heading (labelled forecast)"
-domain: RETAIL
-type: report
-difficulty: advanced
-priority: P2
-prerequisites:
-  - SAP-RETAIL-LANDSCAPE-001
-related_topics:
-  - SAP-RETAIL-LANDSCAPE-001
-  - SAP-IBP-INTEGRATION-001
-  - SAP-RETAIL-COOKBOOK-001
-  - SAP-RETAIL-INTEGRATION-001
-  - SAP-IBP-MODEL-001
-  - SAP-RADAR-OVERVIEW-001
-  - SAP-ARCH-RELEASES-001
-  - SAP-AI-ASSISTANTS-001
-  - SAP-RETAIL-ARTICLE-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-minimum_release: "Snapshot as of 2026-12-15"
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 2
-tags: [forecast, roadmap, retail, fashion, ibp, public-cloud, private-cloud, rti, ci-ds, sdi, car, ai, clean-core, career]
-aliases: [retail roadmap, IBP roadmap, future of SAP retail]
-sources: [SRC-RETAIL-008, SRC-RETAIL-009, SRC-RETAIL-015, SRC-RETAIL-017, SRC-RETAIL-020, SRC-RETAIL-022, SRC-RETAIL-023, SRC-RETAIL-024, SRC-RETAIL-025, SRC-RETAIL-026, SRC-RETAIL-027, SRC-RETAIL-003]
----
-
 # Where the SAP retail, fashion and supply chain planning stack is heading
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 2 hours |
-| Market relevance | High for career and architecture decisions |
-| Future relevance | This document is about the future; review quarterly |
-| Clean Core relevance | Indirect - every trend below increases the value of clean extensions |
-| Products and releases | Snapshot 2026-12-15 |
-| Deployment models | All |
 
 This document separates **what SAP has stated** (with sources) from **forecasts** (labelled, expert
 judgment). Forecasts are not SAP statements and can be wrong.
@@ -57,6 +12,8 @@ SRC-RETAIL-027); fashion functions moved from FMS and AFS into S/4HANA over seve
 CI-DS is not being sunset but moves to Kyma (SRC-RETAIL-008), the harmonized planning area combines
 order-based and time-series planning (SRC-RETAIL-009). A consultant source reports the end of SDI for
 order-based planning after 2027 (SRC-RETAIL-015).
+
+**Applies to:** Snapshot 2026-12-15
 
 Forecasts: integration consolidates on RTI plus SAP Cloud Integration; public edition retail grows into
 mid-size retailers while large retailers stay on private cloud for years; released API coverage for
@@ -255,3 +212,17 @@ See section 4.1 sources.
 - Confidence: High for the cited statements; forecasts are expert judgment
 - Verified against: SRC-RETAIL-003, SRC-RETAIL-008, SRC-RETAIL-009, SRC-RETAIL-020, SRC-RETAIL-023
 - Not verified: SDI end date in SAP's own deprecation notes; content of SRC-RETAIL-026 and SRC-RETAIL-027 (titles only); CAR roadmap.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 2 hours |
+| Market relevance | High for career and architecture decisions |
+| Future relevance | This document is about the future; review quarterly |
+| Clean Core relevance | Indirect - every trend below increases the value of clean extensions |
+| Products and releases | Snapshot 2026-12-15 |
+| Deployment models | All |
+
+[Machine-readable metadata (YAML)](07-future-of-retail-fashion-stack.meta.yaml)

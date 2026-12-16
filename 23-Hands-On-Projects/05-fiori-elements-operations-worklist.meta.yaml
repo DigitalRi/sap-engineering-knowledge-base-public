@@ -1,0 +1,35 @@
+id: SAP-PROJECT-FIORI-ELEMENTS-OPERATIONS-WORKLIST-001
+title: Fiori elements operations worklist
+domain: PROJECT
+type: project
+difficulty: intermediate
+priority: P1
+prerequisites:
+- SAP-RAP-ODATA-001
+- SAP-CAP-UI5-FIORI-001
+- SAP-SEC-AUTH-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- BTP_CLOUD_FOUNDRY
+- BTP_KYMA
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: illustrative
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- hands-on
+- intermediate
+sources:
+- SRC-RAP-006
+- SRC-RAP-007
+- SRC-CAP-011
+- SRC-CAP-017
+- SRC-SEC-010
+- SRC-SEC-011
+estimated_hours: 9

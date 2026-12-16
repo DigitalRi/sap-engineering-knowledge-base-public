@@ -1,0 +1,26 @@
+id: SAP-CAREER-PATHS-001
+title: "Career path: ABAP developer to Solution and Enterprise Architect"
+domain: CAREER
+type: guide
+difficulty: mixed
+priority: P1
+related_topics:
+  - SAP-CAREER-METHOD-001
+  - SAP-CAREER-DEMAND-001
+  - SAP-CAREER-SALARY-001
+  - SAP-CAREER-COUNTRIES-001
+  - SAP-CERT-ROADMAP-001
+  - SAP-CERT-CABAPD-001
+  - SAP-CAP-RAP-DECISION-001
+  - SAP-EA-ROLE-001
+  - SAP-EA-STAKEHOLDERS-001
+deployment_models: [NOT_APPLICABLE]
+clean_core_status: not_applicable
+verification_status: expert_judgment
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: volatile
+estimated_hours: 1.5
+tags: [career, career-path, technical-lead, clean-core-architect, solution-architect, enterprise-architect, abap-cloud]
+aliases: [career ladder, SAP architect path, ABAP career progression]
+sources: [SRC-MKT-003, SRC-MKT-005, SRC-MKT-007, SRC-MKT-014, SRC-MKT-015, SRC-MKT-016, SRC-MKT-017, SRC-CERT-001, SRC-CERT-004]

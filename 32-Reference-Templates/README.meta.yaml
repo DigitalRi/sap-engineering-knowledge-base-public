@@ -1,0 +1,12 @@
+id: SAP-IDX-REFERENCE-TEMPLATES-001
+title: "Reference templates"
+domain: IDX
+type: index
+deployment_models: [NOT_APPLICABLE]
+clean_core_status: not_applicable
+verification_status: expert_judgment
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+tags: [index, reference-templates]
+sources: []

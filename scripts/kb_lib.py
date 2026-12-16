@@ -33,8 +33,8 @@ class Doc:
 
 
 def content_files() -> list[Path]:
-    """Markdown files that must carry front matter: everything inside the
-    numbered content folders."""
+    """Markdown files that require metadata: everything inside the numbered
+    content folders."""
     files: list[Path] = []
     for folder in sorted(ROOT.iterdir()):
         if not folder.is_dir() or folder.name in SKIP_DIRS:
@@ -52,20 +52,33 @@ def all_markdown_files() -> list[Path]:
     )
 
 
+def metadata_sidecar(path: Path) -> Path:
+    return path.with_suffix(".meta.yaml")
+
+
 def parse_doc(path: Path) -> Doc:
     text = path.read_text(encoding="utf-8")
     match = FRONT_MATTER_RE.match(text)
-    if not match:
-        return Doc(path, {}, text, ["missing front matter"])
+    sidecar = metadata_sidecar(path)
+    if match and sidecar.is_file():
+        return Doc(path, {}, text, ["both inline front matter and a metadata sidecar"])
+    if match:
+        raw_meta, body = match.group(1), text[match.end():]
+    elif sidecar.is_file():
+        raw_meta, body = sidecar.read_text(encoding="utf-8"), text
+    else:
+        return Doc(path, {}, text, ["missing front matter or metadata sidecar"])
     try:
-        meta = yaml.safe_load(match.group(1)) or {}
-    except yaml.YAMLError as exc:  # pragma: no cover - reported to the user
-        return Doc(path, {}, text, [f"invalid YAML front matter: {exc}"])
+        meta = yaml.safe_load(raw_meta)
+    except yaml.YAMLError as exc:
+        return Doc(path, {}, text, [f"invalid YAML metadata: {exc}"])
+    if not isinstance(meta, dict) or not meta:
+        return Doc(path, {}, text, ["metadata must be a non-empty YAML mapping"])
     # YAML turns dates into date objects; normalise to ISO strings.
     for key in ("last_verified",):
         if key in meta and not isinstance(meta[key], str):
             meta[key] = str(meta[key])
-    return Doc(path, meta, text[match.end():])
+    return Doc(path, meta, body)
 
 
 def load_docs() -> list[Doc]:

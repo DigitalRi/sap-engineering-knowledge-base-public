@@ -1,18 +1,3 @@
----
-id: SAP-IDX-AI-ENGINEERING-001
-title: "AI engineering"
-domain: IDX
-type: index
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-tags: [index, ai-engineering]
-sources: []
----
-
 # AI engineering
 
 Joule for Developers, ABAP AI capabilities, MCP servers, AI coding assistants (Claude Code, GitHub Copilot, Cursor, Gemini) and safe AI-assisted SAP development.
@@ -36,3 +21,5 @@ Status of each document is tracked in [PROJECT-STATUS.md](../PROJECT-STATUS.md).
 ## Related folders
 
 See the full map in the [README](../README.md) and the generated [INDEX.md](../INDEX.md).
+
+[Machine-readable metadata (YAML)](README.meta.yaml)

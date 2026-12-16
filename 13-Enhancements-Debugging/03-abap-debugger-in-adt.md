@@ -1,54 +1,12 @@
----
-id: SAP-ENH-DEBUGGER-001
-title: The ABAP Debugger in ADT - Breakpoints, Watchpoints, External, Update, Background, RAP, CDS and AMDP Debugging
-domain: ENH
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites: []
-related_topics:
-  - SAP-ENH-FINDING-001
-  - SAP-ENH-TRACES-001
-  - SAP-ENH-DUMPS-LOGS-001
-  - SAP-ENH-RCA-001
-  - SAP-ENH-CATALOGUE-001
-  - SAP-HANA-AMDP-001
-  - SAP-HANA-SQL-ANALYSIS-001
-  - SAP-RAP-OVERVIEW-001
-  - SAP-CLOUD-TOOLING-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-  - ECC
-minimum_release: "ADT debugger: any ADT-enabled AS ABAP. Background job debugging from SM37: SAP_BASIS 7.55 (SRC-ENH-006). Dynamic logpoints: on-premise only."
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: moderate
-estimated_hours: 8
-tags: [debugging, adt, debugger, breakpoint, watchpoint, conditional-breakpoint, external-debugging, update-debugging, background-job, rfc, odata, rap, cds, amdp, call-stack]
-aliases: [ABAP debugger, ADT debugger, debug OData, debug RAP, debug update task, debug background job, breakpoint does not stop, external breakpoint]
-sources: [SRC-ENH-001, SRC-ENH-004, SRC-ENH-006, SRC-ENH-007, SRC-ENH-008, SRC-ENH-013, SRC-HANA-001]
----
-
 # The ABAP Debugger in ADT
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 8 hours, most of it practice |
-| Market relevance | High - debugging RAP, OData and background processing is where experienced GUI developers lose most time when they move to ADT |
-| Future relevance | High; in public cloud and the BTP ABAP environment the ADT debugger is the only debugger |
-| Clean Core relevance | None directly; indirectly, released code paths (RAP, Fiori) need ADT debugging skills |
-| Products and releases | Any AS ABAP with ADT; some features depend on SAP_BASIS release |
-| Deployment models | All ABAP deployments; SAP GUI debugger features (scripting, layer-aware debugging) only on-premise and private cloud |
 
 ## 1. Executive summary
 
 In ADT, almost all breakpoints are **external (user) breakpoints**: they stop any request of the user who set them, whether it comes from SAP GUI, a browser (Fiori, OData), RFC or a background job. This one fact explains most "my breakpoint does not stop" problems: the request runs under a different user, in a different server or mode, or the breakpoints are not yet active for the session (SRC-ENH-006).
+
+**Applies to:** Any AS ABAP with ADT; some features depend on SAP_BASIS release
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 This module covers breakpoint types and markers, conditional breakpoints and watchpoints, debugging of OData and RAP requests, RFC and background jobs, update task and system code, CDS views (which are not stepped through but analysed), AMDP procedures, and the systematic checks when the debugger does not stop.
 
@@ -363,3 +321,17 @@ If all fails, open an incident under BC-DWB-AIE-TST (ADT and AMDP debugger) or B
 - Confidence: High for breakpoint behaviour, markers and the "does not stop" checklist (SAP-authored SRC-ENH-006); Medium for SAP GUI techniques (community source).
 - Verified against: SRC-ENH-001, SRC-ENH-004, SRC-ENH-006, SRC-ENH-008.
 - Not verified: the ADT user guide (SRC-ENH-013) directly; `S_DEVELOP`/`DEBUG` as the exact authorization; OK-code `JDBG`; the name `VBMOD_TABL`; AMDP debugger prerequisites. No code was executed.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 8 hours, most of it practice |
+| Market relevance | High - debugging RAP, OData and background processing is where experienced GUI developers lose most time when they move to ADT |
+| Future relevance | High; in public cloud and the BTP ABAP environment the ADT debugger is the only debugger |
+| Clean Core relevance | None directly; indirectly, released code paths (RAP, Fiori) need ADT debugging skills |
+| Products and releases | Any AS ABAP with ADT; some features depend on SAP_BASIS release |
+| Deployment models | All ABAP deployments; SAP GUI debugger features (scripting, layer-aware debugging) only on-premise and private cloud |
+
+[Machine-readable metadata (YAML)](03-abap-debugger-in-adt.meta.yaml)

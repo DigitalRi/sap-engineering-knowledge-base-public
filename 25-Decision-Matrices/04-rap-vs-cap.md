@@ -1,39 +1,3 @@
----
-id: SAP-DM-RAP-VS-CAP-001
-title: RAP vs CAP
-domain: DM
-type: matrix
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-CAP-RAP-DECISION-001
-- SAP-CAP-REMOTE-S4-001
-- SAP-RAP-OVERVIEW-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- decision-matrix
-- rap-cap
-sources:
-- SRC-CAP-001
-- SRC-CAP-002
-- SRC-CAP-008
-- SRC-CAP-007
-- SRC-RAP-001
-- SRC-RAP-009
----
-
 # RAP vs CAP
 
 ## Scenario and assumptions
@@ -78,3 +42,5 @@ sources:
 - [CAP documentation (capire): CAP-Level Service Integration (the 'Calesi' pattern)](https://cap.cloud.sap/docs/guides/integration/calesi) (SRC-CAP-007)
 - [ABAP RESTful Application Programming Model (development guide overview)](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model) (SRC-RAP-001)
 - [ABAP Keyword Documentation - ABAP RAP Business Objects](https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/abap-rap-business-objects) (SRC-RAP-009)
+
+[Machine-readable metadata (YAML)](04-rap-vs-cap.meta.yaml)

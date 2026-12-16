@@ -1,44 +1,10 @@
----
-id: SAP-CAREER-DEMAND-001
-title: "SAP technical skill demand analysis (job postings sample, December 2026)"
-domain: CAREER
-type: report
-difficulty: intermediate
-priority: P1
-related_topics:
-  - SAP-CAREER-DATA-001
-  - SAP-CAREER-METHOD-001
-  - SAP-CAREER-SALARY-001
-  - SAP-CAREER-COUNTRIES-001
-  - SAP-CAREER-PATHS-001
-  - SAP-CERT-ROADMAP-001
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 2
-tags: [career, job-market, skill-demand, abap-cloud, rap, btp, clean-core, ai, s4hana-migration]
-aliases: [skill demand, job market skills, what employers ask for]
-sources: [SRC-MKT-005, SRC-MKT-014, SRC-MKT-015, SRC-MKT-016, SRC-MKT-017]
----
-
 # SAP technical skill demand analysis (job postings sample, December 2026)
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 2 hours |
-| Market relevance | High - direct evidence of what postings ask for |
-| Future relevance | Medium - a snapshot; trends need repeated samples |
-| Clean Core relevance | Shows how often clean core appears in hiring (19 percent of postings) |
-| Products and releases | S/4HANA, SAP BTP, ABAP Cloud, RAP, CAP, Integration Suite |
-| Deployment models | Not applicable |
 
 > **Release note:** All counts come from 194 postings seen on 2026-12-15 (posted 2026-10-16 to 2026-12-15). Method and bias: [01-research-method.md](01-research-method.md). Data: [data/job-postings-sample.csv](data/job-postings-sample.csv). Tables were produced by `data/analyse_sample.py`.
 
 ## 1. Executive summary
+
+**Applies to:** S/4HANA, SAP BTP, ABAP Cloud, RAP, CAP, Integration Suite
 
 - **S/4HANA (50 percent) and SAP BTP (42 percent) are the baseline** of the sample: half the postings name S/4HANA and four in ten name BTP. BTP + S/4HANA is the most frequent pair.
 - **The classic ABAP toolkit is still asked for.** In the 88 full-description postings, 49 percent ask for at least one of IDoc/BAPI/RFC, enhancements/BAdIs, forms, PI/PO or workflow, while 40 percent mention ABAP Cloud, RAP or clean core. Most modern postings want both worlds.
@@ -218,3 +184,17 @@ Experience expectations, where stated, cluster around 5 to 10 years for senior d
 ## Sources
 
 Job postings: SRC-MKT-014 to SRC-MKT-017 (individual URLs in the CSV). UK co-occurrence trend: SRC-MKT-005.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 2 hours |
+| Market relevance | High - direct evidence of what postings ask for |
+| Future relevance | Medium - a snapshot; trends need repeated samples |
+| Clean Core relevance | Shows how often clean core appears in hiring (19 percent of postings) |
+| Products and releases | S/4HANA, SAP BTP, ABAP Cloud, RAP, CAP, Integration Suite |
+| Deployment models | Not applicable |
+
+[Machine-readable metadata (YAML)](02-skill-demand-analysis.meta.yaml)

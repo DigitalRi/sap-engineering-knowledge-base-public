@@ -1,51 +1,10 @@
----
-id: SAP-SEC-SECRETS-001
-title: Secrets handling, personal data and audit-friendly logging in ABAP and cloud extensions
-domain: SEC
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-SEC-AUTH-001
-related_topics:
-  - SAP-SEC-AUTH-001
-  - SAP-SEC-CODING-001
-  - SAP-SEC-BTP-001
-  - SAP-DEVOPS-GIT-001
-  - SAP-DEVOPS-BTP-CAP-001
-  - SAP-AI-GOVERNANCE-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-minimum_release: "Application log API CL_BALI_*: ABAP Cloud (on-premise availability per release not verified); other concepts: all releases"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: moderate
-estimated_hours: 6
-tags: [secrets, credentials, communication-arrangement, sm59, secure-store, credential-store, git-hygiene, gdpr, personal-data, read-access-logging, application-log, cl_bali_log, security-audit-log]
-aliases: [secret management, credential handling, data protection and privacy, application logging]
-sources: [SRC-SEC-018, SRC-SEC-019, SRC-SEC-011, SRC-AI-020]
----
-
 # Secrets handling, personal data and audit-friendly logging in ABAP and cloud extensions
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 6 hours |
-| Market relevance | High - leaked credentials and personal data in logs are recurring audit findings, and Git plus AI tools increase the exposure. |
-| Future relevance | High - more integrations and AI agents mean more credentials and more data flowing through code. |
-| Clean Core relevance | Context dependent - ABAP Cloud enforces managed communication objects; classic code needs discipline. |
-| Products and releases | All ABAP products; SAP Business AI Platform (formerly SAP BTP) services |
-| Deployment models | All |
-
 ## 1. Executive summary
+
+**Applies to:** All ABAP products; SAP Business AI Platform (formerly SAP BTP) services
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 Three habits prevent most incidents in this area:
 
@@ -342,3 +301,17 @@ A supplier replication interface logged full supplier records including bank det
 | Confidence | Medium-high for the application log API and CAP guidance; medium for classic tool names |
 | Verified against | SRC-SEC-018, SRC-SEC-019, SRC-SEC-011 |
 | Not verified | Availability of `CL_BALI_*` in on-premise ABAP Cloud per release; interface type `IF_BALI_LOG` used for the attribute; data protection product features (ILM, read access logging) and their configuration; security audit log configuration transactions. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 6 hours |
+| Market relevance | High - leaked credentials and personal data in logs are recurring audit findings, and Git plus AI tools increase the exposure. |
+| Future relevance | High - more integrations and AI agents mean more credentials and more data flowing through code. |
+| Clean Core relevance | Context dependent - ABAP Cloud enforces managed communication objects; classic code needs discipline. |
+| Products and releases | All ABAP products; SAP Business AI Platform (formerly SAP BTP) services |
+| Deployment models | All |
+
+[Machine-readable metadata (YAML)](05-secrets-privacy-and-audit-logging.meta.yaml)

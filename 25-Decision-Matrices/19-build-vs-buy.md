@@ -1,39 +1,3 @@
----
-id: SAP-DM-BUILD-VS-BUY-001
-title: Build vs buy
-domain: DM
-type: matrix
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-EA-ADR-001
-- SAP-EA-NFR-001
-- SAP-BTP-COMMERCIAL-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- decision-matrix
-- build-buy
-sources:
-- SRC-EA-001
-- SRC-EA-008
-- SRC-PHASE-001
-- SRC-CC-002
-- SRC-BTP-003
-- SRC-BTP-004
----
-
 # Build vs buy
 
 ## Scenario and assumptions
@@ -78,3 +42,5 @@ sources:
 - [ABAP test cockpit (ATC) recommendations for governance of clean core ABAP development](https://community.sap.com/t5/technology-blog-posts-by-sap/abap-test-cockpit-atc-recommendations-for-governance-of-clean-core-abap/ba-p/14186130) (SRC-CC-002)
 - [Commercial Models (SAP BTP documentation)](https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/10-concepts/commercial-models-263d400.md) (SRC-BTP-003)
 - [What Is the Consumption-Based Commercial Model? (SAP BTP documentation)](https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/10-concepts/what-is-the-consumption-based-commercial-model-7047eb4.md) (SRC-BTP-004)
+
+[Machine-readable metadata (YAML)](19-build-vs-buy.meta.yaml)

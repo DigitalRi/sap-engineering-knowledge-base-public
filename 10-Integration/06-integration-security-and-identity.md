@@ -1,51 +1,4 @@
----
-id: SAP-INT-SECURITY-001
-title: "Integration security and identity: OAuth 2.0, OpenID Connect, JWT, mutual TLS, principal propagation, technical vs business users"
-domain: INT
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-INT-OVERVIEW-001
-  - SAP-INT-API-CONSUMPTION-001
-related_topics:
-  - SAP-INT-OVERVIEW-001
-  - SAP-INT-API-CONSUMPTION-001
-  - SAP-INT-SUITE-001
-  - SAP-INT-EVENTS-001
-  - SAP-INT-PATTERNS-001
-  - SAP-BTP-CONNECTIVITY-001
-  - SAP-BTP-IDENTITY-SECURITY-001
-  - SAP-AI-GOVERNANCE-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-  - ECC
-minimum_release: "Standards-based; ABAP-side features depend on SAP_BASIS release (verify OAuth 2.0 server and SAML bearer support per release)"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 8
-tags: [oauth2, openid-connect, jwt, mtls, x509, principal-propagation, saml-bearer, technical-user, communication-user, communication-arrangement, cloud-connector, certificate-mapping, api-security]
-aliases: [OAuth 2.0, OIDC, JWT, mutual TLS, client certificate, principal propagation, communication user, technical user vs business user, STRUST, CERTRULE]
-sources: [SRC-INT-003, SRC-INT-006, SRC-INT-015, SRC-INT-016, SRC-INT-009]
----
-
 # Integration security and identity
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 8 hours |
-| Market relevance | High - security design is part of every integration architecture review |
-| Future relevance | High - certificates and token-based auth replace passwords; AI agents add new identity questions |
-| Clean Core relevance | Not applicable (configuration), but communication management is the Level A way to configure it |
-| Deployment models | All |
 
 > **Scope note:** BTP destinations, Cloud Connector setup and principal propagation configuration on BTP are
 > covered in [BTP connectivity](../08-BTP/03-btp-connectivity-destinations-cloud-connector.md)
@@ -53,6 +6,8 @@ sources: [SRC-INT-003, SRC-INT-006, SRC-INT-015, SRC-INT-016, SRC-INT-009]
 > (SAP-BTP-IDENTITY-SECURITY-001). This module focuses on integration-level decisions.
 
 ## 1. Executive summary
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 Every interface answers two questions: **who is calling** (authentication) and **on whose behalf**
 (identity propagation). The options:
@@ -400,3 +355,16 @@ checks apply.
 - Confidence: High for standards; medium for SAP configuration specifics (community source from 2021).
 - Not verified: JWT bearer support per BTP service; current claim names in IAS tokens; OAuth 2.0 server
   options in on-premise ABAP per release; certificate-bound token support in SAP services.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 8 hours |
+| Market relevance | High - security design is part of every integration architecture review |
+| Future relevance | High - certificates and token-based auth replace passwords; AI agents add new identity questions |
+| Clean Core relevance | Not applicable (configuration), but communication management is the Level A way to configure it |
+| Deployment models | All |
+
+[Machine-readable metadata (YAML)](06-integration-security-and-identity.meta.yaml)

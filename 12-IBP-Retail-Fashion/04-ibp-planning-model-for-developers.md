@@ -1,45 +1,4 @@
----
-id: SAP-IBP-MODEL-001
-title: "SAP IBP planning model for developers: planning areas, levels, master data types, key figures, time profiles, order-based vs time-series planning"
-domain: IBP
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-RETAIL-LANDSCAPE-001
-related_topics:
-  - SAP-IBP-INTEGRATION-001
-  - SAP-RETAIL-ARTICLE-001
-  - SAP-SCM-PROCESSES-001
-  - SAP-RETAIL-FUTURE-001
-  - SAP-CDS-CDC-001
-  - SAP-RAP-PROJECTS-001
-  - SAP-RETAIL-LANDSCAPE-001
-deployment_models:
-  - NOT_APPLICABLE
-minimum_release: "SAP IBP releases documented on SAP Learning and SAP Help as of 2026-12-15 (help version 2611 for integration content)"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 12
-tags: [ibp, planning-area, planning-level, master-data-type, key-figure, time-profile, attribute, version, scenario, planning-operator, order-based-planning, time-series-planning, supply-planning, demand-planning, production-data-structure, source-of-supply, transportation-lane, location-product, harmonized-planning-area, sapibp2, sap7f]
-aliases: [IBP planning model, planning area, PA, MDT, KF, OBP, TS planning, PDS, location source, customer source, SAPIBP2, SAP7F]
-sources: [SRC-RETAIL-011, SRC-RETAIL-012, SRC-RETAIL-013, SRC-RETAIL-009, SRC-RETAIL-004, SRC-RETAIL-005, SRC-RETAIL-006, SRC-RETAIL-003, SRC-RETAIL-002, SRC-RETAIL-001, SRC-RETAIL-014]
----
-
 # SAP IBP planning model for developers
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 12 hours (at 10 h/week: a little over one week) |
-| Market relevance | High for supply chain integration developers; most IBP integration defects are model misunderstandings (expert judgment) |
-| Future relevance | High - SAP is moving customers to harmonized planning areas and RTI for order-based data (SRC-RETAIL-009, SRC-RETAIL-003) |
-| Clean Core relevance | Indirect - IBP is SaaS; clean core applies to the S/4HANA side of the integration |
-| Products and releases | SAP Integrated Business Planning for Supply Chain (cloud, quarterly releases) |
-| Deployment models | SaaS only |
 
 ## 1. Executive summary
 
@@ -48,6 +7,10 @@ IBP models, but must read them: which **master data types** must be filled, at w
 level** key figures are stored, which **time profile** buckets dates fall into, and whether the
 planning area is **time-series based** or **order-based**. These decide what the feed sends, how it is
 aggregated and which integration technology applies.
+
+**Applies to:** SAP Integrated Business Planning for Supply Chain (cloud, quarterly releases)
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 Core concepts (SRC-RETAIL-012, SRC-RETAIL-013):
 
@@ -398,3 +361,17 @@ SAP-SCM-PROCESSES-001, SAP-CDS-CDC-001.
 - Confidence: Medium-High for concepts; Medium for template names
 - Verified against: SRC-RETAIL-001, SRC-RETAIL-003, SRC-RETAIL-004, SRC-RETAIL-005, SRC-RETAIL-009, SRC-RETAIL-011, SRC-RETAIL-012, SRC-RETAIL-013
 - Not verified: time-series template planning area names other than `SAP7F` and `SAPIBP2`; exact function import parameter names in 9.2; communication scenario for the planning data API. No code or request was executed.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 12 hours (at 10 h/week: a little over one week) |
+| Market relevance | High for supply chain integration developers; most IBP integration defects are model misunderstandings (expert judgment) |
+| Future relevance | High - SAP is moving customers to harmonized planning areas and RTI for order-based data (SRC-RETAIL-009, SRC-RETAIL-003) |
+| Clean Core relevance | Indirect - IBP is SaaS; clean core applies to the S/4HANA side of the integration |
+| Products and releases | SAP Integrated Business Planning for Supply Chain (cloud, quarterly releases) |
+| Deployment models | SaaS only |
+
+[Machine-readable metadata (YAML)](04-ibp-planning-model-for-developers.meta.yaml)

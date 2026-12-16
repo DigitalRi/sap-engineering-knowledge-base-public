@@ -1,52 +1,10 @@
----
-id: SAP-ABAP-UNIT-001
-title: ABAP Unit and test doubles - OO doubles, test seams, SQL, CDS and RAP BO test doubles
-domain: ABAP
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-ABAP-OO-001
-related_topics:
-  - SAP-ABAP-SYNTAX-001
-  - SAP-ABAP-SQL-001
-  - SAP-ABAP-OO-001
-  - SAP-ABAP-CLEAN-001
-  - SAP-CLOUD-MODEL-001
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-CLOUD-TOOLING-001
-  - SAP-SWE-TEST-001
-  - SAP-DEVOPS-CICD-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "ABAP Unit in all releases; CL_ABAP_TESTDOUBLE 7.40 SP09+ (requires verification); test seams 7.50; SQL/CDS test double frameworks 7.51+ (requires verification); RAP BO test doubles in S/4HANA 2022+ and BTP (requires verification)"
-clean_core_status: level_a
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: moderate
-estimated_hours: 16
-tags: [abap-unit, test-doubles, cl_abap_testdouble, test-seams, osql-test-environment, cds-test-environment, rap-bo-test-double, coverage, tdd]
-aliases: [AUnit, ABAP Unit Test, test double framework, TDF]
-sources: [SRC-ABAP-003, SRC-ABAP-004, SRC-ABAP-010, SRC-ABAP-011, SRC-CLOUD-004]
----
-
 # ABAP Unit and test doubles - OO doubles, test seams, SQL, CDS and RAP BO test doubles
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 16 hours |
-| Market relevance | High and rising - SAP's quarterly cloud upgrades and AI-generated code both demand automated tests. |
-| Future relevance | Very high |
-| Clean Core relevance | All frameworks shown are released for ABAP Cloud (checked in the Cloudification Repository, SRC-CLOUD-004). Tests are the safety net for upgrades. |
-| Products and releases | All current S/4HANA and BTP releases |
-| Deployment models | All |
-
 ## 1. Executive summary
+
+**Applies to:** All current S/4HANA and BTP releases
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 **ABAP Unit** is the built-in unit test framework: local test classes marked
 `FOR TESTING`, run from ADT with Ctrl+Shift+F10, with assertions from
@@ -624,3 +582,17 @@ default; replace `TEST-INJECTION` with a local double.
 - Confidence: High for framework names and patterns (SAP cheat sheet and release data); medium for minimum releases.
 - Verified against: SRC-ABAP-003, SRC-ABAP-010, SRC-CLOUD-004
 - Not verified: minimum releases of `CL_ABAP_TESTDOUBLE`, SQL/CDS test frameworks and BO test doubles; test seams in ABAP for Cloud Development; `ignore_all_parameters( )`; code not executed.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 16 hours |
+| Market relevance | High and rising - SAP's quarterly cloud upgrades and AI-generated code both demand automated tests. |
+| Future relevance | Very high |
+| Clean Core relevance | All frameworks shown are released for ABAP Cloud (checked in the Cloudification Repository, SRC-CLOUD-004). Tests are the safety net for upgrades. |
+| Products and releases | All current S/4HANA and BTP releases |
+| Deployment models | All |
+
+[Machine-readable metadata (YAML)](04-abap-unit-and-test-doubles.meta.yaml)

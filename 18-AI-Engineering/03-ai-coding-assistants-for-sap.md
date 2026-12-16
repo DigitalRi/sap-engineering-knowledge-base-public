@@ -1,52 +1,4 @@
----
-id: SAP-AI-ASSISTANTS-001
-title: AI coding assistants for SAP development (Claude Code, GitHub Copilot, Cursor, Gemini)
-domain: AI
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-AI-JOULE-001
-related_topics:
-  - SAP-AI-JOULE-001
-  - SAP-AI-MCP-001
-  - SAP-AI-GOVERNANCE-001
-  - SAP-AI-MIGRATION-001
-  - SAP-PROMPT-LIBRARY-001
-  - SAP-PROMPT-SKILLS-001
-  - SAP-CAP-TOOLING-001
-  - SAP-RETAIL-FUTURE-001
-  - SAP-ENH-RCA-001
-  - SAP-SWE-REVIEW-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-minimum_release: not applicable (tool-dependent; see each workflow)
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 10
-tags: [claude-code, github-copilot, cursor, gemini-cli, abapgit, agents-md, claude-md, copilot-instructions, skills, clean-core, atc, hallucination, fiori, ui5, cap]
-aliases: [AI pair programming SAP, coding agents for ABAP, Copilot for ABAP, Claude Code for ABAP]
-sources: [SRC-AI-002, SRC-AI-003, SRC-AI-005, SRC-AI-013, SRC-AI-014, SRC-AI-015, SRC-AI-016, SRC-AI-021, SRC-AI-022, SRC-AI-023, SRC-AI-024, SRC-AI-025, SRC-AI-026, SRC-AI-028, SRC-CC-001, SRC-CC-002, SRC-CC-003]
----
-
 # AI coding assistants for SAP development (Claude Code, GitHub Copilot, Cursor, Gemini)
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 10 hours (at 10 h/week: 1 week) |
-| Market relevance | High - general-purpose coding agents are widely used by SAP developers; SAP explicitly supports third-party orchestrators with its ABAP MCP server (SRC-AI-002). |
-| Future relevance | High - instruction files, skills and MCP are converging into cross-tool standards such as AGENTS.md (SRC-AI-026). |
-| Clean Core relevance | Context dependent - assistants have no built-in knowledge of your release's released APIs; compliance comes from ATC and released-object checks in the loop. |
-| Products and releases | ABAP (any release reachable by abapGit or ADT), Fiori/UI5, CAP on BTP |
-| Deployment models | All; the assistant runs on the developer machine or vendor cloud |
 
 ## 1. Executive summary
 
@@ -58,6 +10,10 @@ JavaScript/TypeScript projects with good public documentation) and
 increasingly well on ABAP when they get **grounding**: either the live
 system through an MCP server (SAP-AI-MCP-001) or a local copy of the code
 plus authoritative lists of released objects.
+
+**Applies to:** ABAP (any release reachable by abapGit or ADT), Fiori/UI5, CAP on BTP
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 The practical recipe in this module:
 
@@ -693,3 +649,17 @@ the annotation documentation; ATC does not replace activation.
 - Confidence: Medium
 - Verified against: SRC-AI-002, SRC-AI-005, SRC-AI-013 to SRC-AI-016, SRC-AI-021 to SRC-AI-026, SRC-CC-002, SRC-CC-003
 - Not verified: Cursor rule file format (documentation URL redirected during research); Gemini CLI context file configuration; exact Cloudification Repository file names and JSON structure; abapGit suffixes for newer object types; code examples never executed.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 10 hours (at 10 h/week: 1 week) |
+| Market relevance | High - general-purpose coding agents are widely used by SAP developers; SAP explicitly supports third-party orchestrators with its ABAP MCP server (SRC-AI-002). |
+| Future relevance | High - instruction files, skills and MCP are converging into cross-tool standards such as AGENTS.md (SRC-AI-026). |
+| Clean Core relevance | Context dependent - assistants have no built-in knowledge of your release's released APIs; compliance comes from ATC and released-object checks in the loop. |
+| Products and releases | ABAP (any release reachable by abapGit or ADT), Fiori/UI5, CAP on BTP |
+| Deployment models | All; the assistant runs on the developer machine or vendor cloud |
+
+[Machine-readable metadata (YAML)](03-ai-coding-assistants-for-sap.meta.yaml)

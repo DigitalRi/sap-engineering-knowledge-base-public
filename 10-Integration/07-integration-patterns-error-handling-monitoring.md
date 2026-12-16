@@ -1,53 +1,8 @@
----
-id: SAP-INT-PATTERNS-001
-title: "Integration patterns, retries, idempotency, ordering, consistency, error handling and monitoring with realistic SAP architecture examples"
-domain: INT
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-INT-OVERVIEW-001
-related_topics:
-  - SAP-INT-OVERVIEW-001
-  - SAP-INT-API-CONSUMPTION-001
-  - SAP-INT-EVENTS-001
-  - SAP-INT-IDOC-RFC-001
-  - SAP-INT-SUITE-001
-  - SAP-INT-SECURITY-001
-  - SAP-DATA-REPLICATION-001
-  - SAP-EA-NFR-001
-  - SAP-RAP-PROJECTS-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-minimum_release: "Pattern-level guidance; SAP Cloud ALM integration monitoring for S/4HANA from 2021 with ST-PI prerequisites (SRC-INT-014)"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: stable
-estimated_hours: 10
-tags: [integration-patterns, retry, exponential-backoff, idempotency, message-ordering, eventual-consistency, outbox, saga, compensation, dead-letter-queue, error-handling, monitoring, cloud-alm, aif, reconciliation, correlation-id]
-aliases: [enterprise integration patterns, retry strategy, idempotent receiver, transactional outbox, integration monitoring, SAP Cloud ALM integration monitoring, AIF]
-sources: [SRC-INT-001, SRC-INT-008, SRC-INT-013, SRC-INT-014, SRC-ARCH-012]
----
-
 # Integration patterns, error handling and monitoring
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 10 hours |
-| Market relevance | High - architects are judged on how interfaces behave when things go wrong |
-| Future relevance | High - patterns outlive technologies |
-| Clean Core relevance | Indirect: clean decoupling patterns reduce custom code in the core |
-| Deployment models | All |
-
 ## 1. Executive summary
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 Most integration incidents are not caused by the happy path but by **timeouts, duplicates, out-of-order
 messages, partial failures and unmonitored queues**. This module gives a compact, SAP-specific toolbox:
@@ -477,3 +432,16 @@ reprocess; no full rerun.
 - Confidence: High for patterns; medium for tool scope details.
 - Not verified: AIF licensing and inclusion in S/4HANA editions; Cloud ALM coverage for each interface type in
   public cloud; Solution Manager monitoring end dates beyond the NetWeaver 7.5 timeline.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 10 hours |
+| Market relevance | High - architects are judged on how interfaces behave when things go wrong |
+| Future relevance | High - patterns outlive technologies |
+| Clean Core relevance | Indirect: clean decoupling patterns reduce custom code in the core |
+| Deployment models | All |
+
+[Machine-readable metadata (YAML)](07-integration-patterns-error-handling-monitoring.meta.yaml)

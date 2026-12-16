@@ -1,39 +1,10 @@
----
-id: SAP-CASE-RETAIL-SEASONS-AND-IBP-FEED-001
-title: Retail seasons and IBP feed
-domain: CASE
-type: case-study
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-RETAIL-ARTICLE-001
-- SAP-CDS-CDC-001
-- SAP-IBP-INTEGRATION-001
-deployment_models:
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- case-study
-- cross-edition
-sources:
-- SRC-EDITION-007
-- SRC-RETAIL-016
-- SRC-CDS-008
-- SRC-RETAIL-001
----
-
 # Retail seasons and IBP feed
 
 ## Context
 
 > **Illustrative case, not a customer account:** Planning wants current and next retail seasons, effective-dated labels and variant-level sourcing, including removals when a season or variant is withdrawn. No coordinates, hostnames or business data represent a live project.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -73,3 +44,5 @@ Available annotations and mapping, master data validity, unit conversion ownersh
 - [Creating a Generic Article (SAP Learning, Configuring Master Data in SAP S/4HANA Cloud Private Edition, Retail)](https://learning.sap.com/courses/configuring-master-data-in-sap-s-4hana-cloud-private-edition-retail/creating-a-generic-article-1-1) (SRC-RETAIL-016)
 - [Analytics Annotations (ABAP Platform, CDS annotation reference)](https://help.sap.com/docs/ABAP_PLATFORM_NEW/cc0c305d2fab47bd808adcad3ca7ee9d/c2dd92fb83784c4a87e16e66abeeacbd.html) (SRC-CDS-008)
 - [SAP IBP Help - Data Integration Scenarios (version 2611)](https://help.sap.com/docs/SAP_INTEGRATED_BUSINESS_PLANNING/da797ae2bf6246d58abd417f24915d55/0d507124752549d1aee1eb36388a3934.html) (SRC-RETAIL-001)
+
+[Machine-readable metadata (YAML)](07-retail-seasons-and-ibp-feed.meta.yaml)

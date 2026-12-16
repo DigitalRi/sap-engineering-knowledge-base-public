@@ -1,91 +1,4 @@
----
-id: SAP-CLOUD-RELEASED-APIS-001
-title: Released APIs, release contracts and API discovery
-domain: CLOUD
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-- SAP-CLOUD-MODEL-001
-related_topics:
-- SAP-CLOUD-MODEL-001
-- SAP-CLOUD-ONPREM-001
-- SAP-CLOUD-BTP-ABAP-001
-- SAP-CLOUD-TOOLING-001
-- SAP-ABAP-SQL-001
-- SAP-ABAP-UNIT-001
-- SAP-CC-LEVELS-001
-- SAP-CC-WRAPPER-001
-- SAP-CDS-VDM-001
-- SAP-RAP-ODATA-001
-- SAP-CAP-REMOTE-S4-001
-- SAP-INT-API-CONSUMPTION-001
-- SAP-ENH-CATALOGUE-001
-- SAP-ENH-FINDING-001
-- SAP-ENH-DUMPS-LOGS-001
-- SAP-MIG-ABAP-CLOUD-PATH-001
-- SAP-REPL-CATALOGUE-001
-- SAP-REPL-SUCCESSORS-001
-- SAP-PATTERN-EXTENSION-001
-deployment_models:
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-- BTP_ABAP_ENVIRONMENT
-minimum_release: S/4HANA 2022 for ABAP for Cloud Development on-stack; API states
-  visible in ADT also in classic systems
-clean_core_status: level_a
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 6
-tags:
-- released-api
-- release-contract
-- c0
-- c1
-- c2
-- c3
-- c4
-- api-state
-- cloudification-repository
-- successor
-- business-accelerator-hub
-- xco
-aliases:
-- release contracts
-- API state
-- released objects
-- Cloudification Repository
-- successor objects
-- C1 contract
-sources:
-- SRC-CLOUD-001
-- SRC-CLOUD-002
-- SRC-CLOUD-003
-- SRC-CLOUD-004
-- SRC-CLOUD-016
-- SRC-CLOUD-017
-- SRC-CC-001
-- SRC-CC-002
-- SRC-CC-003
-- SRC-EDITION-001
-- SRC-EDITION-002
-- SRC-EDITION-008
----
-
 # Released APIs, release contracts and API discovery
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 6 hours (at 10 h/week: under 1 week) |
-| Market relevance | High - "can you find and verify the released API?" is the first practical question in any ABAP Cloud or Clean Core project. |
-| Future relevance | High - the same data drives ATC Clean Core checks and AI agents that generate ABAP (SAP publishes an LLM-friendly copy of the lists, SRC-CLOUD-004). |
-| Clean Core relevance | Level A depends entirely on released APIs; Level B on classic APIs. |
-| Products and releases | All ABAP Cloud products; Cloudification Repository usable from any ECC or S/4HANA release through ATC |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
 
 ## 1. Executive summary
 
@@ -94,6 +7,10 @@ BAdI, data element, RAP behavior definition and others) that SAP has
 classified with a **release contract**. The contract promises stability for a
 specific kind of use. ABAP Cloud code may use only objects released for
 *ABAP for Cloud Development*.
+
+**Applies to:** All ABAP Cloud products; Cloudification Repository usable from any ECC or S/4HANA release through ATC
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 The ABAP Keyword Documentation currently lists five release contracts
 (SRC-CLOUD-001):
@@ -659,3 +576,17 @@ versions/software components.
 - Confidence: High for contracts, states, successors listed; Medium for ADT dialog labels and the EML example.
 - Verified against: SRC-CLOUD-001, SRC-CLOUD-003, SRC-CLOUD-004, SRC-CLOUD-016, SRC-CLOUD-017
 - Not verified: meaning of `notToBeReleasedStable`; field and alias names of `I_PurchaseOrderTP_2`; exact ADT labels for releasing objects.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 6 hours (at 10 h/week: under 1 week) |
+| Market relevance | High - "can you find and verify the released API?" is the first practical question in any ABAP Cloud or Clean Core project. |
+| Future relevance | High - the same data drives ATC Clean Core checks and AI agents that generate ABAP (SAP publishes an LLM-friendly copy of the lists, SRC-CLOUD-004). |
+| Clean Core relevance | Level A depends entirely on released APIs; Level B on classic APIs. |
+| Products and releases | All ABAP Cloud products; Cloudification Repository usable from any ECC or S/4HANA release through ATC |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](02-released-apis-and-release-contracts.meta.yaml)

@@ -1,0 +1,32 @@
+id: SAP-ENH-RCA-001
+title: Root Cause Analysis - Configuration versus Code, Standard SAP Issues, Where-Used Analysis and SAP Incident Preparation
+domain: ENH
+type: guide
+difficulty: advanced
+priority: P1
+prerequisites:
+  - SAP-ENH-DEBUGGER-001
+related_topics:
+  - SAP-ENH-CATALOGUE-001
+  - SAP-ENH-FINDING-001
+  - SAP-ENH-DEBUGGER-001
+  - SAP-ENH-TRACES-001
+  - SAP-ENH-DUMPS-LOGS-001
+  - SAP-AI-ASSISTANTS-001
+  - SAP-CC-ATC-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Not release-specific"
+clean_core_status: not_applicable
+verification_status: expert_judgment
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: stable
+estimated_hours: 5
+tags: [root-cause-analysis, incident, sap-notes, snote, where-used, configuration-vs-code, standard-issue, support, troubleshooting]
+aliases: [RCA, is it customizing or code, SAP incident, OSS message, SAP Note search, where-used list, impact analysis]
+sources: [SRC-ENH-006, SRC-ENH-001, SRC-CC-006]

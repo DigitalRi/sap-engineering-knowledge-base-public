@@ -1,0 +1,34 @@
+id: SAP-AI-MIGRATION-001
+title: AI in custom code migration and ATC remediation
+domain: AI
+type: module
+difficulty: advanced
+priority: P1
+prerequisites:
+  - SAP-AI-JOULE-001
+related_topics:
+  - SAP-AI-JOULE-001
+  - SAP-AI-MCP-001
+  - SAP-AI-ASSISTANTS-001
+  - SAP-AI-GOVERNANCE-001
+  - SAP-AI-BUSINESS-AI-001
+  - SAP-PROMPT-LIBRARY-001
+  - SAP-MIG-CUSTOM-CODE-001
+  - SAP-MIG-REMEDIATION-001
+  - SAP-MIG-ABAP-CLOUD-PATH-001
+  - SAP-MIG-PLAN-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Target SAP S/4HANA 2023 or higher for the S/4HANA custom code migration agent (SRC-AI-010); other capabilities per roadmap"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 6
+tags: [custom-code-migration, atc, remediation, s4hana-conversion, agentic, quick-fix, clean-core, joule-for-developers]
+aliases: [Custom Code Migration Agent, AI-assisted ATC remediation, agentic custom code migration]
+sources: [SRC-AI-001, SRC-AI-002, SRC-AI-004, SRC-AI-006, SRC-AI-008, SRC-AI-009, SRC-AI-010, SRC-CC-002, SRC-CC-003]

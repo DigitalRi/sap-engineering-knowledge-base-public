@@ -1,39 +1,3 @@
----
-id: SAP-DM-ODATA-V2-VS-ODATA-V4-001
-title: OData V2 vs OData V4
-domain: DM
-type: matrix
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-RAP-ODATA-001
-- SAP-RAP-DRAFT-001
-- SAP-CAP-UI5-FIORI-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- decision-matrix
-- odata-v2-v4
-sources:
-- SRC-RAP-006
-- SRC-RAP-007
-- SRC-RAP-004
-- SRC-RAP-005
-- SRC-CAP-011
-- SRC-CAP-017
----
-
 # OData V2 vs OData V4
 
 ## Scenario and assumptions
@@ -78,3 +42,5 @@ sources:
 - [Collaborative Draft (RAP development guide)](https://help.sap.com/docs/abap-cloud/abap-rap/collaborative-draft) (SRC-RAP-005)
 - [CAP documentation (capire): Serving SAP Fiori UIs](https://cap.cloud.sap/docs/guides/uis/fiori) (SRC-CAP-011)
 - [npm registry metadata for SAP Cloud SDK for JavaScript (@sap-cloud-sdk/http-client) and OpenUI5 (@openui5/sap.m)](https://registry.npmjs.org/@sap-cloud-sdk/http-client) (SRC-CAP-017)
+
+[Machine-readable metadata (YAML)](06-odata-v2-vs-odata-v4.meta.yaml)

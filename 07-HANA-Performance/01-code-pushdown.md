@@ -1,48 +1,4 @@
----
-id: SAP-HANA-PUSHDOWN-001
-title: Code pushdown on SAP HANA
-domain: HANA
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites: []
-related_topics:
-  - SAP-CDS-TABLE-FUNCTIONS-001
-  - SAP-HANA-AMDP-001
-  - SAP-HANA-CDS-PERF-001
-  - SAP-HANA-SQL-ANALYSIS-001
-  - SAP-CAP-HANA-SERVICE-001
-  - SAP-DATA-DATASPHERE-001
-  - SAP-EA-NFR-001
-  - SAP-PATTERN-DATA-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "ABAP 7.40 SP05 for the new ABAP SQL syntax; most expressions from 7.50; check each feature for your release"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: stable
-estimated_hours: 8
-tags: [hana, performance, code-pushdown, abap-sql, cds, amdp, for-all-entries, select-in-loop, column-store]
-aliases: [code-to-data, code pushdown, ABAP SQL pushdown, HANA optimization of ABAP]
-sources: [SRC-HANA-001, SRC-HANA-006, SRC-CDS-020, SRC-CDS-001]
----
-
 # Code pushdown on SAP HANA
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
-| Market relevance | High - performance work in every S/4HANA project starts here |
-| Future relevance | High - same principles apply in ABAP Cloud, where AMDP is restricted and CDS/ABAP SQL are the main tools |
-| Clean Core relevance | Context dependent - pushdown through released CDS views and ABAP SQL is Level A; direct table access is Level C |
-| Products and releases | S/4HANA all releases; ABAP SQL features vary by release |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
 
 ## 1. Executive summary
 
@@ -50,6 +6,10 @@ Code pushdown means moving data-intensive logic from the ABAP application server
 join, aggregate and calculate where the data is, and transfer only the result. The classic pattern
 "select everything, then loop in ABAP" wastes network time and ABAP memory, and it ignores the strength of
 SAP HANA's in-memory column store, which scans, aggregates and joins columns very efficiently.
+
+**Applies to:** S/4HANA all releases; ABAP SQL features vary by release
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 The tools, from first choice to last:
 
@@ -486,3 +446,17 @@ object, or the data volume is small and keyed access is efficient.
 - Not verified: minimum release of CTEs, window expressions and set operators in ABAP SQL; the code
   examples' behaviour on specific data. Runtime figures are SAP-reported, not measured here. No code was
   executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
+| Market relevance | High - performance work in every S/4HANA project starts here |
+| Future relevance | High - same principles apply in ABAP Cloud, where AMDP is restricted and CDS/ABAP SQL are the main tools |
+| Clean Core relevance | Context dependent - pushdown through released CDS views and ABAP SQL is Level A; direct table access is Level C |
+| Products and releases | S/4HANA all releases; ABAP SQL features vary by release |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](01-code-pushdown.meta.yaml)

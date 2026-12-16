@@ -1,37 +1,6 @@
----
-id: SAP-PLAN-TWELVE-WEEK-LEARNING-AND-EVIDENCE-PLAN-001
-title: Twelve week learning and evidence plan
-domain: PLAN
-type: plan
-difficulty: mixed
-priority: P1
-prerequisites:
-- SAP-CC-LEVELS-001
-- SAP-SWE-TEST-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- learning-plan
-- tracker
-sources:
-- SRC-CC-001
-- SRC-CC-002
-- SRC-ABAP-003
-- SRC-CDS-014
----
-
 # Twelve week learning and evidence plan
+
+**Jump to:** [First twelve weeks](#first-twelve-weeks) · [Generate and verify the tracker](#generate-and-verify-the-tracker)
 
 ## Working assumption
 
@@ -78,3 +47,5 @@ Use the Weekly plan tab for focus and evidence, Topics for module/project compet
 - [ABAP test cockpit (ATC) recommendations for governance of clean core ABAP development](https://community.sap.com/t5/technology-blog-posts-by-sap/abap-test-cockpit-atc-recommendations-for-governance-of-clean-core-abap/ba-p/14186130) (SRC-CC-002)
 - [ABAP cheat sheet: ABAP Unit Tests (SAP-samples/abap-cheat-sheets)](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/14_ABAP_Unit_Tests.md) (SRC-ABAP-003)
 - [ABAP cheat sheet: ABAP Unit tests (14_ABAP_Unit_Tests.md)](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/14_ABAP_Unit_Tests.md) (SRC-CDS-014)
+
+[Machine-readable metadata (YAML)](01-twelve-week-learning-and-evidence-plan.meta.yaml)

@@ -1,0 +1,16 @@
+id: SAP-TMPL-DEVELOPMENT-ESTIMATION-001
+title: "Development estimation template"
+domain: TMPL
+type: template
+difficulty: intermediate
+priority: n/a
+prerequisites: [SAP-MIG-PLAN-001]
+deployment_models: [NOT_APPLICABLE]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: expert_judgment
+last_verified: '2026-12-16'
+review_frequency: annual
+volatility: stable
+tags: [template, estimation]
+sources: []

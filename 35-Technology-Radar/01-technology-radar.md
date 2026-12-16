@@ -1,45 +1,4 @@
----
-id: SAP-RADAR-OVERVIEW-001
-title: "SAP technology radar for ABAP and S/4HANA professionals: what to adopt, learn, evaluate, maintain and retire, with 12-month to 10-year outlooks"
-domain: RADAR
-type: reference
-difficulty: intermediate
-priority: P0
-prerequisites: [SAP-ARCH-DEPLOYMENT-001]
-related_topics:
-  - SAP-RADAR-METHOD-001
-  - SAP-REL-MATRIX-001
-  - SAP-ARCH-DEPLOYMENT-001
-  - SAP-ARCH-RELEASES-001
-  - SAP-ARCH-EXTENSIONS-001
-  - SAP-ARCH-LANDSCAPE-001
-  - SAP-DATA-BDC-001
-  - SAP-RETAIL-FUTURE-001
-  - SAP-EA-FRAMEWORKS-001
-  - SAP-PATTERN-CATALOGUE-001
-  - SAP-PATTERN-DATA-001
-deployment_models: [ECC, S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT, BTP_CLOUD_FOUNDRY, BTP_KYMA]
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 3
-tags: [technology-radar, future-readiness, career, abap-cloud, rap, cap, clean-core, ai, joule, forecast, skills]
-aliases: [tech radar, future of ABAP, skills radar, what should I learn]
-sources: [SRC-REL-001, SRC-REL-002, SRC-REL-003, SRC-REL-005, SRC-REL-006, SRC-REL-007, SRC-REL-010, SRC-CC-001, SRC-CC-002, SRC-CC-003, SRC-AI-001, SRC-AI-002, SRC-AI-003, SRC-ARCH-001, SRC-ARCH-002, SRC-ARCH-003, SRC-ARCH-006, SRC-ARCH-007, SRC-ARCH-008, SRC-ARCH-009, SRC-ARCH-010, SRC-ARCH-012, SRC-RADAR-001, SRC-RADAR-002, SRC-RADAR-003]
----
-
 # SAP technology radar
-
-| Attribute | Value |
-| --- | --- |
-| Audience | ABAP developers moving towards clean core architect or enterprise architect roles |
-| Entries | 52 technologies, techniques and skills in 4 quadrants and 7 rings |
-| Machine-readable copy | [`metadata/technology-radar.json`](../metadata/technology-radar.json) |
-| Method | [Radar method](02-radar-method.md) (SAP-RADAR-METHOD-001) |
-| Last reviewed | 2026-12-15 |
-| Review frequency | Quarterly |
 
 > **Expert judgment:** Ring placements are this knowledge base's judgment, not SAP's. Each entry says what its rationale rests on (`basis`): an SAP statement (`sap_official`), independent analysis (`independent_analysis`), a forecast (`forecast`) or a mix (`mixed`). An SAP statement can support a placement without SAP having made the placement.
 
@@ -350,3 +309,16 @@ Each answer separates what SAP has said, what independent analysis suggests, and
 | Last verified | 2026-12-15 |
 | Unverified | Joule Studio GA status after Q3 2026; gCTS direction; Kyma and SAP Build positioning; Cloud ALM and Solution Manager dates; any statement about job market demand (no market data source cited) |
 | Next review | 2027-03 |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Audience | ABAP developers moving towards clean core architect or enterprise architect roles |
+| Entries | 52 technologies, techniques and skills in 4 quadrants and 7 rings |
+| Machine-readable copy | [`metadata/technology-radar.json`](../metadata/technology-radar.json) |
+| Method | [Radar method](02-radar-method.md) (SAP-RADAR-METHOD-001) |
+| Last reviewed | 2026-12-15 |
+| Review frequency | Quarterly |
+
+[Machine-readable metadata (YAML)](01-technology-radar.meta.yaml)

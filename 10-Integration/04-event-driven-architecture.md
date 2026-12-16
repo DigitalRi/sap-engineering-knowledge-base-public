@@ -1,55 +1,4 @@
----
-id: SAP-INT-EVENTS-001
-title: "Event-driven architecture with SAP S/4HANA business events, SAP Event Mesh and Advanced Event Mesh"
-domain: INT
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-INT-OVERVIEW-001
-  - SAP-RAP-EVENTS-001
-related_topics:
-  - SAP-INT-OVERVIEW-001
-  - SAP-INT-SUITE-001
-  - SAP-INT-API-CONSUMPTION-001
-  - SAP-INT-PATTERNS-001
-  - SAP-INT-SECURITY-001
-  - SAP-RAP-EVENTS-001
-  - SAP-CDS-CDC-001
-  - SAP-DATA-REPLICATION-001
-  - SAP-ARCH-EXTENSIONS-001
-  - SAP-BTP-SERVICES-001
-  - SAP-INT-IDOC-RFC-001
-deployment_models:
-  - S4HANA_PUBLIC_CLOUD
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_ON_PREMISE
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-  - BTP_KYMA
-minimum_release: "S/4HANA 1909+ for Enterprise Event Enablement with SAP Event Mesh (verify per event); RAP-native events from 2022; Advanced Event Mesh channel from 2023 (SRC-RAP-025)"
-clean_core_status: level_a
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 12
-tags: [event-driven-architecture, business-events, cloudevents, event-mesh, advanced-event-mesh, enterprise-event-enablement, pub-sub, queues, topics, idempotency, ordering, webhooks, asyncapi, event-consumption-model]
-aliases: [EDA, S/4HANA business events, SAP Event Mesh, AEM, Solace, Enterprise Event Enablement, /IWXBE/CONFIG, notification events, data events]
-sources: [SRC-INT-001, SRC-INT-002, SRC-INT-011, SRC-INT-012, SRC-INT-013, SRC-RAP-002, SRC-RAP-003, SRC-RAP-025, SRC-INT-009, SRC-CLOUD-004]
----
-
 # Event-driven architecture with S/4HANA business events
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 12 hours (at 10 h/week: about 1.5 weeks) |
-| Market relevance | High and rising - side-by-side extensions, BTP and Integration Suite projects use S/4HANA events as the standard trigger |
-| Future relevance | High - events are a Level A integration style and a core part of SAP's extension architecture |
-| Clean Core relevance | Level A when SAP-delivered or RAP-based released events are used |
-| Products and releases | S/4HANA (all editions), BTP ABAP environment, SAP Event Mesh, SAP Integration Suite, advanced event mesh |
-| Deployment models | All S/4HANA editions; BTP runtimes as consumers |
 
 > **Scope note:** How to *declare, raise and consume* events inside a RAP business object is covered in
 > [RAP business events](../06-RAP/07-business-events.md) (SAP-RAP-EVENTS-001). This module covers the
@@ -63,6 +12,10 @@ In an event-driven architecture (EDA) a system **publishes facts** ("business pa
 them. SAP S/4HANA publishes standard **business events** for many business objects; the SAP Business
 Accelerator Hub lists them with AsyncAPI specifications. Custom RAP business objects can publish their own
 events (SAP-RAP-EVENTS-001).
+
+**Applies to:** S/4HANA (all editions), BTP ABAP environment, SAP Event Mesh, SAP Integration Suite, advanced event mesh
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 SAP offers three broker options in 2026:
 
@@ -705,3 +658,17 @@ non-SAP event producers.
 - Not verified: current AEM protocol list, replay and partitioned queue options per plan; broker limits per
   plan; webhook configuration details in each broker; monitoring transactions for Enterprise Event Enablement
   on-premise; minimum release per individual standard event; CAP messaging header names.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 12 hours (at 10 h/week: about 1.5 weeks) |
+| Market relevance | High and rising - side-by-side extensions, BTP and Integration Suite projects use S/4HANA events as the standard trigger |
+| Future relevance | High - events are a Level A integration style and a core part of SAP's extension architecture |
+| Clean Core relevance | Level A when SAP-delivered or RAP-based released events are used |
+| Products and releases | S/4HANA (all editions), BTP ABAP environment, SAP Event Mesh, SAP Integration Suite, advanced event mesh |
+| Deployment models | All S/4HANA editions; BTP runtimes as consumers |
+
+[Machine-readable metadata (YAML)](04-event-driven-architecture.meta.yaml)

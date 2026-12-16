@@ -1,57 +1,12 @@
----
-id: SAP-SWE-REVIEW-001
-title: Code review practice and static analysis for ABAP teams
-domain: SWE
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-ABAP-CLEAN-001
-related_topics:
-  - SAP-SWE-DESIGN-001
-  - SAP-SWE-TEST-001
-  - SAP-SWE-REFACTOR-001
-  - SAP-SWE-DOCS-001
-  - SAP-SEC-CODING-001
-  - SAP-SEC-CVA-001
-  - SAP-DEVOPS-CICD-001
-  - SAP-DEVOPS-GIT-001
-  - SAP-CC-ATC-001
-  - SAP-ABAP-CLEAN-001
-  - SAP-AI-ASSISTANTS-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Not release-bound; tool availability varies (ATC, code pal, ABAP Cleaner, abaplint)"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: moderate
-estimated_hours: 6
-tags: [code-review, static-analysis, atc, code-pal, abap-cleaner, abaplint, review-checklist, pull-request, four-eyes, ai-assisted-review]
-aliases: [ABAP code review, peer review, four-eyes principle, review checklist]
-sources: [SRC-ABAP-006, SRC-ABAP-007, SRC-ABAP-008, SRC-SWE-003, SRC-SEC-002, SRC-SEC-011, SRC-CC-002]
----
-
 # Code review practice and static analysis for ABAP teams
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 6 hours |
-| Market relevance | High - lead developers and architects are expected to run reviews and define quality rules. |
-| Future relevance | High - AI-generated code makes reviews more, not less, important. |
-| Clean Core relevance | Indirect - reviews and ATC enforce Clean Core rules on every change. |
-| Products and releases | ATC (all current releases), code pal for ABAP, ABAP Cleaner, abaplint |
-| Deployment models | All |
 
 ## 1. Executive summary
 
 Reviews and static analysis catch different things. **Tools** are consistent and fast at patterns: obsolete syntax, performance anti-patterns, Clean Core violations, security data flows. **Humans** are good at intent: is this the right design, is the business rule correct, is there a back door, will the next developer understand it? A good review process lets tools handle everything they can, so human attention goes to design, correctness and risk.
+
+**Applies to:** ATC (all current releases), code pal for ABAP, ABAP Cleaner, abaplint
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 The ABAP Keyword Documentation explicitly recommends **two-person code inspections** to detect back doors, which tools cannot reliably find (SRC-SEC-002, SRC-SEC-011).
 
@@ -337,3 +292,17 @@ A team introduced ABAP Cleaner and an ATC variant before starting reviews; revie
 | Confidence | Medium-high; process content is expert judgment, tool facts cited |
 | Verified against | SRC-SEC-002, SRC-SEC-011, SRC-SWE-003; tool descriptions via existing sources SRC-ABAP-006/007/008 |
 | Not verified | Current maintenance status of code pal for ABAP; metric in section 20 is illustrative. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 6 hours |
+| Market relevance | High - lead developers and architects are expected to run reviews and define quality rules. |
+| Future relevance | High - AI-generated code makes reviews more, not less, important. |
+| Clean Core relevance | Indirect - reviews and ATC enforce Clean Core rules on every change. |
+| Products and releases | ATC (all current releases), code pal for ABAP, ABAP Cleaner, abaplint |
+| Deployment models | All |
+
+[Machine-readable metadata (YAML)](03-code-review-and-static-analysis.meta.yaml)

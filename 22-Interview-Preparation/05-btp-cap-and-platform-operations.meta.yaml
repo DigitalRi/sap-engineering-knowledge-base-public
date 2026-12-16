@@ -1,0 +1,39 @@
+id: SAP-INTV-BTP-CAP-AND-PLATFORM-OPERATIONS-001
+title: BTP CAP and platform operations
+domain: INTV
+type: question-bank
+difficulty: mixed
+priority: P1
+prerequisites:
+- SAP-BTP-RUNTIMES-001
+- SAP-BTP-CONNECTIVITY-001
+- SAP-BTP-COMMERCIAL-001
+- SAP-CAP-REMOTE-S4-001
+- SAP-CAP-HANA-SERVICE-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- BTP_CLOUD_FOUNDRY
+- BTP_KYMA
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- interview
+- question-bank
+sources:
+- SRC-BTP-008
+- SRC-BTP-009
+- SRC-BTP-016
+- SRC-BTP-017
+- SRC-BTP-003
+- SRC-BTP-004
+- SRC-CAP-008
+- SRC-CAP-007
+- SRC-CAP-009
+- SRC-CAP-010

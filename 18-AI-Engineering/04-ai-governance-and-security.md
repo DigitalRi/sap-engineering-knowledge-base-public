@@ -1,58 +1,14 @@
----
-id: SAP-AI-GOVERNANCE-001
-title: AI governance and security for SAP development
-domain: AI
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-AI-ASSISTANTS-001
-related_topics:
-  - SAP-AI-JOULE-001
-  - SAP-AI-MCP-001
-  - SAP-AI-ASSISTANTS-001
-  - SAP-AI-MIGRATION-001
-  - SAP-AI-BUSINESS-AI-001
-  - SAP-PROMPT-LIBRARY-001
-  - SAP-PROMPT-SKILLS-001
-  - SAP-INT-SECURITY-001
-  - SAP-SEC-CODING-001
-  - SAP-SEC-SECRETS-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-minimum_release: not applicable
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 6
-tags: [ai-governance, security, data-protection, prompt-injection, mcp-security, licensing, auditability, human-review, owasp-llm]
-aliases: [responsible AI for SAP developers, AI policy for ABAP teams, secure AI-assisted development]
-sources: [SRC-AI-002, SRC-AI-004, SRC-AI-005, SRC-AI-018, SRC-AI-019, SRC-AI-020, SRC-AI-022, SRC-AI-027, SRC-AI-030, SRC-AI-031, SRC-CC-002]
----
-
 # AI governance and security for SAP development
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 6 hours |
-| Market relevance | High - AI policies are now a standard item in SAP project governance and client contracts. |
-| Future relevance | High - agentic tools that edit, activate and request exemptions increase the stakes. |
-| Clean Core relevance | Indirect - governance protects the gates (ATC, exemptions, transports) that enforce Clean Core. |
-| Products and releases | Any SAP development landscape using AI tools |
-| Deployment models | All |
 
 > **Expert judgment:** This module is engineering guidance, not legal
 > advice. Contract terms, data protection law and licensing questions must
 > be answered by the responsible legal and compliance functions.
 
 ## 1. Executive summary
+
+**Applies to:** Any SAP development landscape using AI tools
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 AI tools change three things in an SAP landscape: **where code and data
 travel** (to model providers and tool vendors), **who acts** (an agent can
@@ -510,3 +466,17 @@ review.
 - Confidence: Medium
 - Verified against: SRC-AI-002, SRC-AI-004, SRC-AI-018, SRC-AI-019, SRC-AI-020, SRC-AI-027
 - Not verified: applicability of Joule data terms to SAP-ABAP-1 via generative AI hub; the SAP API policy quoted by a community server; Claude Code permission rule syntax for MCP tools; third-party vendor terms (plan-specific, not researched).
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 6 hours |
+| Market relevance | High - AI policies are now a standard item in SAP project governance and client contracts. |
+| Future relevance | High - agentic tools that edit, activate and request exemptions increase the stakes. |
+| Clean Core relevance | Indirect - governance protects the gates (ATC, exemptions, transports) that enforce Clean Core. |
+| Products and releases | Any SAP development landscape using AI tools |
+| Deployment models | All |
+
+[Machine-readable metadata (YAML)](04-ai-governance-and-security.meta.yaml)

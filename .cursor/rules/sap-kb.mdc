@@ -80,8 +80,8 @@ Level B acceptable with justification") and **say that you assumed it**.
 1. Start from [INDEX.md](../../INDEX.md) or query
    [metadata/knowledge-index.json](../../metadata/knowledge-index.json) by `tags`,
    `aliases`, `domain` or `id`.
-2. Read prerequisites listed in the document's front matter before applying
-   an advanced document.
+2. Read prerequisites listed in the adjacent `<page>.meta.yaml` file (or in
+   legacy inline front matter) before applying an advanced document.
 3. Check [36-Release-Compatibility](../../36-Release-Compatibility/README.md) and
    [metadata/release-compatibility.json](../../metadata/release-compatibility.json)
    for availability by product and release.
@@ -187,6 +187,10 @@ steps 2, 8, 11, 12, 14 and 16.
 7. Keep the original specification in
    [00-Project/ORIGINAL-SPECIFICATION.md](../../00-Project/ORIGINAL-SPECIFICATION.md)
    as the scope reference.
+8. Start indexed Markdown with the title and a useful takeaway, not raw
+   metadata. Keep the required schema in the adjacent `<page>.meta.yaml`
+   file and link it near the end. Put release and evidence limits before
+   any example a reader might try. See [CONTRIBUTING.md](../../CONTRIBUTING.md).
 
 ## Part G. Using this knowledge base from another SAP project
 

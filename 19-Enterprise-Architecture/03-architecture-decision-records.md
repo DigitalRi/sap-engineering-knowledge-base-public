@@ -1,50 +1,4 @@
----
-id: SAP-EA-ADR-001
-title: "Architecture decision records (ADRs) for SAP programmes, with an SAP-flavoured template and worked examples"
-domain: EA
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-EA-ROLE-001
-  - SAP-CC-LEVELS-001
-related_topics:
-  - SAP-EA-ROLE-001
-  - SAP-EA-FRAMEWORKS-001
-  - SAP-EA-NFR-001
-  - SAP-EA-STAKEHOLDERS-001
-  - SAP-PATTERN-CATALOGUE-001
-  - SAP-PATTERN-EXTENSION-001
-  - SAP-PATTERN-INTEGRATION-001
-  - SAP-PATTERN-DATA-001
-  - SAP-CC-DECISIONS-001
-  - SAP-CC-WRAPPER-001
-  - SAP-CC-ATC-001
-  - SAP-CDS-CDC-001
-deployment_models: [NOT_APPLICABLE]
-minimum_release: not applicable
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: stable
-estimated_hours: 6
-tags: [adr, architecture-decision-record, decision-log, governance, design-authority, clean-core, template]
-aliases: [ADR, architecture decision record, decision log, architecture decision catalog, MADR, Y-statement]
-sources: [SRC-EA-001, SRC-EA-008, SRC-EA-009, SRC-CC-001, SRC-CC-002, SRC-CC-024, SRC-CC-025, SRC-RAP-002, SRC-CDS-009, SRC-PATTERN-013]
----
-
 # Architecture decision records (ADRs) for SAP programmes
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 6 hours, then 20-30 minutes per ADR in daily work |
-| Market relevance | High for lead and architect roles - "documented decisions" is a recurring interview topic (judgment) |
-| Future relevance | High - written decisions are also the context AI coding agents need to stay within the architecture (judgment) |
-| Clean Core relevance | High - every Level B, C or D extension and every ATC exemption should trace to a decision |
-| Products and releases | Product-neutral |
-| Deployment models | Not applicable |
 
 ## 1. Executive summary
 
@@ -54,6 +8,10 @@ decision together with its rationale; the collection of ADRs is the project's **
 status, context, decision, consequences (SRC-EA-009, cited via SRC-EA-008). SAP's EA
 Methodology has the same idea under the name **Architecture Decision Catalog**, one of its
 standard artifacts (SRC-EA-001).
+
+**Applies to:** Product-neutral
+
+**Jump to:** [Diagrams](#12-diagrams) · [Best practices](#13-best-practices) · [Official documentation and references](#26-official-documentation-and-references)
 
 In SAP programmes, ADRs pay off in four situations:
 
@@ -606,3 +564,17 @@ retirement trigger; review date; approver above the normal level.
 - Not verified: Nygard's original post was not read directly (cited through adr.github.io).
   Worked examples are illustrative; all API statements in them must be verified in the
   reader's system.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 6 hours, then 20-30 minutes per ADR in daily work |
+| Market relevance | High for lead and architect roles - "documented decisions" is a recurring interview topic (judgment) |
+| Future relevance | High - written decisions are also the context AI coding agents need to stay within the architecture (judgment) |
+| Clean Core relevance | High - every Level B, C or D extension and every ATC exemption should trace to a decision |
+| Products and releases | Product-neutral |
+| Deployment models | Not applicable |
+
+[Machine-readable metadata (YAML)](03-architecture-decision-records.meta.yaml)

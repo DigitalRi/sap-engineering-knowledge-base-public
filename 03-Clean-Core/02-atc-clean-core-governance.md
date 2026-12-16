@@ -1,62 +1,12 @@
----
-id: SAP-CC-ATC-001
-title: ATC clean core governance
-domain: CC
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-CC-LEVELS-001
-related_topics:
-  - SAP-CC-LEVELS-001
-  - SAP-CC-DECISIONS-001
-  - SAP-CC-WRAPPER-001
-  - SAP-CC-BROWNFIELD-001
-  - SAP-CC-CHEATSHEET-001
-  - SAP-RETAIL-COOKBOOK-001
-  - SAP-ENH-CATALOGUE-001
-  - SAP-ENH-RCA-001
-  - SAP-SWE-REVIEW-001
-  - SAP-DEVOPS-TRANSPORT-001
-  - SAP-DEVOPS-CICD-001
-  - SAP-SEC-CVA-001
-  - SAP-MIG-CUSTOM-CODE-001
-  - SAP-MIG-ABAP-CLOUD-PATH-001
-  - SAP-EA-ADR-001
-  - SAP-REPL-CATALOGUE-001
-  - SAP-REPL-SUCCESSORS-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Clean core checks: S/4HANA 2025 (built in), S/4HANA 2023 via SAP Note 3565942, or ATC on SAP BTP for any checked release"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 10
-tags: [clean-core, atc, abap-test-cockpit, governance, exemptions, baseline, quick-fix, changelog, cloud-alm, kpi]
-aliases: [clean core ATC checks, Usage of APIs check, ABAP_CLEAN_CORE_DEVELOPMENT, ABAP_CLEAN_CORE_READINESS, central ATC on BTP]
-sources: [SRC-CC-001, SRC-CC-002, SRC-CC-003, SRC-CC-004, SRC-CC-006, SRC-CC-007, SRC-CC-008, SRC-CC-015, SRC-CC-016, SRC-CC-017, SRC-CC-018, SRC-CC-019, SRC-CC-020, SRC-CC-021, SRC-CC-022, SRC-CC-023]
----
-
 # ATC clean core governance
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 10 hours (at 10 h/week: 1 week), plus set-up time in a real landscape |
-| Market relevance | High - clean core governance with ATC is a standard workstream in RISE with SAP projects |
-| Future relevance | High - SAP keeps extending the checks (quick fixes, changelog, dashboard import); expect frequent change |
-| Clean Core relevance | The measurement and enforcement mechanism for Levels A to D |
-| Products and releases | ATC on SAP BTP ABAP environment; S/4HANA 2025 (FPS01+ for the predefined variant); S/4HANA 2023 with SAP Note 3565942; ECC and S/4HANA below 2023 as checked systems only |
-| Deployment models | On-premise, private cloud, BTP ABAP environment (as check system); ECC (checked remotely) |
 
 > **Release note:** This topic is **volatile**. Check names, variants, Notes and availability below are as of 2026-12-15. Re-verify before a project starts, starting with SRC-CC-002 (updated by SAP as recently as October 2026).
 
 ## 1. Executive summary
+
+**Applies to:** ATC on SAP BTP ABAP environment; S/4HANA 2025 (FPS01+ for the predefined variant); S/4HANA 2023 with SAP Note 3565942; ECC and S/4HANA below 2023 as checked systems only
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 The **ABAP test cockpit (ATC)** is SAP's tool for measuring and enforcing the clean core level of ABAP custom code. Since August 2025 SAP recommends a set of **clean core checks** instead of the earlier ABAP Cloud readiness checks for classic code (SRC-CC-002):
 
@@ -504,3 +454,17 @@ Primary documents: SRC-CC-004 (ABAP Extensibility Guide, chapters 5.1.2 and 5.1.
 - Confidence: High for check names, severities, availability and Note references; Medium for variant composition details and checked-system minimum release.
 - Verified against: SRC-CC-001, SRC-CC-002, SRC-CC-006, SRC-CC-007, SRC-CC-008.
 - Not verified: Extensibility Guide chapters 5.1.2 and 5.1.3 (not retrieved); *Critical statements* parameter values; content of all cited SAP Notes (restricted); minimum SAP_BASIS of checked systems; exact quick fix output.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 10 hours (at 10 h/week: 1 week), plus set-up time in a real landscape |
+| Market relevance | High - clean core governance with ATC is a standard workstream in RISE with SAP projects |
+| Future relevance | High - SAP keeps extending the checks (quick fixes, changelog, dashboard import); expect frequent change |
+| Clean Core relevance | The measurement and enforcement mechanism for Levels A to D |
+| Products and releases | ATC on SAP BTP ABAP environment; S/4HANA 2025 (FPS01+ for the predefined variant); S/4HANA 2023 with SAP Note 3565942; ECC and S/4HANA below 2023 as checked systems only |
+| Deployment models | On-premise, private cloud, BTP ABAP environment (as check system); ECC (checked remotely) |
+
+[Machine-readable metadata (YAML)](02-atc-clean-core-governance.meta.yaml)

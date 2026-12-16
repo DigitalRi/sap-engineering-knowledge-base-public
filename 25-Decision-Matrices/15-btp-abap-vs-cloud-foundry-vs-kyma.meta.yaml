@@ -1,0 +1,31 @@
+id: SAP-DM-BTP-ABAP-VS-CLOUD-FOUNDRY-VS-KYMA-001
+title: BTP ABAP vs Cloud Foundry vs Kyma
+domain: DM
+type: matrix
+difficulty: advanced
+priority: P1
+prerequisites:
+- SAP-BTP-RUNTIMES-001
+- SAP-BTP-COMMERCIAL-001
+- SAP-CLOUD-BTP-ABAP-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- BTP_CLOUD_FOUNDRY
+- BTP_KYMA
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- decision-matrix
+- btp-runtimes
+sources:
+- SRC-PHASE-003
+- SRC-BTP-008
+- SRC-BTP-009
+- SRC-BTP-003
+- SRC-BTP-004
+- SRC-CLOUD-002
+- SRC-CLOUD-003

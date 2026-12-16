@@ -1,51 +1,4 @@
----
-id: SAP-AI-MIGRATION-001
-title: AI in custom code migration and ATC remediation
-domain: AI
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-AI-JOULE-001
-related_topics:
-  - SAP-AI-JOULE-001
-  - SAP-AI-MCP-001
-  - SAP-AI-ASSISTANTS-001
-  - SAP-AI-GOVERNANCE-001
-  - SAP-AI-BUSINESS-AI-001
-  - SAP-PROMPT-LIBRARY-001
-  - SAP-MIG-CUSTOM-CODE-001
-  - SAP-MIG-REMEDIATION-001
-  - SAP-MIG-ABAP-CLOUD-PATH-001
-  - SAP-MIG-PLAN-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Target SAP S/4HANA 2023 or higher for the S/4HANA custom code migration agent (SRC-AI-010); other capabilities per roadmap"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 6
-tags: [custom-code-migration, atc, remediation, s4hana-conversion, agentic, quick-fix, clean-core, joule-for-developers]
-aliases: [Custom Code Migration Agent, AI-assisted ATC remediation, agentic custom code migration]
-sources: [SRC-AI-001, SRC-AI-002, SRC-AI-004, SRC-AI-006, SRC-AI-008, SRC-AI-009, SRC-AI-010, SRC-CC-002, SRC-CC-003]
----
-
 # AI in custom code migration and ATC remediation
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 6 hours |
-| Market relevance | High - custom code adaptation is a major cost item in ECC-to-S/4HANA programmes. |
-| Future relevance | High - SAP's roadmap adds Clean Core adaptation and application modernization agents (SRC-AI-008). |
-| Clean Core relevance | High - migration is the moment to reduce custom code and move towards released APIs. |
-| Products and releases | S/4HANA 2023+ targets for the S/4 agent; BTP ABAP environment per roadmap |
-| Deployment models | Source ECC; targets on-premise or private cloud |
 
 Each capability below carries a status label:
 
@@ -57,6 +10,10 @@ Each capability below carries a status label:
 | **Expert judgment** | Author's assessment |
 
 ## 1. Executive summary
+
+**Applies to:** S/4HANA 2023+ targets for the S/4 agent; BTP ABAP environment per roadmap
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 AI helps custom code migration in three layers:
 
@@ -422,3 +379,17 @@ effort is spent on it.
 - Confidence: Medium
 - Verified against: SRC-AI-010 (SAP-authored post), SRC-AI-008, SRC-AI-002, SRC-AI-004
 - Not verified: content of the named SAP Notes; the exact check variant name; the agent's start transaction or UI; the confidence scale; relationship between the S/4 agent and the roadmap item for the BTP ABAP environment.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 6 hours |
+| Market relevance | High - custom code adaptation is a major cost item in ECC-to-S/4HANA programmes. |
+| Future relevance | High - SAP's roadmap adds Clean Core adaptation and application modernization agents (SRC-AI-008). |
+| Clean Core relevance | High - migration is the moment to reduce custom code and move towards released APIs. |
+| Products and releases | S/4HANA 2023+ targets for the S/4 agent; BTP ABAP environment per roadmap |
+| Deployment models | Source ECC; targets on-premise or private cloud |
+
+[Machine-readable metadata (YAML)](05-ai-in-custom-code-migration.meta.yaml)

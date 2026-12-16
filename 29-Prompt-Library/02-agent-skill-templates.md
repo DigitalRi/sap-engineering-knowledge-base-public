@@ -1,31 +1,3 @@
----
-id: SAP-PROMPT-SKILLS-001
-title: Agent skill and prompt file templates for SAP development
-domain: PROMPT
-type: template
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-PROMPT-LIBRARY-001
-related_topics:
-  - SAP-PROMPT-LIBRARY-001
-  - SAP-AI-MCP-001
-  - SAP-AI-ASSISTANTS-001
-  - SAP-AI-GOVERNANCE-001
-deployment_models:
-  - NOT_APPLICABLE
-minimum_release: not applicable
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 3
-tags: [claude-code-skills, copilot-prompt-files, gemini-cli, custom-commands, agents-md, workflow, templates, mcp]
-aliases: [SKILL.md templates, prompt files for SAP, slash commands for ABAP]
-sources: [SRC-AI-005, SRC-AI-021, SRC-AI-022, SRC-AI-023, SRC-AI-024, SRC-AI-025, SRC-AI-026]
----
-
 # Agent skill and prompt file templates for SAP development
 
 Ready-to-adapt templates that package this knowledge base's
@@ -460,3 +432,5 @@ This repository follows AGENTS.md. Key rules:
 - Confidence: Medium
 - Verified against: SRC-AI-021 (Claude Code skills), SRC-AI-022 (memory and AGENTS.md handling), SRC-AI-023 (Copilot instructions), SRC-AI-024 (VS Code prompt files), SRC-AI-025 (Gemini CLI MCP), SRC-AI-026 (AGENTS.md)
 - Not verified: Gemini CLI custom command format; VS Code `tools` wildcard syntax for MCP servers; ADT MCP tool names in `allowed-tools`; templates were not executed in any tool.
+
+[Machine-readable metadata (YAML)](02-agent-skill-templates.meta.yaml)

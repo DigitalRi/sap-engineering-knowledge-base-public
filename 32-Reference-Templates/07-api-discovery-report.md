@@ -1,20 +1,3 @@
----
-id: SAP-TMPL-API-DISCOVERY-001
-title: API discovery report template
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, released-api, api-discovery, interface-contract]
-sources: [SRC-EDITION-001, SRC-EDITION-008, SRC-CHEAT-008]
----
-
 # API discovery report template
 
 Search for a supported business operation, not just a name. Preserve rejected
@@ -44,3 +27,5 @@ candidates so the next engineer does not repeat the search.
 
 See [release contracts](../04-ABAP-Cloud/02-released-apis-and-release-contracts.md)
 and [released API lookup](../27-Cheat-Sheets/05-released-api-lookup.md).
+
+[Machine-readable metadata (YAML)](07-api-discovery-report.meta.yaml)

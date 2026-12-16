@@ -1,20 +1,3 @@
----
-id: SAP-TMPL-ENHANCEMENT-ANALYSIS-001
-title: Enhancement analysis template
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, enhancement-analysis, badi, extension-point]
-sources: [SRC-ENH-004, SRC-ENH-014, SRC-CLOUD-016]
----
-
 # Enhancement analysis template
 
 Find the supported extension point that actually executes at the business
@@ -57,3 +40,5 @@ not prove it covers background and API channels.
 
 See [extension-point discovery and diagnostics](../13-Enhancements-Debugging/02-finding-extension-points-and-troubleshooting.md)
 and [key-user vs developer extensibility](../25-Decision-Matrices/11-key-user-vs-developer-extensibility.md).
+
+[Machine-readable metadata (YAML)](08-enhancement-analysis.meta.yaml)

@@ -1,51 +1,4 @@
----
-id: SAP-SCM-PROCESSES-001
-title: "Retail purchasing, inventory and supply chain processes for developers: PR, PO, STO, stock, MRP, aATP and clean extension points"
-domain: SCM
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-RETAIL-ARTICLE-001
-  - SAP-CC-LEVELS-001
-related_topics:
-  - SAP-RETAIL-ARTICLE-001
-  - SAP-RETAIL-LANDSCAPE-001
-  - SAP-IBP-INTEGRATION-001
-  - SAP-RETAIL-INTEGRATION-001
-  - SAP-RETAIL-COOKBOOK-001
-  - SAP-CC-DECISIONS-001
-  - SAP-RAP-EVENTS-001
-  - SAP-RAP-PROJECTS-001
-  - SAP-CDS-VDM-001
-  - SAP-IBP-MODEL-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-minimum_release: "S/4HANA 2022 or higher for the released objects named; states taken from the Cloudification Repository PCE list on 2026-12-15"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 12
-tags: [purchasing, purchase-requisition, purchase-order, stock-transport-order, inventory-management, matdoc, mrp, replenishment, atp, aatp, product-allocation, backorder-processing, supply-protection, supply-assignment, business-partner, badi, released-api, retail, fashion]
-aliases: [PR, PO, STO, aATP, BOP, PAL, ARun, MATDOC, MM_PUR_S4_PO_MODIFY_ITEM]
-sources: [SRC-RETAIL-024, SRC-RETAIL-021, SRC-RETAIL-019, SRC-RETAIL-022, SRC-RETAIL-017]
----
-
 # Retail purchasing, inventory and supply chain processes for developers
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 12 hours (at 10 h/week: a little over one week) |
-| Market relevance | High - purchasing and stock are where most retail custom code lives (expert judgment) |
-| Future relevance | High - the processes stay; the extension technique moves from user exits and implicit enhancements to released BAdIs, RAP BOs and events |
-| Clean Core relevance | Very high - the purchasing and aATP areas have a large set of released BAdIs and RAP BOs |
-| Products and releases | S/4HANA (all editions), retail and fashion extensions |
-| Deployment models | On-premise, private cloud, public cloud |
 
 ## 1. Executive summary
 
@@ -55,6 +8,10 @@ in without modification. This module walks the chain **purchase requisition -> p
 goods receipt -> stock transport order -> stock and inventory -> MRP/replenishment -> availability
 check (aATP)** with a retail and fashion lens, and lists the released extension points and APIs
 verified in the Cloudification Repository PCE list (SRC-RETAIL-024).
+
+**Applies to:** S/4HANA (all editions), retail and fashion extensions
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 Key points:
 
@@ -533,3 +490,17 @@ SAP-CC-DECISIONS-001, SAP-RAP-EVENTS-001, SAP-RAP-PROJECTS-001.
 - Confidence: High for the release state of the named objects; Low-Medium for signatures and element names
 - Verified against: SRC-RETAIL-024 (object names and release states), SRC-RETAIL-019, SRC-RETAIL-021, SRC-RETAIL-022
 - Not verified: BAdI method signatures and call sequence, view element names, `PPH_MRP_PURREQ_CFL` purpose (released in spot `ES_PPH_MRP_BADI_CFL`). No code was executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 12 hours (at 10 h/week: a little over one week) |
+| Market relevance | High - purchasing and stock are where most retail custom code lives (expert judgment) |
+| Future relevance | High - the processes stay; the extension technique moves from user exits and implicit enhancements to released BAdIs, RAP BOs and events |
+| Clean Core relevance | Very high - the purchasing and aATP areas have a large set of released BAdIs and RAP BOs |
+| Products and releases | S/4HANA (all editions), retail and fashion extensions |
+| Deployment models | On-premise, private cloud, public cloud |
+
+[Machine-readable metadata (YAML)](03-purchasing-inventory-supply-chain.meta.yaml)

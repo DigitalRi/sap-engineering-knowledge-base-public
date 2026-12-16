@@ -1,37 +1,3 @@
----
-id: SAP-DM-BTP-ABAP-VS-CLOUD-FOUNDRY-VS-KYMA-001
-title: BTP ABAP vs Cloud Foundry vs Kyma
-domain: DM
-type: matrix
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-BTP-RUNTIMES-001
-- SAP-BTP-COMMERCIAL-001
-- SAP-CLOUD-BTP-ABAP-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- decision-matrix
-- btp-runtimes
-sources:
-- SRC-PHASE-003
-- SRC-BTP-008
-- SRC-BTP-009
-- SRC-BTP-003
-- SRC-BTP-004
-- SRC-CLOUD-002
-- SRC-CLOUD-003
----
-
 # BTP ABAP vs Cloud Foundry vs Kyma
 
 ## Scenario and assumptions
@@ -77,3 +43,5 @@ sources:
 - [What Is the Consumption-Based Commercial Model? (SAP BTP documentation)](https://github.com/SAP-docs/btp-cloud-platform/blob/main/docs/10-concepts/what-is-the-consumption-based-commercial-model-7047eb4.md) (SRC-BTP-004)
 - [ABAP Cloud FAQ (SAP Community topic page)](https://pages.community.sap.com/topics/abap/abap-cloud-faq) (SRC-CLOUD-002)
 - [ABAP cheat sheet: ABAP for Cloud Development (SAP-samples/abap-cheat-sheets)](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/19_ABAP_for_Cloud_Development.md) (SRC-CLOUD-003)
+
+[Machine-readable metadata (YAML)](15-btp-abap-vs-cloud-foundry-vs-kyma.meta.yaml)

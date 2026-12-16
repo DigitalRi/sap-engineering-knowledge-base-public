@@ -1,27 +1,10 @@
----
-id: SAP-CASE-BTP-REGION-RECOVERY-DRILL-001
-title: "Recovering a BTP service from a regional disruption"
-domain: CASE
-type: case-study
-difficulty: expert
-priority: P1
-prerequisites: ["SAP-EA-NFR-001","SAP-BTP-RUNTIMES-001","SAP-CAP-HANA-SERVICE-001"]
-deployment_models: ["BTP_CLOUD_FOUNDRY"]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-16'
-review_frequency: quarterly
-volatility: moderate
-tags: ["case-study","btp","disaster-recovery","region","rto","rpo","hana-cloud"]
-sources: ["SRC-CASE-017","SRC-CASE-018","SRC-CASE-019"]
----
-
 # Recovering a BTP service from a regional disruption
 
 ## Context
 
 > **Illustrative case, not a customer account:** A synthetic CAP order-status application runs in Cloud Foundry with a HANA Cloud database and an approved on-premise backend route. The business wants a recovery plan for both an application instance loss and a full regional disruption.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -65,3 +48,5 @@ Obtain current regional pairs and service scope, HANA configuration and recovera
 - [SAP BTP Multi-Region: Basic Concepts](https://help.sap.com/docs/btp/sap-btp-multi-region-guide/btp-multi-region-basic-concepts) (SRC-CASE-017)
 - [An Example of a Multi-Region CAP Application](https://help.sap.com/docs/btp/sap-btp-multi-region-guide/example-of-multi-region-cap-application) (SRC-CASE-018)
 - [SAP HANA Cloud Backup and Recovery](https://help.sap.com/docs/hana-cloud/sap-hana-cloud-administration-guide/backup-and-recovery?q=backup) (SRC-CASE-019)
+
+[Machine-readable metadata (YAML)](20-btp-region-recovery-drill.meta.yaml)

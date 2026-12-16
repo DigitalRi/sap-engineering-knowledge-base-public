@@ -1,0 +1,31 @@
+id: SAP-ENH-DUMPS-LOGS-001
+title: Analysing Short Dumps and Logs - ST22, Feed Reader, System and Update Logs, Application Log (BAL and CL_BALI)
+domain: ENH
+type: module
+difficulty: intermediate
+priority: P1
+prerequisites: []
+related_topics:
+  - SAP-ENH-DEBUGGER-001
+  - SAP-ENH-TRACES-001
+  - SAP-ENH-RCA-001
+  - SAP-CLOUD-MODEL-001
+  - SAP-CLOUD-RELEASED-APIS-001
+  - SAP-RAP-OVERVIEW-001
+  - SAP-MIG-REMEDIATION-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "CL_BALI_* in ABAP Cloud: BTP ABAP environment and S/4HANA 2022+ (verify the release state in your system). BAL function modules: any release."
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: moderate
+estimated_hours: 6
+tags: [short-dump, st22, runtime-error, feed-reader, application-log, bal, cl-bali-log, slg1, sm21, sm13, sm58, gateway-error-log, logging]
+aliases: [short dump analysis, ABAP runtime error, ST22, application log, SLG1, BAL_LOG_CREATE, CL_BALI_LOG, Application Logs app, XCO_CP_BAL]
+sources: [SRC-ENH-001, SRC-ENH-012, SRC-ENH-015, SRC-CLOUD-017]

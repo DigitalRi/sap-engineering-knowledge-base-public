@@ -1,53 +1,10 @@
----
-id: SAP-RAP-EML-001
-title: ABAP Entity Manipulation Language (EML)
-domain: RAP
-type: module
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-RAP-MANAGED-001
-related_topics:
-  - SAP-RAP-ODATA-001
-  - SAP-RAP-OVERVIEW-001
-  - SAP-RAP-MANAGED-001
-  - SAP-RAP-BEHAVIOR-001
-  - SAP-RAP-DRAFT-001
-  - SAP-RAP-UNMANAGED-001
-  - SAP-RAP-EVENTS-001
-  - SAP-RAP-TESTING-001
-  - SAP-RAP-PROJECTS-001
-  - SAP-CLOUD-MODEL-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Core EML with ABAP Platform 7.54+; PRIVILEGED, GET PERMISSIONS and newer forms: requires_verification per release"
-clean_core_status: level_a
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 10
-tags: [rap, eml, read-entities, modify-entities, commit-entities, rollback-entities, local-mode, privileged, derived-types, deep-create, convert-key, released-bo-interface]
-aliases: [Entity Manipulation Language, ABAP EML, READ ENTITIES, MODIFY ENTITIES, COMMIT ENTITIES]
-sources: [SRC-RAP-015, SRC-RAP-012, SRC-RAP-010, SRC-RAP-009, SRC-RAP-024, SRC-RAP-013, SRC-RAP-018]
----
-
 # ABAP Entity Manipulation Language (EML)
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 10 hours (at 10 h/week: 1 week) |
-| Market relevance | High - EML is how ABAP code reads and changes RAP BOs, including SAP's released BO interfaces that replace BAPIs in ABAP Cloud. |
-| Future relevance | High - every new SAP transactional API for ABAP Cloud is a RAP BO consumed through EML. |
-| Clean Core relevance | Level A when used against your own BOs or SAP's released BO interfaces. |
-| Products and releases | S/4HANA 2022+, S/4HANA Cloud Public Edition, BTP ABAP environment |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
-
 ## 1. Executive summary
+
+**Applies to:** S/4HANA 2022+, S/4HANA Cloud Public Edition, BTP ABAP environment
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 ABAP EML (Entity Manipulation Language) is the part of the ABAP language
 that operates on RAP business objects. It has three jobs:
@@ -772,3 +729,17 @@ is known only in the late save, where `save_modified` converts the stored
 | Confidence | High for statement forms and rules (cheat sheet and keyword docs); medium for code assembled from them |
 | Verified against | SRC-RAP-015, SRC-RAP-012, SRC-RAP-024 |
 | Not verified | Field names of `I_PurchaseRequisitionTP` used in 9.4; exact dynamic EML type names; release availability of `PRIVILEGED` and `GET PERMISSIONS` on-premise. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 10 hours (at 10 h/week: 1 week) |
+| Market relevance | High - EML is how ABAP code reads and changes RAP BOs, including SAP's released BO interfaces that replace BAPIs in ABAP Cloud. |
+| Future relevance | High - every new SAP transactional API for ABAP Cloud is a RAP BO consumed through EML. |
+| Clean Core relevance | Level A when used against your own BOs or SAP's released BO interfaces. |
+| Products and releases | S/4HANA 2022+, S/4HANA Cloud Public Edition, BTP ABAP environment |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](05-eml.meta.yaml)

@@ -1,0 +1,35 @@
+id: SAP-RAP-TESTING-001
+title: Testing RAP business objects with ABAP Unit and test doubles
+domain: RAP
+type: module
+difficulty: advanced
+priority: P1
+prerequisites:
+  - SAP-RAP-BEHAVIOR-001
+  - SAP-RAP-EML-001
+related_topics:
+  - SAP-RAP-OVERVIEW-001
+  - SAP-RAP-MANAGED-001
+  - SAP-RAP-BEHAVIOR-001
+  - SAP-RAP-DRAFT-001
+  - SAP-RAP-EML-001
+  - SAP-RAP-UNMANAGED-001
+  - SAP-RAP-EVENTS-001
+  - SAP-RAP-ODATA-001
+  - SAP-RAP-PROJECTS-001
+  - SAP-SWE-TEST-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "RAP BO test doubles: availability per on-premise release requires verification; assume S/4HANA 2023+ or BTP ABAP environment"
+clean_core_status: level_a
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 8
+tags: [rap, abap-unit, test-double, transactional-buffer-double, mock-eml, cds-test-double, osql-test-double, event-test-double, tdd, testing]
+aliases: [RAP unit tests, RAP BO test double, CL_BOTD_TXBUFDBL_BO_TEST_ENV, CL_BOTD_MOCKEMLAPI_BO_TEST_ENV, CL_RAP_EVENT_TEST_ENVIRONMENT]
+sources: [SRC-RAP-008, SRC-RAP-015, SRC-RAP-017, SRC-RAP-021, SRC-RAP-002, SRC-RAP-010]

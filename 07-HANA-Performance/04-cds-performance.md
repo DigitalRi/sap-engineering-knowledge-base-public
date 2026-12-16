@@ -1,54 +1,10 @@
----
-id: SAP-HANA-CDS-PERF-001
-title: CDS performance - stacking, joins, parameters, calculations and buffering
-domain: HANA
-type: module
-difficulty: expert
-priority: P0
-prerequisites:
-  - SAP-CDS-VIEW-ENTITIES-001
-  - SAP-CDS-ASSOCIATIONS-001
-  - SAP-HANA-SQL-ANALYSIS-001
-related_topics:
-  - SAP-CDS-VIEW-ENTITIES-001
-  - SAP-CDS-ASSOCIATIONS-001
-  - SAP-CDS-DCL-001
-  - SAP-CDS-CDC-001
-  - SAP-HANA-PUSHDOWN-001
-  - SAP-HANA-SQL-ANALYSIS-001
-  - SAP-DATA-EMBEDDED-001
-  - SAP-RETAIL-ARTICLE-001
-  - SAP-ENH-TRACES-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "View entity buffering from 7.55 era (verify); delegated and propagated buffers: 8.16"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 10
-tags: [hana, cds, performance, view-stacking, join-pruning, cardinality, filter-pushdown, calculated-fields, buffering, planviz]
-aliases: [CDS performance, slow CDS view, view stacking, CDS buffering, entity buffer, join pruning]
-sources: [SRC-HANA-001, SRC-CDS-003, SRC-CDS-004, SRC-CDS-002, SRC-HANA-006, SRC-HANA-007, SRC-HANA-008]
----
-
 # CDS performance - stacking, joins, parameters, calculations and buffering
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Expert |
-| Estimated effort | 10 hours (at 10 h/week: 1 week) |
-| Market relevance | High - slow CDS-based Fiori apps and extractions are frequent escalations |
-| Future relevance | High - more logic moves into CDS with ABAP Cloud and RAP |
-| Clean Core relevance | Not applicable - performance techniques apply at every level; avoid Level C shortcuts as a "performance fix" |
-| Products and releases | All CDS releases; buffering options depend on release |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
-
 ## 1. Executive summary
+
+**Applies to:** All CDS releases; buffering options depend on release
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 A CDS view does not run by itself. ABAP SQL, an OData request or the analytic engine sends a statement on
 the top view; SAP HANA expands the whole stack into one plan and optimizes it. Performance therefore
@@ -519,3 +475,17 @@ view entity buffering.
 - Not verified: buffer definition syntax details; DCL behaviour for buffered views; minimum release of view
   entity buffering; plan behaviour of the date-range association in 9.2. Figures are SAP-reported, not
   measured here. No code was executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Expert |
+| Estimated effort | 10 hours (at 10 h/week: 1 week) |
+| Market relevance | High - slow CDS-based Fiori apps and extractions are frequent escalations |
+| Future relevance | High - more logic moves into CDS with ABAP Cloud and RAP |
+| Clean Core relevance | Not applicable - performance techniques apply at every level; avoid Level C shortcuts as a "performance fix" |
+| Products and releases | All CDS releases; buffering options depend on release |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](04-cds-performance.meta.yaml)

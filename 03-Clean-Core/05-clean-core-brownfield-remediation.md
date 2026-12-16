@@ -1,59 +1,12 @@
----
-id: SAP-CC-BROWNFIELD-001
-title: Clean core brownfield remediation
-domain: CC
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-CC-LEVELS-001
-  - SAP-CC-ATC-001
-related_topics:
-  - SAP-CC-LEVELS-001
-  - SAP-CC-ATC-001
-  - SAP-CC-DECISIONS-001
-  - SAP-CC-WRAPPER-001
-  - SAP-CC-CHEATSHEET-001
-  - SAP-RETAIL-COOKBOOK-001
-  - SAP-ENH-CATALOGUE-001
-  - SAP-SWE-REFACTOR-001
-  - SAP-MIG-PATHS-001
-  - SAP-MIG-CUSTOM-CODE-001
-  - SAP-MIG-REMEDIATION-001
-  - SAP-MIG-ABAP-CLOUD-PATH-001
-  - SAP-MIG-PLAN-001
-  - SAP-PATTERN-EXTENSION-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-minimum_release: "Assessment: any release via remote ATC; ABAP Cloud targets need S/4HANA 2022+"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 8
-tags: [clean-core, brownfield, remediation, technical-debt, custom-code, assessment, prioritisation, retail, purchasing]
-aliases: [get clean, custom code remediation, clean core transformation, technical debt reduction]
-sources: [SRC-CC-001, SRC-CC-002, SRC-CC-004, SRC-CC-005, SRC-CC-006, SRC-CC-007, SRC-CC-008, SRC-CC-009, SRC-CC-015, SRC-CC-020]
----
-
 # Clean core brownfield remediation
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 8 hours to learn; real programmes run for several release cycles |
-| Market relevance | High - most S/4HANA customers converted from ECC carry large classic code bases |
-| Future relevance | High - SAP's dashboards and upgrade cadence make remediation an ongoing activity |
-| Clean Core relevance | Moving existing objects from Level D and C to B and A |
-| Products and releases | ECC (assessment before conversion), S/4HANA on-premise and private cloud (remediation) |
-| Deployment models | ECC, on-premise, private cloud |
 
 ## 1. Executive summary
 
 SAP frames clean core as "get clean, stay clean": stay clean with governance for new work, get clean by working down existing custom code at your own pace (SRC-CC-001, SRC-CC-009). The level concept makes this practical: instead of rewriting all classic code in ABAP Cloud, you remove **Level D** debt first, turn **Level C** into **B** where classic APIs exist, and rebuild in **Level A** only where the business case supports it.
+
+**Applies to:** ECC (assessment before conversion), S/4HANA on-premise and private cloud (remediation)
+
+**Jump to:** [Best practices](#13-best-practices) · [Official documentation and references](#26-official-documentation-and-references)
 
 A workable programme has five parts:
 
@@ -355,3 +308,17 @@ All numbers in these scenarios are illustrative, not measurements.
 - Confidence: Medium. Tooling facts are sourced; prioritisation and wave design are expert judgment.
 - Verified against: SRC-CC-001, SRC-CC-002, SRC-CC-006, SRC-CC-007, SRC-CC-009.
 - Not verified: field names of released purchase order views in the code example; usage data tooling details per release; all scenario numbers are illustrative.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 8 hours to learn; real programmes run for several release cycles |
+| Market relevance | High - most S/4HANA customers converted from ECC carry large classic code bases |
+| Future relevance | High - SAP's dashboards and upgrade cadence make remediation an ongoing activity |
+| Clean Core relevance | Moving existing objects from Level D and C to B and A |
+| Products and releases | ECC (assessment before conversion), S/4HANA on-premise and private cloud (remediation) |
+| Deployment models | ECC, on-premise, private cloud |
+
+[Machine-readable metadata (YAML)](05-clean-core-brownfield-remediation.meta.yaml)

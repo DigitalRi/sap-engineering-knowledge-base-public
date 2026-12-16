@@ -1,0 +1,16 @@
+id: SAP-CASE-ANALYTICAL-MEASURE-OWNERSHIP-001
+title: "Owning a shared KPI across embedded and enterprise analytics"
+domain: CASE
+type: case-study
+difficulty: advanced
+priority: P1
+prerequisites: ["SAP-CDS-ANALYTICS-001","SAP-DATA-EMBEDDED-001","SAP-DATA-DATASPHERE-001"]
+deployment_models: ["S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD","S4HANA_PUBLIC_CLOUD"]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-16'
+review_frequency: quarterly
+volatility: moderate
+tags: ["case-study","analytics","datasphere","kpi","data-governance"]
+sources: ["SRC-CASE-016","SRC-CASE-023","SRC-DATA-008"]

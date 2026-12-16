@@ -1,38 +1,4 @@
----
-id: SAP-CAREER-COUNTRIES-001
-title: "SAP technical job market country profiles (December 2026)"
-domain: CAREER
-type: report
-difficulty: intermediate
-priority: P2
-related_topics:
-  - SAP-CAREER-METHOD-001
-  - SAP-CAREER-DEMAND-001
-  - SAP-CAREER-SALARY-001
-  - SAP-CAREER-PATHS-001
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 1.5
-tags: [career, job-market, india, germany, uk, netherlands, switzerland, uae, us, remote, language]
-aliases: [country profiles, SAP job markets]
-sources: [SRC-MKT-001, SRC-MKT-003, SRC-MKT-004, SRC-MKT-005, SRC-MKT-006, SRC-MKT-007, SRC-MKT-008, SRC-MKT-009, SRC-MKT-010, SRC-MKT-011, SRC-MKT-012, SRC-MKT-013, SRC-MKT-014, SRC-MKT-015, SRC-MKT-016, SRC-MKT-017]
----
-
 # SAP technical job market country profiles (December 2026)
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 1.5 hours |
-| Market relevance | High - for choosing where to apply |
-| Future relevance | Medium - structure changes slowly, numbers quickly |
-| Clean Core relevance | Not applicable |
-| Products and releases | Not applicable |
-| Deployment models | Not applicable |
 
 > **Release note:** Profiles summarise the 194-posting sample of 2026-12-15 ([01-research-method.md](01-research-method.md)) and the salary sources in [03-salary-report.md](03-salary-report.md). Counts below 15 postings are examples, not shares.
 
@@ -125,3 +91,17 @@ Singapore: 3 postings (ABAP consultant at SGD 5,000 to 9,000 per month). Malaysi
 ## Sources
 
 SRC-MKT-001 and SRC-MKT-003 to SRC-MKT-017.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 1.5 hours |
+| Market relevance | High - for choosing where to apply |
+| Future relevance | Medium - structure changes slowly, numbers quickly |
+| Clean Core relevance | Not applicable |
+| Products and releases | Not applicable |
+| Deployment models | Not applicable |
+
+[Machine-readable metadata (YAML)](04-country-profiles.meta.yaml)

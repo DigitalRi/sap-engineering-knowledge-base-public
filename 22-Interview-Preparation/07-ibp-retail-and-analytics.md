@@ -1,46 +1,10 @@
----
-id: SAP-INTV-IBP-RETAIL-AND-ANALYTICS-001
-title: IBP Retail and analytics
-domain: INTV
-type: question-bank
-difficulty: mixed
-priority: P1
-prerequisites:
-- SAP-RETAIL-ARTICLE-001
-- SAP-IBP-MODEL-001
-- SAP-IBP-INTEGRATION-001
-- SAP-DATA-DATASPHERE-001
-- SAP-DATA-REPLICATION-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- interview
-- question-bank
-sources:
-- SRC-RETAIL-016
-- SRC-RETAIL-012
-- SRC-RETAIL-001
-- SRC-RETAIL-002
-- SRC-DATA-004
-- SRC-DATA-006
----
-
 # IBP Retail and analytics
 
 ## How to use this set
 
 Answer against a named product/edition, deployment and target release when the scenario depends on them. Treat the model answers as reasoning guides, not proof of runtime or entitlement. For a follow-up, ask the candidate to name the smallest fixture, trace, target-system check or ADR that would prove the critical part of their answer. For Architect-level questions, also ask what would reverse the decision.
+
+**Jump to:** [Intermediate](#intermediate) · [Advanced](#advanced) · [Expert](#expert)
 
 ## Foundation
 
@@ -373,3 +337,5 @@ Answer against a named product/edition, deployment and target release when the s
 - [SAP IBP Help - Integration with SAP S/4HANA Cloud Private Edition or SAP S/4HANA or SAP ERP (SAP Cloud Integration, 2611)](https://help.sap.com/docs/SAP_INTEGRATED_BUSINESS_PLANNING/da797ae2bf6246d58abd417f24915d55/1eee047de9db490cab837ab90cd22285.html) (SRC-RETAIL-002)
 - [Empowering SAP Datasphere users with SAP Business Data Cloud innovations (SAP webinar deck, 2026)](https://assets.dm.ux.sap.com/sap-user-groups/pdfs/260219_empowering_sap_datasphere_users_with_sap_business_data_cloud_innovations.pdf) (SRC-DATA-004)
 - [Working with Replication Flows (SAP Learning, Exploring SAP Datasphere)](https://learning.sap.com/courses/exploring-sap-datasphere-1/working-with-replication-flows_f38ca7cf-56b7-43a0-a8ae-62da2e0613b2) (SRC-DATA-006)
+
+[Machine-readable metadata (YAML)](07-ibp-retail-and-analytics.meta.yaml)

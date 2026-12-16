@@ -1,53 +1,4 @@
----
-id: SAP-ABAP-CLEAN-001
-title: Clean ABAP - style guide, key rules, ABAP Cleaner and review checklist
-domain: ABAP
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-ABAP-SYNTAX-001
-related_topics:
-  - SAP-ABAP-SYNTAX-001
-  - SAP-ABAP-SQL-001
-  - SAP-ABAP-OO-001
-  - SAP-ABAP-UNIT-001
-  - SAP-CLOUD-ONPREM-001
-  - SAP-CLOUD-TOOLING-001
-  - SAP-SWE-DESIGN-001
-  - SAP-SWE-REVIEW-001
-  - SAP-SWE-REFACTOR-001
-  - SAP-SWE-DOCS-001
-  - SAP-REPL-CATALOGUE-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Guide applies to all releases; some recommendations need 7.40+ syntax"
-clean_core_status: not_applicable
-verification_status: documentation_verified
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: stable
-estimated_hours: 8
-tags: [clean-abap, style-guide, abap-cleaner, code-pal, code-review, naming, refactoring, readability]
-aliases: [Clean Code ABAP, SAP Clean ABAP style guide]
-sources: [SRC-ABAP-006, SRC-ABAP-007, SRC-ABAP-008, SRC-ABAP-003, SRC-ABAP-005]
----
-
 # Clean ABAP - style guide, key rules, ABAP Cleaner and review checklist
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 8 hours |
-| Market relevance | High - referenced in job descriptions and code review guidelines. |
-| Future relevance | High - readable code is easier for humans and AI assistants to change. |
-| Clean Core relevance | Independent: "Clean ABAP" is about code quality; "Clean Core" is about how extensions use SAP objects. Both are needed. |
-| Products and releases | All |
-| Deployment models | All |
 
 ## 1. Executive summary
 
@@ -60,6 +11,8 @@ rules with 100+ configurable cleanup rules; **code pal for ABAP**
 (SRC-ABAP-008) and ATC add checks. This module summarises the rules that
 matter most in reviews, shows how to introduce them in a legacy team, and
 provides a review checklist.
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 > **Recommended practice:** Do not confuse Clean ABAP with Clean Core. A
 > beautifully formatted class that reads `EKPO` directly is clean ABAP but not
@@ -443,3 +396,17 @@ methods after what they do (`read_open_items`, `ensure_supplier_not_blocked`,
 - Confidence: High; rules paraphrased from the guide's current headings and text.
 - Verified against: SRC-ABAP-006, SRC-ABAP-007, SRC-ABAP-008
 - Not verified: ABAP Cleaner VS Code command names; code not executed.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 8 hours |
+| Market relevance | High - referenced in job descriptions and code review guidelines. |
+| Future relevance | High - readable code is easier for humans and AI assistants to change. |
+| Clean Core relevance | Independent: "Clean ABAP" is about code quality; "Clean Core" is about how extensions use SAP objects. Both are needed. |
+| Products and releases | All |
+| Deployment models | All |
+
+[Machine-readable metadata (YAML)](05-clean-abap.meta.yaml)

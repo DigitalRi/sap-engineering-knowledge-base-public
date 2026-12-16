@@ -1,38 +1,3 @@
----
-id: SAP-DM-KEY-USER-VS-DEVELOPER-EXTENSIBILITY-001
-title: Key user vs developer extensibility
-domain: DM
-type: matrix
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-CC-DECISIONS-001
-- SAP-CLOUD-MODEL-001
-- SAP-ARCH-EXTENSIONS-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- decision-matrix
-- key-user-developer
-sources:
-- SRC-PHASE-001
-- SRC-CC-002
-- SRC-CLOUD-001
-- SRC-CLOUD-002
----
-
 # Key user vs developer extensibility
 
 ## Scenario and assumptions
@@ -75,3 +40,5 @@ sources:
 - [ABAP test cockpit (ATC) recommendations for governance of clean core ABAP development](https://community.sap.com/t5/technology-blog-posts-by-sap/abap-test-cockpit-atc-recommendations-for-governance-of-clean-core-abap/ba-p/14186130) (SRC-CC-002)
 - [ABAP Keyword Documentation - glossary entry 'release contract' (ABAP Cloud)](https://help.sap.com/docs/abap-cloud/abap-keyword/release-contract) (SRC-CLOUD-001)
 - [ABAP Cloud FAQ (SAP Community topic page)](https://pages.community.sap.com/topics/abap/abap-cloud-faq) (SRC-CLOUD-002)
+
+[Machine-readable metadata (YAML)](11-key-user-vs-developer-extensibility.meta.yaml)

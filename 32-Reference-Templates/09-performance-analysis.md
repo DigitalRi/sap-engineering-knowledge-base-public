@@ -1,20 +1,3 @@
----
-id: SAP-TMPL-PERFORMANCE-ANALYSIS-001
-title: Performance analysis template
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, performance-analysis, traces, benchmarks]
-sources: [SRC-HANA-002, SRC-HANA-006]
----
-
 # Performance analysis template
 
 Use like-for-like workloads and keep trace evidence separate from speculation.
@@ -45,3 +28,5 @@ Collect only approved, scoped and sanitized diagnostics.
 
 See [ABAP SQL performance](../07-HANA-Performance/02-sql-performance-analysis.md)
 and [runtime trace selection](../13-Enhancements-Debugging/04-runtime-analysis-and-traces.md).
+
+[Machine-readable metadata (YAML)](09-performance-analysis.meta.yaml)

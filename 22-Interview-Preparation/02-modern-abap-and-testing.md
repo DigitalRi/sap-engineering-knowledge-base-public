@@ -1,44 +1,10 @@
----
-id: SAP-INTV-MODERN-ABAP-AND-TESTING-001
-title: Modern ABAP and testing
-domain: INTV
-type: question-bank
-difficulty: mixed
-priority: P1
-prerequisites:
-- SAP-ABAP-SQL-001
-- SAP-ABAP-SYNTAX-001
-- SAP-ABAP-UNIT-001
-- SAP-SWE-REFACTOR-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- interview
-- question-bank
-sources:
-- SRC-ABAP-002
-- SRC-ABAP-009
-- SRC-ABAP-001
-- SRC-ABAP-003
-- SRC-ABAP-004
-- SRC-ABAP-006
----
-
 # Modern ABAP and testing
 
 ## How to use this set
 
 Answer against a named product/edition, deployment and target release when the scenario depends on them. Treat the model answers as reasoning guides, not proof of runtime or entitlement. For a follow-up, ask the candidate to name the smallest fixture, trace, target-system check or ADR that would prove the critical part of their answer. For Architect-level questions, also ask what would reverse the decision.
+
+**Jump to:** [Intermediate](#intermediate) · [Advanced](#advanced) · [Expert](#expert)
 
 ## Foundation
 
@@ -370,3 +336,5 @@ Answer against a named product/edition, deployment and target release when the s
 - [ABAP cheat sheet: ABAP Unit Tests (SAP-samples/abap-cheat-sheets)](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/14_ABAP_Unit_Tests.md) (SRC-ABAP-003)
 - [ABAP cheat sheet: ABAP Examples Using Object-Oriented Design Patterns (SAP-samples/abap-cheat-sheets)](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/34_OO_Design_Patterns.md) (SRC-ABAP-004)
 - [Clean ABAP style guide (SAP/styleguides)](https://github.com/SAP/styleguides/blob/main/clean-abap/CleanABAP.md) (SRC-ABAP-006)
+
+[Machine-readable metadata (YAML)](02-modern-abap-and-testing.meta.yaml)

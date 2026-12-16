@@ -1,0 +1,32 @@
+id: SAP-CDS-ANNOTATIONS-001
+title: CDS annotations and metadata extensions
+domain: CDS
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites:
+  - SAP-CDS-VIEW-ENTITIES-001
+related_topics:
+  - SAP-CDS-VIEW-ENTITIES-001
+  - SAP-CDS-ASSOCIATIONS-001
+  - SAP-CDS-DCL-001
+  - SAP-CDS-ANALYTICS-001
+  - SAP-CDS-CDC-001
+  - SAP-CDS-VDM-001
+  - SAP-CAP-CDS-VS-ABAP-CDS-001
+  - SAP-CAP-UI5-FIORI-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Metadata extensions since ABAP 7.51; view entity annotation set as documented for 8.16"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 8
+tags: [cds, annotations, metadata-extension, ui-annotations, objectmodel, semantics, search, analytics, consumption, fiori-elements]
+aliases: [CDS annotation, metadata extension, MDE, annotate entity, UI annotations, ObjectModel annotations]
+sources: [SRC-CDS-001, SRC-CDS-002, SRC-CDS-007, SRC-CDS-008, SRC-CDS-012, SRC-CDS-013]

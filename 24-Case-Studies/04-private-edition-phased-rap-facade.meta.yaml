@@ -1,0 +1,30 @@
+id: SAP-CASE-PRIVATE-EDITION-PHASED-RAP-FACADE-001
+title: Private Edition phased RAP facade
+domain: CASE
+type: case-study
+difficulty: advanced
+priority: P1
+prerequisites:
+- SAP-RAP-UNMANAGED-001
+- SAP-RAP-BEHAVIOR-001
+- SAP-CC-WRAPPER-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- case-study
+- cross-edition
+sources:
+- SRC-EDITION-003
+- SRC-EDITION-008
+- SRC-RAP-022
+- SRC-RAP-015
+- SRC-EDITION-004

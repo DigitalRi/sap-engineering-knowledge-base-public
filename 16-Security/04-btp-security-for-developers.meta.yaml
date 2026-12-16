@@ -1,0 +1,29 @@
+id: SAP-SEC-BTP-001
+title: Security basics on SAP Business AI Platform (BTP) for ABAP developers - identity, roles, communication and connectivity
+domain: SEC
+type: module
+difficulty: intermediate
+priority: P1
+prerequisites:
+  - SAP-SEC-AUTH-001
+related_topics:
+  - SAP-SEC-AUTH-001
+  - SAP-SEC-SECRETS-001
+  - SAP-DEVOPS-BTP-CAP-001
+  - SAP-CLOUD-BTP-ABAP-001
+  - SAP-ARCH-EXTENSIONS-001
+deployment_models:
+  - BTP_ABAP_ENVIRONMENT
+  - BTP_CLOUD_FOUNDRY
+  - BTP_KYMA
+  - S4HANA_PUBLIC_CLOUD
+minimum_release: "Current cloud services (names and recommendations change; review quarterly)"
+clean_core_status: level_a
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 6
+tags: [btp-security, identity-authentication, ias, xsuaa, oauth, role-collection, communication-arrangement, communication-scenario, destination, principal-propagation, mtls, cap-security]
+aliases: [SAP Cloud Identity Services, Identity Authentication service, SAP Authorization and Trust Management service, XSUAA, communication management]
+sources: [SRC-SEC-019, SRC-SEC-020, SRC-SEC-014, SRC-SEC-018, SRC-ARCH-010]

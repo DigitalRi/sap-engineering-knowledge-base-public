@@ -1,22 +1,3 @@
----
-id: SAP-TMPL-DEPLOYMENT-AND-TRANSPORT-001
-title: "Deployment and transport checklists"
-domain: TMPL
-type: template
-difficulty: intermediate
-priority: n/a
-prerequisites: [SAP-DEVOPS-TRANSPORT-001]
-deployment_models: [NOT_APPLICABLE]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: '2026-12-16'
-review_frequency: annual
-volatility: stable
-tags: [template, deployment]
-sources: [SRC-DEVOPS-008, SRC-DEVOPS-016]
----
-
 # Deployment and transport checklists
 
 Copy the form that matches the change. Use both for a coordinated release
@@ -81,3 +62,5 @@ Decision: hold until route and both import/test records exist.
 See [transport management](../15-DevOps/01-transport-management.md),
 [SAP Cloud Transport Management help](https://help.sap.com/docs/cloud-transport-management/sap-cloud-transport-management/what-is-sap-cloud-transport-management) (SRC-DEVOPS-008)
 and [CAP deployment to Cloud Foundry](https://cap.cloud.sap/docs/guides/deploy/to-cf) (SRC-DEVOPS-016).
+
+[Machine-readable metadata (YAML)](15-deployment-and-transport-checklists.meta.yaml)

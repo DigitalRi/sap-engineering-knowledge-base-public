@@ -1,35 +1,3 @@
----
-id: SAP-AI-BUSINESS-AI-001
-title: SAP Business AI overview for developers
-domain: AI
-type: reference
-difficulty: foundation
-priority: P2
-prerequisites: []
-related_topics:
-  - SAP-AI-JOULE-001
-  - SAP-AI-MCP-001
-  - SAP-AI-GOVERNANCE-001
-  - SAP-AI-MIGRATION-001
-  - SAP-BTP-SERVICES-001
-  - SAP-DATA-BDC-001
-deployment_models:
-  - S4HANA_PUBLIC_CLOUD
-  - S4HANA_PRIVATE_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-  - BTP_CLOUD_FOUNDRY
-minimum_release: not applicable (cloud services; see each product)
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 3
-tags: [sap-business-ai, joule, joule-agents, joule-studio, sap-ai-core, generative-ai-hub, embedded-ai, rpt-1, abap-ai-sdk]
-aliases: [SAP AI landscape, SAP Business AI portfolio, Joule agents overview]
-sources: [SRC-AI-001, SRC-AI-002, SRC-AI-007, SRC-AI-008, SRC-AI-017, SRC-AI-018]
----
-
 # SAP Business AI overview for developers
 
 A map of SAP's AI portfolio from a developer's point of view: what each
@@ -139,3 +107,5 @@ contract.
 - Confidence: Medium for named components, Low for packaging and naming
 - Verified against: SRC-AI-017 (SAP developer AI page), SRC-AI-007, SRC-AI-008, SRC-AI-002, SRC-AI-018
 - Not verified: SAP AI Agent Hub capabilities, SAP Knowledge Graph, availability of RPT-1 per region and product, ABAP AI SDK class names.
+
+[Machine-readable metadata (YAML)](06-sap-business-ai-overview.meta.yaml)

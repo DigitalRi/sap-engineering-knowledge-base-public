@@ -1,0 +1,31 @@
+id: SAP-CDS-VIEW-ENTITIES-001
+title: CDS view entities and the modern CDS entity family
+domain: CDS
+type: module
+difficulty: intermediate
+priority: P0
+prerequisites: []
+related_topics:
+  - SAP-CDS-ASSOCIATIONS-001
+  - SAP-CDS-ANNOTATIONS-001
+  - SAP-CDS-DCL-001
+  - SAP-CDS-VDM-001
+  - SAP-CDS-TABLE-FUNCTIONS-001
+  - SAP-HANA-CDS-PERF-001
+  - SAP-CC-LEVELS-001
+  - SAP-CAP-CDS-VS-ABAP-CDS-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "View entities: ABAP 7.55 (ABAP Platform 2020). Tool-based migration: 7.56 (2021). ADT migration wizard: 7.58 (2023). Table entities, writable view entities, aspects: 8.16 (2025)."
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: semiannual
+volatility: moderate
+estimated_hours: 10
+tags: [cds, view-entity, ddic-based-view, migration, projection-view, custom-entity, abstract-entity, table-entity, abap-cloud]
+aliases: [CDS view entity, define view entity, CDS V2 view, DDIC-based view migration, CDS table entity]
+sources: [SRC-CDS-001, SRC-CDS-002, SRC-CDS-004, SRC-CDS-007, SRC-CDS-013, SRC-CDS-019]

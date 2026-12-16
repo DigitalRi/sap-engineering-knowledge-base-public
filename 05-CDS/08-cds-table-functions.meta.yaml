@@ -1,0 +1,27 @@
+id: SAP-CDS-TABLE-FUNCTIONS-001
+title: CDS table functions
+domain: CDS
+type: module
+difficulty: advanced
+priority: P2
+prerequisites:
+  - SAP-CDS-VIEW-ENTITIES-001
+related_topics:
+  - SAP-CDS-VIEW-ENTITIES-001
+  - SAP-HANA-AMDP-001
+  - SAP-HANA-PUSHDOWN-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "CDS table functions since ABAP 7.50; ABAP Cloud restrictions apply in ABAP for Cloud Development"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: stable
+estimated_hours: 5
+tags: [cds, table-function, amdp, sqlscript, code-pushdown, client-handling, abap-cloud]
+aliases: [CDS table function, define table function, AMDP function implementation, FOR TABLE FUNCTION]
+sources: [SRC-CDS-020, SRC-CDS-001, SRC-CDS-002, SRC-CDS-013]

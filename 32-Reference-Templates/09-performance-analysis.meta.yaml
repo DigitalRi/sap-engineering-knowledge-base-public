@@ -1,0 +1,14 @@
+id: SAP-TMPL-PERFORMANCE-ANALYSIS-001
+title: Performance analysis template
+domain: TMPL
+type: template
+difficulty: intermediate
+priority: n/a
+deployment_models: [NOT_APPLICABLE]
+clean_core_status: context_dependent
+verification_status: expert_judgment
+last_verified: '2026-12-16'
+review_frequency: annual
+volatility: stable
+tags: [template, performance-analysis, traces, benchmarks]
+sources: [SRC-HANA-002, SRC-HANA-006]

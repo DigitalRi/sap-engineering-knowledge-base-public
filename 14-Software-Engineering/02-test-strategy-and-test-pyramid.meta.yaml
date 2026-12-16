@@ -1,0 +1,33 @@
+id: SAP-SWE-TEST-001
+title: Test strategy and the test pyramid for SAP development
+domain: SWE
+type: module
+difficulty: advanced
+priority: P0
+prerequisites:
+  - SAP-ABAP-UNIT-001
+related_topics:
+  - SAP-ABAP-UNIT-001
+  - SAP-RAP-TESTING-001
+  - SAP-SWE-REFACTOR-001
+  - SAP-SWE-REVIEW-001
+  - SAP-SWE-DESIGN-001
+  - SAP-DEVOPS-CICD-001
+  - SAP-DEVOPS-TRANSPORT-001
+  - SAP-SEC-AUTH-001
+deployment_models:
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+  - BTP_CLOUD_FOUNDRY
+minimum_release: "ABAP Unit: all current releases; ABAP SQL and CDS test double frameworks: release-dependent (see SAP-ABAP-UNIT-001)"
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: moderate
+estimated_hours: 12
+tags: [testing, test-strategy, test-pyramid, abap-unit, test-doubles, cds-test-environment, osql-test-environment, rap-testing, integration-testing, regression-testing, test-data, characterization-tests, fiori-testing]
+aliases: [SAP test strategy, ABAP test pyramid, testing in S/4HANA projects]
+sources: [SRC-ABAP-003, SRC-CDS-014, SRC-CC-002, SRC-DEVOPS-017, SRC-DEVOPS-006]

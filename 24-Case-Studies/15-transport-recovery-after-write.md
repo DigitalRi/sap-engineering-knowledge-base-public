@@ -1,27 +1,10 @@
----
-id: SAP-CASE-TRANSPORT-RECOVERY-AFTER-WRITE-001
-title: "Recovering from a transport after business data changed"
-domain: CASE
-type: case-study
-difficulty: advanced
-priority: P1
-prerequisites: ["SAP-DEVOPS-TRANSPORT-001","SAP-DEVOPS-BRANCHING-001","SAP-EA-NFR-001"]
-deployment_models: ["BTP_CLOUD_FOUNDRY","S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD"]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-16'
-review_frequency: quarterly
-volatility: moderate
-tags: ["case-study","transport","rollback","recovery","cts"]
-sources: ["SRC-CASE-008","SRC-CASE-009","SRC-DEVOPS-008"]
----
-
 # Recovering from a transport after business data changed
 
 ## Context
 
 > **Illustrative case, not a customer account:** A synthetic on-premise release introduces an optional shipping rule and an SAP BTP artifact consumes the new service shape. Twelve transactions were processed before monitoring identified incorrect optional-rule decisions.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -63,3 +46,5 @@ Identify actual transport mechanism/target, dependencies and safe switches; dete
 - [Using the Import History](https://help.sap.com/docs/ABAP_PLATFORM_NEW/4a368c163b08418890a406d413933ba7/85b8e942db8911d2b449006094b9ea64.html?locale=en-US) (SRC-CASE-008)
 - [Statuses of Transport Requests](https://help.sap.com/docs/cloud-transport-management/sap-cloud-transport-management/statuses-of-transport-requests) (SRC-CASE-009)
 - [What Is SAP Cloud Transport Management? (SAP Help Portal)](https://help.sap.com/docs/cloud-transport-management/sap-cloud-transport-management/what-is-sap-cloud-transport-management) (SRC-DEVOPS-008)
+
+[Machine-readable metadata (YAML)](15-transport-recovery-after-write.meta.yaml)

@@ -1,43 +1,10 @@
----
-id: SAP-CAREER-METHOD-001
-title: "Career and market research: method, sample and limitations"
-domain: CAREER
-type: report
-difficulty: foundation
-priority: P2
-related_topics:
-  - SAP-CAREER-DATA-001
-  - SAP-CAREER-DEMAND-001
-  - SAP-CAREER-SALARY-001
-  - SAP-CAREER-COUNTRIES-001
-  - SAP-CAREER-PATHS-001
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 1
-tags: [career, job-market, research-method, sampling, bias, salary, exchange-rates]
-aliases: [market research method, job sample method]
-sources: [SRC-MKT-001, SRC-MKT-002, SRC-MKT-003, SRC-MKT-004, SRC-MKT-005, SRC-MKT-006, SRC-MKT-007, SRC-MKT-008, SRC-MKT-009, SRC-MKT-010, SRC-MKT-011, SRC-MKT-012, SRC-MKT-013, SRC-MKT-014, SRC-MKT-015, SRC-MKT-016, SRC-MKT-017]
----
-
 # Career and market research: method, sample and limitations
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Foundation |
-| Estimated effort | 1 hour to read; about 1 day to repeat the collection |
-| Market relevance | High - every number in this folder depends on this method |
-| Future relevance | Medium - the method is reusable; the numbers expire within months |
-| Clean Core relevance | Not applicable |
-| Products and releases | Not applicable |
-| Deployment models | Not applicable |
 
 > **Release note:** Collection date 2026-12-15. Job markets move quickly; treat every count and salary in this folder as a snapshot and repeat the collection at least quarterly.
 
 ## 1. Executive summary
+
+**Jump to:** [Known biases and limitations](#5-known-biases-and-limitations) · [Sources](#sources)
 
 The career documents in this folder rest on three evidence sets:
 
@@ -164,3 +131,17 @@ INR values are rounded to the nearest lakh (1 lakh = 100,000). Exchange-rate con
 ## Sources
 
 SRC-MKT-001 to SRC-MKT-017 in `metadata/sources/market.yaml`.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Foundation |
+| Estimated effort | 1 hour to read; about 1 day to repeat the collection |
+| Market relevance | High - every number in this folder depends on this method |
+| Future relevance | Medium - the method is reusable; the numbers expire within months |
+| Clean Core relevance | Not applicable |
+| Products and releases | Not applicable |
+| Deployment models | Not applicable |
+
+[Machine-readable metadata (YAML)](01-research-method.meta.yaml)

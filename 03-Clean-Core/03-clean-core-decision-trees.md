@@ -1,63 +1,10 @@
----
-id: SAP-CC-DECISIONS-001
-title: Clean core decision trees for common extension scenarios
-domain: CC
-type: guide
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-CC-LEVELS-001
-related_topics:
-  - SAP-CC-LEVELS-001
-  - SAP-CC-ATC-001
-  - SAP-CC-WRAPPER-001
-  - SAP-CC-BROWNFIELD-001
-  - SAP-CC-CHEATSHEET-001
-  - SAP-BTP-EXTENSION-DECISION-001
-  - SAP-INT-OVERVIEW-001
-  - SAP-INT-IDOC-RFC-001
-  - SAP-DATA-REPLICATION-001
-  - SAP-SCM-PROCESSES-001
-  - SAP-IBP-INTEGRATION-001
-  - SAP-RETAIL-COOKBOOK-001
-  - SAP-ENH-CATALOGUE-001
-  - SAP-ENH-FINDING-001
-  - SAP-EA-ROLE-001
-  - SAP-EA-ADR-001
-  - SAP-REPL-CATALOGUE-001
-  - SAP-REPL-SUCCESSORS-001
-  - SAP-PATTERN-CATALOGUE-001
-  - SAP-PATTERN-EXTENSION-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "Level A on-stack options need S/4HANA 2022 or higher; classic options apply to any S/4HANA release"
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 10
-tags: [clean-core, decision-tree, extensibility, released-api, wrapper, exemption, custom-fields, custom-logic, integration, extraction, forms, ui]
-aliases: [clean core decision handbook, extension decision tree, which extension technique]
-sources: [SRC-CC-001, SRC-CC-002, SRC-CC-003, SRC-CC-004, SRC-CC-006, SRC-CC-009, SRC-CC-012, SRC-CC-013, SRC-CC-014, SRC-CC-018, SRC-CC-020, SRC-CC-022]
----
-
 # Clean core decision trees for common extension scenarios
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 10 hours (at 10 h/week: 1 week) to work through all trees with your own examples |
-| Market relevance | High - these are the daily decisions of a senior consultant or clean core architect |
-| Future relevance | High - the trees stay valid while SAP releases more APIs; only the outcomes shift towards Level A |
-| Clean Core relevance | Each tree ends in a level and a technique |
-| Products and releases | S/4HANA on-premise and private cloud 2022+ for Level A on-stack; public cloud and BTP have only the Level A branches |
-| Deployment models | On-premise, private cloud (all branches); public cloud and BTP ABAP environment (Level A branches only) |
-
 ## 1. Executive summary
+
+**Applies to:** S/4HANA on-premise and private cloud 2022+ for Level A on-stack; public cloud and BTP have only the Level A branches
+
+**Jump to:** [Master decision tree](#5-master-decision-tree) · [Hands-on exercises](#14-hands-on-exercises) · [Mastery checklist](#17-mastery-checklist)
 
 This guide turns the clean core level concept (SAP-CC-LEVELS-001) into decisions. It contains one **master tree** and **fifteen scenario trees**: the eleven scenarios required by the project specification (missing APIs, missing fields, enhancing standard logic, unreleased tables, implicit enhancements, function modules without successors, table-reading reports, legacy interfaces, performance conflicts, insufficient extension points, temporary exceptions) and four common build types (custom fields, forms and output, data extraction, UI changes). Each tree gives:
 
@@ -648,3 +595,17 @@ define view entity ZC_POItemWithGap
 - Confidence: Medium-High. Level outcomes follow SAP definitions; technique choices are expert judgment within those rules.
 - Verified against: SRC-CC-001, SRC-CC-002, SRC-CC-006, SRC-CC-009, SRC-CC-013, SRC-CC-014.
 - Not verified: availability of specific released BAdIs, events and views named as examples; levels of Smart Forms, SAPscript, classic DataSources and customer includes (SAP Note 3578329 restricted); whether extraction annotations are permitted on custom view entities in ABAP Cloud in each release; which objects carry the C4 contract.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 10 hours (at 10 h/week: 1 week) to work through all trees with your own examples |
+| Market relevance | High - these are the daily decisions of a senior consultant or clean core architect |
+| Future relevance | High - the trees stay valid while SAP releases more APIs; only the outcomes shift towards Level A |
+| Clean Core relevance | Each tree ends in a level and a technique |
+| Products and releases | S/4HANA on-premise and private cloud 2022+ for Level A on-stack; public cloud and BTP have only the Level A branches |
+| Deployment models | On-premise, private cloud (all branches); public cloud and BTP ABAP environment (Level A branches only) |
+
+[Machine-readable metadata (YAML)](03-clean-core-decision-trees.meta.yaml)

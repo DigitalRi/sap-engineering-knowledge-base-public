@@ -1,0 +1,19 @@
+id: SAP-TRBL-BTP-OPERATIONS-001
+title: "BTP runtime, identity and connectivity troubleshooting"
+domain: TRBL
+type: guide
+difficulty: intermediate
+priority: P1
+prerequisites: ["SAP-BTP-RUNTIMES-001","SAP-BTP-CONNECTIVITY-001"]
+related_topics: []
+deployment_models: ["BTP_CLOUD_FOUNDRY","BTP_ABAP_ENVIRONMENT"]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-16
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 1
+tags: ["btp","cloud-foundry","mta","destination","cloud-connector","xsuaa"]
+aliases: ["CF deployment failure","BTP destination unreachable","BTP application 403"]
+sources: ["SRC-TRBL-016","SRC-TRBL-017","SRC-TRBL-018","SRC-TRBL-019","SRC-TRBL-025","SRC-TRBL-028","SRC-BTP-014","SRC-BTP-018","SRC-BTP-020","SRC-CAP-010"]

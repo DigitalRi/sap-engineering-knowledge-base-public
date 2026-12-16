@@ -1,36 +1,3 @@
----
-id: SAP-DM-RELEASED-API-VS-WRAPPER-VS-REDESIGN-001
-title: Released API vs wrapper vs redesign
-domain: DM
-type: matrix
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-CLOUD-RELEASED-APIS-001
-- SAP-CC-WRAPPER-001
-- SAP-CC-LEVELS-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- decision-matrix
-- api-wrapper-redesign
-sources:
-- SRC-CLOUD-001
-- SRC-CLOUD-002
-- SRC-PHASE-001
-- SRC-CC-002
----
-
 # Released API vs wrapper vs redesign
 
 ## Scenario and assumptions
@@ -73,3 +40,5 @@ sources:
 - [ABAP Cloud FAQ (SAP Community topic page)](https://pages.community.sap.com/topics/abap/abap-cloud-faq) (SRC-CLOUD-002)
 - [Explaining Developer Extensibility](https://learning.sap.com/courses/practicing-clean-core-extensibility-for-sap-s-4hana-cloud/explaining-developer-extensibility_f2683861-d69e-4a59-9e3e-01e3cc20fb0f) (SRC-PHASE-001)
 - [ABAP test cockpit (ATC) recommendations for governance of clean core ABAP development](https://community.sap.com/t5/technology-blog-posts-by-sap/abap-test-cockpit-atc-recommendations-for-governance-of-clean-core-abap/ba-p/14186130) (SRC-CC-002)
+
+[Machine-readable metadata (YAML)](12-released-api-vs-wrapper-vs-redesign.meta.yaml)

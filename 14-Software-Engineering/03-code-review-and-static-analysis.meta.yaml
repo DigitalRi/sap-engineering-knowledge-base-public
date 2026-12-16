@@ -1,0 +1,36 @@
+id: SAP-SWE-REVIEW-001
+title: Code review practice and static analysis for ABAP teams
+domain: SWE
+type: module
+difficulty: intermediate
+priority: P1
+prerequisites:
+  - SAP-ABAP-CLEAN-001
+related_topics:
+  - SAP-SWE-DESIGN-001
+  - SAP-SWE-TEST-001
+  - SAP-SWE-REFACTOR-001
+  - SAP-SWE-DOCS-001
+  - SAP-SEC-CODING-001
+  - SAP-SEC-CVA-001
+  - SAP-DEVOPS-CICD-001
+  - SAP-DEVOPS-GIT-001
+  - SAP-CC-ATC-001
+  - SAP-ABAP-CLEAN-001
+  - SAP-AI-ASSISTANTS-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Not release-bound; tool availability varies (ATC, code pal, ABAP Cleaner, abaplint)"
+clean_core_status: not_applicable
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: annual
+volatility: moderate
+estimated_hours: 6
+tags: [code-review, static-analysis, atc, code-pal, abap-cleaner, abaplint, review-checklist, pull-request, four-eyes, ai-assisted-review]
+aliases: [ABAP code review, peer review, four-eyes principle, review checklist]
+sources: [SRC-ABAP-006, SRC-ABAP-007, SRC-ABAP-008, SRC-SWE-003, SRC-SEC-002, SRC-SEC-011, SRC-CC-002]

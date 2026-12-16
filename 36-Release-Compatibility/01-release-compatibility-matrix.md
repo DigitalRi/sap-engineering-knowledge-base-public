@@ -1,83 +1,4 @@
----
-id: SAP-REL-MATRIX-001
-title: 'Release compatibility matrix: ABAP Cloud, RAP, CDS, clean core governance,
-  tools and AI features across S/4HANA 2023, 2025, Public Edition, ABAP environment
-  and ECC'
-domain: REL
-type: matrix
-difficulty: intermediate
-priority: P0
-prerequisites:
-- SAP-ARCH-RELEASES-001
-related_topics:
-- SAP-ARCH-DEPLOYMENT-001
-- SAP-ARCH-RELEASES-001
-- SAP-ARCH-EXTENSIONS-001
-- SAP-RADAR-OVERVIEW-001
-- SAP-RADAR-METHOD-001
-deployment_models:
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-- BTP_ABAP_ENVIRONMENT
-minimum_release: Compares SAP ECC 6.0 EhP8, S/4HANA 2023, S/4HANA 2025, Public Edition
-  (2608 current) and ABAP environment (2611 current)
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-16'
-review_frequency: quarterly
-volatility: volatile
-estimated_hours: 2
-tags:
-- release-compatibility
-- matrix
-- abap-cloud
-- rap
-- cds
-- clean-core
-- atc
-- adt
-- joule
-- abap-ai
-- feature-availability
-aliases:
-- feature matrix
-- availability matrix
-- release matrix
-- which release has
-sources:
-- SRC-REL-001
-- SRC-REL-002
-- SRC-REL-003
-- SRC-REL-004
-- SRC-REL-005
-- SRC-REL-006
-- SRC-REL-007
-- SRC-REL-008
-- SRC-REL-009
-- SRC-REL-010
-- SRC-CC-001
-- SRC-CC-002
-- SRC-CC-003
-- SRC-AI-001
-- SRC-AI-002
-- SRC-ARCH-002
-- SRC-ARCH-006
-- SRC-ARCH-010
----
-
 # Release compatibility matrix
-
-| Attribute | Value |
-| --- | --- |
-| Purpose | Answer "can I use feature X in system Y?" before design, estimation or a code review |
-| Rows | 54 features in 13 categories |
-| Columns | The five columns of `metadata/release-compatibility.json` |
-| Machine-readable copy | [`metadata/release-compatibility.json`](../metadata/release-compatibility.json) (same IDs, same values) |
-| Baseline reviewed | 2026-12-15 |
-| Cell evidence review | 2026-12-16 (all 38 previously unverified cells) |
-| Review frequency | Quarterly, and after every Public Edition and ABAP environment release |
 
 > **Unverified:** This matrix was compiled from SAP release posts, the SAP ABAP roadmap and SAP help pages read on 2026-12-15. No SAP system was available, so no cell was confirmed by trying the feature in a system. Use the [Phase 4 cell evidence](03-release-and-api-evidence-review.md) for the 38 cells reviewed on 2026-12-16; row labels do not imply runtime proof. Before you commit a design to a feature, check it in your own system and your exact feature package stack (FPS) or support package.
 
@@ -288,3 +209,17 @@ A second use is a gap list for an upgrade: compare `s4_2023_op` and `s4_2025_op`
 | Method | Read SAP release posts, the SAP ABAP roadmap and SAP help pages; cross-checked against the KB's clean core and AI source registry |
 | Not done | No cell was confirmed in a running SAP system |
 | Next review | 2027-03 (after Public Edition and ABAP environment 2702) |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Purpose | Answer "can I use feature X in system Y?" before design, estimation or a code review |
+| Rows | 54 features in 13 categories |
+| Columns | The five columns of `metadata/release-compatibility.json` |
+| Machine-readable copy | [`metadata/release-compatibility.json`](../metadata/release-compatibility.json) (same IDs, same values) |
+| Baseline reviewed | 2026-12-15 |
+| Cell evidence review | 2026-12-16 (all 38 previously unverified cells) |
+| Review frequency | Quarterly, and after every Public Edition and ABAP environment release |
+
+[Machine-readable metadata (YAML)](01-release-compatibility-matrix.meta.yaml)

@@ -1,37 +1,3 @@
----
-id: SAP-DM-INTEGRATION-SUITE-VS-DIRECT-INTEGRATION-001
-title: Integration Suite vs direct integration
-domain: DM
-type: matrix
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-INT-SUITE-001
-- SAP-INT-PATTERNS-001
-- SAP-INT-SECURITY-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- decision-matrix
-- suite-direct
-sources:
-- SRC-INT-001
-- SRC-INT-002
-- SRC-INT-003
-- SRC-INT-006
----
-
 # Integration Suite vs direct integration
 
 ## Scenario and assumptions
@@ -74,3 +40,5 @@ sources:
 - [Understanding the Event Mesh Capability in SAP Integration Suite (SAP Learning, integration developer course)](https://learning.sap.com/courses/integration-developer/understanding-the-event-mesh-capability-in-sap-integration-suite_a436e2ab-c040-412f-b05a-9f2f7b9d5cf2) (SRC-INT-002)
 - [Call an External API and Parse the Response / Business Partner outbound call (SAP Developers tutorial abap-environment-business-partner-outbound-call)](https://developers.sap.com/tutorials/abap-environment-business-partner-outbound-call.html) (SRC-INT-003)
 - [Create an HTTP service (SAP Developers tutorial abap-environment-create-http-service)](https://developers.sap.com/tutorials/abap-environment-create-http-service.html) (SRC-INT-006)
+
+[Machine-readable metadata (YAML)](14-integration-suite-vs-direct-integration.meta.yaml)

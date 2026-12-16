@@ -1,0 +1,14 @@
+id: SAP-TMPL-CLEAN-CORE-ASSESSMENT-001
+title: Clean Core assessment template
+domain: TMPL
+type: template
+difficulty: intermediate
+priority: n/a
+deployment_models: [NOT_APPLICABLE]
+clean_core_status: context_dependent
+verification_status: expert_judgment
+last_verified: '2026-12-16'
+review_frequency: annual
+volatility: stable
+tags: [template, clean-core, dependency-inventory, atc]
+sources: [SRC-CC-001, SRC-CC-002, SRC-EDITION-008]

@@ -1,61 +1,14 @@
----
-id: SAP-CDS-VDM-001
-title: Virtual Data Model (VDM) and released CDS views
-domain: CDS
-type: module
-difficulty: intermediate
-priority: P0
-prerequisites:
-  - SAP-CDS-VIEW-ENTITIES-001
-  - SAP-CDS-ASSOCIATIONS-001
-related_topics:
-  - SAP-CDS-VIEW-ENTITIES-001
-  - SAP-CDS-ANNOTATIONS-001
-  - SAP-CDS-DCL-001
-  - SAP-CDS-CDC-001
-  - SAP-CDS-ANALYTICS-001
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-CC-LEVELS-001
-  - SAP-DATA-EMBEDDED-001
-  - SAP-DATA-REPLICATION-001
-  - SAP-RETAIL-ARTICLE-001
-  - SAP-SCM-PROCESSES-001
-  - SAP-MIG-REMEDIATION-001
-  - SAP-REPL-CATALOGUE-001
-  - SAP-PATTERN-DATA-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-minimum_release: "VDM since S/4HANA 1511; C1 release of CDS views for ABAP Cloud on-stack from S/4HANA 2022; C0 extension of view entities: release per object (verify)"
-clean_core_status: level_a
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-estimated_hours: 8
-tags: [cds, vdm, virtual-data-model, released-api, c1-contract, c0-contract, extension-include, interface-view, consumption-view, clean-core]
-aliases: [virtual data model, I_ views, C_ views, released CDS views, stability contract C1, extension include view, E_ view]
-sources: [SRC-CDS-012, SRC-CDS-001, SRC-CDS-013, SRC-CLOUD-016, SRC-CC-003]
----
-
 # Virtual Data Model (VDM) and released CDS views
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
-| Market relevance | High - every Clean Core and ABAP Cloud project starts by finding the right released view |
-| Future relevance | High - released VDM views replace direct table access as the default read path |
-| Clean Core relevance | Level A - consuming released (C1) views and extending C0-released views are the Level A read and extend paths |
-| Products and releases | S/4HANA 1511 onwards; release contracts relevant from 2022 for on-stack ABAP Cloud |
-| Deployment models | On-premise, private cloud, public cloud |
 
 ## 1. Executive summary
 
 The Virtual Data Model (VDM) is SAP's layered set of CDS views on top of S/4HANA tables. It gives business
 names to technical fields (`Supplier` instead of `LIFNR`), models relations as associations and is the
 basis for SAP Fiori apps, analytics, APIs and extraction.
+
+**Applies to:** S/4HANA 1511 onwards; release contracts relevant from 2022 for on-stack ABAP Cloud
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 For you as a developer moving from on-premise classic ABAP to ABAP Cloud, VDM matters for three reasons:
 
@@ -498,3 +451,17 @@ from successor changes, one place for DCL and annotations, your naming.
 - Not verified: element names of `I_PurchaseOrderItemAPI01`, `I_PurchaseOrderAPI01`, `I_Supplier`; the
   names of C0-released purchase order views and their extension include views; whether every element used
   in SAP DCL conditions is exposed by the views. No code was executed, syntax-checked or activated.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
+| Market relevance | High - every Clean Core and ABAP Cloud project starts by finding the right released view |
+| Future relevance | High - released VDM views replace direct table access as the default read path |
+| Clean Core relevance | Level A - consuming released (C1) views and extending C0-released views are the Level A read and extend paths |
+| Products and releases | S/4HANA 1511 onwards; release contracts relevant from 2022 for on-stack ABAP Cloud |
+| Deployment models | On-premise, private cloud, public cloud |
+
+[Machine-readable metadata (YAML)](05-vdm-and-released-cds-views.meta.yaml)

@@ -1,0 +1,16 @@
+id: SAP-CHEAT-CDS-ANNOTATIONS-001
+title: ABAP CDS annotations quick reference
+domain: CHEAT
+type: reference
+difficulty: intermediate
+priority: P0
+prerequisites: [SAP-CDS-ANNOTATIONS-001, SAP-CDS-DCL-001]
+deployment_models: [S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: documentation_verified
+last_verified: 2026-12-16
+review_frequency: quarterly
+volatility: moderate
+tags: [cheat-sheet, abap-cds, annotations, metadata-extension]
+sources: [SRC-CDS-001, SRC-CDS-008, SRC-CDS-013, SRC-CHEAT-002, SRC-CHEAT-003, SRC-CHEAT-004]

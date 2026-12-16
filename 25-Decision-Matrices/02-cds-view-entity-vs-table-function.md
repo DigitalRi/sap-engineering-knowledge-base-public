@@ -1,36 +1,3 @@
----
-id: SAP-DM-CDS-VIEW-ENTITY-VS-TABLE-FUNCTION-001
-title: CDS view entity vs table function
-domain: DM
-type: matrix
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-CDS-VIEW-ENTITIES-001
-- SAP-CDS-TABLE-FUNCTIONS-001
-- SAP-HANA-CDS-PERF-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- decision-matrix
-- view-entity-table-function
-sources:
-- SRC-CDS-001
-- SRC-CDS-002
-- SRC-CDS-020
-- SRC-HANA-006
-- SRC-CDS-003
----
-
 # CDS view entity vs table function
 
 ## Scenario and assumptions
@@ -73,3 +40,5 @@ sources:
 - [ABAP cheat sheet: AMDP (12_AMDP.md)](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/12_AMDP.md) (SRC-CDS-020)
 - [Tools for performance analysis (ABAP Data Models guide, ABAP Cloud documentation)](https://help.sap.com/docs/abap-cloud/abap-data-models/tools-for-performance-analysis) (SRC-HANA-006)
 - [ABAP Keyword Documentation - CDS View Entity, cardinality](https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/ABENCDS_CARDINALITY_V2.html) (SRC-CDS-003)
+
+[Machine-readable metadata (YAML)](02-cds-view-entity-vs-table-function.meta.yaml)

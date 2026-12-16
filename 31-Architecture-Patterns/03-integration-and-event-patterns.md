@@ -1,54 +1,11 @@
----
-id: SAP-PATTERN-INTEGRATION-001
-title: "Integration and event patterns: event notification, event-carried state transfer, transactional outbox with RAP events and bgPF, API facade, idempotent inbound integration"
-domain: PATTERN
-type: catalogue
-difficulty: advanced
-priority: P0
-prerequisites:
-  - SAP-PATTERN-CATALOGUE-001
-  - SAP-RAP-EVENTS-001
-  - SAP-INT-OVERVIEW-001
-related_topics:
-  - SAP-PATTERN-CATALOGUE-001
-  - SAP-PATTERN-EXTENSION-001
-  - SAP-PATTERN-DATA-001
-  - SAP-RAP-EVENTS-001
-  - SAP-RAP-BEHAVIOR-001
-  - SAP-INT-OVERVIEW-001
-  - SAP-INT-API-CONSUMPTION-001
-  - SAP-BTP-CONNECTIVITY-001
-  - SAP-EA-NFR-001
-  - SAP-EA-ADR-001
-deployment_models: [S4HANA_ON_PREMISE, S4HANA_PRIVATE_CLOUD, S4HANA_PUBLIC_CLOUD, BTP_ABAP_ENVIRONMENT, BTP_CLOUD_FOUNDRY]
-minimum_release: "S/4HANA 2023 for bgPF and RAP business events on-premise and Private Edition (check per feature)"
-clean_core_status: level_a
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 5
-tags: [architecture-patterns, integration, events, event-driven-architecture, outbox, bgpf, api-management, idempotency, cloudevents]
-aliases: [EDA patterns, outbox pattern, idempotent receiver, API facade]
-sources: [SRC-PATTERN-001, SRC-PATTERN-004, SRC-PATTERN-005, SRC-PATTERN-006, SRC-PATTERN-010, SRC-PATTERN-011, SRC-PATTERN-012, SRC-PATTERN-015, SRC-PATTERN-017, SRC-RAP-002, SRC-RAP-003, SRC-RAP-013, SRC-RAP-015]
----
-
 # Integration and event patterns (P08-P12)
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 5 hours |
-| Market relevance | High - event-driven integration and reliable interfaces are recurring interview and project topics (judgment) |
-| Future relevance | High - SAP positions events and released APIs as the integration backbone of a clean core (SRC-PATTERN-004) |
-| Clean Core relevance | All patterns are Level A when built on released APIs, RAP events and bgPF |
-| Products and releases | S/4HANA 2023+ on-premise/Private Edition, S/4HANA Cloud Public Edition, SAP BTP ABAP environment, Integration Suite (Cloud Integration, API Management, advanced event mesh), Event Mesh, SAP Cloud Application Event Hub |
-| Deployment models | See each pattern |
 
 Event basics, RAP event syntax and handler code are in
 [SAP-RAP-EVENTS-001](../06-RAP/07-business-events.md); integration technology choice is in
 [SAP-INT-OVERVIEW-001](../10-Integration/01-integration-landscape-and-decision-guide.md).
 This document focuses on the **architectural** choice and its consequences.
+
+**Applies to:** S/4HANA 2023+ on-premise/Private Edition, S/4HANA Cloud Public Edition, SAP BTP ABAP environment, Integration Suite (Cloud Integration, API Management, advanced event mesh), Event Mesh, SAP Cloud Application Event Hub
 
 ## Event vocabulary used here
 
@@ -459,3 +416,17 @@ payload versioning, missed events (reconciliation job).
 - Requires target-system verification: exact bgPF method signatures, event delivery
   guarantees to the broker, repeatable-request support per SAP API, broker product choice
   and licensing.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 5 hours |
+| Market relevance | High - event-driven integration and reliable interfaces are recurring interview and project topics (judgment) |
+| Future relevance | High - SAP positions events and released APIs as the integration backbone of a clean core (SRC-PATTERN-004) |
+| Clean Core relevance | All patterns are Level A when built on released APIs, RAP events and bgPF |
+| Products and releases | S/4HANA 2023+ on-premise/Private Edition, S/4HANA Cloud Public Edition, SAP BTP ABAP environment, Integration Suite (Cloud Integration, API Management, advanced event mesh), Event Mesh, SAP Cloud Application Event Hub |
+| Deployment models | See each pattern |
+
+[Machine-readable metadata (YAML)](03-integration-and-event-patterns.meta.yaml)

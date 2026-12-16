@@ -1,0 +1,16 @@
+id: SAP-CASE-FIORI-FEDERATION-OPERATIONS-001
+title: "Diagnosing a federated Fiori app after a catalog change"
+domain: CASE
+type: case-study
+difficulty: advanced
+priority: P1
+prerequisites: ["SAP-TRBL-FIORI-ODATA-001","SAP-BTP-IDENTITY-SECURITY-001","SAP-RAP-ODATA-001"]
+deployment_models: ["BTP_CLOUD_FOUNDRY","S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD","S4HANA_PUBLIC_CLOUD"]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-16'
+review_frequency: quarterly
+volatility: moderate
+tags: ["case-study","fiori","work-zone","routing","operations"]
+sources: ["SRC-CASE-010","SRC-CASE-011","SRC-TRBL-015","SRC-TRBL-029"]

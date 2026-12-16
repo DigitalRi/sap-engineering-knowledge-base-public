@@ -1,54 +1,10 @@
----
-id: SAP-RAP-TESTING-001
-title: Testing RAP business objects with ABAP Unit and test doubles
-domain: RAP
-type: module
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-RAP-BEHAVIOR-001
-  - SAP-RAP-EML-001
-related_topics:
-  - SAP-RAP-OVERVIEW-001
-  - SAP-RAP-MANAGED-001
-  - SAP-RAP-BEHAVIOR-001
-  - SAP-RAP-DRAFT-001
-  - SAP-RAP-EML-001
-  - SAP-RAP-UNMANAGED-001
-  - SAP-RAP-EVENTS-001
-  - SAP-RAP-ODATA-001
-  - SAP-RAP-PROJECTS-001
-  - SAP-SWE-TEST-001
-deployment_models:
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "RAP BO test doubles: availability per on-premise release requires verification; assume S/4HANA 2023+ or BTP ABAP environment"
-clean_core_status: level_a
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 8
-tags: [rap, abap-unit, test-double, transactional-buffer-double, mock-eml, cds-test-double, osql-test-double, event-test-double, tdd, testing]
-aliases: [RAP unit tests, RAP BO test double, CL_BOTD_TXBUFDBL_BO_TEST_ENV, CL_BOTD_MOCKEMLAPI_BO_TEST_ENV, CL_RAP_EVENT_TEST_ENVIRONMENT]
-sources: [SRC-RAP-008, SRC-RAP-015, SRC-RAP-017, SRC-RAP-021, SRC-RAP-002, SRC-RAP-010]
----
-
 # Testing RAP business objects with ABAP Unit and test doubles
 
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
-| Market relevance | Medium-high - automated tests are expected in ABAP Cloud projects and are a quality gate in many CI setups. |
-| Future relevance | High - SAP keeps extending the RAP test double frameworks. |
-| Clean Core relevance | Level A - all frameworks named here are part of ABAP Cloud test tooling per SAP documentation. |
-| Products and releases | S/4HANA 2023+ (verify per release), S/4HANA Cloud Public Edition, BTP ABAP environment |
-| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
-
 ## 1. Executive summary
+
+**Applies to:** S/4HANA 2023+ (verify per release), S/4HANA Cloud Public Edition, BTP ABAP environment
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Step-by-step implementation](#8-step-by-step-implementation)
 
 RAP business objects are tested with **ABAP Unit**. SAP's RAP development
 guide (SRC-RAP-008) describes four test double frameworks that remove the
@@ -580,3 +536,17 @@ items.
 | Confidence | Medium-high for framework names and the handler test pattern; medium for exact method signatures |
 | Verified against | SRC-RAP-008, SRC-RAP-017 |
 | Not verified | Mocked EML API builder class names and signatures; event test double method names beyond those used in the full file; availability per on-premise release; authorization test helpers. No code was executed. |
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 8 hours (at 10 h/week: about 1 week) |
+| Market relevance | Medium-high - automated tests are expected in ABAP Cloud projects and are a quality gate in many CI setups. |
+| Future relevance | High - SAP keeps extending the RAP test double frameworks. |
+| Clean Core relevance | Level A - all frameworks named here are part of ABAP Cloud test tooling per SAP documentation. |
+| Products and releases | S/4HANA 2023+ (verify per release), S/4HANA Cloud Public Edition, BTP ABAP environment |
+| Deployment models | On-premise, private cloud, public cloud, BTP ABAP environment |
+
+[Machine-readable metadata (YAML)](10-rap-testing.meta.yaml)

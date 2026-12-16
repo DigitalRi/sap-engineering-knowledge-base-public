@@ -1,42 +1,10 @@
----
-id: SAP-CASE-ECC-PURCHASE-RULE-REMEDIATION-001
-title: ECC purchase rule remediation
-domain: CASE
-type: case-study
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-MIG-CUSTOM-CODE-001
-- SAP-CC-BROWNFIELD-001
-- SAP-ENH-FINDING-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- case-study
-- cross-edition
-sources:
-- SRC-EDITION-003
-- SRC-EDITION-008
-- SRC-MIG-002
-- SRC-EDITION-004
-- SRC-ENH-001
----
-
 # ECC purchase rule remediation
 
 ## Context
 
 > **Illustrative case, not a customer account:** An ECC purchasing exit stops certain changes made online but batch uploads reach a different code path. The customer plans S/4HANA on-premise. No coordinates, hostnames or business data represent a live project.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -77,3 +45,5 @@ Release and visibility evidence, caller matrix for positive/negative tests, lega
 - [Custom Code Migration Guide for SAP S/4HANA 2025 (CustomCodeMigration_EndToEnd.pdf)](https://help.sap.com/doc/9dcbc5e47ba54a5cbb509afaa49dd5a1/2025.000/en-US/CustomCodeMigration_EndToEnd.pdf) (SRC-MIG-002)
 - [Developer Extensibility in SAP S/4HANA Cloud Public Edition](https://help.sap.com/docs/SAP_S4HANA_CLOUD/6aa39f1ac05441e5a23f484f31e477e7/657285a09f7148d894c27bb8e17827cf.html) (SRC-EDITION-004)
 - [Troubleshooting Tools for RAP-based Apps (SAP Community topic page)](https://pages.community.sap.com/topics/abap-testing-analysis/troubleshooting) (SRC-ENH-001)
+
+[Machine-readable metadata (YAML)](02-ecc-purchase-rule-remediation.meta.yaml)

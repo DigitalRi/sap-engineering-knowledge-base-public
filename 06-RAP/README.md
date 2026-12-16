@@ -1,18 +1,3 @@
----
-id: SAP-IDX-RAP-001
-title: "ABAP RESTful Application Programming Model"
-domain: IDX
-type: index
-deployment_models: [NOT_APPLICABLE]
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: quarterly
-volatility: moderate
-tags: [index, rap]
-sources: []
----
-
 # ABAP RESTful Application Programming Model
 
 RAP business objects, behavior definitions, managed and unmanaged scenarios, draft, actions, determinations, validations, events, OData V4 services and Fiori elements.
@@ -42,3 +27,5 @@ Illustrative source files for these modules are in [30-Code-Examples/rap](../30-
 ## Related folders
 
 See the full map in the [README](../README.md) and the generated [INDEX.md](../INDEX.md).
+
+[Machine-readable metadata (YAML)](README.meta.yaml)

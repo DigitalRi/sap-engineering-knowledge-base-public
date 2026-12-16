@@ -1,40 +1,3 @@
----
-id: SAP-DM-FIORI-ELEMENTS-VS-FREESTYLE-SAPUI5-001
-title: Fiori elements vs freestyle SAPUI5
-domain: DM
-type: matrix
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-CAP-UI5-FIORI-001
-- SAP-RAP-ODATA-001
-- SAP-SEC-AUTH-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- BTP_CLOUD_FOUNDRY
-- BTP_KYMA
-- ECC
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- decision-matrix
-- fiori-elements-ui5
-sources:
-- SRC-CAP-011
-- SRC-CAP-017
-- SRC-RAP-006
-- SRC-RAP-007
-- SRC-SEC-010
-- SRC-SEC-011
----
-
 # Fiori elements vs freestyle SAPUI5
 
 ## Scenario and assumptions
@@ -79,3 +42,5 @@ sources:
 - [Side Effects (RAP development guide)](https://help.sap.com/docs/abap-cloud/abap-rap/side-effects) (SRC-RAP-007)
 - [ABAP Keyword Documentation - Insufficient Authorization Checks](https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap) (SRC-SEC-010)
 - [ABAP Keyword Documentation - Further Security Risks](https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap) (SRC-SEC-011)
+
+[Machine-readable metadata (YAML)](16-fiori-elements-vs-freestyle-sapui5.meta.yaml)

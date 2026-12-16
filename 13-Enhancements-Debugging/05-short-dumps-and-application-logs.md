@@ -1,52 +1,12 @@
----
-id: SAP-ENH-DUMPS-LOGS-001
-title: Analysing Short Dumps and Logs - ST22, Feed Reader, System and Update Logs, Application Log (BAL and CL_BALI)
-domain: ENH
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites: []
-related_topics:
-  - SAP-ENH-DEBUGGER-001
-  - SAP-ENH-TRACES-001
-  - SAP-ENH-RCA-001
-  - SAP-CLOUD-MODEL-001
-  - SAP-CLOUD-RELEASED-APIS-001
-  - SAP-RAP-OVERVIEW-001
-  - SAP-MIG-REMEDIATION-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-  - BTP_ABAP_ENVIRONMENT
-minimum_release: "CL_BALI_* in ABAP Cloud: BTP ABAP environment and S/4HANA 2022+ (verify the release state in your system). BAL function modules: any release."
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: moderate
-estimated_hours: 6
-tags: [short-dump, st22, runtime-error, feed-reader, application-log, bal, cl-bali-log, slg1, sm21, sm13, sm58, gateway-error-log, logging]
-aliases: [short dump analysis, ABAP runtime error, ST22, application log, SLG1, BAL_LOG_CREATE, CL_BALI_LOG, Application Logs app, XCO_CP_BAL]
-sources: [SRC-ENH-001, SRC-ENH-012, SRC-ENH-015, SRC-CLOUD-017]
----
-
 # Analysing Short Dumps and Logs
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 6 hours |
-| Market relevance | High - dump and log analysis is the first step of every incident |
-| Future relevance | High; the tools move from SAP GUI transactions to ADT and Fiori apps |
-| Clean Core relevance | Logging code is Level A only with `CL_BALI_*` (or XCO); `BAL_*` function modules are classic APIs |
-| Products and releases | All AS ABAP; cloud editions use ADT and Fiori tools only |
-| Deployment models | All |
 
 ## 1. Executive summary
 
 A short dump is the ABAP runtime's record of an uncaught error: it tells you **what** failed, **where**, and the values of the variables at that moment. Read it in a fixed order: error name and exception class, the line and program of termination, the call stack, then the variables. Most dumps are explained in five minutes this way.
+
+**Applies to:** All AS ABAP; cloud editions use ADT and Fiori tools only
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 Logs record what happened **before** the failure or in processes that did not fail at all. Know where each process writes: system log, update requests, RFC monitors, Gateway error log and the application log. For your own code, write application logs: with `CL_BALI_*` classes in ABAP Cloud (SRC-CLOUD-017, SRC-ENH-012), or with the classic `BAL_*` function modules in Standard ABAP.
 
@@ -429,3 +389,17 @@ Test logging code with ABAP Unit by injecting a log interface (wrap `CL_BALI_LOG
 - Confidence: High for the `CL_BALI_*` class and method names and the ADT tools; Medium for SAP GUI transaction names and dump section headings (general knowledge).
 - Verified against: SRC-ENH-001, SRC-ENH-012, SRC-CLOUD-017.
 - Not verified: severity constant names in `IF_BALI_CONSTANTS`; parameter types of `load_logs_w_items_via_filter`; second-connection save behaviour of `CL_BALI_LOG_DB`; `BAL_*` parameter names; runtime error names in 4.3 and transaction names in 4.4; Fiori app name *Application Logs* per release. No code was executed.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 6 hours |
+| Market relevance | High - dump and log analysis is the first step of every incident |
+| Future relevance | High; the tools move from SAP GUI transactions to ADT and Fiori apps |
+| Clean Core relevance | Logging code is Level A only with `CL_BALI_*` (or XCO); `BAL_*` function modules are classic APIs |
+| Products and releases | All AS ABAP; cloud editions use ADT and Fiori tools only |
+| Deployment models | All |
+
+[Machine-readable metadata (YAML)](05-short-dumps-and-application-logs.meta.yaml)

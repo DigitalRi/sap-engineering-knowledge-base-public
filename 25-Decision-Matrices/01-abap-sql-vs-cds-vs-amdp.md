@@ -1,36 +1,3 @@
----
-id: SAP-DM-ABAP-SQL-VS-CDS-VS-AMDP-001
-title: ABAP SQL vs CDS vs AMDP
-domain: DM
-type: matrix
-difficulty: advanced
-priority: P1
-prerequisites:
-- SAP-ABAP-SQL-001
-- SAP-CDS-VIEW-ENTITIES-001
-- SAP-HANA-AMDP-001
-deployment_models:
-- BTP_ABAP_ENVIRONMENT
-- S4HANA_ON_PREMISE
-- S4HANA_PRIVATE_CLOUD
-- S4HANA_PUBLIC_CLOUD
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-15'
-review_frequency: quarterly
-volatility: moderate
-tags:
-- decision-matrix
-- abap-sql-cds-amdp
-sources:
-- SRC-ABAP-002
-- SRC-ABAP-009
-- SRC-CDS-001
-- SRC-CDS-002
-- SRC-CDS-020
----
-
 # ABAP SQL vs CDS vs AMDP
 
 ## Scenario and assumptions
@@ -74,3 +41,5 @@ sources:
 - [ABAP Keyword Documentation (latest) - ABAP CDS chapters](https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/index.htm) (SRC-CDS-001)
 - [ABAP Keyword Documentation - News for ABAP Release 8.1x (release mapping and CDS news for 8.16)](https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-us/ABENNEWS-81.html) (SRC-CDS-002)
 - [ABAP cheat sheet: AMDP (12_AMDP.md)](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/12_AMDP.md) (SRC-CDS-020)
+
+[Machine-readable metadata (YAML)](01-abap-sql-vs-cds-vs-amdp.meta.yaml)

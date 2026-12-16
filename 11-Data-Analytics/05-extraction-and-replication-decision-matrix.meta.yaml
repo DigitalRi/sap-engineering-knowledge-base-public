@@ -1,0 +1,39 @@
+id: SAP-DATA-REPLICATION-001
+title: "Extraction and replication from SAP: ODP, CDS extraction and CDC, SLT, Datasphere replication flows, data products and APIs - decision matrix"
+domain: DATA
+type: module
+difficulty: advanced
+priority: P0
+prerequisites:
+  - SAP-CDS-CDC-001
+  - SAP-INT-OVERVIEW-001
+related_topics:
+  - SAP-DATA-BDC-001
+  - SAP-DATA-DATASPHERE-001
+  - SAP-DATA-BW-001
+  - SAP-DATA-EMBEDDED-001
+  - SAP-DATA-SAC-001
+  - SAP-CDS-CDC-001
+  - SAP-CDS-ANALYTICS-001
+  - SAP-CDS-VDM-001
+  - SAP-CC-DECISIONS-001
+  - SAP-INT-OVERVIEW-001
+  - SAP-INT-EVENTS-001
+  - SAP-INT-PATTERNS-001
+  - SAP-INT-IDOC-RFC-001
+deployment_models:
+  - ECC
+  - S4HANA_ON_PREMISE
+  - S4HANA_PRIVATE_CLOUD
+  - S4HANA_PUBLIC_CLOUD
+  - BTP_ABAP_ENVIRONMENT
+minimum_release: "Depends on mechanism: ODP from NetWeaver 7.x with current notes; CDS extraction with CDC from S/4HANA 1909 (see SAP-CDS-CDC-001); replication flows require current ABAP integration prerequisites (SAP Note 2890171, not read)"
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: volatile
+estimated_hours: 12
+tags: [data-extraction, replication, odp, odq, cds-extraction, cdc, slt, replication-flows, data-products, delta-handling, reconciliation, api-policy, odp-rfc, datasphere, business-data-cloud, bw4hana, non-sap-targets]
+aliases: [ODP, ODQ, ODQMON, SLT, SAP LT Replication Server, replication flow, ABAP CDC, data product, extraction decision, SAP Note 3255746, delta queue]
+sources: [SRC-DATA-005, SRC-DATA-006, SRC-DATA-011, SRC-DATA-012, SRC-INT-009, SRC-INT-010, SRC-CDS-008, SRC-CDS-009, SRC-CDS-010, SRC-CDS-018, SRC-CC-001]

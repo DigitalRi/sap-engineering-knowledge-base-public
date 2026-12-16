@@ -1,0 +1,16 @@
+id: SAP-TMPL-INTEGRATION-TEST-PLAN-001
+title: "Integration test plan template"
+domain: TMPL
+type: template
+difficulty: intermediate
+priority: n/a
+prerequisites: [SAP-INT-PATTERNS-001]
+deployment_models: [NOT_APPLICABLE]
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: expert_judgment
+last_verified: '2026-12-16'
+review_frequency: annual
+volatility: stable
+tags: [template, integration-testing]
+sources: [SRC-INT-014]

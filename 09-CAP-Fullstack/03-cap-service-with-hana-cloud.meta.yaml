@@ -1,0 +1,28 @@
+id: SAP-CAP-HANA-SERVICE-001
+title: "Building a CAP service with SAP HANA Cloud: HDI, hybrid testing and deployment"
+domain: CAP
+type: module
+difficulty: intermediate
+priority: P1
+prerequisites:
+  - SAP-CAP-OVERVIEW-001
+related_topics:
+  - SAP-CAP-OVERVIEW-001
+  - SAP-CAP-CDS-VS-ABAP-CDS-001
+  - SAP-CAP-REMOTE-S4-001
+  - SAP-BTP-RUNTIMES-001
+  - SAP-BTP-IDENTITY-SECURITY-001
+  - SAP-HANA-PUSHDOWN-001
+deployment_models:
+  - BTP_CLOUD_FOUNDRY
+  - BTP_KYMA
+minimum_release: "@sap/cds 10.x with @cap-js/hana 3.x; SAP HANA Cloud"
+clean_core_status: not_applicable
+verification_status: documentation_verified
+last_verified: 2026-12-15
+review_frequency: quarterly
+volatility: moderate
+estimated_hours: 6
+tags: [cap, hana-cloud, hdi, hdi-container, cds-build, cds-deploy, hybrid-testing, cds-bind, mta, cds-up, sqlite, postgresql, schema-evolution, deployment]
+aliases: [CAP HANA Cloud, HDI container, cds deploy to hana, hybrid testing, CAP deployment to Cloud Foundry]
+sources: [SRC-CAP-009, SRC-CAP-010, SRC-CAP-001, SRC-CAP-004, SRC-CAP-013, SRC-CAP-015, SRC-BTP-002, SRC-BTP-021]

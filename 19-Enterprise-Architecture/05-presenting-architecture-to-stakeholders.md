@@ -1,43 +1,4 @@
----
-id: SAP-EA-STAKEHOLDERS-001
-title: "Presenting architecture to stakeholders: stakeholder maps, views per audience, communicating technical risk, build vs buy and leading technical teams"
-domain: EA
-type: guide
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-EA-ROLE-001
-related_topics:
-  - SAP-EA-ROLE-001
-  - SAP-EA-ADR-001
-  - SAP-EA-NFR-001
-  - SAP-EA-FRAMEWORKS-001
-  - SAP-PATTERN-CATALOGUE-001
-  - SAP-CAREER-PATHS-001
-deployment_models: [NOT_APPLICABLE]
-minimum_release: not applicable
-clean_core_status: not_applicable
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: stable
-estimated_hours: 4
-tags: [stakeholder-management, presentation, communication, technical-risk, build-vs-buy, requirements-gathering, technical-leadership, mentoring]
-aliases: [architecture presentation, communicating risk, stakeholder map, build versus buy]
-sources: [SRC-EA-001, SRC-EA-012, SRC-CC-007, SRC-EA-008]
----
-
 # Presenting architecture to stakeholders
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 4 hours reading; practice in every steering or design meeting |
-| Market relevance | High - "communicating with business stakeholders" separates lead and architect candidates from senior developers (judgment) |
-| Future relevance | High - communication and judgment are hard to automate |
-| Clean Core relevance | Indirect - funding for clean core work depends on explaining it in business terms |
-| Products and releases | Not applicable |
-| Deployment models | Not applicable |
 
 > **Expert judgment:** Most of this guide is practice-based judgment. Where SAP material
 > supports a point (stakeholder map as an SAP EA artifact, fit-to-standard in SAP Activate,
@@ -49,6 +10,8 @@ Architecture is only as good as the decisions people make with it. Stakeholders 
 money, risk and scope; they cannot decide on technical detail. The architect's job in a
 meeting is to **turn technical facts into decisions the audience can make**, with the options,
 consequences and a recommendation.
+
+**Jump to:** [Mastery checklist](#12-mastery-checklist) · [Exercises with reference solutions](#11-exercises-with-reference-solutions)
 
 Four tools carry most of the weight:
 
@@ -325,3 +288,17 @@ with the head of planning, weekly status with the programme manager, a demo for 
 - Confidence: Medium (practice-based guidance; SAP references checked).
 - Not verified: no external study supports the specific time splits suggested for decision
   meetings; they are judgment.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 4 hours reading; practice in every steering or design meeting |
+| Market relevance | High - "communicating with business stakeholders" separates lead and architect candidates from senior developers (judgment) |
+| Future relevance | High - communication and judgment are hard to automate |
+| Clean Core relevance | Indirect - funding for clean core work depends on explaining it in business terms |
+| Products and releases | Not applicable |
+| Deployment models | Not applicable |
+
+[Machine-readable metadata (YAML)](05-presenting-architecture-to-stakeholders.meta.yaml)

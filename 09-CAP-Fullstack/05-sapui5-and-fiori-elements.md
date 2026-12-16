@@ -1,50 +1,4 @@
----
-id: SAP-CAP-UI5-FIORI-001
-title: "SAPUI5 and SAP Fiori elements essentials for CAP and RAP developers"
-domain: CAP
-type: module
-difficulty: intermediate
-priority: P1
-prerequisites:
-  - SAP-CAP-OVERVIEW-001
-related_topics:
-  - SAP-CAP-OVERVIEW-001
-  - SAP-CAP-TOOLING-001
-  - SAP-CAP-RAP-DECISION-001
-  - SAP-RAP-ODATA-001
-  - SAP-RAP-DRAFT-001
-  - SAP-CDS-ANNOTATIONS-001
-  - SAP-BTP-SERVICES-001
-deployment_models:
-  - BTP_CLOUD_FOUNDRY
-  - BTP_KYMA
-  - BTP_ABAP_ENVIRONMENT
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-  - S4HANA_PUBLIC_CLOUD
-minimum_release: "SAPUI5 / OpenUI5 1.x current (1.154 observed on npm 2026-12-15); OData V4"
-clean_core_status: not_applicable
-verification_status: partially_verified
-last_verified: 2026-12-15
-review_frequency: semiannual
-volatility: moderate
-estimated_hours: 8
-tags: [sapui5, openui5, fiori-elements, fiori, list-report, object-page, flexible-programming-model, building-blocks, ui-annotations, odata-v4, draft, manifest-json, html, css, javascript, mvc, xml-views, app-router, html5-repo]
-aliases: [UI5, SAPUI5 basics, Fiori elements, List Report Object Page, Fiori annotations in CAP]
-sources: [SRC-CAP-011, SRC-CAP-017, SRC-CAP-018, SRC-CAP-010, SRC-BTP-021, SRC-AI-014, SRC-AI-016]
----
-
 # SAPUI5 and SAP Fiori elements essentials
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Intermediate |
-| Estimated effort | 8 hours |
-| Market relevance | High - Fiori UIs are the default for S/4HANA and BTP apps |
-| Future relevance | High; UI5 2.x is announced (SRC-CAP-018) and changes some APIs |
-| Clean Core relevance | Indirect - Fiori elements on released or own services |
-| Products and releases | SAPUI5 / OpenUI5 1.x (OpenUI5 `@openui5/sap.m` 1.154.0 observed, SRC-CAP-017), SAP Fiori elements for OData V4 |
-| Deployment models | Any; on BTP via HTML5 repository and Work Zone; on S/4HANA via the Fiori launchpad |
 
 > **Release note:** SAP has announced OpenUI5 2.x as a major version that
 > removes deprecated APIs (SRC-CAP-018, read only from a search snippet). The
@@ -58,6 +12,10 @@ sources: [SRC-CAP-011, SRC-CAP-017, SRC-CAP-018, SRC-CAP-010, SRC-BTP-021, SRC-A
 Worklist, Overview Page, Analytical List Page, Form Entry Object Page) built on
 UI5 that render a complete UI from **OData metadata and annotations**, with
 little or no JavaScript.
+
+**Applies to:** SAPUI5 / OpenUI5 1.x (OpenUI5 `@openui5/sap.m` 1.154.0 observed, SRC-CAP-017), SAP Fiori elements for OData V4
+
+**Jump to:** [Code examples](#9-code-examples) · [Diagrams](#11-diagrams) · [Best practices](#12-best-practices)
 
 For an ABAP or CAP developer the practical rule is:
 
@@ -439,3 +397,17 @@ SRC-BTP-021, SRC-AI-014 and SRC-AI-016 (AI-assisted Fiori development).
   pass.
 - Not verified: manifest excerpt completeness; UI5 2.x timeline; current list
   of Fiori elements floor plans for OData V4.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Intermediate |
+| Estimated effort | 8 hours |
+| Market relevance | High - Fiori UIs are the default for S/4HANA and BTP apps |
+| Future relevance | High; UI5 2.x is announced (SRC-CAP-018) and changes some APIs |
+| Clean Core relevance | Indirect - Fiori elements on released or own services |
+| Products and releases | SAPUI5 / OpenUI5 1.x (OpenUI5 `@openui5/sap.m` 1.154.0 observed, SRC-CAP-017), SAP Fiori elements for OData V4 |
+| Deployment models | Any; on BTP via HTML5 repository and Work Zone; on S/4HANA via the Fiori launchpad |
+
+[Machine-readable metadata (YAML)](05-sapui5-and-fiori-elements.meta.yaml)

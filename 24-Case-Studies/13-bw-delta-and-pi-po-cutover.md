@@ -1,27 +1,10 @@
----
-id: SAP-CASE-BW-DELTA-AND-PI-PO-CUTOVER-001
-title: "Moving a PI/PO interface without breaking BW delta continuity"
-domain: CASE
-type: case-study
-difficulty: advanced
-priority: P1
-prerequisites: ["SAP-CDS-CDC-001","SAP-INT-SUITE-001","SAP-TRBL-INTEGRATION-RECOVERY-001"]
-deployment_models: ["BTP_CLOUD_FOUNDRY","ECC","S4HANA_ON_PREMISE","S4HANA_PRIVATE_CLOUD"]
-minimum_release: requires_verification
-clean_core_status: context_dependent
-verification_status: partially_verified
-last_verified: '2026-12-16'
-review_frequency: quarterly
-volatility: moderate
-tags: ["case-study","bw","odp","pi-po","integration-suite","cutover"]
-sources: ["SRC-CASE-005","SRC-CASE-006","SRC-CASE-007","SRC-TRBL-006"]
----
-
 # Moving a PI/PO interface without breaking BW delta continuity
 
 ## Context
 
 > **Illustrative case, not a customer account:** An ERP feeds BW via an existing supported operational data provisioning subscription and sends an outbound interface through PI/PO. Both streams report the same orders but have different subscribers, state and owners. A proposed move to Integration Suite leaves the ERP/BW route in place.
+
+**Jump to:** [Decision](#decision) · [Invariant and alternatives](#invariant-and-alternatives)
 
 ## Invariant and alternatives
 
@@ -64,3 +47,5 @@ Verify ERP release, provider mode and key/delete semantics, supported BW release
 - [Migration Assessment: Concepts](https://help.sap.com/docs/integration-suite/sap-integration-suite/concepts) (SRC-CASE-006)
 - [Operational Data Provisioning](https://help.sap.com/docs/SAP_S4HANA_CLOUD/a630d57fc5004c6383e7a81efee7a8bb/1e9a569a49a24beb91997530ef115aa8.html) (SRC-CASE-007)
 - [Monitoring Delta Queues](https://help.sap.com/docs/ABAP_PLATFORM_NEW/f1afe2b5ff9d4b5d82d2c58051ffefc5/7b5bce89037f4897a69b02ecda028517.html?locale=en-US) (SRC-TRBL-006)
+
+[Machine-readable metadata (YAML)](13-bw-delta-and-pi-po-cutover.meta.yaml)

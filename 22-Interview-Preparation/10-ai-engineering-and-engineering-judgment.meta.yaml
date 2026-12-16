@@ -1,0 +1,35 @@
+id: SAP-INTV-AI-ENGINEERING-AND-ENGINEERING-JUDGMENT-001
+title: AI engineering and engineering judgment
+domain: INTV
+type: question-bank
+difficulty: mixed
+priority: P1
+prerequisites:
+- SAP-AI-JOULE-001
+- SAP-AI-GOVERNANCE-001
+- SAP-AI-MIGRATION-001
+- SAP-SWE-TEST-001
+- SAP-CC-ATC-001
+deployment_models:
+- BTP_ABAP_ENVIRONMENT
+- BTP_CLOUD_FOUNDRY
+- ECC
+- S4HANA_ON_PREMISE
+- S4HANA_PRIVATE_CLOUD
+- S4HANA_PUBLIC_CLOUD
+minimum_release: requires_verification
+clean_core_status: context_dependent
+verification_status: partially_verified
+last_verified: '2026-12-15'
+review_frequency: quarterly
+volatility: moderate
+tags:
+- interview
+- question-bank
+sources:
+- SRC-AI-002
+- SRC-AI-004
+- SRC-ABAP-003
+- SRC-CDS-014
+- SRC-PHASE-001
+- SRC-CC-002

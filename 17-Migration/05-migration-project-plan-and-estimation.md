@@ -1,50 +1,12 @@
----
-id: SAP-MIG-PLAN-001
-title: Custom Code Migration Project Plan and Estimation Model (Expert Judgment)
-domain: MIG
-type: guide
-difficulty: advanced
-priority: P1
-prerequisites:
-  - SAP-MIG-CUSTOM-CODE-001
-related_topics:
-  - SAP-MIG-PATHS-001
-  - SAP-MIG-CUSTOM-CODE-001
-  - SAP-MIG-REMEDIATION-001
-  - SAP-MIG-ABAP-CLOUD-PATH-001
-  - SAP-CC-BROWNFIELD-001
-  - SAP-AI-MIGRATION-001
-deployment_models:
-  - ECC
-  - S4HANA_ON_PREMISE
-  - S4HANA_PRIVATE_CLOUD
-minimum_release: "Not release-specific"
-clean_core_status: context_dependent
-verification_status: expert_judgment
-last_verified: 2026-12-15
-review_frequency: annual
-volatility: moderate
-estimated_hours: 4
-tags: [migration, project-plan, estimation, effort-model, custom-code, conversion, rehearsal, risk, test-planning, sap-activate]
-aliases: [custom code effort estimate, conversion plan, migration workplan, estimation worksheet]
-sources: [SRC-MIG-001, SRC-MIG-002, SRC-MIG-015, SRC-MIG-016, SRC-AI-010]
----
-
 # Custom Code Migration Project Plan and Estimation Model
-
-| Attribute | Value |
-| --- | --- |
-| Difficulty | Advanced |
-| Estimated effort | 4 hours |
-| Market relevance | High - architects and leads are asked for estimates before any system exists |
-| Future relevance | Medium-high; the same model serves S/4HANA upgrades and clean core programmes |
-| Clean Core relevance | The plan decides how much clean core work rides along with the conversion |
-| Products and releases | Any ECC to S/4HANA conversion or S/4HANA upgrade |
-| Deployment models | Conversion targets on-premise and Private Edition |
 
 > **Expert judgment:** Everything in this guide is a planning method, not SAP guidance. SAP describes the tools and phases (SRC-MIG-001, SRC-MIG-002); the plan structure, effort categories and all example numbers are illustrative assumptions to be replaced by your own calibration. **No figure here is an industry benchmark.**
 
 ## 1. Executive summary
+
+**Applies to:** Any ECC to S/4HANA conversion or S/4HANA upgrade
+
+**Jump to:** [Mastery checklist](#11-mastery-checklist) · [Exercises with reference solutions](#9-exercises-with-reference-solutions)
 
 A defensible custom code estimate has four properties:
 
@@ -242,3 +204,17 @@ All numbers in this table are invented to show the arithmetic. Do not reuse them
 - Confidence: Medium as a method; all numbers are fictional and must be calibrated.
 - Verified against: tool and phase facts in SRC-MIG-001, SRC-MIG-002, SRC-MIG-015, SRC-MIG-016.
 - Not verified: no SAP-published estimation benchmark was used; none should be inferred from this guide.
+
+## Module details
+
+| Attribute | Value |
+| --- | --- |
+| Difficulty | Advanced |
+| Estimated effort | 4 hours |
+| Market relevance | High - architects and leads are asked for estimates before any system exists |
+| Future relevance | Medium-high; the same model serves S/4HANA upgrades and clean core programmes |
+| Clean Core relevance | The plan decides how much clean core work rides along with the conversion |
+| Products and releases | Any ECC to S/4HANA conversion or S/4HANA upgrade |
+| Deployment models | Conversion targets on-premise and Private Edition |
+
+[Machine-readable metadata (YAML)](05-migration-project-plan-and-estimation.meta.yaml)
